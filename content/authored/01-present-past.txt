@@ -359,3 +359,453 @@ W: Have they [ever|never|yet] been to your house? § Они когда-нибу�
 S: Vadim: Four. But I've [never|ever|not ever] met such a friendly team as yours. § Вадим: Четыре. Но такой дружелюбной команды, как ваша, я ещё не встречал.
 T: Have you [ever|never|yet] broken a bone? § Ты когда-нибудь ломал кость?
 T: I've [never|ever|not ever] seen the sea. § Я никогда не видел моря.
+
+[9]
+@ Coming home from work. Lena finds her husband Igor covered in paint. | Лена приходит с работы и видит мужа Игоря в краске.
+why: have / has been + -ing — действие длилось и только что закончилось; виден результат.
+A: Your eyes are red. Have you [been crying|cried|been cry](cry)? § У тебя красные глаза. Ты плакала?
+A: I'm tired. I've [been working|worked|been work](work) all day. § Я устал. Я весь день работал.
+B: The ground is wet. It's [been raining|rained|been rain](rain). § Земля мокрая. Шёл дождь.
+B: Why are you out of breath? Have you [been running|run|been run](run)? § Почему ты запыхался? Ты бегал?
+W: She's hot because she's [been playing|played|been play](play) tennis. § Ей жарко, потому что она играла в теннис.
+W: Your hands are dirty. What have you [been doing|done|been do](do)? § У тебя грязные руки. Что ты делал?
+S: Lena: Igor! What have you [been doing|done|been do](do)? You're all blue! § Лена: Игорь! Что ты делал? Ты весь синий!
+E: The kitchen smells of cake. Have you [been baking|baked|been bake](bake)? § На кухне пахнет пирогом. Ты пекла?
+E: Sorry I'm late. Have you [been waiting|waited|been wait](wait) long? § Извини за опоздание. Ты долго ждал?
+why: How long have you been …-ing? — как долго длится до сих пор.
+A: How long have you [been learning|learned|been learn](learn) the piano? § Сколько ты уже учишься играть на пианино?
+A: We've [been waiting|waited|been wait](wait) for an hour. § Мы ждём уже час.
+B: How long has it [been snowing|snowed|been snow](snow)? § Как долго идёт снег?
+B: She's [been living|lived|been live](live) here since May. § Она живёт здесь с мая.
+W: I've [been trying|tried|been try](try) to call you all morning. § Я всё утро пытаюсь до тебя дозвониться.
+W: How long have they [been going|gone|been go](go) out together? § Как долго они встречаются?
+S: Igor: I've [been painting|painted|been paint](paint) the kitchen since lunch. § Игорь: Я с обеда крашу кухню.
+E: He's [been sleeping|slept|been sleep](sleep) for ten hours. § Он спит уже десять часов.
+E: How long have you [been driving|driven|been drive](drive)? § Как долго ты за рулём?
+why: Continuous для повторяющихся действий в последнее время: She's been calling me a lot recently.
+A: I've [been going|gone|been go](go) to the gym a lot recently. § В последнее время я часто хожу в спортзал.
+A: He's [been eating|eaten|been eat](eat) too much junk food lately. § В последнее время он ест слишком много фастфуда.
+B: She's [been calling|called|been call](call) me every day this week. § На этой неделе она звонит мне каждый день.
+B: We've [been having|had|been have](have) a lot of problems with the car. § У нас последнее время много проблем с машиной.
+W: They've [been arguing|argued|been argue](argue) a lot lately. § В последнее время они часто ссорятся.
+W: I've [been sleeping|slept|been sleep](sleep) badly recently. § В последнее время я плохо сплю.
+S: Lena: You've [been watching|watched|been watch](watch) too many DIY videos lately! § Лена: Ты в последнее время пересмотрел роликов «сделай сам»!
+E: My neighbours have [been making|made|been make](make) noise every night. § Соседи шумят каждую ночь.
+E: I've [been thinking|thought|been think](think) about you a lot. § Я много о тебе думаю.
+T: He's [been working|worked|been work](work) late every day this month. § В этом месяце он каждый день задерживается на работе.
+T: We've [been eating|eaten|been eat](eat) out a lot recently. § В последнее время мы часто едим вне дома.
+why: Отрицание и вопрос: haven't been …-ing; Have you been …-ing?
+A: I [haven't been sleeping|didn't sleep|haven't slept been](not / sleep) well. § Я плохо сплю в последнее время.
+A: [Have you been waiting|Did you wait|Have you waited been](you / wait) long? § Ты долго ждёшь?
+B: She [hasn't been feeling|didn't feel|hasn't felt been](not / feel) well lately. § Ей нездоровится в последнее время.
+B: What [have you been doing|did you do|have you done been](you / do) all day? § Чем ты занимался весь день?
+W: We [haven't been talking|didn't talk|haven't talked been](not / talk) much recently. § В последнее время мы мало разговариваем.
+W: [Has it been raining|Did it rain|Has it rained been](it / rain)? The road's wet. § Шёл дождь? Дорога мокрая.
+S: Igor: Very funny. And I [haven't been using|didn't use|haven't used been](not / use) gloves, as you can see. § Игорь: Очень смешно. И перчатки я, как видишь, не надевал.
+T: [Have you been running|Did you run|Have you run been](you / run)? You look hot. § Ты бегал? Тебе жарко на вид.
+T: He [hasn't been working|didn't work|hasn't worked been](not / work) this week. § На этой неделе он не работает.
+
+[10]
+@ A home renovation. Marina and her brother Kostya do the work over the weekend. | Ремонт дома. Марина с братом Костей работают все выходные.
+why: Continuous — процесс (чем занимался); Simple — результат (что сделано).
+A: I've [been painting|painted|been paint](paint) the room all day. § Я весь день крашу комнату.
+A: I've [painted|been painting|paint](paint) the room. It looks great! § Я покрасил комнату. Выглядит отлично!
+B: She's [been reading|read|been read](read) a book all evening. § Она весь вечер читает книгу.
+B: She's [read|been reading|readed](read) the whole book! § Она прочитала всю книгу!
+W: We've [been cleaning|cleaned|been clean](clean) the garage since ten. § Мы убираем гараж с десяти.
+W: We've [cleaned|been cleaning|clean](clean) the garage. Come and see. § Мы убрали гараж. Иди посмотри.
+S: Marina: Kostya, I've [been sanding|sanded|been sand](sand) this floor for three hours! § Марина: Костя, я шлифую этот пол уже три часа!
+E: Who has [eaten|been eating|ate](eat) all the biscuits? § Кто съел всё печенье?
+E: I'm tired. I've [been walking|walked|been walk](walk) all day. § Я устал. Я весь день хожу пешком.
+why: Сколько сделано / сколько раз — только Simple: I've written three emails.
+A: I've [written|been writing|wrote](write) five emails this morning. § Утром я написал пять писем.
+A: She's [made|been making|make](make) three cakes today. § Сегодня она испекла три торта.
+B: How many pages have you [read|been reading|readed](read)? § Сколько страниц ты прочитал?
+B: We've [visited|been visiting|visit](visit) four museums so far. § Пока что мы посетили четыре музея.
+W: He's [called|been calling|call](call) me six times today. § Сегодня он звонил мне шесть раз.
+W: I've [drunk|been drinking|drank](drink) three cups of coffee. § Я выпил три чашки кофе.
+S: Kostya: And I've [painted|been painting|paint](paint) two walls. Not bad, huh? § Костя: А я покрасил две стены. Неплохо, а?
+E: They've [sold|been selling|sell](sell) 500 tickets so far. § Они продали уже 500 билетов.
+E: How many times have you [watched|been watching|watch](watch) this film? § Сколько раз ты смотрел этот фильм?
+why: How long … (Continuous) vs How much / How many … (Simple).
+A: How long have you [been learning|learned|been learn](learn) to drive? § Как долго ты учишься водить?
+A: How many lessons have you [had|been having|have](have)? § Сколько уроков у тебя было?
+B: How long have they [been building|built|been build](build) the bridge? § Как долго строят мост?
+B: How much money have you [saved|been saving|save](save)? § Сколько денег ты накопил?
+W: How long has he [been playing|played|been play](play) the guitar? § Как долго он играет на гитаре?
+W: How many songs has he [written|been writing|wrote](write)? § Сколько песен он написал?
+S: Marina: Two walls? How long have you [been doing|done|been do](do) that — all morning? § Марина: Две стены? И сколько ты этим занимался — всё утро?
+E: How many countries have you [visited|been visiting|visit](visit)? § В скольких странах ты побывал?
+E: How long have you [been waiting|waited|been wait](wait) for the bus? § Как долго ты ждёшь автобус?
+T: How many cups have you [broken|been breaking|broke](break) this week? § Сколько чашек ты разбил на этой неделе?
+T: How long have you [been living|lived|been live](live) in this flat? § Как долго ты живёшь в этой квартире?
+why: Глаголы состояния (know, have = иметь, be, like) — только Simple даже для «как долго».
+A: I've [known|been knowing|knew](know) her for years. § Я знаю её много лет.
+A: We've [had|been having|have](have) this car since 2018. § Эта машина у нас с 2018 года.
+B: How long have you [been|been being|was](be) married? § Сколько вы уже женаты?
+B: She's [liked|been liking|like](like) jazz since she was a child. § Она любит джаз с детства.
+W: He's [had|been having|have](have) a beard for ten years. § Он носит бороду десять лет.
+W: I've [wanted|been wanting|want](want) a dog for ages. § Я давно хочу собаку.
+S: Kostya: Hey, I've [had|been having|have](have) a bad back since Friday! § Костя: Эй, у меня с пятницы болит спина!
+T: How long have you [known|been knowing|knew](know) Anna? § Как давно ты знаешь Анну?
+T: They've [been|been being|were](be) friends since school. § Они дружат со школы.
+
+[11]
+@ A reunion at a café. Old friends Vera and Pasha ask about each other's lives. | Встреча в кафе. Старые друзья Вера и Паша расспрашивают друг друга о жизни.
+why: Как долго до сих пор — Present perfect (не Present simple): I've known her for 5 years.
+A: I [have known|know|am knowing](know) Pasha for twenty years. § Я знаю Пашу двадцать лет.
+A: We [have lived|live|are living](live) here since 2015. § Мы живём здесь с 2015 года.
+B: She [has had|has|is having](have) her cat for ten years. § У неё кошка уже десять лет.
+B: How long [have you been|are you|were you](you / be) a teacher? § Сколько ты уже работаешь учителем?
+W: They [have been|are|were](be) married for thirty years. § Они женаты тридцать лет.
+W: I [have worked|work|am working](work) here since January. § Я работаю здесь с января.
+S: Vera: Pasha! How long [have you lived|do you live|are you living](you / live) in Samara now? § Вера: Паша! Сколько ты уже живёшь в Самаре?
+E: He [has been|is|was](be) ill since Monday. § Он болеет с понедельника.
+E: I [have had|have|am having](have) this phone for two years. § У меня этот телефон два года.
+why: How long have you been …-ing? — для действий, которые длятся.
+A: How long [have you been learning|are you learning|do you learn](you / learn) Spanish? § Сколько ты уже учишь испанский?
+A: I [have been waiting|am waiting|wait](wait) for twenty minutes. § Я жду уже двадцать минут.
+B: It [has been raining|is raining|rains](rain) since morning. § Дождь идёт с утра.
+B: She [has been working|is working|works](work) there for a year. § Она работает там уже год.
+W: How long [have they been building|are they building|do they build](they / build) that road? § Сколько уже строят эту дорогу?
+W: He [has been sleeping|is sleeping|sleeps](sleep) for twelve hours! § Он спит уже двенадцать часов!
+S: Pasha: About six years. And I [have been teaching|am teaching|teach](teach) at the university for three. § Паша: Около шести лет. А в университете преподаю уже три года.
+E: I [have been driving|am driving|drive](drive) since I was eighteen. § Я вожу с восемнадцати лет.
+E: We [have been looking|are looking|look](look) for a flat for months. § Мы ищем квартиру уже несколько месяцев.
+why: Present simple vs perfect: I live here (факт) / I've lived here for 10 years (как долго).
+A: I [live|have lived|am lived](live) in Kazan. § Я живу в Казани.
+A: I [have lived|live|am living](live) in Kazan all my life. § Я всю жизнь живу в Казани.
+B: She [works|has worked|is worked](work) in a bank. § Она работает в банке.
+B: She [has worked|works|is working](work) in a bank since 2010. § Она работает в банке с 2010 года.
+W: Do you [know|have known|knowing](know) him? § Ты его знаешь?
+W: How long [have you known|do you know|are you knowing](you / know) him? § Как давно ты его знаешь?
+S: Vera: Wow! And are you still married? — Pasha: Yes, we [have been|are|were](be) together for ten years now. § Вера: Ого! А ты всё ещё женат? — Паша: Да, мы вместе уже десять лет.
+E: My parents [have had|have|are having](have) the same car since I was born. § У родителей одна и та же машина с моего рождения.
+E: I [am|have been|being](be) a vegetarian. § Я вегетарианец.
+T: How long [have you had|do you have|are you having](you / have) this dog? § Сколько у тебя эта собака?
+T: She [has been|is|was](be) in hospital since Tuesday. § Она в больнице со вторника.
+why: haven't … for / since — сколько времени чего-то не было: I haven't seen him for ages.
+A: I [haven't seen|don't see|didn't see](not / see) him for years. § Я не видел его много лет.
+A: We [haven't had|don't have|didn't have](not / have) a holiday since 2022. § У нас не было отпуска с 2022 года.
+B: She [hasn't called|doesn't call|didn't call](not / call) me for weeks. § Она не звонит мне уже несколько недель.
+B: It [hasn't rained|doesn't rain|didn't rain](not / rain) for a month. § Дождя не было месяц.
+W: I [haven't eaten|don't eat|didn't eat](not / eat) since breakfast. § Я не ел с завтрака.
+W: They [haven't spoken|don't speak|didn't speak](not / speak) since the wedding. § Они не разговаривают со свадьбы.
+S: Vera: That's great. We [haven't seen|don't see|didn't see](not / see) each other since our graduation! § Вера: Здорово. Мы же не виделись с выпускного!
+T: I [haven't been|am not|wasn't](not / be) to the cinema for ages. § Я сто лет не был в кино.
+T: He [hasn't smoked|doesn't smoke|didn't smoke](not / smoke) since 2019. § Он не курит с 2019 года.
+
+[12]
+@ A doctor's appointment. Dr Sokolova asks a patient, Mr Belov, about his symptoms. | Приём у врача. Доктор Соколова расспрашивает пациента Белова о симптомах.
+why: for + период (сколько): for three days, for a week; since + начало (с какого момента): since Monday.
+A: I've had a headache [for|since|from] three days. § У меня болит голова три дня.
+A: He's been ill [since|for|from] Monday. § Он болеет с понедельника.
+B: We've lived here [for|since|from] ten years. § Мы живём здесь десять лет.
+B: I haven't eaten [since|for|from] yesterday. § Я не ел со вчерашнего дня.
+W: She's been waiting [for|since|from] an hour. § Она ждёт уже час.
+W: They've been married [since|for|from] 2010. § Они женаты с 2010 года.
+S: Dr Sokolova: So, Mr Belov, how long have you had this cough? — Mr Belov: [For|Since|From] about two weeks. § Доктор Соколова: Итак, господин Белов, сколько у вас этот кашель? — Белов: Около двух недель.
+E: I've known her [since|for|from] we were children. § Я знаю её с детства.
+E: He's worked here [for|since|from] six months. § Он работает здесь полгода.
+why: When …? — Past simple (когда началось); How long …? — Perfect (сколько длится).
+A: [When did|How long did|How long have] you start feeling ill? § Когда вам стало плохо?
+A: [How long have|When did|How long did] you been feeling ill? § Как долго вы плохо себя чувствуете?
+B: When [did you move|have you moved|you moved](you / move) here? § Когда ты сюда переехал?
+B: How long [have you lived|did you live|you live](you / live) here? § Сколько ты здесь живёшь?
+W: When [did they get|have they got|they got](they / get) married? § Когда они поженились?
+W: How long [have they been|did they be|they are](they / be) married? § Сколько они женаты?
+S: Dr Sokolova: And when [did it start|has it started|it started](it / start) — after a cold? § Доктор Соколова: А когда он начался — после простуды?
+E: When [did you buy|have you bought|you bought](you / buy) this car? § Когда ты купил эту машину?
+E: How long [have you had|did you have|you have](you / have) it? § Сколько она у тебя?
+why: It's … since … = I haven't … for …: It's two years since I last saw him.
+A: It's three years [since|for|from] I last went on holiday. § Я не был в отпуске три года.
+A: It's ages [since|for|from] we spoke. § Мы сто лет не разговаривали.
+B: It's two weeks [since|for|from] she called. § Она не звонила две недели.
+B: How long is it [since|for|from] you saw your parents? § Сколько ты не видел родителей?
+W: It's a month [since|for|from] it rained. § Дождя не было месяц.
+W: It's five years [since|for|from] he stopped smoking. § Он бросил курить пять лет назад.
+S: Mr Belov: Yes. And it's a long time [since|for|from] I slept well. § Белов: Да. И я уже давно плохо сплю.
+E: It's been a year [since|for|from] I moved here. § Прошёл год с тех пор, как я сюда переехал.
+E: It's ten years [since|for|from] we met. § Прошло десять лет с нашего знакомства.
+T: It's two months [since|for|from] I went to the gym. § Я не был в спортзале два месяца.
+T: It's a long time [since|for|from] we had a party. § У нас давно не было вечеринки.
+why: ago — с прошедшим временем (сколько назад): I saw him two days ago.
+A: I saw him two days [ago|before|since]. § Я видел его два дня назад.
+A: She left an hour [ago|before|since]. § Она ушла час назад.
+B: We moved here five years [ago|before|since]. § Мы переехали сюда пять лет назад.
+B: When did you last see a doctor? — About a year [ago|before|since]. § Когда вы последний раз были у врача? — Около года назад.
+W: The film started ten minutes [ago|before|since]. § Фильм начался десять минут назад.
+W: I bought this coat a month [ago|before|since]. § Я купил это пальто месяц назад.
+S: Dr Sokolova: I see. When did you last have a check-up? — Mr Belov: Three years [ago|before|since], I think. § Доктор Соколова: Понятно. Когда вы последний раз проходили обследование? — Белов: Кажется, три года назад.
+T: He called me half an hour [ago|before|since]. § Он звонил мне полчаса назад.
+T: They got married six months [ago|before|since]. § Они поженились полгода назад.
+
+[13]
+@ A school reunion photo. Old classmates discuss what happened to everyone. | Фото с встречи выпускников. Бывшие одноклассники обсуждают, кто что делал.
+why: Указано законченное время (yesterday, in 2010, ago, last year) — только Past simple.
+A: She [moved|has moved|moves](move) to Canada in 2018. § Она переехала в Канаду в 2018 году.
+A: I [saw|have seen|see](see) Lena last week. § Я видел Лену на прошлой неделе.
+B: They [got|have got|get](get) married two years ago. § Они поженились два года назад.
+B: He [started|has started|starts](start) his own business last year. § В прошлом году он открыл своё дело.
+W: We [met|have met|meet](meet) at a party in 2015. § Мы познакомились на вечеринке в 2015 году.
+W: I [called|have called|call](call) her yesterday. § Я позвонил ей вчера.
+S: Liza: Look, it's Kolya! He [became|has become|becomes](become) a doctor in 2020. § Лиза: Смотри, это Коля! Он стал врачом в 2020 году.
+E: When [did you finish|have you finished|you finished](you / finish) university? § Когда ты окончил университет?
+E: She [lost|has lost|loses](lose) her phone on Saturday. § Она потеряла телефон в субботу.
+why: Без указания времени + связь с сейчас — Present perfect: She has moved to Canada (и сейчас там).
+A: Look — Olga [has dyed|dyed|dyes](dye) her hair red! § Смотри — Ольга покрасилась в рыжий!
+A: I [have lost|lost|lose](lose) my glasses. Can you help me? § Я потерял очки. Поможешь?
+B: Max [has grown|grew|grows](grow) a beard. § Макс отрастил бороду.
+B: They [have bought|bought|buy](buy) a new house. § Они купили новый дом.
+W: I [have broken|broke|break](break) my arm, so I can't drive. § Я сломал руку, так что не могу водить.
+W: She [has left|left|leaves](leave) her job. Now she's at home. § Она уволилась. Теперь сидит дома.
+S: Vova: And Sveta [has had|had|has](have) twins! § Вова: А у Светы родились близнецы!
+E: The shop [has closed|closed|closes](close). We'll have to go somewhere else. § Магазин закрылся. Придётся идти в другое место.
+E: Prices [have gone|went|go](go) up a lot. § Цены сильно выросли.
+why: Вопрос When …? — всегда Past simple: When did you arrive? (не When have you arrived?)
+A: When [did you arrive|have you arrived|you arrived](you / arrive) in Sochi? § Когда ты приехал в Сочи?
+A: What time [did they leave|have they left|they left](they / leave)? § Во сколько они ушли?
+B: When [did she have|has she had|she had](she / have) the baby? § Когда она родила?
+B: When [did you last see|have you last seen|you last saw](you / last / see) him? § Когда ты последний раз его видел?
+W: When [did he move|has he moved|he moved](he / move) to Moscow? § Когда он переехал в Москву?
+W: What time [did the train arrive|has the train arrived|the train arrived](the train / arrive)? § Во сколько пришёл поезд?
+S: Liza: Really? When [did that happen|has that happened|that happened](that / happen)? § Лиза: Правда? Когда это случилось?
+E: When [did you buy|have you bought|you bought](you / buy) that jacket? § Когда ты купил эту куртку?
+E: When [did they open|have they opened|they opened](they / open) the new metro station? § Когда открыли новую станцию метро?
+T: When [did you start|have you started|you started](you / start) learning English? § Когда ты начал учить английский?
+T: When [did she leave|has she left|she left](she / leave) the company? § Когда она ушла из компании?
+why: Present perfect для новости → Past simple для деталей: I've lost my bag. I left it on the bus.
+A: I've cut my finger. I [did|have done|do](do) it while I was cooking. § Я порезал палец. Это случилось, пока я готовил.
+A: Have you heard? Anna [has won|won|wins](win) the lottery! § Слышал? Анна выиграла в лотерею!
+B: There's been an accident. A car [hit|has hit|hits](hit) a tree. § Была авария. Машина врезалась в дерево.
+B: I've found my keys. They [were|have been|are](be) in my coat. § Я нашёл ключи. Они были в пальто.
+W: The police have caught the thief. They [found|have found|find](find) him at the station. § Полиция поймала вора. Его нашли на вокзале.
+W: My sister [has had|had|has](have) a baby! She was born on Tuesday. § Моя сестра родила! Малышка родилась во вторник.
+S: Vova: Last month. Sveta [sent|has sent|sends](send) me photos — they're so cute! § Вова: В прошлом месяце. Света прислала мне фото — такие милые!
+T: I've lost my wallet. I [left|have left|leave](leave) it in a taxi. § Я потерял кошелёк. Оставил его в такси.
+T: Have you heard? Our team [has won|won|wins](win) the cup! § Слышал? Наша команда выиграла кубок!
+
+[14]
+@ End of a working day. Manager Inna talks to her team about the week. | Конец рабочего дня. Руководитель Инна говорит с командой о неделе.
+why: today / this week / this month — Present perfect, если период ещё идёт.
+A: I [have had|had|have] three meetings today. § Сегодня у меня было три совещания.
+A: We [have sold|sold|sell](sell) a lot this month. § В этом месяце мы много продали.
+B: She [has been|was|is](be) late twice this week. § На этой неделе она дважды опоздала.
+B: I [haven't seen|didn't see|don't see](not / see) the boss today. § Я сегодня не видел начальника.
+W: It [has been|was|is](be) a busy week. § Неделя выдалась насыщенной.
+W: How many emails [have you answered|did you answer|you answered](you / answer) today? § На сколько писем ты сегодня ответил?
+S: Inna: It [has been|was|is](be) a crazy week, team! § Инна: Команда, неделя была сумасшедшей!
+E: I [have drunk|drank|drink](drink) too much coffee today. § Я сегодня выпил слишком много кофе.
+E: We [haven't had|didn't have|don't have](not / have) any complaints this week. § На этой неделе жалоб не было.
+why: yesterday / last week / last month — Past simple (период закончился).
+A: I [had|have had|have] four meetings yesterday. § Вчера у меня было четыре совещания.
+A: We [sold|have sold|sell](sell) more last month. § В прошлом месяце мы продали больше.
+B: She [was|has been|is](be) ill last week. § На прошлой неделе она болела.
+B: I [didn't see|haven't seen|don't see](not / see) him yesterday. § Я его вчера не видел.
+W: It [was|has been|is](be) a quiet week last week. § Прошлая неделя была спокойной.
+W: How many people [came|have come|come](come) to the meeting yesterday? § Сколько людей пришло вчера на совещание?
+S: Inna: Last week we [lost|have lost|lose](lose) a big client. § Инна: На прошлой неделе мы потеряли крупного клиента.
+E: I [worked|have worked|work](work) late every day last week. § На прошлой неделе я каждый день задерживался.
+E: We [didn't have|haven't had|don't have](not / have) time for lunch yesterday. § Вчера у нас не было времени на обед.
+why: this morning: если утро ещё идёт — perfect; если уже день — past.
+A: (It's 10 a.m.) I [have drunk|drank|drink](drink) two coffees this morning. § (Десять утра.) Я сегодня утром уже выпил два кофе.
+A: (It's 3 p.m.) I [drank|have drunk|drink](drink) two coffees this morning. § (Три часа дня.) Утром я выпил два кофе.
+B: (It's 11 a.m.) [Have you seen|Did you see|You saw](you / see) Max this morning? § (Одиннадцать утра.) Ты видел Макса сегодня утром?
+B: (It's evening) [Did you see|Have you seen|You saw](you / see) Max this morning? § (Вечер.) Ты видел Макса сегодня утром?
+W: (It's 9 a.m.) The phone [has rung|rang|rings](ring) five times this morning. § (Девять утра.) Сегодня утром телефон уже звонил пять раз.
+W: (It's 6 p.m.) The phone [rang|has rung|rings](ring) a lot this morning. § (Шесть вечера.) Утром телефон много звонил.
+S: Inna: But this week we [have signed|signed|sign](sign) two new contracts! § Инна: Зато на этой неделе мы подписали два новых контракта!
+E: (It's noon) I [haven't had|didn't have|don't have](not / have) breakfast this morning. § (Полдень.) Я сегодня ещё не завтракал.
+E: (It's evening) I [didn't have|haven't had|don't have](not / have) breakfast this morning. § (Вечер.) Утром я не завтракал.
+T: (It's 10 a.m.) She [has called|called|calls](call) twice this morning. § (Десять утра.) Она сегодня утром уже дважды звонила.
+T: (It's night) She [called|has called|calls](call) twice this morning. § (Ночь.) Утром она звонила дважды.
+why: Опыт за всю жизнь (жив) — perfect; жизнь человека закончилась — past.
+A: My grandma [has visited|visited|visits](visit) many countries. She loves travelling. § Моя бабушка побывала во многих странах. Она обожает путешествовать.
+A: My great-grandfather [visited|has visited|visits](visit) Paris once. § Мой прадед однажды был в Париже.
+B: Tolstoy [wrote|has written|writes](write) many novels. § Толстой написал много романов.
+B: This author [has written|wrote|writes](write) ten books so far. § Этот автор уже написал десять книг.
+W: Pushkin [lived|has lived|lives](live) in this house. § Пушкин жил в этом доме.
+W: My uncle [has lived|lived|lives](live) in five countries. § Мой дядя жил в пяти странах.
+S: Team: Great! — Inna: Yes, and I think we [have earned|earned|earn](earn) a pizza tonight. § Команда: Отлично! — Инна: Да, и думаю, мы заслужили сегодня пиццу.
+T: Einstein [won|has won|wins](win) the Nobel Prize in 1921. § Эйнштейн получил Нобелевскую премию в 1921 году.
+T: She [has won|won|wins](win) three medals in her career so far. § За карьеру она уже завоевала три медали.
+
+[15]
+@ Gleb tells his friend about a terrible day at the airport. | Глеб рассказывает другу о кошмарном дне в аэропорту.
+why: had + V3 — действие случилось раньше другого действия в прошлом.
+A: When I got to the gate, the plane [had left|left|has left](leave). § Когда я добрался до выхода, самолёт уже улетел.
+A: I realised I [had forgotten|forgot|have forgotten](forget) my passport. § Я понял, что забыл паспорт.
+B: When we arrived, the film [had started|started|has started](start). § Когда мы пришли, фильм уже начался.
+B: She was sad because her cat [had died|died|has died](die). § Ей было грустно, потому что у неё умерла кошка.
+W: I didn't recognise him. He [had changed|changed|has changed](change) a lot. § Я его не узнал. Он сильно изменился.
+W: The kitchen was clean. Someone [had washed|washed|has washed](wash) the dishes. § Кухня была чистой. Кто-то помыл посуду.
+S: Gleb: When I reached the airport, I saw that my flight [had been|was|has been](be) cancelled. § Глеб: Когда я приехал в аэропорт, я увидел, что мой рейс отменили.
+E: By the time we got there, the shop [had closed|closed|has closed](close). § К тому времени, как мы пришли, магазин уже закрылся.
+E: I knew the answer because I [had read|read|have read](read) the book. § Я знал ответ, потому что читал книгу.
+why: Past simple — по порядку; past perfect — когда «перепрыгиваем» назад.
+A: I [had never seen|never saw|have never seen](never / see) snow before I went to Finland. § До поездки в Финляндию я никогда не видел снега.
+A: She [had never flown|never flew|has never flown](never / fly) before that trip. § До той поездки она ни разу не летала.
+B: It was the first time I [had eaten|ate|have eaten](eat) sushi. § Я тогда впервые ел суши.
+B: He told me he [had been|was|has been](be) to Rome twice. § Он сказал, что дважды был в Риме.
+W: We [had never met|never met|have never met](never / meet) before the wedding. § До свадьбы мы ни разу не встречались.
+W: I was nervous because I [had never driven|never drove|have never driven](never / drive) in snow. § Я нервничал, потому что ни разу не водил в снег.
+S: Gleb: I was shocked — I [had never had|never had|have never had](never / have) a flight cancelled before. § Глеб: Я был в шоке — у меня никогда раньше не отменяли рейс.
+E: She [had already left|already left|has already left](already / leave) when I called. § Когда я позвонил, она уже ушла.
+E: I didn't go because I [had seen|saw|have seen](see) the film already. § Я не пошёл, потому что уже видел этот фильм.
+why: Отрицание и вопрос: hadn't + V3; Had you …?
+A: I [hadn't eaten|didn't eat|haven't eaten](not / eat) all day, so I was hungry. § Я весь день не ел и был голоден.
+A: [Had you met|Did you meet|Have you met](you / meet) her before the party? § Ты был знаком с ней до вечеринки?
+B: He [hadn't slept|didn't sleep|hasn't slept](not / sleep) for two days. § Он не спал два дня.
+B: [Had they finished|Did they finish|Have they finished](they / finish) when you arrived? § Они закончили, когда ты пришёл?
+W: We [hadn't booked|didn't book|haven't booked](not / book) a table, so we waited. § Мы не забронировали столик, поэтому ждали.
+W: [Had she ever been|Did she ever be|Has she ever been](she / ever / be) abroad before? § Она когда-нибудь раньше бывала за границей?
+S: Friend: Oh no! [Had they told|Did they tell|Have they told](they / tell) you by email? § Друг: Кошмар! Тебе написали об этом по почте?
+E: I [hadn't heard|didn't hear|haven't heard](not / hear) the news, so I was surprised. § Я не слышал новостей, поэтому удивился.
+E: [Had you seen|Did you see|Have you seen](you / see) the film before? § Ты видел этот фильм раньше?
+T: She [hadn't done|didn't do|hasn't done](not / do) her homework, so the teacher was angry. § Она не сделала домашку, и учитель рассердился.
+T: [Had the guests left|Did the guests leave|Have the guests left](the guests / leave) when you got home? § Гости уже ушли, когда ты пришёл домой?
+why: Сравни: When I arrived, she left (ушла после) / she had left (ушла до).
+A: When I arrived, Anna [left|had left|has left](leave). We said hello and goodbye. § Когда я пришёл, Анна ушла. Мы поздоровались и попрощались.
+A: When I arrived, Anna [had left|left|has left](leave). I didn't see her. § Когда я пришёл, Анна уже ушла. Я её не видел.
+B: When the teacher came in, the students [stood|had stood|have stood](stand) up. § Когда вошёл учитель, ученики встали.
+B: When I got home, my wife [had cooked|cooked|has cooked](cook) dinner. It was on the table. § Когда я пришёл домой, жена уже приготовила ужин. Он стоял на столе.
+W: When the police arrived, the thieves [ran|had run|have run](run) away. The police chased them. § Когда приехала полиция, воры убежали. Полиция их преследовала.
+W: When the police arrived, the thieves [had gone|went|have gone](go). There was nobody there. § Когда приехала полиция, воры уже скрылись. Там никого не было.
+S: Gleb: Yes, but I [hadn't checked|didn't check|haven't checked](not / check) my email that morning! § Глеб: Да, но я в то утро не проверил почту!
+T: When I turned on the TV, the match [had finished|finished|has finished](finish). § Когда я включил телевизор, матч уже закончился.
+T: When she saw me, she [smiled|had smiled|has smiled](smile). § Когда она меня увидела, она улыбнулась.
+
+[16]
+@ A detective story. Inspector Orlov arrives at a country house. | Детективная история. Инспектор Орлов приезжает в загородный дом.
+why: had been + -ing — действие длилось до момента в прошлом: The ground was wet. It had been raining.
+A: The grass was wet. It [had been raining|was raining had|has been raining](rain). § Трава была мокрой. Шёл дождь.
+A: Her eyes were red. She [had been crying|was crying had|has been crying](cry). § Глаза у неё были красные. Она плакала.
+B: He was out of breath. He [had been running|was running had|has been running](run). § Он запыхался. Он бежал.
+B: They were tired because they [had been working|were working had|have been working](work) all day. § Они устали, потому что весь день работали.
+W: The kitchen smelled of smoke. Someone [had been smoking|was smoking had|has been smoking](smoke). § На кухне пахло дымом. Кто-то курил.
+W: I was hot because I [had been sitting|was sitting had|have been sitting](sit) in the sun. § Мне было жарко, потому что я сидел на солнце.
+S: Orlov: The room was cold. The window [had been standing|was standing had|has been standing](stand) open all night. § Орлов: В комнате было холодно. Окно всю ночь стояло открытым.
+E: His clothes were dirty. He [had been playing|was playing had|has been playing](play) football. § Его одежда была грязной. Он играл в футбол.
+E: The floor was wet because the kids [had been swimming|were swimming had|have been swimming](swim). § Пол был мокрым, потому что дети плавали.
+why: had been …-ing + for / since — как долго длилось до какого-то момента в прошлом.
+A: We [had been waiting|waited had|have been waiting](wait) for an hour when the bus came. § Мы ждали уже час, когда пришёл автобус.
+A: She [had been living|lived had|has been living](live) there for ten years when she met him. § Она прожила там десять лет, когда встретила его.
+B: I [had been driving|drove had|have been driving](drive) for five hours, so I stopped. § Я вёл машину пять часов и остановился.
+B: They [had been dating|dated had|have been dating](date) for a year before they got married. § Они встречались год, прежде чем пожениться.
+W: He [had been working|worked had|has been working](work) there since 2010 when the company closed. § Он работал там с 2010 года, когда компания закрылась.
+W: I [had been studying|studied had|have been studying](study) for hours, so I took a break. § Я занимался несколько часов и сделал перерыв.
+S: Butler: The family [had been sleeping|slept had|has been sleeping](sleep) for hours when the lights went out. § Дворецкий: Семья спала уже несколько часов, когда погас свет.
+E: She [had been teaching|taught had|has been teaching](teach) for thirty years when she retired. § Она преподавала тридцать лет, когда вышла на пенсию.
+E: We [had been walking|walked had|have been walking](walk) for hours when we found the hotel. § Мы шли уже несколько часов, когда нашли гостиницу.
+why: had been doing (процесс) vs was doing (в тот момент) vs had done (уже закончено).
+A: When I arrived, she [was cooking|had cooked|has cooked](cook). The pan was on the stove. § Когда я пришёл, она готовила. Сковорода стояла на плите.
+A: When I arrived, she [had been cooking|was cooking had|has cooked](cook) for hours and was tired. § Когда я пришёл, она готовила уже несколько часов и устала.
+B: When I got home, he [was sleeping|had slept|has slept](sleep) on the sofa. § Когда я пришёл домой, он спал на диване.
+B: When I got home, he [had finished|was finishing|has finished](finish) all the work. § Когда я пришёл домой, он уже закончил всю работу.
+W: At midnight she [was still reading|had still read|has still read](still / read). § В полночь она всё ещё читала.
+W: She [had been reading|was reading had|has been reading](read) for five hours when she fell asleep. § Она читала пять часов, когда уснула.
+S: Orlov: I see. And who [had been sitting|was sitting had|has been sitting](sit) in this chair? It's still warm. § Орлов: Понятно. А кто сидел в этом кресле? Оно ещё тёплое.
+E: When the phone rang, I [was having|have had|had had](have) a bath. § Когда зазвонил телефон, я был в ванной.
+E: He was tired because he [had been playing|was playing had|has been playing](play) tennis. § Он устал, потому что играл в теннис.
+T: When we met, he [had been travelling|was travelling had|has been travelling](travel) for a year. § Когда мы познакомились, он путешествовал уже год.
+T: When the guests arrived, we [were still cleaning|had still cleaned|have still cleaned](still / clean). § Когда пришли гости, мы ещё убирались.
+why: Отрицание и вопрос: hadn't been …-ing; Had you been …-ing?
+A: I [hadn't been sleeping|didn't sleep been|haven't been sleeping](not / sleep) well, so I went to the doctor. § Я плохо спал и пошёл к врачу.
+A: [Had you been waiting|Were you waiting had|Have you been waiting](you / wait) long when the train arrived? § Ты долго ждал, когда пришёл поезд?
+B: She [hadn't been feeling|didn't feel been|hasn't been feeling](not / feel) well for days. § Ей несколько дней было нехорошо.
+B: How long [had they been living|were they living had|have they been living](they / live) there? § Как долго они там жили?
+W: We [hadn't been talking|didn't talk been|haven't been talking](not / talk) for long when she left. § Мы недолго поговорили, как она ушла.
+W: [Had it been raining|Was it raining had|Has it been raining](it / rain)? The streets were wet. § Шёл дождь? Улицы были мокрыми.
+S: Orlov: And how long [had the cook been working|was the cook working had|has the cook been working](the cook / work) here? § Орлов: А сколько повар здесь проработал?
+T: How long [had you been learning|were you learning had|have you been learning](you / learn) English before you moved? § Сколько ты учил английский до переезда?
+T: He [hadn't been eating|didn't eat been|hasn't been eating](not / eat) well, so he was weak. § Он плохо питался, поэтому был слабым.
+
+[17]
+@ Moving abroad. Liza fills in a form and chats with an officer. | Переезд за границу. Лиза заполняет анкету и разговаривает с сотрудником.
+why: have / have got = иметь (владение, семья, болезни). have got — только в настоящем.
+A: I [have got|has got|am having](have) two sisters. § У меня две сестры.
+A: She [has|have|is having](have) a cold. § У неё простуда.
+B: [Have you got|Do you got|Are you having](you / have) a car? § У тебя есть машина?
+B: He [has got|have got|is having](have) blue eyes. § У него голубые глаза.
+W: We [have|has|are having](have) a small flat in the centre. § У нас маленькая квартира в центре.
+W: [Does she have|Does she has|Has she](she / have) any children? § У неё есть дети?
+S: Officer: Do you [have|got|having](have) a work visa? § Сотрудник: У вас есть рабочая виза?
+E: I [have got|has got|am having](have) a headache. § У меня болит голова.
+E: They [don't have|haven't|aren't having](not / have) a garden. § У них нет сада.
+why: В прошлом — had / didn't have (have got в прошлом не используется).
+A: When I was a child, I [had|had got|have got](have) a dog. § В детстве у меня была собака.
+A: We [didn't have|hadn't got|haven't got](not / have) a TV when I was young. § Когда я был маленьким, у нас не было телевизора.
+B: [Did you have|Had you got|Have you got](you / have) a good time? § Ты хорошо провёл время?
+B: She [had|had got|has got](have) long hair at school. § В школе у неё были длинные волосы.
+W: I [didn't have|hadn't got|haven't got](not / have) any money last week. § На прошлой неделе у меня не было денег.
+W: [Did they have|Had they got|Have they got](they / have) a car in the 90s? § У них была машина в 90-е?
+S: Liza: Yes. I [had|had got|have got](have) a student visa before, and now I have a work one. § Лиза: Да. Раньше у меня была студенческая, а сейчас рабочая.
+E: He [had|had got|has got](have) a terrible cold last week. § На прошлой неделе у него была ужасная простуда.
+E: We [didn't have|hadn't got|haven't got](not / have) enough time. § У нас не хватило времени.
+why: have для действий: have breakfast / a shower / a party / a good time — без got, можно continuous.
+A: I usually [have|have got|has] breakfast at eight. § Обычно я завтракаю в восемь.
+A: We're [having|have got|having got] a party on Saturday. § В субботу у нас вечеринка.
+B: She's [having|has got|having got] a shower. Can she call you back? § Она в душе. Можно она перезвонит?
+B: [Have|Have got|Having] a good trip! § Хорошей поездки!
+W: Let's [have|have got|having] a coffee. § Давай выпьем кофе.
+W: They're [having|have got|having got] lunch at the moment. § Они сейчас обедают.
+S: Officer: Good. — Liza: Can I [have|have got|having] a glass of water, please? § Сотрудник: Хорошо. — Лиза: Можно мне стакан воды?
+E: Did you [have|have got|had] a nice weekend? § Хорошо провёл выходные?
+E: I'm [having|have got|having got] a bath — I'll call you later. § Я в ванной — перезвоню позже.
+T: We [have|have got|has] dinner at seven every day. § Мы каждый день ужинаем в семь.
+T: Are you [having|have got|having got] fun? § Тебе весело?
+why: Отрицание и вопрос: I haven't got / I don't have; Have you got? / Do you have? (не Do you have got).
+A: I [haven't got|don't have got|haven't] a pen. § У меня нет ручки.
+A: [Do you have|Do you have got|Have you] any questions? § У вас есть вопросы?
+B: She [doesn't have|doesn't have got|hasn't] a passport. § У неё нет паспорта.
+B: [Has he got|Does he have got|Has he] a girlfriend? § У него есть девушка?
+W: We [haven't got|don't have got|haven't] much time. § У нас мало времени.
+W: [Have they got|Do they have got|Have they] a dog? § У них есть собака?
+S: Liza: Thanks. Sorry, I [haven't got|don't have got|haven't] a pen either. § Лиза: Спасибо. Извините, у меня ещё и ручки нет.
+T: [Do you have|Do you have got|Have you] a minute? § У тебя есть минутка?
+T: He [hasn't got|doesn't have got|hasn't] a job. § У него нет работы.
+
+[18]
+@ A grandfather, Pyotr, shows his granddaughter Masha old photos. | Дедушка Пётр показывает внучке Маше старые фотографии.
+why: used to + глагол — что-то регулярно было в прошлом, а теперь нет.
+A: I [used to play|use to play|used to playing](play) football every day. § Раньше я каждый день играл в футбол.
+A: We [used to live|use to live|used to living](live) in a small village. § Раньше мы жили в маленькой деревне.
+B: She [used to have|use to have|used to having](have) long hair. § Раньше у неё были длинные волосы.
+B: There [used to be|use to be|used to being](be) a cinema here. § Раньше здесь был кинотеатр.
+W: My dad [used to smoke|use to smoke|used to smoking](smoke). § Раньше мой папа курил.
+W: I [used to walk|use to walk|used to walking](walk) to school. § Раньше я ходил в школу пешком.
+S: Pyotr: Look, Masha. This is where I [used to work|use to work|used to working](work). § Пётр: Смотри, Маша. Здесь я раньше работал.
+E: He [used to be|use to be|used to being](be) very shy. § Раньше он был очень застенчивым.
+E: We [used to go|use to go|used to going](go) camping every summer. § Раньше мы каждое лето ходили в походы.
+why: Отрицание и вопрос: didn't use to; Did you use to …? (без d).
+A: I [didn't use to like|didn't used to like|not used to like](not / like) vegetables. § Раньше я не любил овощи.
+A: [Did you use to have|Did you used to have|Used you to have](you / have) a bike? § У тебя раньше был велосипед?
+B: She [didn't use to drink|didn't used to drink|not used to drink](not / drink) coffee. § Раньше она не пила кофе.
+B: Where [did you use to live|did you used to live|used you to live](you / live)? § Где ты раньше жил?
+W: We [didn't use to have|didn't used to have|not used to have](not / have) a car. § Раньше у нас не было машины.
+W: [Did he use to work|Did he used to work|Used he to work](he / work) here? § Он раньше здесь работал?
+S: Masha: [Did you use to work|Did you used to work|Used you to work](you / work) in a factory, Grandpa? § Маша: Дедушка, ты раньше работал на заводе?
+E: I [didn't use to wear|didn't used to wear|not used to wear](not / wear) glasses. § Раньше я не носил очки.
+E: What [did you use to do|did you used to do|used you to do](you / do) after school? § Чем ты раньше занимался после школы?
+why: used to — только о прошлом; о настоящем — Present simple + usually.
+A: I [usually get up|use to get up|used to get up](usually / get up) at seven now. § Сейчас я обычно встаю в семь.
+A: I [used to get up|usually get up|use to get up](get up) at five when I was a farmer. § Когда я был фермером, я вставал в пять.
+B: She [usually walks|uses to walk|used to walks](usually / walk) to work these days. § Сейчас она обычно ходит на работу пешком.
+B: She [used to drive|use to drive|used to driving](drive) to work, but she sold her car. § Раньше она ездила на работу на машине, но продала её.
+W: We [usually eat|use to eat|used to eat](usually / eat) at home now. § Сейчас мы обычно едим дома.
+W: We [used to eat|use to eat|used to eating](eat) out a lot before the kids were born. § До рождения детей мы часто ели вне дома.
+S: Pyotr: Yes. And your grandma [used to bring|use to bring|used to bringing](bring) me lunch every day. § Пётр: Да. А твоя бабушка каждый день приносила мне обед.
+E: He [usually plays|uses to play|used to plays](usually / play) tennis on Sundays now. § Сейчас он обычно играет в теннис по воскресеньям.
+E: There [used to be|use to be|used to being](be) a lake here, but now it's a car park. § Раньше здесь было озеро, а теперь парковка.
+T: I [usually read|use to read|used to read](usually / read) before bed. § Обычно я читаю перед сном.
+T: My grandma [used to tell|use to tell|used to telling](tell) me stories every night. § Бабушка рассказывала мне сказки каждый вечер.
+why: used to — состояние или привычка; would — только повторяющиеся действия: We would swim every day.
+A: Every summer we [would|used|use] go to the lake. § Каждое лето мы ездили на озеро.
+A: He [used to|would|use to] have a moustache. § Раньше у него были усы.
+B: My mum [would|used|use] sing to us every evening. § Мама пела нам каждый вечер.
+B: I [used to|would|use to] live in Omsk. § Раньше я жил в Омске.
+W: On Sundays Dad [would|used|use] make pancakes. § По воскресеньям папа пёк блины.
+W: This house [used to|would|use to] belong to my uncle. § Раньше этот дом принадлежал моему дяде.
+S: Masha: That's so sweet! — Pyotr: And on Fridays we [would|used|use] go dancing. § Маша: Как мило! — Пётр: А по пятницам мы ходили на танцы.
+T: We [used to|would|use to] have a big dog. § Раньше у нас была большая собака.
+T: In winter we [would|used|use] go skating every weekend. § Зимой мы каждые выходные ходили на каток.
