@@ -3,11 +3,11 @@
  'use strict';
  const node=typeof module!=='undefined'&&module.exports;
  const E=node?require('./exam.js'):root.EGIUExam,R=node?require('./review.js'):root.EGIUReview,L=node?require('./learning.js'):root.EGIULearning,N=node?require('./notes.js'):root.EGIUNotes;
- function repairSpelling(state,day){
+ function repairSpelling(state,day,lookup=L.question){
   let exams=state.exams,mistakes=state.mistakes,activity=state.activity,learning=state.learning;const changes=[];
   for(const [n,row] of Object.entries(state.exams.units||{}))for(const attempt of row.history)for(const item of attempt.items){
    const key=E.key(item),answer=attempt.answers[key];if(!item.ref.b||answer.ok||! /\borgani[sz](e|es|ed|ing)\b/i.test(answer.user))continue;
-   const q=L.question(item.ref);if(!q)continue;
+   const q=lookup(item.ref);if(!q)continue;
    const expected=['dict','order'].includes(item.t)?[q.data.full]:item.t==='lgap'?[q.data.correct]:q.data.answers||q.data.a;
    if(!expected||!N.spellingOnlyMatch(answer.user,expected))continue;
    exams=E.accept(exams,+n,attempt.id,key,answer.user,'spelling');mistakes=R.undo(mistakes,item.ref,attempt.id+':'+key);changes.push({unit:+n,attempt:attempt.id,key});

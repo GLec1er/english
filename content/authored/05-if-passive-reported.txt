@@ -1,0 +1,271 @@
+# Units 42–48. Format: see 04-modals.txt.
+
+[42]
+@ A guided tour of an old chocolate factory in Belgium. | Экскурсия по старой шоколадной фабрике в Бельгии.
+why: Present Simple Passive: am/is/are + V3 — важно, что делают с предметом обычно или всегда, а не кто.
+A: Most of our coffee [is grown|grows|is grew](grow) in Brazil. § Большая часть нашего кофе выращивается в Бразилии.
+A: The rooms [are cleaned|clean|are clean](clean) every morning. § Номера убирают каждое утро.
+B: This cheese [is made|makes|is make](make) from goat's milk. § Этот сыр делают из козьего молока.
+B: Breakfast [is served|serves|is serve](serve) from seven to ten. § Завтрак подают с семи до десяти.
+W: The museum [is closed|closes|is close](close) on Mondays. § По понедельникам музей закрыт.
+W: These bags [are produced|produce|are produce](produce) in Italy. § Эти сумки производят в Италии.
+S: Guide: Every bar [is wrapped|wraps|is wrap](wrap) by hand, even today. § Гид: Каждую плитку до сих пор заворачивают вручную.
+E: Spanish [is spoken|speaks|is speak](speak) in most of South America. § На испанском говорят в большей части Южной Америки.
+E: The post [is delivered|delivers|is deliver](deliver) twice a day here. § Здесь почту приносят два раза в день.
+why: Past Simple Passive: was/were + V3 — что сделали с предметом в прошлом.
+A: The bridge [was built|built|was build](build) in 1890. § Мост построили в 1890 году.
+A: Our flight [was cancelled|cancelled|was cancel](cancel) because of the fog. § Наш рейс отменили из-за тумана.
+B: My bike [was stolen|stole|was steal](steal) outside the station. § Мой велосипед украли у вокзала.
+B: All the tickets [were sold|sold|were sell](sell) in an hour. § Все билеты продали за час.
+W: The windows [were broken|broke|were break](break) during the storm. § Во время бури разбились окна.
+W: The meeting [was moved|moved|was move](move) to Thursday. § Совещание перенесли на четверг.
+S: Guide: The first factory [was opened|opened|was open](open) here in 1912. § Гид: Первую фабрику открыли здесь в 1912 году.
+E: The letter [was sent|sent|was send](send) last week. § Письмо отправили на прошлой неделе.
+E: Two people [were hurt|hurt|were hurted](hurt) in the accident. § В аварии пострадали два человека.
+why: was/were + V3 + by — если важно назвать исполнителя, его ставят после by.
+A: This song [was written|wrote|was wrote](write) by my uncle. § Эту песню написал мой дядя.
+A: The new library [was designed|designed|was design](design) by a young architect. § Новую библиотеку спроектировал молодой архитектор.
+B: The cake [was baked|baked|was bake](bake) by my daughter. § Торт испекла моя дочь.
+B: We [were invited|invited|were invite](invite) by our new neighbours. § Нас пригласили новые соседи.
+W: The photo [was taken|took|was took](take) by a tourist. § Фотографию сделал турист.
+W: The fire [was started|started|was start](start) by a cigarette. § Пожар начался из-за сигареты.
+S: Visitor: Wow. And [was|did|is] the recipe invented by the owner? § Посетитель: Ого. А рецепт придумал сам владелец?
+E: The match [was won|won|was win](win) by the home team. § Матч выиграла команда хозяев.
+E: The door [was opened|opened|was open](open) by a small boy. § Дверь открыл маленький мальчик.
+T: The film [was directed|directed|was direct](direct) by a woman from Iran. § Фильм сняла женщина из Ирана.
+T: The windows [were cleaned|cleaned|were clean](clean) by a company from the city. § Окна вымыла компания из города.
+why: Отрицание и вопрос в пассиве строятся через be: isn't made, Is it made…? — do/does не нужны.
+A: Tips [aren't included|don't include|aren't include](not / include) in the price. § Чаевые не включены в стоимость.
+A: [Is breakfast included|Does breakfast include|Is breakfast include](breakfast / include) in the price? § Завтрак включён в стоимость?
+B: This room [isn't used|doesn't use|isn't use](not / use) any more. § Эту комнату больше не используют.
+B: [Are dogs allowed|Do dogs allow|Are dogs allow](dogs / allow) in the park? § В парк можно с собаками?
+W: Credit cards [aren't accepted|don't accept|aren't accept](not / accept) here. § Здесь не принимают кредитные карты.
+W: [Is this seat taken|Does this seat take|Is this seat take](this seat / take)? § Это место занято?
+S: Guide: No. It [isn't known|doesn't know|isn't know](not / know) who invented it. § Гид: Нет. Неизвестно, кто его придумал.
+T: Photos [aren't allowed|don't allow|aren't allow](not / allow) inside the church. § Внутри церкви фотографировать нельзя.
+T: [Is the water heated|Does the water heat|Is the water heat](the water / heat) in the pool? § Вода в бассейне подогревается?
+
+[43]
+@ A small flat is being renovated before Tanya and Rob move in. | Небольшую квартиру ремонтируют перед переездом Тани и Роба.
+why: will / can / must / should + be + V3 — пассив после модального глагола.
+A: The results [will be published|will publish|will be publish](publish) next week. § Результаты опубликуют на следующей неделе.
+A: This form [must be signed|must sign|must be sign](sign) by both parents. § Эту форму должны подписать оба родителя.
+B: The problem [can be solved|can solve|can be solve](solve) quite easily. § Эту проблему можно решить довольно легко.
+B: Your order [will be delivered|will deliver|will be deliver](deliver) tomorrow. § Ваш заказ доставят завтра.
+W: Phones [should be switched|should switch|should be switch](switch) off during the exam. § Во время экзамена телефоны нужно выключать.
+W: The tickets [can be bought|can buy|can be buy](buy) online. § Билеты можно купить онлайн.
+S: Tanya: The floor [should be finished|should finish|should be finish](finish) by Friday. § Таня: Пол должны закончить к пятнице.
+E: The rubbish [must be taken|must take|must be take](take) out on Tuesdays. § Мусор нужно выносить по вторникам.
+E: The meeting [will be held|will hold|will be hold](hold) online. § Совещание пройдёт онлайн.
+why: have/has been + V3 — пассив в Present Perfect: что-то уже сделано, результат сейчас.
+A: The kitchen [has been painted|has painted|has been paint](paint). It looks great. § Кухню покрасили. Выглядит отлично.
+A: My password [has been changed|has changed|has been change](change). § Мой пароль изменили.
+B: Two new cafés [have been opened|have opened|have been open](open) on our street. § На нашей улице открылись два новых кафе.
+B: The flight [has been delayed|has delayed|has been delay](delay) again. § Рейс снова задержали.
+W: All the boxes [have been unpacked|have unpacked|have been unpack](unpack). § Все коробки распаковали.
+W: Your email [has been forwarded|has forwarded|has been forward](forward) to the manager. § Ваше письмо переслали руководителю.
+S: Rob: Good news — the new window [has been fitted|has fitted|has been fit](fit). § Роб: Хорошие новости — новое окно поставили.
+E: The car [has been repaired|has repaired|has been repair](repair) at last. § Машину наконец починили.
+E: Some of the money [has been spent|has spent|has been spend](spend) already. § Часть денег уже потратили.
+why: am/is/are being + V3 — с предметом что-то делают прямо сейчас (процесс).
+A: The road [is being repaired|is repairing|is being repair](repair), so we're taking another way. § Дорогу ремонтируют, поэтому мы едем другим путём.
+A: Our office [is being cleaned|is cleaning|is being clean](clean) right now. § Наш офис сейчас убирают.
+B: A new hospital [is being built|is building|is being build](build) near the river. § У реки строят новую больницу.
+B: Your application [is being checked|is checking|is being check](check) at the moment. § Ваше заявление сейчас проверяют.
+W: The lift [is being fixed|is fixing|is being fix](fix) today. § Лифт сегодня чинят.
+W: The old trees [are being cut|are cutting|are being cutted](cut) down. § Старые деревья вырубают.
+S: Tanya: And the bathroom [is being tiled|is tiling|is being tile](tile) as we speak. § Таня: А ванную прямо сейчас выкладывают плиткой.
+E: The match [is being shown|is showing|is being show](show) on TV tonight. § Матч сегодня показывают по телевизору.
+E: Wait, the room [is being prepared|is preparing|is being prepare](prepare). § Подождите, номер готовят.
+T: The software [is being updated|is updating|is being update](update) — please wait. § Программа обновляется — подождите, пожалуйста.
+T: The streets [are being decorated|are decorating|are being decorate](decorate) for the holidays. § Улицы украшают к праздникам.
+why: was/were being + V3 — в тот момент в прошлом с предметом что-то делали.
+A: When we arrived, the hall [was being decorated|was decorating|was being decorate](decorate). § Когда мы пришли, зал как раз украшали.
+A: I couldn't use my desk because it [was being moved|was moving|was being move](move). § Я не мог пользоваться столом, потому что его как раз переносили.
+B: The bridge [was being painted|was painting|was being paint](paint) when we drove past. § Когда мы проезжали, мост как раз красили.
+B: I felt that I [was being followed|was following|was being follow](follow). § Мне казалось, что за мной следят.
+W: The patient [was being examined|was examining|was being examine](examine) when I came in. § Когда я вошёл, пациента как раз осматривали.
+W: Dinner [was being served|was serving|was being serve](serve) when the lights went out. § Ужин как раз подавали, когда погас свет.
+S: Rob: Yesterday the walls [were being painted|were painting|were being paint](paint) all day. § Роб: Вчера весь день красили стены.
+T: The car [was being washed|was washing|was being wash](wash) when it started to rain. § Машину как раз мыли, когда пошёл дождь.
+T: The rooms [were being cleaned|were cleaning|were being clean](clean) when the guests arrived. § Когда приехали гости, номера ещё убирали.
+
+[44]
+@ Masha tells her friend about her first week at a new job. | Маша рассказывает подруге о первой неделе на новой работе.
+why: Пассив с человеком в роли подлежащего: I was given / told / shown — «мне дали / сказали / показали».
+A: I [was given|gave|was give](give) a laptop on my first day. § В первый день мне выдали ноутбук.
+A: We [were told|told|were tell](tell) to wait outside. § Нам сказали подождать снаружи.
+B: She [was shown|showed|was show](show) around the office by her manager. § Руководитель провёл её по офису.
+B: I [was sent|sent|was send](send) the wrong documents. § Мне прислали не те документы.
+W: He [was offered|offered|was offer](offer) a job in Dubai. § Ему предложили работу в Дубае.
+W: The guests [were given|gave|were give](give) a glass of wine at the door. § Гостям у входа дали по бокалу вина.
+S: Masha: On Monday I [was given|gave|was give](give) my own desk and a plant. § Маша: В понедельник мне выделили собственный стол и цветок.
+E: I [was asked|asked|was ask](ask) to give a short talk. § Меня попросили выступить с коротким докладом.
+E: We [were promised|promised|were promise](promise) a reply within a week. § Нам обещали ответ в течение недели.
+why: I was born — «я родился» в английском всегда пассив в прошедшем: was/were born.
+A: I [was born|am born|born](be / born) in a small town near Kazan. § Я родился в маленьком городке под Казанью.
+A: My grandparents [were born|are born|born](be / born) before the war. § Мои бабушка и дедушка родились до войны.
+B: Which hospital [were you born|are you born|you were born](you / be / born) in? § В какой больнице ты родился?
+B: Our son [was born|is born|born](be / born) on a Sunday morning. § Наш сын родился в воскресенье утром.
+W: My sister [was born|is born|born](be / born) three years after me. § Сестра родилась через три года после меня.
+W: Both of my kids [were born|are born|born](be / born) in Spain. § Оба моих ребёнка родились в Испании.
+S: Friend: And your boss — [was he born|is he born|he was born](he / be / born) in Moscow too? § Подруга: А твой начальник — он тоже родился в Москве?
+E: My father [was born|is born|born](be / born) in 1968. § Мой отец родился в 1968 году.
+E: The twins [were born|are born|born](be / born) a few minutes apart. § Близнецы родились с разницей в несколько минут.
+why: get + V3 — разговорный пассив, часто о неожиданном или неприятном: get hurt, get lost, get paid.
+A: Be careful on that ladder or you'll [get hurt|get hurting|get hurted](hurt). § Осторожнее на этой лестнице, а то ушибёшься.
+A: We [got lost|got losing|got lose](lose) on the way to the hotel. § По дороге в отель мы заблудились.
+B: I [get paid|get paying|get pay](pay) at the end of the month. § Мне платят в конце месяца.
+B: He [got stuck|got sticking|got stick](stick) in traffic for two hours. § Он два часа простоял в пробке.
+W: My phone [got broken|got breaking|got broke](break) when I dropped it. § Мой телефон разбился, когда я его уронил.
+W: Did anyone [get injured|get injuring|get injure](injure) in the crash? § Кто-нибудь пострадал в аварии?
+S: Masha: Not really. On the first morning I [got lost|got losing|got lose](lose) in the building twice! § Маша: Не совсем. В первое утро я дважды заблудилась в здании!
+E: Our team [got beaten|got beating|got beat](beat) 3–0 on Saturday. § В субботу нашу команду разгромили 3:0.
+E: I [got caught|got catching|got catched](catch) in the rain without an umbrella. § Я попал под дождь без зонта.
+T: She [got promoted|got promoting|got promote](promote) after only a year. § Её повысили всего через год.
+T: Our flight [got cancelled|got cancelling|got cancel](cancel) at the last minute. § Наш рейс отменили в последний момент.
+why: Пассив с двумя дополнениями: можно сказать I was offered a job или A job was offered to me; первый вариант естественнее.
+A: I [was offered|offered|was offer](offer) a better salary by another company. § Другая компания предложила мне зарплату выше.
+A: The children [were taught|taught|were teach](teach) to swim at school. § Детей учили плавать в школе.
+B: She [was asked|asked|was ask](ask) a lot of difficult questions. § Ей задали много сложных вопросов.
+B: We [were shown|showed|were show](show) the way by a local man. § Дорогу нам показал местный житель.
+W: I [was lent|lent|was lend](lend) a bike for the weekend. § Мне одолжили велосипед на выходные.
+W: The winners [were given|gave|were give](give) a free trip to Paris. § Победителям подарили бесплатную поездку в Париж.
+S: Friend: Did they help you? — Yes, I [was sent|sent|was send](send) a map of the floors. § Подруга: Тебе помогли? — Да, мне прислали схему этажей.
+T: He [was paid|paid|was pay](pay) extra for working on Sunday. § Ему доплатили за работу в воскресенье.
+T: I [was told|told|was tell](tell) the news by my neighbour. § Новость мне рассказала соседка.
+
+[45]
+@ Two flatmates read the news over breakfast. | Двое соседей по квартире читают новости за завтраком.
+why: It is said / believed / reported that… — безличное «говорят / считается, что…».
+A: It [is said|says|is saying](say) that the castle is haunted. § Говорят, что в замке водятся привидения.
+A: It [is believed|believes|is believing](believe) that the fire started in the kitchen. § Считается, что пожар начался на кухне.
+B: It [is reported|reports|is reporting](report) that ten people were injured. § Сообщается, что пострадали десять человек.
+B: It [is expected|expects|is expecting](expect) that prices will rise again. § Ожидается, что цены снова вырастут.
+W: It [is thought|thinks|is thinking](think) that the painting is a fake. § Считается, что картина — подделка.
+W: It [is known|knows|is knowing](know) that the drug has side effects. § Известно, что у лекарства есть побочные эффекты.
+S: Lisa: It [is reported|reports|is reporting](report) that the metro will close for a week. § Лиза: Сообщают, что метро закроют на неделю.
+E: It [is said|says|is saying](say) that he earns a fortune. § Говорят, что он зарабатывает целое состояние.
+E: It [is believed|believes|is believing](believe) that the thieves came in through the roof. § Полагают, что воры проникли через крышу.
+why: He is said / thought / believed to + глагол — «говорят / считается, что он…» с человеком в начале.
+A: He [is said to be|says to be|is said be](say / be) the best chef in town. § Говорят, что он лучший повар в городе.
+A: The company [is thought to have|thinks to have|is thought have](think / have) serious problems. § Считается, что у компании серьёзные проблемы.
+B: She [is believed to live|believes to live|is believed live](believe / live) somewhere in Canada. § Полагают, что она живёт где-то в Канаде.
+B: This hotel [is said to be|says to be|is said be](say / be) very expensive. § Говорят, что этот отель очень дорогой.
+W: The singer [is reported to be|reports to be|is reported be](report / be) ill. § Сообщают, что певец болен.
+W: The museum [is thought to have|thinks to have|is thought have](think / have) the largest collection in Europe. § Считается, что в музее крупнейшая коллекция в Европе.
+S: Sam: The mayor [is expected to make|expects to make|is expected make](expect / make) a statement today. § Сэм: Ожидается, что мэр сегодня выступит с заявлением.
+E: The new phone [is said to be|says to be|is said be](say / be) very fast. § Говорят, что новый телефон очень быстрый.
+E: He [is known to like|knows to like|is known like](know / like) long meetings. § Известно, что он любит длинные совещания.
+why: be supposed to — «должен по плану / по ожиданиям», но часто это не так на деле.
+A: The train [is supposed to arrive|supposes to arrive|is supposed arrive](suppose / arrive) at six, but it's always late. § Поезд должен прибывать в шесть, но всегда опаздывает.
+A: You [were supposed to call|supposed to call|were suppose to call](suppose / call) me yesterday! § Ты должен был позвонить мне вчера!
+B: The film [is supposed to be|supposes to be|is suppose to be](suppose / be) really good. § Говорят, фильм очень хороший.
+B: We [are supposed to meet|suppose to meet|are suppose to meet](suppose / meet) at eight, but Ann isn't here yet. § Мы должны встретиться в восемь, но Анны ещё нет.
+W: The package [was supposed to arrive|supposed to arrive|was suppose to arrive](suppose / arrive) on Monday. § Посылка должна была прийти в понедельник.
+W: This medicine [is supposed to help|supposes to help|is suppose to help](suppose / help) with headaches. § Это лекарство вроде как помогает от головной боли.
+S: Lisa: But I [am supposed to start|suppose to start|am suppose to start](suppose / start) my new job on Monday! § Лиза: Но я же должна выйти на новую работу в понедельник!
+E: It [was supposed to be|supposed to be|was suppose to be](suppose / be) a surprise. § Это должен был быть сюрприз.
+E: He [is supposed to be|supposes to be|is suppose to be](suppose / be) on holiday this week. § На этой неделе он вроде бы в отпуске.
+T: The repairs [were supposed to take|supposed to take|were suppose to take](suppose / take) two days. § Ремонт должен был занять два дня.
+T: The meeting [is supposed to finish|supposes to finish|is suppose to finish](suppose / finish) at five. § Совещание должно закончиться в пять.
+why: not supposed to — «нельзя по правилам»: You're not supposed to park here.
+A: You [aren't supposed to park|don't suppose to park|aren't suppose to park](not / suppose / park) here. It's for residents. § Здесь нельзя парковаться. Это для жильцов.
+A: We [aren't supposed to use|don't suppose to use|aren't suppose to use](not / suppose / use) our phones in class. § На уроке нельзя пользоваться телефонами.
+B: You [aren't supposed to eat|don't suppose to eat|aren't suppose to eat](not / suppose / eat) in the library. § В библиотеке нельзя есть.
+B: I [wasn't supposed to tell|didn't suppose to tell|wasn't suppose to tell](not / suppose / tell) you about the party. § Мне нельзя было рассказывать тебе про вечеринку.
+W: Guests [aren't supposed to smoke|don't suppose to smoke|aren't suppose to smoke](not / suppose / smoke) in the rooms. § В номерах гостям нельзя курить.
+W: You [weren't supposed to open|didn't suppose to open|weren't suppose to open](not / suppose / open) that box! § Тебе нельзя было открывать эту коробку!
+S: Sam: Then you [aren't supposed to be|don't suppose to be|aren't suppose to be](not / suppose / be) late on your first day. § Сэм: Тогда в первый день тебе никак нельзя опаздывать.
+T: Patients [aren't supposed to leave|don't suppose to leave|aren't suppose to leave](not / suppose / leave) the ward at night. § Пациентам нельзя выходить из палаты ночью.
+T: You [aren't supposed to walk|don't suppose to walk|aren't suppose to walk](not / suppose / walk) on the grass. § По газону ходить нельзя.
+
+[46]
+@ Saturday errands. Kostya and his wife Liza have a lot to sort out. | Субботние дела. У Кости и его жены Лизы куча дел.
+why: have + предмет + V3 — нам что-то сделали (не мы сами): I had my hair cut = меня подстригли.
+A: I [had my hair cut|cut my hair|had cut my hair](have / hair / cut) yesterday. § Вчера я подстригся (в парикмахерской).
+A: We [are having our kitchen painted|are painting our kitchen|have painted our kitchen](have / kitchen / paint) next week. § На следующей неделе нам будут красить кухню.
+B: She [had her nails done|did her nails|had done her nails](have / nails / do) for the wedding. § Ей сделали маникюр к свадьбе.
+B: You should [have your eyes tested|test your eyes|have tested your eyes](have / eyes / test). § Тебе стоит проверить зрение.
+W: How often do you [have your car serviced|service your car|have serviced your car](have / car / service)? § Как часто ты обслуживаешь машину в сервисе?
+W: We [had a new door fitted|fitted a new door|had fitted a new door](have / door / fit) last month. § В прошлом месяце нам поставили новую дверь.
+S: Liza: First I need to [have my coat cleaned|clean my coat|have cleaned my coat](have / coat / clean). § Лиза: Сначала мне нужно сдать пальто в химчистку.
+E: I'm going to [have my teeth checked|check my teeth|have checked my teeth](have / teeth / check) on Monday. § В понедельник я иду проверять зубы.
+E: They [had their house built|built their house|had built their house](have / house / build) by a local firm. § Им построила дом местная фирма.
+why: get + предмет + V3 — то же, что have, но разговорнее; часто о том, что надо успеть сделать.
+A: I need to [get my phone fixed|fix my phone|get fixed my phone](get / phone / fix). The screen is cracked. § Мне нужно починить телефон. Экран треснул.
+A: Where did you [get your photos printed|print your photos|get printed your photos](get / photos / print)? § Где тебе распечатали фотографии?
+B: We should [get the heating checked|check the heating|get checked the heating](get / heating / check) before winter. § Нам стоит проверить отопление до зимы.
+B: He [got his suit cleaned|cleaned his suit|got cleaned his suit](get / suit / clean) for the interview. § Он сдал костюм в химчистку перед собеседованием.
+W: Can you [get this document translated|translate this document|get translated this document](get / document / translate) by Friday? § Можешь отдать этот документ на перевод к пятнице?
+W: I [got my bike repaired|repaired my bike|got repaired my bike](get / bike / repair) at the shop round the corner. § Мне починили велосипед в мастерской за углом.
+S: Kostya: And I have to [get the car washed|wash the car|get washed the car](get / car / wash) before your mum's visit. § Костя: А мне надо помыть машину перед приездом твоей мамы.
+E: I must [get my watch repaired|repair my watch|get repaired my watch](get / watch / repair). § Мне надо отдать часы в ремонт.
+E: She [got her dress shortened|shortened her dress|got shortened her dress](get / dress / shorten). § Ей укоротили платье.
+why: have + предмет + V3 о неприятности: с нами случилось плохое — had my bag stolen.
+A: She [had her bag stolen|stole her bag|had stolen her bag](have / bag / steal) on the metro. § У неё украли сумку в метро.
+A: He [had his window broken|broke his window|had broken his window](have / window / break) by a football. § Ему разбили окно мячом.
+B: We [had our flight cancelled|cancelled our flight|had cancelled our flight](have / flight / cancel) twice this year. § В этом году у нас дважды отменяли рейс.
+B: I [had my wallet taken|took my wallet|had taken my wallet](have / wallet / take) at the beach. § На пляже у меня забрали кошелёк.
+W: They [had their car damaged|damaged their car|had damaged their car](have / car / damage) in the storm. § Во время бури им повредило машину.
+W: I [had my account hacked|hacked my account|had hacked my account](have / account / hack) last year. § В прошлом году мне взломали аккаунт.
+S: Liza: Don't remind me. Last time we [had our mirror broken|broke our mirror|had broken our mirror](have / mirror / break) at that car wash. § Лиза: Не напоминай. В прошлый раз на той мойке нам разбили зеркало.
+E: My neighbour [had his bike stolen|stole his bike|had stolen his bike](have / bike / steal) from the garden. § У соседа украли велосипед из сада.
+E: She [had her phone taken|took her phone|had taken her phone](have / phone / take) at the concert. § На концерте у неё забрали телефон.
+T: He [had his nose broken|broke his nose|had broken his nose](have / nose / break) in a fight. § Ему сломали нос в драке.
+T: We [had our tyres slashed|slashed our tyres|had slashed our tyres](have / tyres / slash) last night. § Прошлой ночью нам порезали шины.
+why: have something done в разных временах: have had … done, will have … done.
+A: I've just [had my hair dyed|dyed my hair|had dyed my hair](have / hair / dye). Do you like it? § Я только что покрасила волосы в салоне. Нравится?
+A: We'll [have the sofa delivered|deliver the sofa|have delivered the sofa](have / sofa / deliver) on Thursday. § Диван нам привезут в четверг.
+B: Have you [had your flat valued|valued your flat|had valued your flat](have / flat / value)? § Ты уже оценил квартиру?
+B: I'm [having my jacket made|making my jacket|having made my jacket](have / jacket / make) by a tailor. § Мне шьёт пиджак портной.
+W: They've [had solar panels installed|installed solar panels|had installed solar panels](have / panels / install). § Им установили солнечные панели.
+W: She's [having her flat redecorated|redecorating her flat|having redecorated her flat](have / flat / redecorate). § Ей делают косметический ремонт в квартире.
+S: Kostya: OK, OK. I'll [have it done|do it|have done it](have / it / do) at the other place. § Костя: Ладно, ладно. Сделаю это в другом месте.
+T: We've [had the locks changed|changed the locks|had changed the locks](have / locks / change). § Нам поменяли замки.
+T: I'm [having my eyes lasered|lasering my eyes|having lasered my eyes](have / eyes / laser) next month. § В следующем месяце мне делают лазерную коррекцию зрения.
+
+[47]
+@ Back from a business trip, Vera tells her husband about the conference. | Вернувшись из командировки, Вера рассказывает мужу о конференции.
+why: Косвенная речь после said: am/is → was, are → were — время сдвигается в прошлое.
+A: She said she [was|is|will be](be) tired after the flight. § Она сказала, что устала после перелёта.
+A: Tom said he [was looking|is looking|looked](look) for a new job. § Том сказал, что ищет новую работу.
+B: They said they [were|are|will be](be) happy with the hotel. § Они сказали, что довольны отелем.
+B: My boss said she [was working|is working|works](work) from home that day. § Начальница сказала, что в тот день работает из дома.
+W: He said the shop [was|is|has been](be) closed. § Он сказал, что магазин закрыт.
+W: Anna said she [was feeling|is feeling|feels](feel) much better. § Анна сказала, что чувствует себя гораздо лучше.
+S: Vera: The organiser said everyone [was|is|will be](be) welcome at the dinner. § Вера: Организатор сказал, что все приглашены на ужин.
+E: He said he [was|is|will be](be) busy all week. § Он сказал, что занят всю неделю.
+E: Kate said they [were moving|are moving|move](move) to Riga. § Катя сказала, что они переезжают в Ригу.
+why: will → would, can → could в косвенной речи после said.
+A: He said he [would call|will call|calls](call) me later. § Он сказал, что позвонит мне позже.
+A: She said she [could speak|can speak|speaks](speak) four languages. § Она сказала, что говорит на четырёх языках.
+B: They said the work [would take|will take|takes](take) two weeks. § Они сказали, что работа займёт две недели.
+B: Mark said he [couldn't come|can't come|doesn't come](not / come) to the party. § Марк сказал, что не сможет прийти на вечеринку.
+W: You said you [would help|will help|help](help) me move! § Ты же сказал, что поможешь мне переехать!
+W: The doctor said I [could go|can go|go](go) home the next day. § Врач сказал, что на следующий день меня можно выписать.
+S: Husband: And you said you [would be|will be|are](be) back by Friday! § Муж: А ты говорила, что вернёшься к пятнице!
+E: She said it [would rain|will rain|rains](rain) in the afternoon. § Она сказала, что после обеда будет дождь.
+E: He said he [couldn't find|can't find|doesn't find](not / find) his passport. § Он сказал, что не может найти паспорт.
+why: Past Simple и Present Perfect → Past Perfect (had + V3): когда рассказывали, это уже случилось раньше; Past Simple тоже допустим.
+A: She said she [had lost/lost|has lost|have lost](lose) her keys the day before. § Она сказала, что накануне потеряла ключи.
+A: He told me he [had been/was|has been|have been](be) to London the previous year. § Он сказал мне, что был в Лондоне годом раньше.
+B: They said they [had already eaten|have already eaten|has already eaten](already / eat) when we arrived. § Они сказали, что уже поели, когда мы пришли.
+B: Sam said he [had seen/saw|has seen|have seen](see) the film the week before. § Сэм сказал, что смотрел этот фильм неделей раньше.
+W: She said she [had finished/finished|has finished|have finished](finish) the report that morning. § Она сказала, что закончила отчёт утром того дня.
+W: He said his flight [had been/was|has been|have been](be) delayed by three hours. § Он сказал, что его рейс задержали на три часа.
+S: Vera: I know. But the manager told me the dates [had changed/changed|have changed|has changed](change) a week earlier. § Вера: Знаю. Но менеджер сказала мне, что даты поменялись ещё неделей раньше.
+E: Mum said she [had bought/bought|has bought|have bought](buy) a new car the month before. § Мама сказала, что месяцем раньше купила новую машину.
+E: He told us he [had worked/worked|has worked|have worked](work) there for ten years before he left. § Он сказал нам, что проработал там десять лет, прежде чем уйти.
+T: She said she [had met/met|has met|have met](meet) him at university years before. § Она сказала, что познакомилась с ним в университете много лет назад.
+T: They told me they [had sold/sold|have sold|has sold](sell) their flat the previous spring. § Они сказали мне, что продали квартиру прошлой весной.
+why: say vs tell: tell + кому (tell me / told her), say без «кому» или say to somebody.
+A: She [told|said|said to] me she was leaving. § Она сказала мне, что уходит.
+A: He [said|told|told to] that the meeting was cancelled. § Он сказал, что совещание отменили.
+B: What did the doctor [tell|say|say to] you? § Что тебе сказал врач?
+B: I [said|told|told to] goodbye and left. § Я попрощался и ушёл.
+W: Can you [tell|say|say to] me the time, please? § Можете сказать, который час?
+W: Nobody [said|told|told to] anything about a fee. § Никто ничего не говорил про сбор.
+S: Husband: Well, nobody [told|said|said to] me anything. § Муж: Ну, мне никто ничего не сказал.
+T: Did she [say|tell|tell to] why she was late? § Она сказала, почему опоздала?
+T: He [told|said|said to] us a funny story about his dog. § Он рассказал нам смешную историю про свою собаку.

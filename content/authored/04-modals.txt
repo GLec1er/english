@@ -1,0 +1,280 @@
+# Authored units. Format:
+# [n]                      unit number
+# @ Scene EN | Scene RU    one line that sets the dialogue
+# why: …                   starts a row (4 rows); explains the form in Russian
+# A/B: cloze § ru          two sentences for assessment form A and two for form B
+# W: cloze § ru            two sentences for the weekly error drill
+# S: Name: cloze § ru      one story line (story = four lines from the four rows)
+# E: cloze § ru            error editing, rows 1–3: first for A, second for B (the LAST option is the mistake shown)
+# T: cloze § ru            translation, rows 3–4: first for A, second for B
+# Cloze: [answer/alt|distractor|distractor](hint). Hint is the dictionary form; omit for closed words.
+
+[36]
+@ Saturday morning. Lena and her brother Max are thinking about the weekend. | Субботнее утро. Лена и её брат Макс думают, чем заняться на выходных.
+why: would + глагол без to — воображаемая ситуация, «было бы»: мы не делаем это сейчас, а представляем.
+A: A week by the sea [would be|will be|would to be](be) perfect right now. § Неделя на море была бы сейчас идеальна.
+A: I [would call|will call|would to call](call) him, but I don't have his number. § Я бы позвонил ему, но у меня нет его номера.
+B: It [would be|is|would been](be) cheaper to go by train, but it takes ages. § На поезде было бы дешевле, но это очень долго.
+B: She [would love|will love|would loves](love) this café — it's so quiet. § Ей бы очень понравилось это кафе — тут так тихо.
+W: A bigger flat [would make|will make|would makes](make) life easier, but we can't afford it. § Квартира побольше облегчила бы жизнь, но нам она не по карману.
+W: I [would stay/stayed|was staying|would stayed](stay) longer, but my train leaves at six. § Я бы остался подольше, но мой поезд уходит в шесть.
+S: Lena: A day without our phones [would be|will be|would to be](be) amazing. § Лена: День без телефонов был бы потрясающим.
+E: Living in the centre [would save|will save|would to save](save) us an hour a day. § Жизнь в центре экономила бы нам час в день.
+E: I [would help|will help|would helped](help) you, but my hands are full. § Я бы помог тебе, но у меня заняты руки.
+why: would like / would love + to + глагол — вежливое «хотел бы»: желание на будущее, а не привычка.
+A: I'd like [to try|trying|try](try) surfing at least once. § Я хотел бы хоть раз попробовать сёрфинг.
+A: Would you like [to join|joining|join](join) us for dinner on Friday? § Хочешь присоединиться к нам за ужином в пятницу?
+B: We'd love [to see|seeing|see](see) your new flat. § Мы бы с удовольствием посмотрели на твою новую квартиру.
+B: My dad would like [to retire|retiring|retire](retire) by the sea. § Мой папа хотел бы выйти на пенсию и жить у моря.
+W: I'd like [to learn|learning|learn](learn) to cook proper Italian food. § Я хотел бы научиться готовить настоящую итальянскую еду.
+W: Would you like [to come|coming|come](come) to the concert with me? § Хочешь пойти со мной на концерт?
+S: Max: I'd like [to go|going|go](go) somewhere we've never been. § Макс: Я бы хотел поехать туда, где мы никогда не были.
+E: She would like [to change|changing|change](change) jobs next year. § Она хотела бы сменить работу в следующем году.
+E: I'd love [to visit|visiting|visit](visit) Japan in spring. § Я бы с удовольствием съездил в Японию весной.
+why: would + глагол о прошлом — так раньше бывало регулярно (как used to), обычно рядом есть when I was…, every summer.
+A: When I was a kid, my grandma [would bake/baked|was baking|would baked](bake) pies every Sunday. § Когда я был ребёнком, бабушка каждое воскресенье пекла пироги.
+A: In my first job, I [would stay/stayed|was staying|would stayed](stay) at the office until nine. § На первой работе я засиживался в офисе до девяти.
+B: Every summer we [would drive/drove|were driving|would drove](drive) to the lake for a week. § Каждое лето мы уезжали на озеро на неделю.
+B: At university, Tom [would sleep/slept|was sleeping|would slept](sleep) through his morning classes. § В университете Том просыпал утренние пары.
+W: On Fridays my father [would bring/brought|was bringing|would brought](bring) home a cake. § По пятницам папа приносил домой торт.
+W: As students, we [would talk/talked|were talking|would talked](talk) for hours in the kitchen. § Студентами мы часами разговаривали на кухне.
+S: Lena: When we were little, Dad [would take/took|was taking|would took](take) us camping every August. § Лена: Когда мы были маленькими, папа каждый август возил нас в походы.
+E: Before the kids, we [would travel/travelled|were travelling|would travelled](travel) every spring. § До детей мы путешествовали каждую весну.
+E: My first boss [would check/checked|was checking|would checked](check) every email I sent. § Мой первый начальник проверял каждое письмо, которое я отправлял.
+T: In winter we [would skate/skated|were skating|would skated](skate) on the frozen river. § Зимой мы катались на коньках по замёрзшей реке.
+T: My neighbour [would play/played|was playing|would played](play) the piano every evening. § Сосед каждый вечер играл на пианино.
+why: wouldn't + глагол — что-то упорно «не хотело» работать или кто-то отказывался: прошлое, одна ситуация.
+A: The car [wouldn't start|didn't started|wouldn't started](not / start) this morning, so I took a taxi. § Утром машина никак не заводилась, и я поехал на такси.
+A: I asked her twice, but she [wouldn't tell|won't tell|wouldn't told](not / tell) me the price. § Я дважды спросил, но она так и не сказала мне цену.
+B: The door [wouldn't open|didn't opened|wouldn't opened](not / open), however hard we pushed. § Дверь никак не открывалась, как бы сильно мы ни толкали.
+B: My son [wouldn't eat|won't eat|wouldn't ate](not / eat) his vegetables yesterday. § Вчера сын ни в какую не ел овощи.
+W: The printer [wouldn't work|didn't worked|wouldn't worked](not / work), so I sent the file by email. § Принтер никак не работал, поэтому я отправил файл по почте.
+W: He [wouldn't listen|won't listen|wouldn't listened](not / listen) to my advice, and now he regrets it. § Он не стал слушать мой совет и теперь жалеет.
+S: Max: And the tent [wouldn't stay|didn't stayed|wouldn't stayed](not / stay) up in the wind, remember? § Макс: А палатка никак не стояла на ветру, помнишь?
+T: The baby [wouldn't stop|didn't stopped|wouldn't stopped](not / stop) crying all night. § Малыш всю ночь не переставал плакать.
+T: My laptop [wouldn't connect|didn't connected|wouldn't connected](not / connect) to the hotel Wi-Fi. § Мой ноутбук никак не подключался к вайфаю в отеле.
+
+[37]
+@ First day at a new office. Oleg is settling in; his colleague Sara helps. | Первый день в новом офисе. Олег осваивается, коллега Сара помогает.
+why: Could you + глагол без to — вежливая просьба; после could не бывает to и окончаний.
+A: Could you [send|to send|sending](send) me the link again? § Не мог бы ты ещё раз прислать мне ссылку?
+A: Could you [speak|to speak|speaking](speak) a bit more slowly, please? § Не могли бы вы говорить чуть медленнее?
+B: Could you [keep|to keep|keeping](keep) an eye on my bag for a minute? § Не присмотришь минутку за моей сумкой?
+B: Can you [pass|to pass|passing](pass) me the salt, please? § Передашь мне соль, пожалуйста?
+W: Could you [turn|to turn|turning](turn) the music down a little? § Не мог бы ты сделать музыку чуть тише?
+W: Can you [show|to show|showing](show) me how this coffee machine works? § Покажешь мне, как работает эта кофемашина?
+S: Oleg: Could you [tell|to tell|telling](tell) me the Wi-Fi password? § Олег: Не подскажешь пароль от вайфая?
+E: Could you [check|to check|checking](check) my email before I send it? § Не мог бы ты проверить моё письмо, прежде чем я его отправлю?
+E: Can you [call|to call|calling](call) me back in ten minutes? § Можешь перезвонить мне через десять минут?
+why: Would you mind + -ing — очень вежливая просьба «вы не против…?»; после mind всегда -ing.
+A: Would you mind [opening|to open|open](open) the window? It's hot in here. § Вы не против открыть окно? Здесь жарко.
+A: Would you mind [waiting|to wait|wait](wait) here for a moment? § Вы не против подождать здесь минутку?
+B: Would you mind [moving|to move|move](move) your car? It's blocking my garage. § Вы не могли бы переставить машину? Она загораживает мой гараж.
+B: Would you mind [taking|to take|take](take) a photo of us? § Вы не сфотографируете нас?
+W: Would you mind [repeating|to repeat|repeat](repeat) the question? § Не могли бы вы повторить вопрос?
+W: Would you mind [closing|to close|close](close) the door behind you? § Вы не закроете за собой дверь?
+S: Sara: Sure. Would you mind [sharing|to share|share](share) a desk with Pavel this week? § Сара: Конечно. Ты не против на этой неделе посидеть за одним столом с Павлом?
+E: Would you mind [lending|to lend|lend](lend) me your charger? § Ты не одолжишь мне зарядку?
+E: Would you mind [helping|to help|help](help) me with these boxes? § Ты не поможешь мне с этими коробками?
+why: Would you like + to + глагол — приглашение или предложение; Would you like + существительное — предложить вещь.
+A: Would you like [to have|having|have](have) lunch with us today? § Хочешь пообедать с нами сегодня?
+A: Would you like [to sit|sitting|sit](sit) by the window? § Хотите сесть у окна?
+B: Would you like [to come|coming|come](come) to my birthday party on Saturday? § Хочешь прийти ко мне на день рождения в субботу?
+B: Would you like [to try|trying|try](try) some of my soup? § Хочешь попробовать мой суп?
+W: Would you like [to watch|watching|watch](watch) a film tonight? § Хочешь посмотреть фильм сегодня вечером?
+W: Would you like [to borrow|borrowing|borrow](borrow) my umbrella? § Хочешь взять мой зонт?
+S: Oleg: No problem. Would you like [to grab|grabbing|grab](grab) a coffee later? § Олег: Без проблем. Хочешь потом сходить за кофе?
+E: Would you like [to join|joining|join](join) our football team? § Хочешь присоединиться к нашей футбольной команде?
+E: Would you like [to see|seeing|see](see) the photos from our trip? § Хочешь посмотреть фотографии из нашей поездки?
+T: Would you like [to stay|staying|stay](stay) for dinner? § Останешься на ужин?
+T: Would you like [to go|going|go](go) for a walk after work? § Хочешь прогуляться после работы?
+why: Can I / Could I / May I + глагол — спросить разрешения; may — самый официальный вариант.
+A: Can I [use|to use|using](use) your phone? Mine is dead. § Можно мне воспользоваться твоим телефоном? Мой разрядился.
+A: May I [ask|to ask|asking](ask) you a personal question? § Можно задать вам личный вопрос?
+B: Could I [leave|to leave|leaving](leave) a bit earlier today? § Можно мне сегодня уйти чуть раньше?
+B: Can I [park|to park|parking](park) here for five minutes? § Можно мне припарковаться здесь на пять минут?
+W: Could I [have|to have|having](have) the bill, please? § Можно счёт, пожалуйста?
+W: May I [come|to come|coming](come) in? § Можно войти?
+S: Sara: Great idea. Can I [bring|to bring|bringing](bring) Pavel too? § Сара: Отличная идея. Можно я возьму с собой Павла?
+T: Could I [borrow|to borrow|borrowing](borrow) your notes from the meeting? § Можно мне взять твои заметки со встречи?
+T: May I [sit|to sit|sitting](sit) here? § Можно мне здесь сесть?
+
+[38]
+@ Anna and Igor are planning a trip to Georgia next month. | Анна и Игорь планируют поездку в Грузию в следующем месяце.
+why: If + Present Simple, … will — реальная возможность в будущем; после if не ставим will.
+A: If it [snows|will snow|would snow](snow) tonight, we'll take the train tomorrow. § Если ночью пойдёт снег, завтра поедем на поезде.
+A: If you [leave|will leave|would leave](leave) now, you'll catch the last bus. § Если ты уйдёшь сейчас, успеешь на последний автобус.
+B: If I [see|will see|would see](see) Mark, I'll give him your message. § Если увижу Марка, передам ему твоё сообщение.
+B: If the tickets [are|will be|would be](be) too expensive, we'll go by bus. § Если билеты будут слишком дорогими, поедем на автобусе.
+W: If she [calls|will call|would call](call), tell her I'm in a meeting. § Если она позвонит, скажи, что я на совещании.
+W: If we [hurry|will hurry|would hurry](hurry), we'll get there before dark. § Если поторопимся, доберёмся туда до темноты.
+S: Anna: If we [book|will book|would book](book) the flights today, we'll save some money. § Анна: Если забронируем билеты сегодня, сэкономим немного денег.
+E: If you [need|will need|would need](need) help, I'll be in my room. § Если понадобится помощь, я буду в своей комнате.
+E: If the weather [is|will be|would be](be) good, we'll have a barbecue. § Если погода будет хорошей, устроим барбекю.
+why: If + Past Simple, … would — воображаемая, маловероятная ситуация сейчас или в будущем; во второй части would + глагол.
+A: If I had more time, I [would read|will read|would readed](read) a book a week. § Если бы у меня было больше времени, я бы читал по книге в неделю.
+A: If we lived closer, we [would see|will see|would saw](see) each other more often. § Если бы мы жили ближе, мы бы виделись чаще.
+B: If my salary was higher, I [would buy|will buy|would bought](buy) a new laptop. § Если бы зарплата была выше, я бы купил новый ноутбук.
+B: If she knew the answer, she [would tell|will tell|would told](tell) us. § Если бы она знала ответ, она бы нам сказала.
+W: If it wasn't so late, I [would call|will call|would called](call) him. § Если бы не было так поздно, я бы ему позвонил.
+W: If I had a car, I [would drive|will drive|would drove](drive) to work. § Если бы у меня была машина, я бы ездил на работу на ней.
+S: Igor: If we had more money, we [would stay|will stay|would stayed](stay) a whole month. § Игорь: Если бы у нас было больше денег, мы бы остались на целый месяц.
+E: If he spoke English, he [would get|will get|would got](get) a better job. § Если бы он говорил по-английски, он бы получил работу получше.
+E: If they had a garden, they [would grow|will grow|would grew](grow) their own vegetables. § Если бы у них был сад, они бы выращивали свои овощи.
+why: If + Present Simple — тоже про будущее; частая ошибка — поставить will после if.
+A: If you [come|will come|would come](come) to Tbilisi, I'll show you the old town. § Если приедешь в Тбилиси, я покажу тебе старый город.
+A: Call me if you [get|will get|would get](get) lost. § Позвони мне, если заблудишься.
+B: If the shop [is|will be|would be](be) closed, we'll buy bread tomorrow. § Если магазин будет закрыт, купим хлеб завтра.
+B: I'll be surprised if he [remembers|will remember|would remember](remember) my birthday. § Я удивлюсь, если он вспомнит про мой день рождения.
+W: If you [finish|will finish|would finish](finish) early, we can go for a walk. § Если закончишь рано, сможем прогуляться.
+W: Let me know if you [want|will want|would want](want) a lift. § Скажи, если захочешь, чтобы я подвёз.
+S: Anna: OK, but if the hotel [is|will be|would be](be) full, we'll find a guesthouse. § Анна: Хорошо, но если отель будет занят, найдём гостевой дом.
+E: If you [eat|will eat|would eat](eat) all that cake, you'll feel sick. § Если съешь весь этот торт, тебе станет плохо.
+E: If I [don't sleep|won't sleep|wouldn't sleep](not / sleep) tonight, I'll be useless tomorrow. § Если не посплю этой ночью, завтра буду ни на что не годен.
+T: If you [press|will press|would press](press) this button, the machine will stop. § Если нажмёшь эту кнопку, машина остановится.
+T: We'll miss the start if we [don't leave|won't leave|wouldn't leave](not / leave) now. § Мы пропустим начало, если не выйдем сейчас.
+why: If + Past Simple — нереальное условие: что-то не так сейчас, и мы представляем другое.
+A: If I [didn't have|don't have|wouldn't have](not / have) a cat, I'd travel more. § Если бы у меня не было кота, я бы больше путешествовал.
+A: If my boss [let|lets|would let](let) me, I'd work from home every day. § Если бы начальник разрешил, я бы каждый день работал из дома.
+B: If we [had|have|would have](have) a bigger kitchen, we'd cook more. § Если бы у нас была кухня побольше, мы бы чаще готовили.
+B: If the gym [was/were|is|would be](be) nearer, I'd go every day. § Если бы спортзал был ближе, я бы ходил туда каждый день.
+W: If I [knew|know|would know](know) how to fix it, I'd do it myself. § Если бы я знал, как это починить, я бы сделал это сам.
+W: If she [lived|lives|would live](live) in the city, she wouldn't need a car. § Если бы она жила в городе, ей не нужна была бы машина.
+S: Igor: If I [spoke|speak|would speak](speak) Georgian, it would all be easier. § Игорь: Если бы я говорил по-грузински, всё было бы проще.
+T: If I [earned|earn|would earn](earn) more, I'd move to a nicer flat. § Если бы я больше зарабатывал, я бы переехал в квартиру получше.
+T: If the train [was/were|is|would be](be) faster, I wouldn't drive. § Если бы поезд был быстрее, я бы не ездил на машине.
+
+[39]
+@ Late evening. Dima can't sleep and texts his friend Kate. | Поздний вечер. Дима не может уснуть и пишет подруге Кате.
+why: If + Past Simple (knew, had, were) — нереальное настоящее: на самом деле не знаю, нет, не так.
+A: If I [knew|know|would know](know) her number, I'd call her right now. § Если бы я знал её номер, я бы позвонил ей прямо сейчас.
+A: If I [had|have|would have](have) a free evening, I'd watch that new series. § Если бы у меня был свободный вечер, я бы посмотрел тот новый сериал.
+B: If he [understood|understands|would understand](understand) the problem, he'd fix it. § Если бы он понимал проблему, он бы её решил.
+B: If we [had|have|would have](have) a car, we'd visit my parents more often. § Если бы у нас была машина, мы бы чаще навещали родителей.
+W: If I [knew|know|would know](know) the answer, I'd tell you. § Если бы я знал ответ, я бы тебе сказал.
+W: If she [had|has|would have](have) more patience, she'd be a great teacher. § Если бы у неё было больше терпения, она была бы отличной учительницей.
+S: Dima: If I [knew|know|would know](know) what to say to my boss, I'd sleep better. § Дима: Если бы я знал, что сказать начальнику, я бы лучше спал.
+E: If I [had|have|would have](have) his address, I'd send him a postcard. § Если бы у меня был его адрес, я бы отправил ему открытку.
+E: If they [knew|know|would know](know) the truth, they'd be upset. § Если бы они знали правду, они бы расстроились.
+why: I wish + could / Past Simple — жаль, что сейчас не так (на самом деле не могу, не умею).
+A: I wish I [could swim|can swim|could to swim](can / swim) better. § Жаль, что я плохо плаваю.
+A: I wish I [could come|can come|could to come](can / come) to your wedding. § Жаль, что я не могу прийти на твою свадьбу.
+B: I wish we [could stay|can stay|could to stay](can / stay) here longer. § Жаль, что мы не можем остаться здесь подольше.
+B: I wish I [could remember|can remember|could to remember](can / remember) where I put my keys. § Жаль, что я не могу вспомнить, куда положил ключи.
+W: I wish I [could speak|can speak|could to speak](can / speak) French. § Жаль, что я не говорю по-французски.
+W: I wish you [could see|can see|could to see](can / see) the view from here. § Жаль, что ты не видишь этот вид отсюда.
+S: Kate: I wish I [could help|can help|could to help](can / help), but I don't know him at all. § Катя: Хотела бы я помочь, но я его совсем не знаю.
+E: I wish I [could sleep|can sleep|could to sleep](can / sleep) on planes. § Жаль, что я не могу спать в самолётах.
+E: I wish we [could afford|can afford|could to afford](can / afford) a holiday this year. § Жаль, что в этом году мы не можем позволить себе отпуск.
+why: If + had / were …, would — нереальное условие; после if для всех лиц можно were.
+A: If we [had|have|would have](have) more time, we'd walk there. § Если бы у нас было больше времени, мы бы пошли туда пешком.
+A: If it [were/was|is|would be](be) Saturday, I'd stay in bed. § Если бы была суббота, я бы остался в постели.
+B: If you [had|have|would have](have) a dog, you'd go out more. § Если бы у тебя была собака, ты бы больше гулял.
+B: If I [were/was|am|would be](be) taller, I'd play basketball. § Если бы я был выше, я бы играл в баскетбол.
+W: If the weather [were/was|is|would be](be) better, we'd eat outside. § Если бы погода была лучше, мы бы поели на улице.
+W: If I [had|have|would have](have) a garden, I'd grow tomatoes. § Если бы у меня был сад, я бы выращивал помидоры.
+S: Dima: If I [were/was|am|would be](be) braver, I'd just ask for a raise. § Дима: Если бы я был смелее, я бы просто попросил прибавку.
+E: If it [were/was|is|would be](be) cheaper, I'd buy it today. § Если бы это было дешевле, я бы купил это сегодня.
+E: If she [had|has|would have](have) time, she'd come with us. § Если бы у неё было время, она бы пошла с нами.
+T: If I [were/was|am|would be](be) in your place, I'd talk to him first. § На твоём месте я бы сначала поговорил с ним.
+T: If we [had|have|would have](have) a bigger table, we'd invite more people. § Если бы у нас был стол побольше, мы бы позвали больше людей.
+why: I wish + Past Simple — сожаление о настоящем: I wish I lived… = жаль, что я не живу…
+A: I wish I [lived|live|would live](live) closer to the sea. § Жаль, что я не живу ближе к морю.
+A: I wish my job [was/were|is|would be](be) more interesting. § Жаль, что моя работа не интереснее.
+B: I wish I [had|have|would have](have) a brother. § Жаль, что у меня нет брата.
+B: I wish the office [wasn't/weren't|isn't|wouldn't be](not / be) so noisy. § Жаль, что в офисе так шумно.
+W: I wish I [knew|know|would know](know) more about wine. § Жаль, что я мало разбираюсь в вине.
+W: I wish we [had|have|would have](have) a dishwasher. § Жаль, что у нас нет посудомойки.
+S: Kate: I wish you [didn't worry|don't worry|wouldn't worry](not / worry) so much. § Катя: Жаль, что ты так сильно переживаешь.
+T: I wish I [had|have|would have](have) a better memory for names. § Жаль, что я плохо запоминаю имена.
+T: I wish my flat [was/were|is|would be](be) quieter. § Жаль, что в моей квартире не тише.
+
+[40]
+@ After the trip. Marina and Paul talk about what went wrong. | После поездки. Марина и Пол обсуждают, что пошло не так.
+why: If + had + V3 — нереальное прошлое: этого не случилось, и мы представляем, что было бы.
+A: If I [had known|knew|would know](know) about the party, I would have come. § Если бы я знал о вечеринке, я бы пришёл.
+A: If we [had left|left|would leave](leave) earlier, we wouldn't have missed the train. § Если бы мы вышли раньше, мы бы не опоздали на поезд.
+B: If she [had asked|asked|would ask](ask) for directions, she wouldn't have got lost. § Если бы она спросила дорогу, она бы не заблудилась.
+B: If you [had told|told|would tell](tell) me, I would have waited. § Если бы ты сказал мне, я бы подождал.
+W: If I [had seen|saw|would see](see) the sign, I wouldn't have parked there. § Если бы я увидел знак, я бы там не припарковался.
+W: If they [had checked|checked|would check](check) the weather, they would have stayed at home. § Если бы они посмотрели прогноз, они бы остались дома.
+S: Marina: If we [had booked|booked|would book](book) earlier, we would have got a better room. § Марина: Если бы мы забронировали раньше, нам бы достался номер получше.
+E: If he [had studied|studied|would study](study) harder, he would have passed. § Если бы он учился усерднее, он бы сдал.
+E: If I [had taken|took|would take](take) an umbrella, I wouldn't have got wet. § Если бы я взял зонт, я бы не промок.
+why: I wish + had + V3 — жаль, что в прошлом было (или не было) так.
+A: I wish I [had studied|studied|have studied](study) Spanish at school. § Жаль, что я не учил испанский в школе.
+A: I wish we [had stayed|stayed|have stayed](stay) longer in Rome. § Жаль, что мы не остались в Риме подольше.
+B: I wish I [hadn't eaten|didn't eat|haven't eaten](not / eat) so much last night. § Жаль, что я так много съел вчера вечером.
+B: I wish you [had come|came|have come](come) with us. It was great. § Жаль, что ты не пошёл с нами. Было здорово.
+W: I wish I [had listened|listened|have listened](listen) to my mum. § Жаль, что я не послушал маму.
+W: I wish we [had taken|took|have taken](take) more photos. § Жаль, что мы не сделали больше фотографий.
+S: Paul: I wish I [hadn't forgotten|didn't forget|haven't forgotten](not / forget) the charger. § Пол: Жаль, что я забыл зарядку.
+E: I wish I [had bought|bought|have bought](buy) that jacket when it was on sale. § Жаль, что я не купил ту куртку, когда была скидка.
+E: I wish she [hadn't said|didn't say|haven't said](not / say) that. § Жаль, что она это сказала.
+why: would have + V3 — вторая часть нереального прошлого: что было бы, но не случилось.
+A: If the bus had come on time, we [would have arrived|would arrive|will have arrived](arrive) by noon. § Если бы автобус пришёл вовремя, мы бы приехали к полудню.
+A: If I'd had your number, I [would have called|would call|will have called](call) you. § Если бы у меня был твой номер, я бы тебе позвонил.
+B: If it hadn't rained, we [would have gone|would go|will have gone](go) to the beach. § Если бы не дождь, мы бы пошли на пляж.
+B: If you'd asked earlier, I [would have said|would say|will have said](say) yes. § Если бы ты спросил раньше, я бы согласился.
+W: If we'd known the way, we [would have walked|would walk|will have walked](walk). § Если бы мы знали дорогу, мы бы пошли пешком.
+W: If she'd been there, she [would have loved|would love|will have loved](love) it. § Если бы она была там, ей бы очень понравилось.
+S: Marina: If you'd remembered it, we [would have had|would have|will have had](have) maps all day. § Марина: Если бы ты его не забыл, у нас бы весь день были карты.
+E: If the shop had been open, I [would have bought|would buy|will have bought](buy) some bread. § Если бы магазин был открыт, я бы купил хлеба.
+E: If he'd set an alarm, he [wouldn't have overslept|wouldn't oversleep|won't have overslept](not / oversleep). § Если бы он поставил будильник, он бы не проспал.
+T: If I'd known it was your birthday, I [would have bought|would buy|will have bought](buy) you a present. § Если бы я знал, что у тебя день рождения, я бы купил тебе подарок.
+T: If we'd taken a taxi, we [would have got|would get|will have got](get) there on time. § Если бы мы взяли такси, мы бы добрались вовремя.
+why: I wish I had + V3 — сожаление о конкретном поступке в прошлом.
+A: I wish I [had brought|brought|have brought](bring) a warmer coat. § Жаль, что я не взял пальто потеплее.
+A: I wish we [had gone|went|have gone](go) to the concert. § Жаль, что мы не пошли на концерт.
+B: I wish I [had saved|saved|have saved](save) more money last year. § Жаль, что я не накопил больше денег в прошлом году.
+B: I wish they [had invited|invited|have invited](invite) us. § Жаль, что они нас не пригласили.
+W: I wish I [had read|read|have read](read) the contract more carefully. § Жаль, что я не прочитал договор внимательнее.
+W: I wish we [had met|met|have met](meet) earlier. § Жаль, что мы не встретились раньше.
+S: Paul: I know. I wish I [had packed|packed|have packed](pack) the night before. § Пол: Знаю. Жаль, что я не собрался накануне вечером.
+T: I wish I [had called|called|have called](call) my grandma more often. § Жаль, что я не звонил бабушке чаще.
+T: I wish we [had stayed|stayed|have stayed](stay) at a hotel in the centre. § Жаль, что мы не остановились в отеле в центре.
+
+[41]
+@ A rainy Monday at the office. Nick and his colleague Jess are complaining. | Дождливый понедельник в офисе. Ник и его коллега Джесс жалуются.
+why: I wish + Past Simple — хочется, чтобы сейчас было по-другому.
+A: I wish I [had|have|would have](have) a window near my desk. § Жаль, что у моего стола нет окна.
+A: I wish it [wasn't/weren't|isn't|wouldn't be](not / be) Monday. § Жаль, что сегодня понедельник.
+B: I wish I [knew|know|would know](know) how to fix this printer. § Жаль, что я не знаю, как починить этот принтер.
+B: I wish we [lived|live|would live](live) nearer the office. § Жаль, что мы не живём ближе к офису.
+W: I wish I [was/were|am|would be](be) on holiday right now. § Жаль, что я сейчас не в отпуске.
+W: I wish my phone [had|has|would have](have) a better camera. § Жаль, что у моего телефона камера не лучше.
+S: Nick: I wish I [was/were|am|would be](be) at home in bed. § Ник: Вот бы мне сейчас быть дома в кровати.
+E: I wish I [had|have|would have](have) a parking space. § Жаль, что у меня нет парковочного места.
+E: I wish we [knew|know|would know](know) the new manager better. § Жаль, что мы мало знаем нового руководителя.
+why: I wish + had + V3 — жаль, что в прошлом было так (или не было).
+A: I wish I [had gone|went|have gone](go) to bed earlier last night. § Жаль, что я не лёг спать пораньше вчера.
+A: I wish I [hadn't drunk|didn't drink|haven't drunk](not / drink) so much coffee. § Жаль, что я выпил столько кофе.
+B: I wish we [had left|left|have left](leave) before the rain started. § Жаль, что мы не ушли до начала дождя.
+B: I wish I [had taken|took|have taken](take) the job in Berlin. § Жаль, что я не согласился на работу в Берлине.
+W: I wish I [had saved|saved|have saved](save) the file before the crash. § Жаль, что я не сохранил файл до сбоя.
+W: I wish you [had told|told|have told](tell) me earlier. § Жаль, что ты не сказал мне раньше.
+S: Jess: I wish I [had stayed|stayed|have stayed](stay) at home too. § Джесс: Жаль, что я тоже не осталась дома.
+E: I wish I [hadn't sent|didn't send|haven't sent](not / send) that message. § Жаль, что я отправил то сообщение.
+E: I wish we [had bought|bought|have bought](buy) tickets in advance. § Жаль, что мы не купили билеты заранее.
+why: I wish + would — раздражает чужое поведение, хочется, чтобы кто-то изменил его; о себе так не говорят.
+A: I wish you [would stop|stop|will stop](stop) interrupting me. § Перестань, пожалуйста, меня перебивать.
+A: I wish the neighbours [would turn|turn|will turn](turn) their music down. § Вот бы соседи сделали музыку потише.
+B: I wish it [would stop|stops|will stop](stop) raining. § Хоть бы дождь перестал.
+B: I wish he [would answer|answers|will answer](answer) his phone. § Хоть бы он ответил на телефон.
+W: I wish you [would close|close|will close](close) the door when you leave. § Закрывай, пожалуйста, дверь, когда уходишь.
+W: I wish people [would listen|listen|will listen](listen) more carefully. § Вот бы люди слушали внимательнее.
+S: Nick: And I wish people [would stop|stop|will stop](stop) booking meetings at nine. § Ник: И хоть бы люди перестали назначать встречи на девять.
+E: I wish the bus [would come|comes|will come](come). We've been waiting for ages. § Хоть бы автобус пришёл. Мы ждём целую вечность.
+E: I wish you [would tidy|tidy|will tidy](tidy) your room. § Хоть бы ты убрал свою комнату.
+T: I wish my brother [would call|calls|will call](call) me more often. § Вот бы брат звонил мне почаще.
+T: I wish they [would fix|fix|will fix](fix) the lift. § Хоть бы они починили лифт.
+why: I hope + Present/will — надеемся на реальное будущее; wish здесь не подходит.
+A: I hope you [have|had|would have](have) a great weekend. § Надеюсь, у тебя будут отличные выходные.
+A: I hope the train [isn't|wasn't|wouldn't be](not / be) late tomorrow. § Надеюсь, завтра поезд не опоздает.
+B: I hope she [gets|got|would get](get) the job. § Надеюсь, она получит эту работу.
+B: I hope it [stops|stopped|would stop](stop) raining before lunch. § Надеюсь, дождь кончится до обеда.
+W: I hope you [feel|felt|would feel](feel) better soon. § Надеюсь, тебе скоро станет лучше.
+W: I hope we [find|found|would find](find) a table. § Надеюсь, мы найдём столик.
+S: Jess: Well, I hope the afternoon [is|was|would be](be) better. § Джесс: Что ж, надеюсь, после обеда будет лучше.
+T: I hope they [like|liked|would like](like) the present. § Надеюсь, им понравится подарок.
+T: I hope the meeting [doesn't take|didn't take|wouldn't take](not / take) long. § Надеюсь, совещание не затянется.

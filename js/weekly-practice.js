@@ -21,7 +21,7 @@
   const i=focus(source,pack),pair=pack.cases[i];if(!pair)return [];
   const listening=['lgap','dict','speak'].includes(source.t);
   return pair.map((row,j)=>{
-   const d=parse(row),note={translation:row.translation,explanation:pack.rule};
+   const d=parse(row),note={translation:row.translation,explanation:row.why?row.why+" "+pack.rule:pack.rule};
    if(listening||j===0)return {t:listening?j===0?'dict':'lgap':'fill',ref:{u:r.u,b:'weekly',v:j?'D':'C',k:'gap',i},data:d,note};
    const q=(d.before+d.wrong.at(-1)+d.after).replace(/\s+/g,' ').trim(),a=d.orderAnswers;
    return {t:'err',ref:{u:r.u,b:'weekly',v:'D',k:'err',i},data:{q,a,expectedAnswers:a,meaning:row.translation},note};

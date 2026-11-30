@@ -26,6 +26,33 @@ for(const raw of fs.readFileSync(path.join(root,'content/learning-recipes.txt'),
  if(opts.length<2)throw Error('duplicate option '+line);
  const row={raw:parts[0].replace(m[0],'['+opts.join('|')+']'),ru:parts[1],domain:parts[2]};for(const n of numbers)recipes[n].push(row);
 }
+// Hand-written units (content/authored/*.txt) replace the noun-slot recipes: real sentences, a scene and a reason per form.
+const authored={};
+const authoredDir=path.join(root,'content/authored');
+if(fs.existsSync(authoredDir))for(const file of fs.readdirSync(authoredDir).filter(f=>f.endsWith('.txt')).sort()){
+ let unit=null,row=null;
+ fs.readFileSync(path.join(authoredDir,file),'utf8').split('\n').forEach((raw,ln)=>{
+  const line=raw.trim(),where=file+':'+(ln+1);if(!line||line.startsWith('#'))return;
+  let m;
+  if((m=line.match(/^\[(\d+)\]$/))){const n=+m[1];if(authored[n])throw Error('duplicate authored '+n+' '+where);unit=authored[n]={scene:null,rows:[]};row=null;return;}
+  if(!unit)throw Error('line outside unit '+where);
+  if((m=line.match(/^@\s*(.+?)\s*\|\s*(.+)$/))){unit.scene={en:m[1],ru:m[2]};return;}
+  if((m=line.match(/^why:\s*(.+)$/))){row={why:m[1],A:[],B:[],W:[],S:[],E:[],T:[]};unit.rows.push(row);return;}
+  if((m=line.match(/^([ABWSET]):\s*(.+?)\s*§\s*(.+)$/))){
+   if(!row)throw Error('item before why '+where);
+   const raw=m[2],cl=raw.match(/\[([^\]]+)\](?:\(([^)]*)\))?/);
+   if(!cl)throw Error('no cloze '+where);
+   const opts=cl[1].split('|');if(opts.length<2||new Set(opts).size!==opts.length)throw Error('bad options '+where);
+   row[m[1]].push({raw:raw.replace(cl[0],'['+cl[1]+']'),hint:cl[2]!=null?cl[2]:null,ru:m[3]});return;
+  }
+  throw Error('cannot parse '+where+': '+line);
+ });
+}
+for(const [n,u] of Object.entries(authored)){
+ const need=[[2,2,2,1,2,0],[2,2,2,1,2,0],[2,2,2,1,2,2],[2,2,2,1,0,2]];
+ if(!u.scene||u.rows.length!==4)throw Error('authored '+n+' needs a scene and four rows');
+ u.rows.forEach((r,i)=>['A','B','W','S','E','T'].forEach((k,j)=>{if(r[k].length!==need[i][j])throw Error(`authored ${n} row ${i+1} needs ${need[i][j]} ${k}, has ${r[k].length}`);}));
+}
 const clean=o=>o==='-'?'':o;
 const full=s=>s.replace(/\[([^\]]+)\]/,(_,o)=>clean(o.split('|')[0].split('/')[0])).replace(/\s+/g,' ').replace(/\s+([.,!?;:])/g,'$1').trim().replace(/^[a-z]/,x=>x.toUpperCase());
 const forms=s=>{const m=s.match(/\[([^\]]+)\]/);return m[1].split('|')[0].split('/').map(a=>full(s.replace(m[0],'['+a+']')));};
@@ -37,9 +64,30 @@ const hint=s=>{const answer=s.match(/\[([^\]]+)\]/)[1].split('|')[0].split('/')[
  const words=answer.split(' ').filter(w=>!['to','been','being','would','will','can','could','must','may','might','should','the','a','an','more','most'].includes(w)).map(w=>baseWords[w]||w).sort((a,b)=>a.localeCompare(b));
  return words.join(' ');
 };
+const hintOf=x=>x.hint!=null?x.hint:hint(x.raw);
 const substitute=(row,idx)=>({raw:row.raw.replaceAll('@',domains[row.domain][0][idx]),ru:row.ru.replaceAll('@',(row.ru.includes(': @')&&nominative[row.domain]?nominative[row.domain]:domains[row.domain][1])[idx])});
+function authoredPack(n,a,u){
+ const banks={};
+ for(const v of ['A','B']){
+  const b={g:[],e:[],t:[],notes:{gap:[],err:[],tr:[]}},side=v==='A'?0:1;
+  const note=(x,r)=>({translation:x.ru,why:r.why});
+  a.rows.forEach(r=>r[v].forEach(x=>{b.g.push(x.raw.replace(/\[([^\]]+)\]/,m=>m+'('+hintOf(x)+')'));b.notes.gap.push(note(x,r));}));
+  a.rows.slice(0,3).forEach(r=>{const x=r.E[side],m=x.raw.match(/\[([^\]]+)\]/),wrong=m[1].split('|').at(-1);b.e.push(`${x.raw.replace(m[0],wrong)} => ${forms(x.raw).join(' || ')}`);b.notes.err.push(note(x,r));});
+  a.rows.slice(2).forEach(r=>{const x=r.T[side];b.t.push(`Передай смысл: ${x.ru}\nЗаверши фразу и запиши её целиком; остальные слова сохрани:\n${x.raw.replace(/\[[^\]]+\]/,'…')}\nСлова для нужной формы: ${hintOf(x)} => ${forms(x.raw).join(' || ')}`);b.notes.tr.push(note(x,r));});
+  banks[v]=b;
+ }
+ const lines=a.rows.map(r=>r.S[0]),said=x=>{const m=x.raw.match(/^([^:]{1,30}):\s*(.*)$/);return m?{who:m[1],text:full(m[2])}:{who:'',text:full(x.raw)};};
+ const ruSaid=x=>{const m=x.ru.match(/^([^:]{1,30}):\s*(.*)$/);return m?m[2]:x.ru;};
+ const story=a.scene.en+'\n'+lines.map(x=>{const l=said(x);return (l.who?l.who+': ':'')+l.text;}).join('\n');
+ const translation=a.scene.ru+'\n'+lines.map(x=>x.ru).join('\n');
+ const questions=lines.slice(0,3).map((x,i)=>({q:`Что означает реплика ${i+1}?`,options:[ruSaid(x),ruSaid(lines[(i+1)%4]),ruSaid(lines[(i+2)%4])],answer:0,why:`Реплика: ${said(x).text}\n${ruSaid(x)}`}));
+ const [scenario,details]=scenarios[(n-1)%scenarios.length];
+ const focus=a.rows.map(r=>{const s=r.A[0].raw.match(/\[([^\]]+)\]/)[1].split('|')[0].split('/')[0];return {label:s,pattern:s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')};});
+ return {rule:u.tip,story,translation,questions,writePrompt:`Представь ${scenario}. Напиши 4–6 связанных предложений: ${details}. Используй грамматику «${u.title}» минимум в двух местах. Добавь одну фразу о своей жизни.`,spokenPrompt:`Расскажи собеседнику про ${scenario} за 30–60 секунд. Используй тему «${u.title}» и ответь на вопросы ниже.`,followups:['What is the main idea of your plan?','What could change, and how would you respond?','Can you explain one choice using a different sentence?'],criteria:['Смысл: понятна ситуация и есть ответ на задачу; сравни с русским смыслом, который хотел передать.',`Форма: найди в своём тексте две конструкции темы «${u.title}» и сверь их с правилом.`,`Самокоррекция: перечитай подсказки, исправь нужное и объясни себе хотя бы один выбор формы.`],focus,phrases:lines.slice(0,3).map(x=>({phrase:said(x).text,meaning:ruSaid(x),example:said(x).text})),banks};
+}
 const scenarios=[['поездку на выходные','маршрут, договорённости и запасной план'],['встречу друзей','место, подготовку и просьбу о помощи'],['рабочий проект','задачи, срок и возможные трудности'],['новую привычку','первый шаг, расписание и препятствие'],['визит в незнакомый город','дорогу, жильё и вопрос местному жителю'],['занятие в группе','цель, материалы и распределение работы']];
 const units={};for(let n=1;n<=145;n++){
+ if(authored[n]){units[n]=authoredPack(n,authored[n],c.EGIU.units[n]);continue;}
  const rows=recipes[n];if(!rows||rows.length!==4)throw Error('need four rows '+n);const u=c.EGIU.units[n],banks={};
  for(const v of ['A','B']){
   const offset=v==='A'?0:4,b={g:[],e:[],t:[],notes:{gap:[],err:[],tr:[]}};
@@ -72,7 +120,7 @@ const extra={
 const extraNominative={doc:['отчёт об обслуживании','список присутствующих'],item:['настольная лампа','коробка для хранения'],event:['языковое занятие','научный вечер'],site:['лекционный зал','музыкальная комната'],task:['сортировка','доставка']};
 for(const [name,pair]of Object.entries(extra)){domains[name][0].push(...pair[0]);domains[name][1].push(...pair[1]);if(nominative[name])nominative[name].push(...extraNominative[name]);}
 const weekly={};
-for(let n=1;n<=145;n++)weekly[n]={rule:c.EGIU.units[n].tip,cases:recipes[n].map(row=>[9,10].map(i=>{const x=substitute(row,i);return {raw:x.raw,translation:x.ru,hint:hint(x.raw)};}))};
+for(let n=1;n<=145;n++)weekly[n]=authored[n]?{rule:c.EGIU.units[n].tip,cases:authored[n].rows.map(r=>r.W.map(x=>({raw:x.raw,translation:x.ru,hint:hintOf(x),why:r.why})))}:{rule:c.EGIU.units[n].tip,cases:recipes[n].map(row=>[9,10].map(i=>{const x=substitute(row,i);return {raw:x.raw,translation:x.ru,hint:hint(x.raw)};}))};
 const weeklyOutput='/* Generated weekly practice from reviewed unit recipes. */\n(function(root){const data='+JSON.stringify({version:1,units:weekly})+';if(typeof module!=="undefined"&&module.exports)module.exports=data;else root.EGIUWeeklyData=data;})(typeof window==="undefined"?globalThis:window);\n';
 const weeklyDest=path.join(root,'js/weekly-data.js');
 if(process.argv.includes('--check')){if(fs.readFileSync(weeklyDest,'utf8')!==weeklyOutput)throw Error('weekly-data.js is stale');}else fs.writeFileSync(weeklyDest,weeklyOutput);
