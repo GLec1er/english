@@ -73,7 +73,7 @@ function authoredPack(n,a,u){
   const b={g:[],e:[],t:[],notes:{gap:[],err:[],tr:[]}},side=v==='A'?0:1;
   const note=(x,r)=>({translation:x.ru,why:r.why});
   a.rows.forEach(r=>r[v].forEach(x=>{b.g.push(x.raw.replace(/\[([^\]]+)\]/,m=>m+'('+hintOf(x)+')'));b.notes.gap.push(note(x,r));}));
-  a.rows.slice(0,3).forEach(r=>{const x=r.E[side],m=x.raw.match(/\[([^\]]+)\]/),wrong=m[1].split('|').at(-1);b.e.push(`${x.raw.replace(m[0],wrong)} => ${forms(x.raw).join(' || ')}`);b.notes.err.push(note(x,r));});
+  a.rows.slice(0,3).forEach(r=>{const x=r.E[side],m=x.raw.match(/\[([^\]]+)\]/),wrong=m[1].split('|').at(-1);b.e.push(`${x.raw.replace(m[0],clean(wrong)).replace(/\s+/g,' ').replace(/\s+([.,!?;:])/g,'$1').trim().replace(/^[a-z]/,c=>c.toUpperCase())} => ${forms(x.raw).join(' || ')}`);b.notes.err.push(note(x,r));});
   a.rows.slice(2).forEach(r=>{const x=r.T[side];b.t.push(`Передай смысл: ${x.ru}\nЗаверши фразу и запиши её целиком; остальные слова сохрани:\n${x.raw.replace(/\[[^\]]+\]/,'…')}\nСлова для нужной формы: ${hintOf(x)} => ${forms(x.raw).join(' || ')}`);b.notes.tr.push(note(x,r));});
   banks[v]=b;
  }
