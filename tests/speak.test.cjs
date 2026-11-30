@@ -1,0 +1,99 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const S = require('../js/speak.js');
+const P = require('../js/speak-data.js');
+const Study = require('../js/study.js');
+
+test('the plan keeps all 114 tasks of the old tracker with their ids and Murphy only on lesson days', () => {
+  assert.equal(S.allTasks().length, 114);
+  assert.ok(S.task('w1-1124-1'));
+  const murphy = S.allTasks().filter((t) => t.type === 'murphy');
+  assert.ok(murphy.length > 0);
+  murphy.forEach((t) => assert.ok(Study.isLessonDay(t.date), t.date + ' is not a Murphy day'));
+});
+
+test('marks, day progress and streak; Murphy counts once the grammar course closed that day', () => {
+  let s = S.normalize(null);
+  S.tasksFor('2026-11-24').forEach((t) => { s = S.setDone(s, t.id, true); });
+  const ctx = { grammarClosed: (d) => d === '2026-11-25' };
+  S.tasksFor('2026-11-25').filter((t) => t.type !== 'murphy').forEach((t) => { s = S.setDone(s, t.id, true); });
+  assert.equal(S.dayProgress(s, '2026-11-25', ctx).complete, true);
+  assert.equal(S.dayProgress(s, '2026-11-25', {}).complete, false);
+  assert.equal(S.streak(s, '2026-11-25', ctx), 2);
+  assert.equal(S.streak(s, '2026-11-26', ctx), 2, 'an unfinished today does not break yesterday\'s streak');
+  s = S.setDone(s, 'w1-1124-1', false);
+  assert.equal(S.streak(s, '2026-11-25', ctx), 1);
+  assert.deepEqual(S.normalize({ done: { 'bogus': 1, 'w1-1124-2': 1 } }).done, { 'w1-1124-2': 1 });
+});
+
+test('the old tracker CSV restores marks and returns its phrases without removing marks', () => {
+  const csv = '﻿type,id,date,name,done,en,ru,source,used,created\r\ntask,w1-1124-1,2026-11-24,Перевод,1,,,,,\r\ntask,w1-1124-2,2026-11-24,Shadowing,0,,,,,\r\ntask,zzz,2026-11-24,x,1,,,,,\r\nphrase,,,,,"Hello, there",Привет,из ролика,1,1764000000000\r\n';
+  let s = S.setDone(S.normalize(null), 'w1-1124-2', true);
+  const r = S.importCsv(s, csv);
+  assert.equal(r.tasks, 1); assert.equal(r.missing, 1);
+  assert.equal(r.state.done['w1-1124-1'], 1);
+  assert.equal(r.state.done['w1-1124-2'], 1, 'import never clears an existing mark');
+  assert.deepEqual(r.phrases[0], { en: 'Hello, there', ru: 'Привет', src: 'из ролика', used: true, created: 1764000000000 });
+  assert.ok(S.importCsv(s, 'a,b\n1,2').error);
+  const back = S.parseCsv(S.buildCsv(r.state, [{ phrase: 'a "b", c', meaning: 'м', src: 'x', used: true, created: 5 }]));
+  assert.deepEqual(back[0], ['type', 'id', 'date', 'name', 'done', 'en', 'ru', 'source', 'used', 'created']);
+  assert.ok(back.some((row) => row[5] === 'a "b", c'));
+});
+
+test('legacy localStorage weeks of the tracker are merged', () => {
+  const r = S.importLegacy(S.normalize(null), [{ 'w1-1124-1': 1, 'w1-1124-3': 1 }, null, { nope: 1 }]);
+  assert.equal(r.tasks, 2);
+  assert.equal(Object.keys(r.state.done).length, 2);
+});
+
+test('answers accept contractions, case and punctuation but not a different sentence', () => {
+  assert.ok(S.matches("i have been learning english for two years", P.TRANSLATE[0].a));
+  assert.ok(S.matches("I've been learning English for two years!", P.TRANSLATE[0].a));
+  assert.ok(!S.matches('I learn English two years.', P.TRANSLATE[0].a));
+  assert.ok(S.matches("I can not afford a new car", ["I can't afford a new car."]));
+  assert.ok(!S.matches('', ['x']));
+});
+
+test('every common error detector catches its wrong form and leaves the correction alone', () => {
+  P.COMMON_ERRORS.forEach((e) => {
+    assert.ok(new RegExp(e.re, 'im').test(e.wrong), e.wrong);
+    assert.ok(!new RegExp(e.re, 'im').test(e.right), e.right);
+  });
+});
+
+test('transcript analysis counts words and fillers and flags typical errors', () => {
+  const a = S.analyze('Um, I am agree with you. You know, it depends of the weather. Um so yeah. I go to home every day.');
+  assert.ok(a.words > 15);
+  assert.equal(a.fillers.find(([f]) => f === 'um')[1], 2);
+  const wrong = a.flags.map((f) => f.right);
+  assert.ok(wrong.includes('I agree with you.'));
+  assert.ok(wrong.includes('It depends on the weather.'));
+  assert.ok(wrong.includes('I go home.'));
+});
+
+test('error deck: own talk errors first, common deck as fallback, spaced by result', () => {
+  let s = S.normalize(null);
+  assert.equal(S.deck(s, '2026-11-30')[0].own, false);
+  s = S.addError(s, '2026-11-29', { said: 'I very like it', fix: 'I really like it', cat: 'order', ru: 'Мне очень нравится' });
+  s = S.addError(s, '2026-11-29', { said: 'x', fix: '' });
+  assert.equal(S.talk(s, '2026-11-29').errors.length, 1);
+  const deck = S.deck(s, '2026-11-30');
+  assert.equal(deck.length, 1); assert.equal(deck[0].own, true);
+  s = S.drill(s, deck[0].key, true, '2026-11-30');
+  assert.equal(s.drill[deck[0].key].due, '2026-12-01');
+  assert.equal(S.deck(s, '2026-11-30').length, 0);
+  s = S.drill(s, deck[0].key, false, '2026-12-01');
+  assert.equal(s.drill[deck[0].key].stage, 0);
+  assert.equal(S.errorStats(s)[0].cats.order, 1);
+});
+
+test('texts know their passes and the plan clock is bounded', () => {
+  assert.equal(S.textFor('2026-12-01').pass, 'first');
+  assert.equal(S.textFor('2026-12-04').week.n, 1);
+  assert.equal(S.textFor('2026-12-04').pass, 'repeat');
+  assert.equal(S.planDay('2026-11-24').n, 1);
+  assert.equal(S.planDay('2027-02-01').after, true);
+  assert.equal(S.nextTalk('2026-11-30').day, '2026-12-06');
+  assert.equal(S.nextTalk('2026-11-30').days, 6);
+  assert.equal(S.nextTalk('2026-12-28'), null);
+});

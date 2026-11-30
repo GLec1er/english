@@ -22,6 +22,8 @@
   function dayStatus(events, day, club, course) {
     const base = Study.dayStatus(events, day), goal = club.goals[day];
     if (Study.isWeekend(day) || day < club.since) return { ...base, required: [], completed: [], unit: null };
+    // Tue/Thu belong to the speaking plan: no grammar is due unless a unit was already closed there.
+    if (Study.isSpeakingDay(day) && !(course && course.closed[day])) return { ...base, done: false, required: [], completed: [], unit: null };
     const completed = [...new Set(events.filter((e) => e.day === day && ['unit', 'writing'].includes(e.kind) && goal && e.units.includes(goal.unit)).map((e) => e.mode).filter((t) => MODES.includes(t)))];
     const required = goal ? goal.required : [];
     if (course && day >= course.since) return { ...base, done: !!course.closed[day], required, completed, unit: course.closed[day] || (goal ? goal.unit : null) };
@@ -47,11 +49,12 @@
       const dates = Study.weekDays(week);
       if (dates[6] > today) return;
       if (dates.slice(5).every((d) => dayStatus(past, d, club, course).done)) weekendPair = true;
-      if (dates.every((d) => dayStatus(past, d, club, course).done)) { weeks.push(week); xp += 50; }
+      if (dates.every((d) => Study.isSpeakingDay(d) && !(course && course.closed[d]) || dayStatus(past, d, club, course).done)) { weeks.push(week); xp += 50; }
     });
     let streak = 0, cursor = dayStatus(past, today, club, course).done ? today : Study.shift(today, -1);
     while (cursor >= club.since) {
       if (Study.isWeekend(cursor) && !Study.weekUnits(past, cursor).length) { cursor = Study.shift(cursor, -1); continue; }
+      if (Study.isSpeakingDay(cursor) && !dayStatus(past, cursor, club, course).done) { cursor = Study.shift(cursor, -1); continue; }
       if (!dayStatus(past, cursor, club, course).done) break;
       streak++;
       cursor = Study.shift(cursor, -1);

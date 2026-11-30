@@ -1,0 +1,211 @@
+/* Speaking plan state: task marks, notes, talk debriefs and drills. Pure functions, testable with Node.js. */
+(function (root) {
+  'use strict';
+  const node = typeof module !== 'undefined' && module.exports;
+  const P = node ? require('./speak-data.js') : root.EGIUSpeakData;
+  const Study = node ? require('./study.js') : root.EGIUStudy;
+  const object = (v) => v && typeof v === 'object' && !Array.isArray(v) ? v : {};
+  const str = (v, max) => typeof v === 'string' ? v.slice(0, max) : '';
+  const TASKS = new Map();
+  P.DAYS.forEach((d) => d.tasks.forEach((t, i) => TASKS.set(t.id, { ...P.TYPES[t.type], ...t, date: d.date, index: i })));
+  const DAY_BY = new Map(P.DAYS.map((d) => [d.date, d]));
+  const task = (id) => TASKS.get(id) || null;
+  const tasksFor = (day) => (DAY_BY.get(day) ? DAY_BY.get(day).tasks.map((t) => TASKS.get(t.id)) : []);
+  const allTasks = () => [...TASKS.values()];
+  const inPlan = (day) => day >= P.START && day <= P.END;
+  const weekOf = (day) => P.WEEKS.find((w) => day >= w.from && day <= w.to) || null;
+
+  function cleanError(e) {
+    e = object(e);
+    const said = str(e.said, 500).trim(), fix = str(e.fix, 500).trim();
+    if (!fix) return null;
+    return { id: /^[\w-]{1,60}$/.test(e.id) ? e.id : 'e' + Math.random().toString(36).slice(2, 10), said, fix, ru: str(e.ru, 500).trim(), cat: P.ERROR_CATS[e.cat] ? e.cat : 'other', note: str(e.note, 500).trim() };
+  }
+  function normalize(raw) {
+    raw = object(raw);
+    const s = { version: 1, done: {}, notes: {}, checks: {}, talks: {}, drill: {}, imported: raw.imported === true };
+    Object.entries(object(raw.done)).forEach(([id, v]) => { if (TASKS.has(id) && (v === 1 || v === true)) s.done[id] = 1; });
+    Object.entries(object(raw.notes)).forEach(([k, v]) => { if (/^[\w:.-]{1,80}$/.test(k) && typeof v === 'string' && v.trim()) s.notes[k] = v.slice(0, 8000); });
+    Object.entries(object(raw.checks)).forEach(([k, v]) => { if (/^[\w:.-]{1,80}$/.test(k) && Array.isArray(v)) s.checks[k] = [...new Set(v.filter((x) => Number.isInteger(x) && x >= 0 && x < 50))].sort((a, b) => a - b); });
+    Object.entries(object(raw.talks)).forEach(([day, t]) => {
+      if (!Study.date(day)) return;
+      t = object(t);
+      s.talks[day] = { transcript: str(t.transcript, 20000), stumbles: (Array.isArray(t.stumbles) ? t.stumbles : []).map((x) => str(x, 300)).slice(0, 3),
+        errors: (Array.isArray(t.errors) ? t.errors : []).map(cleanError).filter(Boolean).slice(0, 40), minutes: Number.isInteger(t.minutes) && t.minutes >= 0 && t.minutes <= 300 ? t.minutes : null,
+        partner: str(t.partner, 80), ai: t.ai && typeof t.ai === 'object' ? t.ai : null };
+    });
+    Object.entries(object(raw.drill)).forEach(([k, v]) => {
+      v = object(v);
+      if (/^[\w:.-]{1,80}$/.test(k) && Number.isInteger(v.stage) && v.stage >= 0 && v.stage <= 4 && Study.date(v.due)) s.drill[k] = { stage: v.stage, due: v.due, last: Study.date(v.last) ? v.last : null };
+    });
+    return s;
+  }
+
+  // ---------- marks and progress ----------
+  // ctx.grammarClosed(day): Murphy tasks count as done when the grammar course closed a unit that day.
+  const isDone = (s, t, ctx = {}) => !!(t && (s.done[t.id] || (t.type === 'murphy' && ctx.grammarClosed && ctx.grammarClosed(t.date))));
+  const setDone = (s, id, value) => {
+    if (!TASKS.has(id)) return s;
+    const done = { ...s.done };
+    if (value) done[id] = 1; else delete done[id];
+    return { ...s, done };
+  };
+  function dayProgress(s, day, ctx) {
+    const tasks = tasksFor(day), done = tasks.filter((t) => isDone(s, t, ctx));
+    const minutes = tasks.reduce((n, t) => n + t.min, 0), doneMin = done.reduce((n, t) => n + t.min, 0);
+    return { tasks, done: done.length, total: tasks.length, minutes, doneMin, complete: tasks.length > 0 && done.length === tasks.length };
+  }
+  function progress(s, ctx) {
+    const tasks = allTasks(), done = tasks.filter((t) => isDone(s, t, ctx)).length;
+    return { done, total: tasks.length, pct: tasks.length ? Math.round(done / tasks.length * 100) : 0 };
+  }
+  function streak(s, today, ctx) {
+    let day = dayProgress(s, today, ctx).complete ? today : Study.shift(today, -1), n = 0;
+    while (DAY_BY.has(day) && dayProgress(s, day, ctx).complete) { n++; day = Study.shift(day, -1); }
+    return n;
+  }
+  function weekMinutes(s, today, ctx) {
+    return Study.weekDays(today).reduce((n, d) => n + dayProgress(s, d, ctx).doneMin, 0);
+  }
+  function nextTalk(today) {
+    const day = P.TALKS.find((d) => d >= today);
+    return day ? { day, days: Math.round((Study.date(day) - Study.date(today)) / 864e5) } : null;
+  }
+  function planDay(today) {
+    const total = Math.round((Study.date(P.END) - Study.date(P.START)) / 864e5) + 1;
+    const n = Math.round((Study.date(today) - Study.date(P.START)) / 864e5) + 1;
+    return { n: Math.max(0, Math.min(total, n)), total, before: today < P.START, after: today > P.END, left: Math.max(0, Math.round((Study.date(P.END) - Study.date(today)) / 864e5)) };
+  }
+  // Which text the day works with, and which pass it is.
+  function textFor(day) {
+    for (const w of P.WEEKS) {
+      if (!w.url) continue;
+      if (w.tue === day) return { week: w, pass: 'first', label: 'Первый проход' };
+      if (w.thu === day) return { week: w, pass: 'video', label: 'Видео недели' };
+      if (w.sat === day) return { week: w, pass: 'memory', label: 'По памяти' };
+      if (w.fri === day) return { week: w, pass: 'repeat', label: 'Повтор через неделю' };
+    }
+    return null;
+  }
+  const textPasses = (w) => [['first', w.tue, 'Вт · первый проход'], ['video', w.thu, 'Чт · видео недели'], ['memory', w.sat, 'Сб · по памяти'], ['repeat', w.fri, 'Пт · повтор'], ['final', w.final, 'Итоговый повтор']].filter((p) => p[1]);
+
+  // ---------- notes and checklists ----------
+  const setNote = (s, key, text) => {
+    const notes = { ...s.notes };
+    if (typeof text === 'string' && text.trim()) notes[key] = text.slice(0, 8000); else delete notes[key];
+    return { ...s, notes };
+  };
+  const toggleCheck = (s, key, i) => {
+    const cur = new Set(s.checks[key] || []);
+    if (cur.has(i)) cur.delete(i); else cur.add(i);
+    return { ...s, checks: { ...s.checks, [key]: [...cur].sort((a, b) => a - b) } };
+  };
+
+  // ---------- talks and error deck ----------
+  const talk = (s, day) => s.talks[day] || { transcript: '', stumbles: [], errors: [], minutes: null, partner: '', ai: null };
+  const setTalk = (s, day, patch) => normalize({ ...s, talks: { ...s.talks, [day]: { ...talk(s, day), ...patch } } });
+  const addError = (s, day, e) => { const row = cleanError(e); return row ? setTalk(s, day, { errors: talk(s, day).errors.concat(row) }) : s; };
+  const removeError = (s, day, id) => setTalk(s, day, { errors: talk(s, day).errors.filter((e) => e.id !== id) });
+  function lastTalkBefore(s, day) {
+    return Object.keys(s.talks).filter((d) => d <= day && talk(s, d).errors.length).sort().pop() || null;
+  }
+  // Own errors first (newest talk first), then the common deck as a warm-up when nothing personal is logged.
+  function deck(s, day, { limit = 12 } = {}) {
+    const own = Object.keys(s.talks).sort().reverse().flatMap((d) => talk(s, d).errors.map((e) => ({ key: 'own:' + e.id, own: true, day: d, wrong: e.said, right: e.fix, ru: e.ru, cat: e.cat, why: e.note })));
+    const common = P.COMMON_ERRORS.map((e, i) => ({ key: 'common:' + i, own: false, ...e }));
+    const due = (r) => !s.drill[r.key] || s.drill[r.key].due <= day;
+    const fresh = own.filter(due).concat(own.length ? [] : common.filter(due));
+    return fresh.sort((a, b) => (s.drill[a.key] ? s.drill[a.key].stage : -1) - (s.drill[b.key] ? s.drill[b.key].stage : -1)).slice(0, limit);
+  }
+  const GAPS = [1, 3, 7, 14];
+  function drill(s, key, ok, day) {
+    const old = s.drill[key] || { stage: 0 };
+    const stage = ok ? Math.min(4, old.stage + 1) : 0;
+    return { ...s, drill: { ...s.drill, [key]: { stage, due: Study.shift(day, ok ? GAPS[Math.min(3, stage - 1)] : 1), last: day } } };
+  }
+  function errorStats(s) {
+    return Object.keys(s.talks).sort().map((day) => {
+      const t = talk(s, day), cats = {};
+      t.errors.forEach((e) => { cats[e.cat] = (cats[e.cat] || 0) + 1; });
+      return { day, errors: t.errors.length, cats, stumbles: t.stumbles.filter(Boolean).length, words: t.transcript ? t.transcript.split(/\s+/).filter(Boolean).length : 0 };
+    }).filter((r) => r.errors || r.words || r.stumbles);
+  }
+
+  // ---------- answer checking ----------
+  const CONTRACTIONS = [[/\bi'm\b/g, 'i am'], [/\b(you|we|they)'re\b/g, '$1 are'], [/\b(he|she|it|that|what|there)'s\b/g, '$1 is'], [/\b(i|you|we|they)'ve\b/g, '$1 have'], [/\b(i|you|he|she|we|they)'d\b/g, '$1 would'], [/\b(i|you|he|she|we|they|it)'ll\b/g, '$1 will'], [/\bcan't\b/g, 'cannot'], [/\bwon't\b/g, 'will not'], [/\b(\w+)n't\b/g, '$1 not'], [/\bshould've\b/g, 'should have']];
+  function norm(text) {
+    let t = String(text || '').toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9' ]+/g, ' ');
+    CONTRACTIONS.forEach(([re, to]) => { t = t.replace(re, to); });
+    return t.replace(/\bcan not\b/g, 'cannot').replace(/\s+/g, ' ').trim();
+  }
+  const matches = (answer, accepted) => !!norm(answer) && accepted.some((a) => norm(a) === norm(answer));
+
+  // ---------- transcript analysis (local, no network) ----------
+  function analyze(text) {
+    const raw = String(text || '').slice(0, 20000), lower = ' ' + raw.toLowerCase().replace(/[’`]/g, "'") + ' ';
+    const words = raw.split(/\s+/).filter((w) => /[a-z]/i.test(w));
+    const sentences = raw.split(/[.!?]+/).map((x) => x.trim()).filter((x) => x.split(/\s+/).length > 1);
+    const fillers = P.FILLERS.map((f) => {
+      const re = new RegExp('(^|[^a-z\'])' + f.replace(/ /g, '\\s+') + '(?=[^a-z\']|$)', 'g');
+      return [f, (lower.match(re) || []).length];
+    }).filter(([f, n]) => n > (['so', 'well', 'like', 'actually'].includes(f) ? 2 : 0)).sort((a, b) => b[1] - a[1]);
+    const flags = [];
+    sentences.forEach((sent) => P.COMMON_ERRORS.forEach((e, i) => {
+      if (new RegExp(e.re, 'im').test(sent.replace(/[’`]/g, "'"))) flags.push({ i, sentence: sent.slice(0, 300), wrong: e.wrong, right: e.right, cat: e.cat, why: e.why });
+    }));
+    const STOP = new Set(['the', 'a', 'an', 'and', 'to', 'of', 'i', 'you', 'it', 'is', 'in', 'that', 'was', 'for', 'on', 'my', 'me', 'we', 'he', 'she', 'they', 'but', 'so', 'with', 'be', 'have', 'do', 'at', 'this', 'are', 'not', 'it\'s', 'i\'m', 'like', 'just', 'what', 'yeah', 'yes', 'no', 'or', 'um', 'uh']);
+    const freq = {};
+    words.map((w) => w.toLowerCase().replace(/[^a-z']/g, '')).filter((w) => w.length > 2 && !STOP.has(w)).forEach((w) => { freq[w] = (freq[w] || 0) + 1; });
+    const repeated = Object.entries(freq).filter(([, n]) => n >= 4).sort((a, b) => b[1] - a[1]).slice(0, 8);
+    return { words: words.length, sentences: sentences.length, avg: sentences.length ? Math.round(words.length / sentences.length * 10) / 10 : 0, fillers, flags: flags.slice(0, 20), repeated };
+  }
+
+  // ---------- old tracker CSV / localStorage ----------
+  function parseCsv(text) {
+    const rows = []; let row = [], f = '', q = false;
+    text = String(text || '').replace(/^﻿/, '');
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (q) { if (ch === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ',') { row.push(f); f = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && text[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+      else f += ch;
+    }
+    if (f !== '' || row.length) { row.push(f); rows.push(row); }
+    return rows.filter((r) => r.some((x) => x !== ''));
+  }
+  // Returns marks merged into state (a mark is never removed by an import) and phrases to add.
+  function importCsv(s, text) {
+    const rows = parseCsv(text), head = rows.shift() || [], ix = (n) => head.indexOf(n);
+    if (ix('type') < 0 || ix('id') < 0 || ix('done') < 0) return { error: 'Это не файл прогресса из трекера: нет колонок type, id, done.' };
+    let out = s, tasks = 0, missing = 0;
+    rows.filter((r) => r[ix('type')] === 'task').forEach((r) => {
+      if (!TASKS.has(r[ix('id')])) { missing++; return; }
+      if (r[ix('done')] === '1') { out = setDone(out, r[ix('id')], true); tasks++; }
+    });
+    const phrases = rows.filter((r) => r[ix('type')] === 'phrase' && (r[ix('en')] || '').trim()).map((r) => ({
+      en: r[ix('en')].trim().slice(0, 300), ru: (r[ix('ru')] || '').trim().slice(0, 500), src: (r[ix('source')] || 'из трекера').slice(0, 40), used: r[ix('used')] === '1', created: Number(r[ix('created')]) || null }));
+    return { state: { ...out, imported: true }, tasks, missing, phrases };
+  }
+  function importLegacy(s, weeks) {
+    let out = s, tasks = 0;
+    (weeks || []).forEach((w) => Object.entries(object(w)).forEach(([id, v]) => { if (v && TASKS.has(id) && !out.done[id]) { out = setDone(out, id, true); tasks++; } }));
+    return { state: { ...out, imported: true }, tasks };
+  }
+  const csvCell = (v) => { const t = String(v == null ? '' : v); return /[",\n\r;]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };
+  function buildCsv(s, phrases, ctx) {
+    const out = [['type', 'id', 'date', 'name', 'done', 'en', 'ru', 'source', 'used', 'created']];
+    allTasks().forEach((t) => out.push(['task', t.id, t.date, t.name, isDone(s, t, ctx) ? 1 : 0, '', '', '', '', '']));
+    (phrases || []).forEach((p) => out.push(['phrase', '', '', '', '', p.phrase, p.meaning === '—' ? '' : p.meaning, p.src || '', p.used ? 1 : 0, p.created || '']));
+    return '﻿' + out.map((r) => r.map(csvCell).join(',')).join('\r\n') + '\r\n';
+  }
+  const phraseOfDay = (today) => {
+    const n = Math.max(0, Math.round((Study.date(today) - Study.date(P.START)) / 864e5));
+    return n % P.PHRASES.length;
+  };
+
+  const api = { task, tasksFor, allTasks, inPlan, weekOf, normalize, isDone, setDone, dayProgress, progress, streak, weekMinutes, nextTalk, planDay, textFor, textPasses,
+    setNote, toggleCheck, talk, setTalk, addError, removeError, lastTalkBefore, deck, drill, errorStats, norm, matches, analyze, parseCsv, importCsv, importLegacy, buildCsv, phraseOfDay };
+  if (node) module.exports = api; else root.EGIUSpeak = api;
+})(typeof window === 'undefined' ? globalThis : window);

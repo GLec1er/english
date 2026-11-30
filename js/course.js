@@ -1,4 +1,4 @@
-/* One sequential complete unit per weekday; thematic ranks count unique units. */
+/* One sequential complete unit per lesson day (Mon/Wed/Fri since the speaking plan); thematic ranks count unique units. */
 (function(root){
   'use strict';
   const Study=typeof module!=='undefined'&&module.exports?require('./study.js'):root.EGIUStudy;
@@ -39,6 +39,7 @@
     if(unit!==required)return {allowed:false,reason:'sequence',required};
     if(day<course.since)return {allowed:false,reason:'not-started',required};
     if(Study.isWeekend(day))return {allowed:false,reason:'weekend',required};
+    if(!Study.isLessonDay(day))return {allowed:false,reason:'speaking',required};
     if(course.closed[day])return {allowed:false,reason:'day-complete',required};
     return {allowed:true,reason:'lesson',required};
   }
@@ -47,7 +48,7 @@
     const current=RANKS.slice().reverse().find(r=>done>=r.at),nextRank=RANKS.find(r=>r.at>done)||null;
     return {done,total:145,current,next:nextRank,remaining:nextRank?nextRank.at-done:0,pct:Math.round(done/145*100)};
   }
-  function planAfter(course,day){if(!Study.date(day))return null;const tomorrow=Study.shift(day,1),unit=next(course,tomorrow);return {day:tomorrow,kind:Study.isWeekend(tomorrow)?'review':unit?'unit':'free',unit:Study.isWeekend(tomorrow)?null:unit};}
+  function planAfter(course,day){if(!Study.date(day))return null;const tomorrow=Study.shift(day,1),unit=next(course,tomorrow),kind=Study.isWeekend(tomorrow)?'review':Study.isSpeakingDay(tomorrow)?'speak':unit?'unit':'free';return {day:tomorrow,kind,unit:kind==='unit'?unit:null};}
   function sectionProgress(course,day,units){
     const closed=closedUnits(course,day),total=units.length,done=units.filter(unit=>closed.has(unit)).length;
     return {done,total,remaining:total-done,pct:total?Math.round(done/total*100):0};

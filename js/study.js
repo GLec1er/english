@@ -20,6 +20,14 @@
   }
   const weekDays = (key) => Array.from({ length: 7 }, (_, i) => shift(weekStart(key), i));
   const isWeekend = (key) => { const value = date(key); return value && [0, 6].includes(value.getDay()); };
+  // Murphy moved to Mon/Wed/Fri when the speaking plan started; earlier weekdays keep their history.
+  const SPEAKING_SINCE = '2026-11-23';
+  const isLessonDay = (key) => {
+    const value = date(key);
+    if (!value || [0, 6].includes(value.getDay())) return false;
+    return key < SPEAKING_SINCE || [1, 3, 5].includes(value.getDay());
+  };
+  const isSpeakingDay = (key) => !!date(key) && !isWeekend(key) && !isLessonDay(key);
   function normalize(events) {
     if (!Array.isArray(events)) return [];
     const seen = new Set();
@@ -69,7 +77,7 @@
     const done = weekend
       ? units.length > 0 && rows.some((e) => e.kind === 'review' && e.week === weekStart(key) && units.every((n) => e.units.includes(n)))
       : rows.some((e) => ['unit', 'writing'].includes(e.kind));
-    return { done, active: rows.length > 0, kind: weekend ? 'review' : 'unit', units };
+    return { done, active: rows.length > 0, kind: weekend ? 'review' : isSpeakingDay(key) ? 'speak' : 'unit', units };
   }
   function reviewSelection(items, limit = 15) {
     const examples = new Set(), units = new Set(), first = [], rest = [];
@@ -82,7 +90,7 @@
     });
     return first.concat(rest.slice(0, Math.max(limit, first.length) - first.length));
   }
-  const api = { dateKey, date, shift, weekStart, weekDays, isWeekend, normalize, weekUnits, summary, approaches, dayStatus, reviewSelection };
+  const api = { dateKey, date, shift, weekStart, weekDays, isWeekend, isLessonDay, isSpeakingDay, SPEAKING_SINCE, normalize, weekUnits, summary, approaches, dayStatus, reviewSelection };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.EGIUStudy = api;
 })(typeof window === 'undefined' ? globalThis : window);

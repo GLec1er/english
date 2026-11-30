@@ -123,3 +123,12 @@ check('Sunday completion includes its day reward and the full-week seal exactly 
  assert.equal(summary.weekend,true);assert.equal(summary.xp,75);assert.equal(summary.weekSeal,true);assert.equal(summary.streak,7);
  assert.equal(C.completion(rows,config(goals),{since:'2026-10-12',closed},'2026-10-18',1),null);
 });
+test('speaking days neither break the streak nor block the weekly seal',()=>{
+ const Club=require('../js/club.js'),C=require('../js/course.js');
+ const course=C.normalize({since:'2026-10-12',closed:{'2026-11-30':50,'2026-12-02':51,'2026-12-04':52}});
+ const club=Club.normalize({since:'2026-10-12'},'2026-12-04');
+ const ledger=Club.ledger([],club,'2026-12-04',course);
+ assert.equal(ledger.streak,3);
+ const tue=Club.dayStatus([],'2026-12-01',club,course);
+ assert.equal(tue.done,false);assert.equal(tue.unit,null);assert.equal(tue.kind,'speak');
+});

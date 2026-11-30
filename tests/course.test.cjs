@@ -158,15 +158,31 @@ test('the next section stays locked until every unit in the current section is c
 test('returning to the skipped beginning keeps the same one-at-a-time order',()=>{
  let c=C.normalize(null),day='2026-10-12';
  for(let unit=36;unit<=145;unit++){
-  while(Study.isWeekend(day))day=Study.shift(day,1);
+  while(!Study.isLessonDay(day))day=Study.shift(day,1);
   c=C.close(c,day,unit,true,unit);day=Study.shift(day,1);
  }
- while(Study.isWeekend(day))day=Study.shift(day,1);
+ while(!Study.isLessonDay(day))day=Study.shift(day,1);
  assert.equal(C.access(c,day,1).allowed,true);
  assert.equal(C.access(c,day,2).required,1);
  assert.equal(C.access(c,day,7).allowed,false);
  c=C.close(c,day,1,true,1);day=Study.shift(day,1);
- while(Study.isWeekend(day))day=Study.shift(day,1);
+ while(!Study.isLessonDay(day))day=Study.shift(day,1);
  assert.equal(C.access(c,day,2).allowed,true);
  assert.equal(C.access(c,day,36).reason,'review');
+});
+test('since the speaking plan Murphy lessons open on Mon/Wed/Fri only, older weekdays keep their history',()=>{
+ assert.equal(Study.isLessonDay('2026-11-20'),true);
+ assert.equal(Study.isLessonDay('2026-11-24'),false);
+ assert.equal(Study.isSpeakingDay('2026-11-24'),true);
+ assert.equal(Study.isLessonDay('2026-11-30'),true);
+ assert.equal(Study.isLessonDay('2026-12-02'),true);
+ assert.equal(Study.isLessonDay('2026-12-05'),false);
+ assert.equal(Study.isSpeakingDay('2026-12-05'),false);
+ const c=C.normalize({startUnit:40,closed:{'2026-11-17':40,'2026-11-24':41}});
+ assert.equal(c.closed['2026-11-24'],41,'an already closed Tuesday is preserved');
+ assert.equal(C.access(c,'2026-12-01',42).reason,'speaking');
+ assert.equal(C.access(c,'2026-12-02',42).allowed,true);
+ assert.deepEqual(C.close(c,'2026-12-01',42,true,42),c);
+ assert.equal(C.planAfter(c,'2026-11-30').kind,'speak');
+ assert.equal(C.planAfter(c,'2026-12-01').kind,'unit');
 });

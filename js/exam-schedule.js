@@ -12,7 +12,7 @@
   const {course,club={},dailyPlan={},activity=[]}=state;
   const closed=Object.entries(course.closed).find(([d,n])=>n===unit&&d<=today);if(closed)return closed[0];
   const previous=Object.keys(course.closed).filter(d=>d<=today).sort().at(-1);
-  const valid=d=>!!S.date(d)&&!S.isWeekend(d)&&d>=course.since&&d<=today&&(!previous||d>previous)&&!course.closed[d];
+  const valid=d=>!!S.date(d)&&S.isLessonDay(d)&&d>=course.since&&d<=today&&(!previous||d>previous)&&!course.closed[d];
   if(valid(attempt?.lessonDay))return attempt.lessonDay;
   const begin=started(attempt),study=new Set(activity.filter(e=>e.units?.includes(unit)&&['step','unit','writing'].includes(e.kind)&&valid(e.day)).map(e=>e.day));
   const assigned=Object.keys(club.goals||{}).filter(d=>club.goals[d]?.unit===unit);
