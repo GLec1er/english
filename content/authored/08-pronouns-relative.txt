@@ -266,7 +266,7 @@ B: [What|Which|That] we need now is more time. § Сейчас нам нужно
 B: She forgot my birthday, [which|what|that] hurt me. § Она забыла про мой день рождения, что меня задело.
 W: I'll tell you [what|which|that] happened. § Я расскажу тебе, что случилось.
 W: The meeting ended early, [which|what|that] was great. § Совещание закончилось рано, что было здорово.
-S: Natasha: But by Friday everything worked again, [which|what|that] is [what|which|that] matters. § Наташа: Но к пятнице всё снова заработало, а это главное.
+S: Natasha: But by Friday everything worked again, [which|what|that] is all that matters. § Наташа: Но к пятнице всё снова заработало, а это главное.
 T: [What|Which|That] I like about this job is the people. § Что мне нравится в этой работе, так это люди.
 T: He came on time, [which|what|that] is unusual for him. § Он пришёл вовремя, что для него необычно.
 

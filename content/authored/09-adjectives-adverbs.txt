@@ -1,0 +1,316 @@
+# Units 98–112. Format: see 04-modals.txt.
+
+[98]
+@ After a long lecture. Two students, Dasha and Egor, walk out of the hall. | После длинной лекции. Студенты Даша и Егор выходят из аудитории.
+why: -ed — что чувствует человек: I'm bored, she was surprised.
+A: I was really [bored|boring|bore] in the second hour. § Ко второму часу мне стало очень скучно.
+A: She was [surprised|surprising|surprise] to get flowers from him. § Она удивилась, получив от него цветы.
+B: Are you [interested|interesting|interest] in history? § Тебе интересна история?
+B: We were [exhausted|exhausting|exhaust] after the hike. § После похода мы были без сил.
+W: He felt [embarrassed|embarrassing|embarrass] when he fell. § Ему стало неловко, когда он упал.
+W: I'm [confused|confusing|confuse] about the homework. § Я запутался с домашним заданием.
+S: Egor: I'm so [tired|tiring|tire]. I nearly fell asleep. § Егор: Я так устал. Чуть не уснул.
+E: The kids were [excited|exciting|excite] about the trip. § Дети были в восторге от поездки.
+E: I'm [worried|worrying|worry] about my exam. § Я переживаю из-за экзамена.
+why: -ing — какой предмет или человек (вызывает чувство): The lecture was boring.
+A: The film was [disappointing|disappointed|disappoint]. § Фильм разочаровал.
+A: Her story was really [interesting|interested|interest]. § Её история была очень интересной.
+B: The news was [shocking|shocked|shock]. § Новость была шокирующей.
+B: This weather is so [depressing|depressed|depress]. § Эта погода так угнетает.
+W: The flight was long and [tiring|tired|tire]. § Перелёт был долгим и утомительным.
+W: The instructions are very [confusing|confused|confuse]. § Инструкция очень запутанная.
+S: Dasha: Me too. The lecture was so [boring|bored|bore]! § Даша: Я тоже. Лекция была такая скучная!
+E: It was an [amazing|amazed|amaze] concert. § Это был потрясающий концерт.
+E: His jokes are [annoying|annoyed|annoy]. § Его шутки раздражают.
+why: Сравни пары в одной ситуации: I'm bored because it's boring.
+A: The game was [exciting|excited|excite], and all the fans were on their feet. § Игра была захватывающей, и все болельщики вскочили с мест.
+A: I was [amazed|amazing|amaze] by the view. § Я был поражён видом.
+B: Her talk was [inspiring|inspired|inspire]. § Её выступление вдохновляло.
+B: I felt [inspired|inspiring|inspire] after her talk. § После её выступления я почувствовал вдохновение.
+W: Was the trip [relaxing|relaxed|relax]? § Поездка была расслабляющей?
+W: You look very [relaxed|relaxing|relax]. § Ты выглядишь очень расслабленным.
+S: Egor: Well, I was [interested|interesting|interest] at the start — the first part was good. § Егор: Ну, в начале мне было интересно — первая часть была хорошей.
+E: The results were [disappointing|disappointed|disappoint]. § Результаты разочаровали.
+E: We were [disappointed|disappointing|disappoint] with the hotel. § Мы были разочарованы отелем.
+T: That was a [frightening|frightened|frighten] film. § Это был страшный фильм.
+T: The child was [frightened|frightening|frighten] of the dark. § Ребёнок боялся темноты.
+why: Частая ошибка: I am boring = я скучный человек (не «мне скучно»).
+A: Sorry, I'm [bored|boring|bore] — can we leave? § Извини, мне скучно — можем уйти?
+A: He's nice but a bit [boring|bored|bore] — he only talks about work. § Он милый, но немного скучный — говорит только о работе.
+B: I'm [interested|interesting|interest] in your idea. § Мне интересна твоя идея.
+B: You're an [interesting|interested|interest] person. § Ты интересный человек.
+W: Don't be [embarrassed|embarrassing|embarrass] — everyone makes mistakes. § Не смущайся — все ошибаются.
+W: My dad is so [embarrassing|embarrassed|embarrass] when he dances. § Мой папа так позорится, когда танцует.
+S: Dasha: Right. And the professor isn't [boring|bored|bore] — he's just tired too! § Даша: Точно. И профессор не скучный — он просто тоже устал!
+T: I was [confused|confusing|confuse] by his answer. § Его ответ меня озадачил.
+T: That's an [annoying|annoyed|annoy] noise. § Какой раздражающий звук.
+
+[99]
+@ In an antique shop. Polina looks for a present for her parents. | В антикварном магазине. Полина ищет подарок родителям.
+why: Порядок: мнение → размер → возраст → форма → цвет → происхождение → материал → существительное.
+A: She bought [a lovely old|an old lovely|a lovely and old] clock. § Она купила прелестные старинные часы.
+A: I want [a big black|a black big|a big and black] dog. § Я хочу большую чёрную собаку.
+B: They live in [a small white|a white small|a small and white] house. § Они живут в маленьком белом доме.
+B: He wore [a long grey woollen|a woollen grey long|a grey long woollen] scarf. § На нём был длинный серый шерстяной шарф.
+W: It's [a beautiful round|a round beautiful|a beautiful and round] table. § Это красивый круглый стол.
+W: She has [long red|red long|long and red] hair. § У неё длинные рыжие волосы.
+S: Polina: I'm looking for [a nice old|an old nice|a nice and old] lamp for my parents. § Полина: Я ищу красивую старую лампу для родителей.
+E: We stayed in [a cheap little|a little cheap|a cheap and little] hotel. § Мы остановились в дешёвой маленькой гостинице.
+E: I bought [a new blue|a blue new|a new and blue] coat. § Я купил новое синее пальто.
+why: Происхождение и материал — ближе всего к существительному: an Italian leather bag.
+A: It's [a Japanese silk|a silk Japanese|a Japanese and silk] scarf. § Это японский шёлковый шарф.
+A: I love [this old wooden|this wooden old|this old and wooden] chair. § Мне нравится этот старый деревянный стул.
+B: She has [a French gold|a gold French|a French and gold] watch. § У неё французские золотые часы.
+B: Look at [these small glass|these glass small|these small and glass] bottles. § Посмотри на эти маленькие стеклянные бутылочки.
+W: He gave me [an Italian leather|a leather Italian|an Italian and leather] bag. § Он подарил мне итальянскую кожаную сумку.
+W: We have [a big metal|a metal big|a big and metal] box. § У нас есть большой металлический ящик.
+S: Owner: How about this [beautiful Chinese|Chinese beautiful|beautiful and Chinese] lamp? § Хозяин: А как насчёт этой красивой китайской лампы?
+E: I bought [a cheap plastic|a plastic cheap|a cheap and plastic] raincoat. § Я купил дешёвый пластиковый дождевик.
+E: She wore [a lovely green silk|a silk green lovely|a green lovely silk] dress. § На ней было прелестное зелёное шёлковое платье.
+why: После look / feel / sound / smell / taste / seem — прилагательное, а не наречие: You look tired.
+A: You look [tired|tiredly|tire]. § Ты выглядишь усталым.
+A: This soup tastes [good|well|goodly]. § Этот суп вкусный.
+B: The plan sounds [great|greatly|greats]. § План звучит отлично.
+B: I feel [nervous|nervously|nerve]. § Я нервничаю.
+W: The flowers smell [lovely|lovelily|love]. § Цветы прекрасно пахнут.
+W: He seemed [angry|angrily|anger]. § Он казался сердитым.
+S: Polina: Oh, it looks [perfect|perfectly|perfection]! § Полина: О, она выглядит идеально!
+E: The milk smells [bad|badly|badness]. § Молоко плохо пахнет.
+E: You sound [happy|happily|happiness] today. § У тебя сегодня радостный голос.
+T: She looks [beautiful|beautifully|beauty] in that dress. § Она прекрасно выглядит в этом платье.
+T: This bed feels [comfortable|comfortably|comfort]. § Эта кровать удобная.
+why: the first / last / next + число: the first two days (не the two first days).
+A: [The first two|The two first|Two the first] weeks were hard. § Первые две недели были тяжёлыми.
+A: I missed [the last three|the three last|three the last] lessons. § Я пропустил последние три урока.
+B: [The next few|The few next|Few the next] days will be cold. § Следующие несколько дней будут холодными.
+B: Read [the first ten|the ten first|ten the first] pages. § Прочитай первые десять страниц.
+W: [The last two|The two last|Two the last] trains were full. § Последние два поезда были забиты.
+W: I'll be away for [the next three|the three next|three the next] weeks. § Меня не будет следующие три недели.
+S: Owner: It is. It's been here for [the last ten|the ten last|ten the last] years. § Хозяин: Да. Она здесь последние десять лет.
+T: [The first three|The three first|Three the first] answers were correct. § Первые три ответа были верными.
+T: I didn't sleep well [the last two|the two last|two the last] nights. § Последние две ночи я плохо спал.
+
+[100]
+@ Driving lessons. Instructor Viktor gives feedback to his student Alina. | Уроки вождения. Инструктор Виктор комментирует ученицу Алину.
+why: Прилагательное описывает существительное (a careful driver); наречие — глагол (drive carefully).
+A: She's a [careful|carefully|care] driver. § Она аккуратный водитель.
+A: Please drive [carefully|careful|care]. § Пожалуйста, веди машину аккуратно.
+B: He spoke very [quietly|quiet|quietness]. § Он говорил очень тихо.
+B: It was a [quiet|quietly|quietness] evening. § Вечер был тихий.
+W: The kids played [happily|happy|happiness] in the garden. § Дети весело играли в саду.
+W: She has a [soft|softly|softness] voice. § У неё мягкий голос.
+S: Viktor: OK, Alina, you started [smoothly|smooth|smoothness] today. § Виктор: Так, Алина, сегодня ты плавно тронулась.
+E: He closed the door [slowly|slow|slowness]. § Он медленно закрыл дверь.
+E: It was a [slow|slowly|slowness] train. § Это был медленный поезд.
+why: Наречие + прилагательное: extremely cold, seriously ill, unusually quiet.
+A: It's [extremely|extreme|extremes] cold today. § Сегодня ужасно холодно.
+A: She was [seriously|serious|seriousness] ill. § Она была серьёзно больна.
+B: The test was [surprisingly|surprising|surprise] easy. § Тест оказался на удивление лёгким.
+B: I'm [terribly|terrible|terror] sorry. § Мне ужасно жаль.
+W: The room was [unusually|unusual|unusualness] quiet. § В комнате было необычно тихо.
+W: He's [incredibly|incredible|incredibility] rich. § Он невероятно богат.
+S: Viktor: But you were [completely|complete|completeness] lost at the roundabout. § Виктор: Но на кольце ты совсем растерялась.
+E: The hotel was [reasonably|reasonable|reason] cheap. § Отель был довольно дешёвым.
+E: I was [absolutely|absolute|absoluteness] sure. § Я был абсолютно уверен.
+why: -ly образуется по правилам: easy → easily, terrible → terribly, automatic → automatically.
+A: We found the hotel [easily|easyly|easy]. § Мы легко нашли отель.
+A: She sang [terribly|terriblely|terrible]. § Она ужасно пела.
+B: The doors open [automatically|automaticly|automatic]. § Двери открываются автоматически.
+B: He answered [angrily|angryly|angry]. § Он ответил сердито.
+W: The dog waited [patiently|patiencely|patient]. § Собака терпеливо ждала.
+W: They live [simply|simplely|simple]. § Они живут скромно.
+S: Alina: Sorry. The cars moved so [quickly|quickely|quick]! § Алина: Простите. Машины так быстро ехали!
+E: Speak more [gently|gentlely|gentle] to the child. § Говори с ребёнком помягче.
+E: The plan worked [perfectly|perfectely|perfect]. § План сработал идеально.
+T: She smiled [shyly|shily|shy]. § Она застенчиво улыбнулась.
+T: We arrived [safely|safly|safe]. § Мы благополучно добрались.
+why: Наречие может описывать всё предложение: Luckily, … Unfortunately, … Suddenly, …
+A: [Luckily|Lucky|Luck], nobody was hurt. § К счастью, никто не пострадал.
+A: [Suddenly|Sudden|Suddenness], the lights went out. § Вдруг погас свет.
+B: [Unfortunately|Unfortunate|Misfortune], the shop was closed. § К сожалению, магазин был закрыт.
+B: [Hopefully|Hopeful|Hope], it won't rain. § Надеюсь, дождя не будет.
+W: [Honestly|Honest|Honesty], I don't care. § Честно, мне всё равно.
+W: [Surprisingly|Surprising|Surprise], he said yes. § Как ни странно, он согласился.
+S: Viktor: Don't worry. [Fortunately|Fortunate|Fortune], nobody was behind us. Try it again slowly. § Виктор: Не переживай. К счастью, за нами никого не было. Попробуй ещё раз медленно.
+T: [Obviously|Obvious|Obviousness], we need more time. § Очевидно, нам нужно больше времени.
+T: [Finally|Final|Finality], the bus came. § Наконец пришёл автобус.
+
+[101]
+@ A job interview for a café. Manager Rita asks Seryozha questions. | Собеседование в кафе. Менеджер Рита задаёт вопросы Серёже.
+why: good — прилагательное, well — наречие: a good cook / cooks well. I'm well = я здоров.
+A: You speak English very [well|good|goodly]. § Ты очень хорошо говоришь по-английски.
+A: She's a [good|well|goodly] swimmer. § Она хорошо плавает.
+B: Did you sleep [well|good|goodly]? § Ты хорошо спал?
+B: "How are you?" "I'm not very [well|good|goodly] — I've got a cold." § — Как дела? — Неважно, я простыл.
+W: The team played [well|good|goodly]. § Команда хорошо сыграла.
+W: That's a [good|well|goodly] idea. § Это хорошая идея.
+S: Rita: So, Seryozha, can you make coffee [well|good|goodly]? § Рита: Итак, Серёжа, ты хорошо варишь кофе?
+E: Everything went [well|good|goodly] at the meeting. § Совещание прошло хорошо.
+E: He's a [good|well|goodly] listener. § Он умеет слушать.
+why: fast, hard, late, early — одинаковые формы прилагательного и наречия (fastly, hardly в этом смысле — нет).
+A: He drives too [fast|fastly|faster than]. § Он ездит слишком быстро.
+A: She works very [hard|hardly|hardy]. § Она очень много работает.
+B: I got home [late|lately|latly] last night. § Вчера я вернулся домой поздно.
+B: We left [early|earlyly|earlily]. § Мы ушли рано.
+W: Don't speak so [fast|fastly|fastness]. § Не говори так быстро.
+W: Try [hard|hardly|hardy] and you'll pass. § Постарайся как следует, и сдашь.
+S: Seryozha: Yes. And I work [fast|fastly|fastness], even when it's busy. § Серёжа: Да. И я работаю быстро, даже когда много народу.
+E: The pizza arrived [late|lately|latly] and cold. § Пиццу привезли поздно и холодной.
+E: It's raining [hard|hardly|hardy]. § Идёт сильный дождь.
+why: hardly = едва, почти не (с отрицательным смыслом); lately = в последнее время.
+A: I can [hardly|hard|hardy] hear you. § Я тебя едва слышу.
+A: Have you seen Olga [lately|late|lateness]? § Ты видел Ольгу в последнее время?
+B: We [hardly|hard|hardy] know each other. § Мы почти не знаем друг друга.
+B: I've been very busy [lately|late|lateness]. § В последнее время я очень занят.
+W: There's [hardly|hard|hardy] any milk left. § Молока почти не осталось.
+W: He hasn't been well [lately|late|lateness]. § В последнее время ему нездоровится.
+S: Rita: Good. But your CV says you've [hardly|hard|hardy] worked in cafés. § Рита: Хорошо. Но по резюме ты почти не работал в кафе.
+E: She [hardly|hard|hardy] ever goes out. § Она почти никуда не выходит.
+E: What have you been doing [lately|late|lateness]? § Чем ты занимаешься в последнее время?
+T: I [hardly|hard|hardy] slept last night. § Прошлой ночью я почти не спал.
+T: Prices have gone up a lot [lately|late|lateness]. § В последнее время цены сильно выросли.
+why: hardly + any / anybody / ever = почти никакой / никто / никогда.
+A: There were [hardly any|hardly no|hard any] people there. § Там почти никого не было.
+A: I [hardly ever|hardly never|hard ever] eat meat. § Я почти никогда не ем мясо.
+B: [Hardly anybody|Hardly nobody|Hard anybody] came to the meeting. § На собрание почти никто не пришёл.
+B: We have [hardly any|hardly no|hard any] time. § У нас почти нет времени.
+W: She [hardly ever|hardly never|hard ever] calls me. § Она почти никогда мне не звонит.
+W: I know [hardly anyone|hardly no one|hard anyone] here. § Я здесь почти никого не знаю.
+S: Seryozha: That's true, I have [hardly any|hardly no|hard any] experience. But I learn quickly. § Серёжа: Это правда, опыта почти нет. Но я быстро учусь.
+T: There's [hardly any|hardly no|hard any] food left. § Еды почти не осталось.
+T: We [hardly ever|hardly never|hard ever] watch TV. § Мы почти никогда не смотрим телевизор.
+
+[102]
+@ Back from a wedding. Two guests, Lena and Kira, share their impressions. | Возвращаются со свадьбы. Гости Лена и Кира делятся впечатлениями.
+why: so + прилагательное / наречие (без существительного): so nice, so quickly.
+A: The bride looked [so|such|such a] beautiful. § Невеста выглядела такой красивой.
+A: The time went [so|such|such a] fast. § Время пролетело так быстро.
+B: The music was [so|such|such a] loud. § Музыка была такой громкой.
+B: I'm [so|such|such a] tired. § Я так устала.
+W: Why are you [so|such|such a] late? § Почему ты так поздно?
+W: The cake was [so|such|such a] sweet. § Торт был такой сладкий.
+S: Lena: Wasn't it [so|such|such a] romantic? § Лена: Ну разве не романтично?
+E: Don't drive [so|such|such a] fast. § Не гони так.
+E: The speech was [so|such|such a] funny. § Речь была такой смешной.
+why: such + (a / an) + прилагательное + существительное: such a nice day, such nice people.
+A: It was [such a|so|such] lovely day. § Был такой чудесный день.
+A: They're [such|so|such a] nice people. § Они такие милые люди.
+B: I've never seen [such a|so|such] big cake. § Я никогда не видела такого большого торта.
+B: We had [such|so|such a] good weather. § У нас была такая хорошая погода.
+W: She's [such a|so|such] good dancer. § Она так хорошо танцует.
+W: They gave [such|so|such a] long speeches. § Они произносили такие длинные речи.
+S: Kira: Yes! And it was [such a|so|such] beautiful place. § Кира: Да! И место было такое красивое.
+E: It was [such a|so|such] long night. § Это была такая длинная ночь.
+E: He tells [such|so|such a] funny stories. § Он рассказывает такие смешные истории.
+why: so… that / such… that — следствие: It was so cold that we left.
+A: It was [so|such|such a] hot that we went swimming. § Было так жарко, что мы пошли купаться.
+A: It was [such a|so|such] good party that nobody wanted to go home. § Вечеринка была такой хорошей, что никто не хотел домой.
+B: The film was [so|such|such a] sad that I cried. § Фильм был такой грустный, что я плакала.
+B: She spoke [so|such|such a] quickly that I didn't understand. § Она говорила так быстро, что я не поняла.
+W: We had [such a|so|such] nice time that we stayed late. § Мы так хорошо провели время, что задержались.
+W: The room was [so|such|such a] dark that I couldn't see. § В комнате было так темно, что я ничего не видела.
+S: Lena: The food was [so|such|such a] good that I ate three desserts. § Лена: Еда была такой вкусной, что я съела три десерта.
+E: It was [such|so|such a] bad weather that the flight was cancelled. § Погода была такая плохая, что рейс отменили.
+E: I was [so|such|such a] nervous that I forgot my speech. § Я так нервничала, что забыла свою речь.
+T: The book was [so|such|such a] good that I read it in one day. § Книга была такой хорошей, что я прочитала её за день.
+T: It was [such a|so|such] cold night that we stayed inside. § Ночь была такой холодной, что мы остались в доме.
+why: so much / so many / such a lot of — так много.
+A: There were [so many|such many|so much] guests. § Было так много гостей.
+A: I ate [so much|so many|such much] food. § Я съела так много еды.
+B: They spent [such a lot of|such lot of|so lot of] money on the wedding. § Они потратили на свадьбу столько денег.
+B: Thank you [so much|so many|such much]! § Спасибо огромное!
+W: There's [so much|so many|such much] noise. § Тут так шумно.
+W: She has [so many|such many|so much] friends. § У неё столько друзей.
+S: Kira: Me too. I've never danced [so much|so many|such much] in my life. § Кира: Я тоже. Никогда в жизни я так много не танцевала.
+T: I've had [so many|such many|so much] problems this week. § На этой неделе у меня было столько проблем.
+T: We waited [such a long time|so long time|such long time]. § Мы так долго ждали.
+
+[103]
+@ Shopping for a winter coat. Nastya tries things on; her friend Oksana comments. | Покупка зимнего пальто. Настя примеряет, подруга Оксана комментирует.
+why: прилагательное + enough: big enough, warm enough (enough после прилагательного).
+A: This coat isn't [warm enough|enough warm|warm too] for January. § Это пальто недостаточно тёплое для января.
+A: Is the room [big enough|enough big|big too]? § Комната достаточно большая?
+B: He isn't [old enough|enough old|old too] to drive. § Он ещё мал, чтобы водить.
+B: You didn't run [fast enough|enough fast|fast too]. § Ты бежал недостаточно быстро.
+W: The soup isn't [hot enough|enough hot|hot too]. § Суп недостаточно горячий.
+W: Are you [tall enough|enough tall|tall too] to reach the shelf? § Ты достаёшь до полки?
+S: Oksana: It's nice, but is it [long enough|enough long|long too]? § Оксана: Красивое, но достаточно ли оно длинное?
+E: The bed isn't [comfortable enough|enough comfortable|comfortable too]. § Кровать недостаточно удобная.
+E: She speaks [clearly enough|enough clearly|clearly too]. § Она говорит достаточно чётко.
+why: enough + существительное: enough money, enough time.
+A: I don't have [enough money|money enough|too money] for this. § У меня не хватает денег на это.
+A: Is there [enough room|room enough|too room] for me? § Для меня есть место?
+B: We didn't have [enough time|time enough|too time] to see everything. § Нам не хватило времени всё посмотреть.
+B: Have you got [enough chairs|chairs enough|too chairs]? § У вас хватает стульев?
+W: There aren't [enough buses|buses enough|too buses] at night. § Ночью не хватает автобусов.
+W: Did you get [enough sleep|sleep enough|too sleep]? § Ты выспался?
+S: Nastya: It's fine. But I don't have [enough money|money enough|too money] for it anyway. § Настя: Нормально. Но у меня всё равно не хватает на него денег.
+E: There isn't [enough light|light enough|too light] here. § Здесь недостаточно светло.
+E: We have [enough food|food enough|too food] for a week. § У нас хватит еды на неделю.
+why: too + прилагательное = слишком (больше, чем нужно): too expensive, too small.
+A: It's [too expensive|very expensive enough|expensive too]. § Оно слишком дорогое.
+A: The jeans are [too tight|tight too|enough tight]. § Джинсы слишком узкие.
+B: You're walking [too fast|fast too|enough fast]. § Ты идёшь слишком быстро.
+B: It's [too cold|cold too|enough cold] to go out. § Слишком холодно, чтобы выходить.
+W: The music is [too loud|loud too|enough loud]. § Музыка слишком громкая.
+W: I'm [too tired|tired too|enough tired] to cook. § Я слишком устал, чтобы готовить.
+S: Oksana: What about this one? — Nastya: No, the sleeves are [too short|short too|enough short]. § Оксана: А это? — Настя: Нет, рукава слишком короткие.
+E: The box is [too heavy|heavy too|enough heavy] to carry. § Коробка слишком тяжёлая, чтобы её нести.
+E: You're [too young|young too|enough young] to understand. § Ты ещё слишком мал, чтобы понять.
+T: This soup is [too hot|hot too|enough hot] to eat right now. § Этот суп пока слишком горячий, чтобы есть.
+T: It's [too late|late too|enough late] to call her. § Звонить ей уже слишком поздно.
+why: too … for somebody / to do; not … enough to do: too heavy for me to carry.
+A: This suitcase is [too heavy for me|too heavy to me|heavy for me too] to lift. § Этот чемодан слишком тяжёлый, я его не подниму.
+A: The water isn't [warm enough to|enough warm to|warm enough for] swim in. § Вода недостаточно тёплая, чтобы купаться.
+B: The film is [too scary for|too scary to|scary too for] small children. § Фильм слишком страшный для маленьких детей.
+B: He's [too shy to|too shy for|shy too to] talk to her. § Он слишком стеснительный, чтобы с ней заговорить.
+W: She isn't [strong enough to|enough strong to|strong enough for] lift it. § У неё не хватит сил это поднять.
+W: The shelf is [too high for|too high to|high too for] the kids. § Полка слишком высокая для детей.
+S: Nastya: Let's go. This shop is [too expensive for|too expensive to|expensive too for] me anyway. § Настя: Пойдём. Этот магазин всё равно слишком дорогой для меня.
+T: The coffee is [too strong for|too strong to|strong too for] me. § Кофе для меня слишком крепкий.
+T: He's not [old enough to|enough old to|old enough for] vote. § Ему ещё нельзя голосовать.
+
+[104]
+@ Two friends rate a new restaurant after dinner. | Двое друзей оценивают новый ресторан после ужина.
+why: quite / pretty = довольно, достаточно (меньше, чем very): It's quite good.
+A: The food was [quite|quiet|quit] good. § Еда была довольно хорошей.
+A: The service was [pretty|prettily|pretties] slow. § Обслуживание было довольно медленным.
+B: It's [quite|quiet|quit] a long way to the station. § До вокзала довольно далеко.
+B: The film was [pretty|prettily|pretties] funny. § Фильм был довольно смешной.
+W: She speaks [quite|quiet|quit] good English. § Она довольно хорошо говорит по-английски.
+W: It's [pretty|prettily|pretties] cold today. § Сегодня довольно холодно.
+S: Sasha: So? I thought the pasta was [quite|quiet|quit] good. § Саша: Ну? По-моему, паста была довольно хорошей.
+E: We had [quite a|a quite|quite] good time. § Мы довольно неплохо провели время.
+E: The test was [pretty|prettily|pretties] easy. § Тест был довольно лёгким.
+why: quite a / rather a + прилагательное + существительное: quite a nice day (quite перед a).
+A: It's [quite a|a quite|quite] nice place. § Это довольно приятное место.
+A: That was [rather a|a rather|rather] strange question. § Это был довольно странный вопрос.
+B: She has [quite a|a quite|quite] big family. § У неё довольно большая семья.
+B: It was [quite a|a quite|quite] long journey. § Это была довольно долгая поездка.
+W: It's [quite a|a quite|quite] good idea. § Это довольно неплохая идея.
+W: We had [quite a|a quite|quite] lot of rain. § У нас было довольно много дождя.
+S: Gleb: Yes, and it's [quite a|a quite|quite] cosy room. § Глеб: Да, и зал довольно уютный.
+E: He's [quite a|a quite|quite] good cook. § Он довольно хорошо готовит.
+E: It took [quite a|a quite|quite] long time. § Это заняло довольно много времени.
+why: rather — довольно (часто о неприятном или неожиданном); fairly — довольно (слабее).
+A: It's [rather|fairly|quite a] cold in here. Can you close the window? § Здесь довольно холодно. Закроешь окно?
+A: I [rather|fairly|quite] like it. § Мне это даже нравится.
+B: The exam was [fairly|rather a|quite a] easy. § Экзамен был довольно лёгким.
+B: That's [rather|fairly|quite a] expensive for what it is. § Это довольно дорого для такой вещи.
+W: I know him [fairly|rather a|quite a] well. § Я знаю его довольно хорошо.
+W: He was [rather|fairly|quite a] surprised to see us. § Он был весьма удивлён, увидев нас.
+S: Sasha: But the bill was [rather|fairly|quite a] high, wasn't it? § Саша: Но счёт был довольно большим, правда?
+E: The weather was [rather|fairly|quite a] bad. § Погода была довольно плохая.
+E: It's a [fairly|rather a|quite a] new building. § Это довольно новое здание.
+T: The flat is [fairly|rather a|quite a] big. § Квартира довольно большая.
+T: The waiter was [rather|fairly|quite a] rude. § Официант был довольно груб.
+why: quite + абсолютное прилагательное (sure, right, different, impossible) = совсем, полностью.
+A: Are you [quite|fairly|pretty] sure? § Ты точно уверен?
+A: Your mum was [quite|fairly|pretty] right about him. § Твоя мама была совершенно права насчёт него.
+B: That's [quite|fairly|pretty] impossible. § Это совершенно невозможно.
+B: The new version is [quite|fairly|pretty] different. § Новая версия совсем другая.
+W: I [quite|fairly|pretty] agree with you. § Я полностью с тобой согласен.
+W: It's [not quite|not fairly|not pretty] ready yet. § Это ещё не совсем готово.
+S: Gleb: You're [quite|fairly|pretty] right. Next time let's try the place across the street. § Глеб: Ты совершенно прав. В следующий раз давай попробуем место через дорогу.
+T: I'm [not quite|not fairly|not pretty] sure what you mean. § Я не совсем понимаю, что ты имеешь в виду.
+T: The two cities are [quite|fairly|pretty] different. § Эти два города совершенно разные.

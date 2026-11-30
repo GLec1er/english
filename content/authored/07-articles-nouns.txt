@@ -581,7 +581,7 @@ B: [Next month's|Next month|Of next month] meeting is cancelled. § Совеща
 B: It's about [two hours'|two hour's|two hours] drive from here. § Это примерно два часа езды отсюда.
 W: Have you seen [today's|today|of today] weather forecast? § Ты видел прогноз погоды на сегодня?
 W: She needs [a good night's|a good night|good night's] sleep. § Ей нужно как следует выспаться.
-S: Cousin Pasha: And after [today's|today|of today] party, we all need [a week's|a week|week's] rest! § Двоюродный брат Паша: А после сегодняшнего праздника нам всем нужна неделя отдыха!
+S: Cousin Pasha: And after [today's|today|of today] party, we all need a week's rest! § Двоюродный брат Паша: А после сегодняшнего праздника нам всем нужна неделя отдыха!
 T: [Last year's|Last year|Of last year] summer was very hot. § Прошлое лето было очень жарким.
 T: I got [a month's|a month|month's] salary as a bonus. § Мне дали месячную зарплату в качестве премии.
 
@@ -704,7 +704,7 @@ B: [It's|There's|Is] already midnight. § Уже полночь.
 B: [It was|There was|Was] very windy yesterday. § Вчера было очень ветрено.
 W: How far [is it|is there|it is] to the airport? § Далеко до аэропорта?
 W: [It's|There's|Is] getting dark. § Темнеет.
-S: Petya: Never mind — [it's|there's|is] late and [it's|there's|is] cold. Let's just go in. § Петя: Ничего — уже поздно и холодно. Давай просто зайдём.
+S: Petya: Never mind — [it's|there's|is] late and it's cold. Let's just go in. § Петя: Ничего — уже поздно и холодно. Давай просто зайдём.
 E: [It's|There's|Is] too hot to work outside. § Слишком жарко, чтобы работать на улице.
 E: [It takes|There takes|Takes] an hour to get there. § Дорога туда занимает час.
 T: [It's|There's|Is] a long way to the station. § До вокзала далеко.

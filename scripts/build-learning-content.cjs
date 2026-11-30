@@ -42,6 +42,7 @@ if(fs.existsSync(authoredDir))for(const file of fs.readdirSync(authoredDir).filt
    if(!row)throw Error('item before why '+where);
    const raw=m[2],cl=raw.match(/\[([^\]]+)\](?:\(([^)]*)\))?/);
    if(!cl)throw Error('no cloze '+where);
+   if((raw.match(/\[[^\]]*\|[^\]]*\]/g)||[]).length>1)throw Error('one cloze per line '+where);
    const opts=cl[1].split('|');if(opts.length<2||new Set(opts).size!==opts.length)throw Error('bad options '+where);
    row[m[1]].push({raw:raw.replace(cl[0],'['+cl[1]+']'),hint:cl[2]!=null?cl[2]:null,ru:m[3]});return;
   }
