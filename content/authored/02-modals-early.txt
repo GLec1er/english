@@ -1,0 +1,451 @@
+# Units 26–35. Format: see 04-modals.txt.
+
+[26]
+@ A job interview for a hotel. Manager Irina asks Sasha about his skills. | Собеседование в отель. Менеджер Ирина расспрашивает Сашу о навыках.
+why: can / can't — умение и возможность сейчас; could — умел в прошлом.
+A: I [can speak|can to speak|can speaking](speak) three languages. § Я говорю на трёх языках.
+A: When I was five, I [could swim|can swim|could swam](swim). § В пять лет я уже умел плавать.
+B: She [can't drive|can't to drive|can't driving](not / drive). § Она не умеет водить.
+B: My grandpa [could play|can play|could played](play) the accordion. § Мой дедушка умел играть на аккордеоне.
+W: [Can you cook|Do you can cook|Can you to cook](you / cook)? § Ты умеешь готовить?
+W: I [couldn't read|can't read|couldn't to read](not / read) until I was seven. § До семи лет я не умел читать.
+S: Irina: Sasha, [can you use|do you can use|can you to use](you / use) our booking system? § Ирина: Саша, вы умеете работать с нашей системой бронирования?
+E: We [can see|can to see|can seeing](see) the sea from our window. § Из нашего окна видно море.
+E: I [couldn't sleep|can't sleep|couldn't to sleep](not / sleep) last night. § Я не мог уснуть прошлой ночью.
+why: be able to — в формах, где can нет: will be able to, have been able to, to be able to.
+A: I'll [be able to|can|able to] help you tomorrow. § Завтра я смогу тебе помочь.
+A: I haven't [been able to|could|can] sleep recently. § В последнее время я не могу уснуть.
+B: I'd like [to be able to|to can|can] speak Chinese. § Я бы хотел уметь говорить по-китайски.
+B: Will you [be able to|can|able to] come on Saturday? § Ты сможешь прийти в субботу?
+W: She hasn't [been able to|could|can] find a job. § Она никак не может найти работу.
+W: You need [to be able to|to can|can] drive for this job. § Для этой работы нужно уметь водить.
+S: Sasha: Not yet, but I'll [be able to|can|able to] learn it quickly. § Саша: Пока нет, но я смогу быстро её освоить.
+E: I've never [been able to|could|can] understand maths. § Я никогда не мог понять математику.
+E: One day robots will [be able to|can|able to] do everything. § Однажды роботы смогут делать всё.
+why: Один конкретный успех в прошлом — was able to / managed to (не could).
+A: The fire spread fast, but everyone [was able to|could|can] escape. § Огонь распространялся быстро, но все успели спастись.
+A: It was hard, but we [managed to|could|can] finish on time. § Было трудно, но нам удалось закончить вовремя.
+B: The door was locked, but she [managed to|could|can] get in through the window. § Дверь была заперта, но ей удалось залезть в окно.
+B: After a long search I [was able to|could|can] find a flat. § После долгих поисков мне удалось найти квартиру.
+W: He [managed to|could|can] pass the exam on the second try. § Со второй попытки ему удалось сдать экзамен.
+W: The traffic was bad, but we [were able to|could|can] catch the train. § Пробки были ужасные, но мы успели на поезд.
+S: Irina: Good. In your last job, [were you able to|could you|can you] solve problems with angry guests? § Ирина: Хорошо. На прошлой работе вам удавалось решать проблемы с недовольными гостями?
+E: The climbers [managed to|could|can] reach the top. § Альпинистам удалось подняться на вершину.
+E: I lost my keys, but I [was able to|could|can] get a spare one. § Я потерял ключи, но смог сделать запасной.
+T: Despite the snow, we [managed to|could|can] get home. § Несмотря на снег, мы смогли добраться домой.
+T: She [was able to|could|can] fix the car herself. § Ей удалось самой починить машину.
+why: couldn't — не смог (и в общем, и в конкретный раз).
+A: I [couldn't find|could find not|can't found](not / find) my keys this morning. § Утром я не мог найти ключи.
+A: We [couldn't hear|could hear not|can't heard](not / hear) anything. § Мы ничего не слышали.
+B: She [couldn't come|could come not|can't came](not / come) because she was ill. § Она не смогла прийти, потому что болела.
+B: I tried, but I [couldn't open|could open not|can't opened](not / open) the jar. § Я пытался, но не смог открыть банку.
+W: They [couldn't get|could get not|can't got](not / get) tickets. § Им не удалось достать билеты.
+W: He [couldn't remember|could remember not|can't remembered](not / remember) her name. § Он не мог вспомнить её имя.
+S: Sasha: Yes, usually. Only once I [couldn't help|could help not|can't helped](not / help) — a man wanted a room with a view of the Eiffel Tower in Moscow! § Саша: Да, обычно. Только однажды не смог помочь — мужчина хотел номер с видом на Эйфелеву башню в Москве!
+T: I [couldn't understand|could understand not|can't understood](not / understand) the instructions. § Я не смог разобраться в инструкции.
+T: We [couldn't see|could see not|can't saw](not / see) the stage. § Нам не было видно сцену.
+
+[27]
+@ A rainy Saturday. Friends Masha and Gena don't know what to do. | Дождливая суббота. Друзья Маша и Гена не знают, чем заняться.
+why: could — предложение, возможный вариант: We could go to the cinema.
+A: We [could go|could to go|could going](go) to the cinema. § Мы могли бы пойти в кино.
+A: You [could ask|could to ask|could asking](ask) your brother for help. § Ты мог бы попросить брата помочь.
+B: We [could have|could to have|could having](have) a picnic tomorrow. § Мы могли бы устроить пикник завтра.
+B: You [could try|could to try|could trying](try) that new café. § Можешь попробовать то новое кафе.
+W: We [could order|could to order|could ordering](order) pizza. § Можно заказать пиццу.
+W: She [could stay|could to stay|could staying](stay) with us. § Она могла бы пожить у нас.
+S: Masha: We [could watch|could to watch|could watching](watch) a film at home. § Маша: Можем посмотреть фильм дома.
+E: You [could take|could to take|could taking](take) the bus. § Ты мог бы поехать на автобусе.
+E: We [could visit|could to visit|could visiting](visit) Grandma. § Мы могли бы навестить бабушку.
+why: could — «это возможно» (сейчас или в будущем): It could rain later.
+A: Take an umbrella — it [could rain|could rains|can rain to](rain) later. § Возьми зонт — позже может пойти дождь.
+A: The story [could be|could is|can be to](be) true. § Эта история вполне может быть правдой.
+B: Don't touch it — it [could be|could is|can be to](be) hot. § Не трогай — может быть горячим.
+B: The flight [could be|could is|can be to](be) delayed. § Рейс могут задержать.
+W: Prices [could go|could goes|can go to](go) up next year. § В следующем году цены могут вырасти.
+W: That [could be|could is|can be to](be) Anna on the phone. § Это может звонить Анна.
+S: Gena: Or we [could go|could goes|can go to](go) to the museum — it could be fun. § Гена: Или можем сходить в музей — может, будет весело.
+E: Be careful — the road [could be|could is|can be to](be) icy. § Осторожно — на дороге может быть гололёд.
+E: He [could be|could is|can be to](be) at home now. § Он сейчас может быть дома.
+why: could have done — было возможно, но не случилось: You could have called me!
+A: You [could have called|could called|could have call](call) me! I was worried. § Мог бы позвонить! Я волновался.
+A: We [could have gone|could went|could have go](go) by train, but we drove. § Мы могли бы поехать поездом, но поехали на машине.
+B: Why did you walk? You [could have taken|could took|could have take](take) a taxi. § Зачем ты шёл пешком? Мог бы взять такси.
+B: She [could have won|could won|could have win](win), but she fell. § Она могла бы выиграть, но упала.
+W: I [could have stayed|could stayed|could have stay](stay) longer, but I was tired. § Я мог бы остаться подольше, но устал.
+W: You [could have told|could told|could have tell](tell) me earlier! § Мог бы сказать мне раньше!
+S: Masha: The museum? We [could have gone|could went|could have go](go) there last week when it was free! § Маша: В музей? Мы могли сходить туда на прошлой неделе, когда был бесплатный вход!
+E: He [could have helped|could helped|could have help](help) us, but he didn't. § Он мог бы нам помочь, но не стал.
+E: We [could have bought|could bought|could have buy](buy) it cheaper online. § Мы могли бы купить это дешевле в интернете.
+T: You [could have asked|could asked|could have ask](ask) me. § Мог бы спросить меня.
+T: They [could have won|could won|could have win](win) the match. § Они могли выиграть матч.
+why: couldn't + сравнительная — «лучше / хуже некуда»: I couldn't be happier.
+A: I [couldn't be|can't be|couldn't been] happier! § Я счастлив как никогда!
+A: The weather [couldn't be|can't be|couldn't been] worse. § Погода хуже некуда.
+B: The film [couldn't have been|couldn't be been|can't have be] more boring. § Фильм был скучнее некуда.
+B: It [couldn't be|can't be|couldn't been] easier. § Проще не бывает.
+W: Your timing [couldn't be|can't be|couldn't been] better. § Ты как раз вовремя.
+W: The hotel [couldn't have been|couldn't be been|can't have be] nicer. § Отель был лучше некуда.
+S: Gena: True. Well, today [couldn't be|can't be|couldn't been] more boring. Let's just go! § Гена: Правда. Ну, сегодня скучнее некуда. Пошли!
+T: I [couldn't agree|can't agree to|couldn't agreed] more. § Полностью согласен.
+T: The trip [couldn't have been|couldn't be been|can't have be] better. § Поездка была лучше некуда.
+
+[28]
+@ A mystery at the office. Colleagues guess who ate the boss's birthday cake. | Загадка в офисе. Коллеги гадают, кто съел торт начальника.
+why: must — уверены, что это так (логический вывод): He must be tired.
+A: He's been working for twelve hours. He [must be|must to be|must is] exhausted. § Он работает двенадцать часов. Наверняка он без сил.
+A: There are crumbs on Max's desk. It [must be|must to be|must is] him! § На столе у Макса крошки. Это точно он!
+B: You've just got back from Thailand. That [must be|must to be|must is] why you're so tanned. § Ты только что из Таиланда. Вот почему ты такой загорелый.
+B: She's always smiling. She [must love|must to love|must loves](love) her job. § Она всегда улыбается. Должно быть, она любит свою работу.
+W: The lights are off. They [must be|must to be|must are] out. § Свет выключен. Наверное, их нет дома.
+W: You [must know|must to know|must knows](know) Anna — she lives next door to you. § Ты точно знаешь Анну — она твоя соседка.
+S: Ira: The cake [must be|must to be|must is] somewhere. It was here an hour ago! § Ира: Торт должен быть где-то здесь. Час назад он был тут!
+E: It's ten o'clock. The shop [must be|must to be|must is] open by now. § Уже десять. Магазин наверняка уже открыт.
+E: You [must be|must to be|must are] hungry after your trip. § Ты, наверное, проголодался после поездки.
+why: can't — уверены, что это не так: It can't be true.
+A: That [can't be|mustn't be|can't is] Max — he's on holiday. § Это не может быть Макс — он в отпуске.
+A: You've just eaten! You [can't be|mustn't be|can't are] hungry. § Ты только что поел! Не может быть, что ты голоден.
+B: She [can't be|mustn't be|can't is] serious! § Не может быть, что она серьёзно!
+B: It [can't be|mustn't be|can't is] far — we've been walking for only five minutes. § Это не может быть далеко — мы идём всего пять минут.
+W: He [can't know|mustn't know|can't knows](know) the answer — he wasn't here. § Он не может знать ответ — его здесь не было.
+W: This bill [can't be|mustn't be|can't is] right. It's too high. § Этот счёт не может быть правильным. Он слишком большой.
+S: Pasha: It [can't be|mustn't be|can't is] me. I don't even like chocolate. § Паша: Это точно не я. Я даже шоколад не люблю.
+E: That [can't be|mustn't be|can't is] the right address. § Это не может быть правильный адрес.
+E: You [can't be|mustn't be|can't are] tired — you slept ten hours! § Не может быть, что ты устал — ты спал десять часов!
+why: must have + V3 — уверены о прошлом: He must have forgotten.
+A: She didn't answer. She [must have been|must be|must has been](be) asleep. § Она не ответила. Наверное, спала.
+A: The road is wet. It [must have rained|must rain|must has rained](rain). § Дорога мокрая. Видимо, шёл дождь.
+B: I can't find my keys. I [must have left|must leave|must has left](leave) them at work. § Не могу найти ключи. Наверное, оставил их на работе.
+B: He looks happy. He [must have passed|must pass|must has passed](pass) the exam. § Он выглядит довольным. Наверное, сдал экзамен.
+W: You [must have been|must be|must has been](be) scared! § Тебе, наверное, было страшно!
+W: They [must have gone|must go|must has gone](go) out — the car isn't here. § Должно быть, они уехали — машины нет.
+S: Ira: Someone [must have taken|must take|must has taken](take) it. The box is empty! § Ира: Кто-то наверняка его взял. Коробка пустая!
+E: She [must have forgotten|must forget|must has forgotten](forget) about the meeting. § Она, наверное, забыла о совещании.
+E: The window is broken. Someone [must have thrown|must throw|must has thrown](throw) a stone. § Окно разбито. Наверное, кто-то бросил камень.
+T: He [must have missed|must miss|must has missed](miss) the bus. § Он, наверное, опоздал на автобус.
+T: You [must have been|must be|must has been](be) very tired. § Ты, должно быть, очень устал.
+why: can't / couldn't have + V3 — уверены, что этого не было.
+A: She [can't have seen|mustn't have seen|can't saw](see) me — she didn't say hello. § Она не могла меня видеть — она не поздоровалась.
+A: He [couldn't have done|mustn't have done|couldn't did](do) it alone. § Он не мог сделать это один.
+B: You [can't have finished|mustn't have finished|can't finished](finish) already! § Не может быть, что ты уже закончил!
+B: They [couldn't have known|mustn't have known|couldn't knew](know) about the party. § Они не могли знать о вечеринке.
+W: I [can't have lost|mustn't have lost|can't lost](lose) it — I had it a minute ago. § Не мог я его потерять — минуту назад он был у меня.
+W: She [couldn't have heard|mustn't have heard|couldn't heard](hear) us — we were very quiet. § Она не могла нас слышать — мы были очень тихо.
+S: Boss: Well, it [can't have walked|mustn't have walked|can't walked](walk) away by itself. And Pasha, you have chocolate on your shirt! § Начальник: Ну, сам он уйти не мог. А у тебя, Паша, шоколад на рубашке!
+T: He [can't have been|mustn't have been|can't was](be) at home — his car wasn't there. § Он не мог быть дома — его машины не было.
+T: You [couldn't have seen|mustn't have seen|couldn't saw](see) her — she's in Spain. § Ты не мог её видеть — она в Испании.
+
+[29]
+@ Waiting at the airport. A family wonders why their flight is delayed. | Ожидание в аэропорту. Семья гадает, почему задерживают рейс.
+why: may / might + глагол — возможно (не уверены): It might rain.
+A: Take a coat. It [might be|might is|might to be] cold there. § Возьми пальто. Там может быть холодно.
+A: The flight [may be|may is|may to be] delayed. § Рейс, возможно, задержат.
+B: She [might know|might knows|might to know](know) the answer. § Возможно, она знает ответ.
+B: We [may arrive|may arrives|may to arrive](arrive) a bit late. § Мы, возможно, немного опоздаем.
+W: Ask Pavel. He [might have|might has|might to have](have) a charger. § Спроси Павла. Может, у него есть зарядка.
+W: That [may be|may is|may to be] the reason. § Возможно, в этом и причина.
+S: Mum: The weather [might be|might is|might to be] bad in Moscow. § Мама: Возможно, в Москве плохая погода.
+E: I [might see|might sees|might to see](see) you at the party. § Может, увидимся на вечеринке.
+E: The shop [may close|may closes|may to close](close) early today. § Магазин сегодня может закрыться раньше.
+why: might not / may not — возможно, нет (mightn't).
+A: I [might not come|might come not|mightn't to come](not / come) tomorrow. § Я, возможно, не приду завтра.
+A: He [may not know|may know not|mayn't know](not / know) about it. § Он, возможно, не знает об этом.
+B: The bus [might not stop|might stop not|mightn't to stop](not / stop) here today. § Автобус сегодня, может, здесь не остановится.
+B: She [may not want|may want not|mayn't want](not / want) to talk. § Она, возможно, не захочет говорить.
+W: We [might not have|might have not|mightn't to have](not / have) time. § У нас, возможно, не будет времени.
+W: You [may not like|may like not|mayn't like](not / like) it. § Тебе, возможно, не понравится.
+S: Dad: Or there [might not be|might be not|mightn't to be](not / be) enough staff. § Папа: Или, может, не хватает персонала.
+E: It [might not rain|might rain not|mightn't to rain](not / rain) after all. § Может, дождя всё-таки не будет.
+E: They [may not have|may have not|mayn't have](not / have) your size. § Возможно, у них нет твоего размера.
+why: might / may have + V3 — возможно, что-то было в прошлом.
+A: I can't find my scarf. I [might have left|might left|might have leave](leave) it at the café. § Не могу найти шарф. Может, оставил его в кафе.
+A: She's late. She [may have missed|may missed|may have miss](miss) the bus. § Она опаздывает. Может, опоздала на автобус.
+B: He didn't call. He [might have forgotten|might forgot|might have forget](forget). § Он не позвонил. Может, забыл.
+B: They [may have gone|may went|may have go](go) home already. § Возможно, они уже ушли домой.
+W: I [might have made|might made|might have make](make) a mistake. § Возможно, я ошибся.
+W: The letter [may have got|may got|may have get](get) lost. § Возможно, письмо потерялось.
+S: Kid: Maybe the pilot [might have overslept|might overslept|might have oversleep](oversleep)! § Ребёнок: Может, пилот проспал!
+E: She [might have been|might was|might have be](be) at work. § Возможно, она была на работе.
+E: You [may have seen|may saw|may have see](see) him before. § Ты, возможно, видел его раньше.
+T: I [might have dropped|might dropped|might have drop](drop) it in the street. § Может, я уронил это на улице.
+T: They [may have taken|may took|may have take](take) the wrong road. § Возможно, они свернули не туда.
+why: could — тоже «возможно»; но couldn't = невозможно (а might not = возможно, нет).
+A: The keys [could be|could is|could to be] in the car. § Ключи могут быть в машине.
+A: He [couldn't be|might not be|could not to be] at work — it's Sunday. § Он не может быть на работе — сегодня воскресенье.
+B: Where's Lena? — She [could be|could is|could to be] in the garden. § Где Лена? — Может, в саду.
+B: That [couldn't be|might not be|could not to be] true — I don't believe it. § Это не может быть правдой — я не верю.
+W: The answer [could be|could is|could to be] in this book. § Ответ может быть в этой книге.
+W: She [might not be|couldn't be|might not to be] hungry — she had a big lunch. § Она, может, не голодна — она плотно пообедала.
+S: Dad: Ha! That [could be|could is|could to be] true. Let's get a coffee while we wait. § Папа: Ха! Вполне может быть. Давайте выпьем кофе, пока ждём.
+T: The parcel [could be|could is|could to be] at the post office. § Посылка может быть на почте.
+T: He [might not be|couldn't be|might not to be] at home now. § Он, возможно, сейчас не дома.
+
+[30]
+@ Discussing weekend plans. Friends Lyosha and Kira aren't sure what they'll do. | Обсуждают планы на выходные. Друзья Лёша и Кира ещё не определились.
+why: might / may — возможные планы: I might go to Spain this summer (ещё не решил).
+A: I [might go|might going|might to go](go) to the swimming pool tonight. § Может, схожу сегодня в бассейн.
+A: We [may buy|may buying|may to buy](buy) a new car next year. § Возможно, в следующем году купим новую машину.
+B: She [might change|might changing|might to change](change) her job. § Возможно, она сменит работу.
+B: I [may visit|may visiting|may to visit](visit) my parents this weekend. § Возможно, на выходных навещу родителей.
+W: They [might move|might moving|might to move](move) to the coast. § Возможно, они переедут на побережье.
+W: I [might take|might taking|might to take](take) a few days off. § Возможно, возьму несколько выходных.
+S: Kira: I [might visit|might visiting|might to visit](visit) my sister on Saturday. § Кира: Может, в субботу навещу сестру.
+E: We [might have|might having|might to have](have) a barbecue on Sunday. § Может, в воскресенье устроим барбекю.
+E: He [may apply|may applying|may to apply](apply) for that job. § Возможно, он подаст заявку на эту работу.
+why: might be doing — возможно, будет в процессе в какой-то момент.
+A: Don't call at eight — I [might be having|might have been|might having](have) dinner. § Не звони в восемь — я, может, буду ужинать.
+A: Take your phone — I [might be calling|might called|might calling](call) you. § Возьми телефон — я, может, буду звонить.
+B: She [might be working|might worked|might working](work) late tonight. § Сегодня она, возможно, будет работать допоздна.
+B: We [may be moving|may moved|may moving](move) house next month. § В следующем месяце мы, возможно, будем переезжать.
+W: He [might be sleeping|might slept|might sleeping](sleep) now. Don't wake him. § Он, может, сейчас спит. Не буди его.
+W: I [may be travelling|may travelled|may travelling](travel) then. § Я, возможно, буду тогда в поездке.
+S: Lyosha: OK. I [might be working|might worked|might working](work) on Saturday anyway. § Лёша: Ладно. Я, может, всё равно буду работать в субботу.
+E: They [might be watching|might watched|might watching](watch) the match. § Они, может, смотрят матч.
+E: She [may be waiting|may waited|may waiting](wait) for us outside. § Она, возможно, ждёт нас на улице.
+why: might as well — «пожалуй, можно и …» (нет причины не делать): We might as well walk.
+A: The bus is late. We [might as well|might well as|might as] walk. § Автобус опаздывает. Можем и пешком пойти.
+A: There's nothing on TV. I [might as well|might well as|might as] go to bed. § По телевизору ничего нет. Пожалуй, пойду спать.
+B: It's only one stop. We [may as well|may well as|may as] walk. § Это всего одна остановка. Можно и пешком.
+B: Nobody else wants the cake. You [might as well|might well as|might as] finish it. § Больше никто не хочет торт. Можешь доесть.
+W: We're early. We [might as well|might well as|might as] have a coffee. § Мы рано. Можно выпить кофе.
+W: The shop is closed. We [may as well|may well as|may as] go home. § Магазин закрыт. Можем идти домой.
+S: Kira: Then we [might as well|might well as|might as] meet on Sunday. § Кира: Тогда можно встретиться в воскресенье.
+E: It's raining. We [might as well|might well as|might as] stay in. § Идёт дождь. Можно и дома остаться.
+E: The film has started. We [might as well|might well as|might as] wait for the next one. § Фильм уже начался. Можно подождать следующий сеанс.
+T: The tickets are cheap. We [might as well|might well as|might as] buy two. § Билеты дешёвые. Можно купить два.
+T: You're here now. You [might as well|might well as|might as] stay for dinner. § Раз уж ты здесь, оставайся на ужин.
+why: may / might — просьба и разрешение: May I come in? You may leave now.
+A: [May I|Might I to|Do I may] sit here? § Можно я здесь сяду?
+A: You [may leave|may to leave|may leaving](leave) now. § Можете идти.
+B: [May I|Might I to|Do I may] ask you a question? § Можно задать вам вопрос?
+B: Guests [may use|may to use|may using](use) the pool until ten. § Гости могут пользоваться бассейном до десяти.
+W: [May I|Might I to|Do I may] use your phone? § Можно воспользоваться вашим телефоном?
+W: You [may not take|may not to take|may not taking](not / take) photos here. § Здесь нельзя фотографировать.
+S: Lyosha: Perfect. And [may I|might I to|do I may] bring my brother? § Лёша: Отлично. А можно я возьму брата?
+T: [May I|Might I to|Do I may] open the window? § Можно открыть окно?
+T: Students [may use|may to use|may using](use) dictionaries in the exam. § На экзамене студенты могут пользоваться словарями.
+
+[31]
+@ First day at a new job. Manager Oleg explains the rules to Dasha. | Первый день на новой работе. Руководитель Олег объясняет Даше правила.
+why: have to — обязанность из-за правил или обстоятельств: I have to wear a uniform.
+A: You [have to wear|has to wear|have wear](wear) a badge at work. § На работе нужно носить бейдж.
+A: She [has to get|have to get|has get](get) up at five. § Ей приходится вставать в пять.
+B: We [have to sign|has to sign|have sign](sign) in every morning. § Каждое утро нужно отмечаться.
+B: He [has to work|have to work|has work](work) at weekends. § Ему приходится работать по выходным.
+W: Students [have to wear|has to wear|have wear](wear) a uniform. § Ученики должны носить форму.
+W: My mum [has to take|have to take|has take](take) pills every day. § Маме нужно каждый день принимать таблетки.
+S: Oleg: Dasha, everyone [has to check|have to check|has check](check) in at the front desk. § Олег: Даша, все обязаны отмечаться на ресепшене.
+E: I [have to finish|has to finish|have finish](finish) this today. § Мне нужно закончить это сегодня.
+E: Drivers [have to stop|has to stop|have stop](stop) at the red light. § Водители обязаны останавливаться на красный.
+why: must — личное мнение / решение говорящего: I must call Mum. You must see this film!
+A: I [must call|must to call|must calling](call) my grandma. § Мне надо позвонить бабушке.
+A: You [must see|must to see|must seeing](see) this film — it's great! § Ты обязательно должен посмотреть этот фильм!
+B: I really [must go|must to go|must going](go) to bed earlier. § Мне правда надо раньше ложиться.
+B: We [must visit|must to visit|must visiting](visit) them soon. § Надо бы их скоро навестить.
+W: You [must try|must to try|must trying](try) this cake! § Ты обязательно должен попробовать этот торт!
+W: I [must remember|must to remember|must remembering](remember) to buy milk. § Надо не забыть купить молоко.
+S: Dasha: OK. I [must write|must to write|must writing](write) all this down. § Даша: Хорошо. Надо всё это записать.
+E: I [must stop|must to stop|must stopping](stop) eating so much sugar. § Мне надо перестать есть столько сахара.
+E: You [must come|must to come|must coming](come) and see our new flat. § Ты обязательно должен прийти посмотреть нашу новую квартиру.
+why: Прошлое и будущее — had to / will have to (must так не используется).
+A: I [had to work|must work|musted work](work) on Sunday last week. § На прошлой неделе мне пришлось работать в воскресенье.
+A: You'll [have to wait|must wait|must to wait](wait) a few minutes. § Вам придётся подождать несколько минут.
+B: We [had to take|must take|musted take](take) a taxi because of the strike. § Из-за забастовки нам пришлось взять такси.
+B: She'll [have to find|must find|must to find](find) a new flat. § Ей придётся найти новую квартиру.
+W: He [had to pay|must pay|musted pay](pay) a fine. § Ему пришлось заплатить штраф.
+W: I'll [have to call|must call|must to call](call) you back. § Мне придётся тебе перезвонить.
+S: Oleg: Good. Last year we [had to change|must change|musted change](change) all the passwords, so please choose a strong one. § Олег: Хорошо. В прошлом году нам пришлось сменить все пароли, так что выберите надёжный.
+E: I [had to wait|must wait|musted wait](wait) an hour at the doctor's. § Мне пришлось ждать у врача час.
+E: You'll [have to show|must show|must to show](show) your passport. § Вам нужно будет показать паспорт.
+T: We [had to leave|must leave|musted leave](leave) early. § Нам пришлось уйти пораньше.
+T: They'll [have to cancel|must cancel|must to cancel](cancel) the trip. § Им придётся отменить поездку.
+why: Вопрос и отрицание: Do you have to …? / don't have to = не обязательно.
+A: [Do you have to|Have you to|Must you to] work tomorrow? § Тебе завтра нужно работать?
+A: You [don't have to|haven't to|mustn't to] come if you don't want to. § Ты не обязан приходить, если не хочешь.
+B: [Does she have to|Has she to|Must she to] wear a uniform? § Ей нужно носить форму?
+B: We [don't have to|haven't to|mustn't to] pay — it's free. § Нам не нужно платить — это бесплатно.
+W: [Did you have to|Had you to|Must you to] wait long? § Тебе пришлось долго ждать?
+W: He [doesn't have to|hasn't to|mustn't to] get up early on Sundays. § По воскресеньям ему не нужно рано вставать.
+S: Dasha: [Do I have to|Have I to|Must I to] change it every month? § Даша: Мне нужно менять его каждый месяц?
+T: [Do we have to|Have we to|Must we to] book in advance? § Нужно бронировать заранее?
+T: You [don't have to|haven't to|mustn't to] bring anything. § Тебе не нужно ничего приносить.
+
+[32]
+@ At a swimming pool. A lifeguard, Roma, explains the rules to new visitors. | В бассейне. Спасатель Рома объясняет правила новым посетителям.
+why: mustn't — нельзя, запрещено.
+A: You [mustn't run|don't have to run|mustn't to run](not / run) near the pool. § Возле бассейна бегать нельзя.
+A: You [mustn't eat|don't have to eat|mustn't to eat](not / eat) in the water. § В воде есть нельзя.
+B: Children [mustn't swim|don't have to swim|mustn't to swim](not / swim) alone. § Детям нельзя плавать одним.
+B: You [mustn't tell|don't have to tell|mustn't to tell](not / tell) Mum about the party. § Маме про вечеринку рассказывать нельзя.
+W: You [mustn't park|don't have to park|mustn't to park](not / park) here. § Здесь нельзя парковаться.
+W: We [mustn't be|don't have to be|mustn't to be](not / be) late for the train. § Нам нельзя опоздать на поезд.
+S: Roma: Welcome! First rule: you [mustn't dive|don't have to dive|mustn't to dive](not / dive) in the shallow end. § Рома: Добро пожаловать! Первое правило: на мелкой стороне нырять нельзя.
+E: You [mustn't touch|don't have to touch|mustn't to touch](not / touch) the paintings. § Картины трогать нельзя.
+E: You [mustn't use|don't have to use|mustn't to use](not / use) your phone during the exam. § На экзамене нельзя пользоваться телефоном.
+why: don't have to / don't need to / needn't — не обязательно (можно, но не нужно).
+A: You [don't have to|mustn't|haven't to] wear a cap, but it's a good idea. § Шапочку носить не обязательно, но лучше надеть.
+A: You [needn't|mustn't|needn't to] pay now. You can pay later. § Платить сейчас не нужно. Можно позже.
+B: We [don't need to|mustn't|don't need] hurry. We have plenty of time. § Нам не нужно торопиться. У нас полно времени.
+B: She [doesn't have to|mustn't|hasn't to] work on Saturdays. § Ей не нужно работать по субботам.
+W: You [needn't|mustn't|needn't to] bring food. There's a café. § Еду брать не нужно. Есть кафе.
+W: I [don't have to|mustn't|haven't to] get up early tomorrow. § Мне не нужно завтра рано вставать.
+S: Visitor: Do we have to wear a swimming cap? — Roma: No, you [don't have to|mustn't|haven't to]. § Посетитель: Шапочку надевать обязательно? — Рома: Нет, не обязательно.
+E: You [don't need to|mustn't|don't need] call. Just come. § Звонить не нужно. Просто приходи.
+E: He [doesn't have to|mustn't|hasn't to] take the exam again. § Ему не нужно пересдавать экзамен.
+why: needn't have + V3 — сделал, но оказалось не нужно.
+A: I [needn't have cooked|didn't need cook|needn't cooked](cook) — they'd already eaten. § Зря я готовил — они уже поели.
+A: We [needn't have taken|didn't need take|needn't taken](take) umbrellas. It was sunny. § Зря мы брали зонты. Было солнечно.
+B: You [needn't have bought|didn't need buy|needn't bought](buy) a present! § Не нужно было покупать подарок!
+B: She [needn't have hurried|didn't need hurry|needn't hurried](hurry) — the train was late. § Она зря торопилась — поезд опоздал.
+W: I [needn't have worried|didn't need worry|needn't worried](worry) — everything was fine. § Зря я волновался — всё было хорошо.
+W: We [needn't have booked|didn't need book|needn't booked](book) — the restaurant was empty. § Зря мы бронировали — ресторан был пуст.
+S: Visitor: I [needn't have bought|didn't need buy|needn't bought](buy) one, then! § Посетитель: Значит, зря я её покупал!
+E: You [needn't have come|didn't need come|needn't came](come) so early. § Не нужно было приходить так рано.
+E: He [needn't have printed|didn't need print|needn't printed](print) the tickets — they were on his phone. § Он зря распечатал билеты — они были в телефоне.
+T: I [needn't have ironed|didn't need iron|needn't ironed](iron) the shirt — he didn't wear it. § Зря я гладил рубашку — он её не надел.
+T: We [needn't have taken|didn't need take|needn't taken](take) a taxi — it was close. § Зря мы взяли такси — было близко.
+why: didn't need to — не нужно было (и не делал).
+A: I [didn't need to|needn't have|mustn't] go to work yesterday, so I slept late. § Вчера мне не нужно было на работу, и я выспался.
+A: We [didn't need to|needn't have|mustn't] buy tickets — they were free. § Нам не нужно было покупать билеты — они были бесплатные.
+B: She [didn't need to|needn't have|mustn't] cook — we ate out. § Ей не нужно было готовить — мы ели в ресторане.
+B: He [didn't need to|needn't have|mustn't] wait — the bus came at once. § Ему не пришлось ждать — автобус пришёл сразу.
+W: They [didn't need to|needn't have|mustn't] take a map — they knew the way. § Им не нужна была карта — они знали дорогу.
+W: I [didn't need to|needn't have|mustn't] pay for parking. § Мне не нужно было платить за парковку.
+S: Roma: Don't worry, it'll be useful. Last week a man [didn't need to|needn't have|mustn't] buy one — his hair was too short! § Рома: Не переживайте, пригодится. На прошлой неделе одному мужчине не нужно было покупать — у него слишком короткие волосы!
+T: We [didn't need to|needn't have|mustn't] hurry, so we walked slowly. § Нам не нужно было торопиться, поэтому мы шли медленно.
+T: She [didn't need to|needn't have|mustn't] work on Friday. § В пятницу ей не нужно было работать.
+
+[33]
+@ An advice column. Readers write about their problems, and Dr Anna answers. | Колонка советов. Читатели пишут о проблемах, а доктор Анна отвечает.
+why: should — совет, мнение, что правильно: You should see a doctor.
+A: You [should see|should to see|should seeing](see) a dentist about that tooth. § Тебе стоит сходить к стоматологу с этим зубом.
+A: You [shouldn't drink|should not to drink|shouldn't drinking](not / drink) so much coffee. § Тебе не стоит пить столько кофе.
+B: We [should leave|should to leave|should leaving](leave) now. § Нам пора уходить.
+B: He [shouldn't work|should not to work|shouldn't working](not / work) so hard. § Ему не стоит так много работать.
+W: You [should try|should to try|should trying](try) yoga. § Тебе стоит попробовать йогу.
+W: Children [shouldn't watch|should not to watch|shouldn't watching](not / watch) TV all day. § Детям не стоит весь день смотреть телевизор.
+S: Dr Anna: Dear Lena, you [should talk|should to talk|should talking](talk) to your boss about it. § Доктор Анна: Дорогая Лена, вам стоит поговорить об этом с начальником.
+E: You [should go|should to go|should going](go) to bed early. § Тебе стоит пораньше лечь спать.
+E: You [shouldn't eat|should not to eat|shouldn't eating](not / eat) so late. § Не стоит есть так поздно.
+why: Do you think I should …? / I think … should / I don't think … should — спросить и дать совет.
+A: Do you think I [should|should to|shall] call him? § Как думаешь, мне стоит ему позвонить?
+A: I [don't think you should|think you shouldn't to|don't think you should to] go. § Не думаю, что тебе стоит идти.
+B: What do you think I [should|should to|shall] do? § Как думаешь, что мне делать?
+B: I think we [should|should to|shall to] take a taxi. § Думаю, нам стоит взять такси.
+W: Should I [buy|to buy|buying] the red one or the blue one? § Мне купить красный или синий?
+W: I [don't think they should|think they shouldn't to|don't think they should to] get married so young. § Не думаю, что им стоит жениться так рано.
+S: Reader: Do you think I [should|should to|shall] change my job? § Читатель: Как вы думаете, мне стоит сменить работу?
+E: I think you [should|should to|shall to] apologise. § Думаю, тебе стоит извиниться.
+E: I [don't think you should|think you shouldn't to|don't think you should to] lend him money. § Не думаю, что тебе стоит одалживать ему деньги.
+why: should have + V3 — надо было, но не сделал (сожаление, упрёк).
+A: You [should have told|should told|should have tell](tell) me earlier! § Надо было сказать мне раньше!
+A: I [shouldn't have eaten|shouldn't ate|shouldn't have eat](not / eat) so much. § Не надо было столько есть.
+B: We [should have left|should left|should have leave](leave) earlier. § Надо было выйти раньше.
+B: She [shouldn't have said|shouldn't said|shouldn't have say](not / say) that. § Ей не следовало этого говорить.
+W: I [should have studied|should studied|should have study](study) more. § Надо было больше заниматься.
+W: You [shouldn't have bought|shouldn't bought|shouldn't have buy](not / buy) such an expensive phone. § Не стоило покупать такой дорогой телефон.
+S: Reader: I [should have listened|should listened|should have listen](listen) to my parents. Now I hate my job. § Читатель: Надо было слушать родителей. Теперь я ненавижу свою работу.
+E: He [should have called|should called|should have call](call) the police. § Ему надо было вызвать полицию.
+E: I [shouldn't have gone|shouldn't went|shouldn't have go](not / go) to bed so late. § Не надо было так поздно ложиться.
+T: You [should have asked|should asked|should have ask](ask) for help. § Надо было попросить помощи.
+T: We [shouldn't have taken|shouldn't took|shouldn't have take](not / take) the motorway. § Не стоило ехать по трассе.
+why: should — ожидание (так должно быть): She should be home by now. The bus should be here soon.
+A: It's seven. She [should be|should is|should to be] home by now. § Уже семь. Она уже должна быть дома.
+A: The package [should arrive|should arrives|should to arrive](arrive) tomorrow. § Посылка должна прийти завтра.
+B: The bus [should be|should is|should to be] here in five minutes. § Автобус должен прийти через пять минут.
+B: This [shouldn't take|should not takes|shouldn't to take](not / take) long. § Это не должно занять много времени.
+W: The weather [should be|should is|should to be] nice at the weekend. § На выходных погода должна быть хорошей.
+W: The exam [shouldn't be|should not is|shouldn't to be](not / be) too difficult. § Экзамен не должен быть слишком сложным.
+S: Dr Anna: It's never too late. With your skills, a new job [shouldn't be|should not is|shouldn't to be](not / be) hard to find. § Доктор Анна: Никогда не поздно. С вашими навыками найти новую работу не должно быть трудно.
+T: The film [should finish|should finishes|should to finish](finish) at ten. § Фильм должен закончиться в десять.
+T: They [should be|should are|should to be] here soon. § Они скоро должны быть здесь.
+
+[34]
+@ A tenants' meeting. Residents discuss problems in their building. | Собрание жильцов. Соседи обсуждают проблемы в доме.
+why: suggest / insist / recommend / demand that + (should) + глагол без -s.
+A: I suggest that we [should call|calls|called](call) a plumber. § Предлагаю вызвать сантехника.
+A: The doctor recommended that she [rest|rests|rested](rest) for a week. § Врач рекомендовал ей неделю отдыхать.
+B: They insisted that I [stay|stayed|stays](stay) for dinner. § Они настояли, чтобы я остался на ужин.
+B: He demanded that the manager [should apologise|apologises|apologised](apologise). § Он потребовал, чтобы менеджер извинился.
+W: She suggested that we [meet|met|meets](meet) at seven. § Она предложила встретиться в семь.
+W: I recommend that you [book|booked|books](book) early. § Рекомендую бронировать заранее.
+S: Mrs Petrova: I suggest that we [should repair|repairs|repaired](repair) the lift first. § Госпожа Петрова: Предлагаю сначала починить лифт.
+E: The teacher insisted that he [should do|does|did](do) the test again. § Учитель настоял, чтобы он переписал тест.
+E: We demanded that they [give|gave|gives](give) us our money back. § Мы потребовали вернуть нам деньги.
+why: suggest -ing / suggest that … (не suggest somebody to do).
+A: She suggested [going|to go|us to go](go) to the beach. § Она предложила пойти на пляж.
+A: I suggest [that you take|you to take|taking you](take) a taxi. § Предлагаю тебе взять такси.
+B: He suggested [having|to have|us to have](have) a break. § Он предложил сделать перерыв.
+B: What do you suggest [I say|me to say|me saying](say) to her? § Что ты предлагаешь мне ей сказать?
+W: They suggested [meeting|to meet|us to meet](meet) on Monday. § Они предложили встретиться в понедельник.
+W: The guide suggested [that we visit|us to visit|visiting us](visit) the castle. § Гид предложил нам посетить замок.
+S: Mr Ivanov: And I suggest [collecting|to collect|us to collect](collect) money for new windows. § Господин Иванов: А я предлагаю собрать деньги на новые окна.
+E: I suggest [waiting|to wait|us to wait](wait) until tomorrow. § Предлагаю подождать до завтра.
+E: My friend suggested [that I apply|me to apply|applying me](apply) for the job. § Друг предложил мне подать заявку на эту работу.
+why: It's important / essential / necessary that … (should) + глагол.
+A: It's important that everyone [should know|knows|knew](know) the rules. § Важно, чтобы все знали правила.
+A: It's essential that you [arrive|arrives|arrived](arrive) on time. § Очень важно, чтобы ты пришёл вовремя.
+B: It's necessary that he [sign|signs|signed](sign) the form. § Необходимо, чтобы он подписал анкету.
+B: It's important that the kids [should eat|eats|ate](eat) well. § Важно, чтобы дети хорошо питались.
+W: It's vital that we [should find|finds|found](find) a solution. § Крайне важно найти решение.
+W: It's essential that she [take|takes|took](take) the medicine. § Важно, чтобы она приняла лекарство.
+S: Mrs Petrova: OK, but it's important that everyone [agree|agrees|agreed](agree) on the price. § Госпожа Петрова: Хорошо, но важно, чтобы все договорились о цене.
+E: It's important that you [should be|are|were](be) honest. § Важно быть честным.
+E: It's necessary that they [leave|leaves|left](leave) before dark. § Нужно, чтобы они уехали до темноты.
+T: It's important that he [should understand|understands|understood](understand) the risks. § Важно, чтобы он понимал риски.
+T: It's essential that everyone [wear|wears|wore](wear) a helmet. § Обязательно, чтобы все были в шлемах.
+why: If … should … / in case … should — если вдруг (маловероятно): If you should see her, say hi.
+A: If you [should see|should saw|should seeing](see) Max, tell him to call me. § Если вдруг увидишь Макса, попроси его позвонить мне.
+A: Take a raincoat in case it [should rain|should rains|should raining](rain). § Возьми дождевик на случай, если вдруг пойдёт дождь.
+B: If anyone [should call|should called|should calling](call), I'm in a meeting. § Если вдруг кто-то позвонит, я на совещании.
+B: [Should you need|Should you needed|Should you needing](you / need) help, call this number. § Если вам понадобится помощь, звоните по этому номеру.
+W: If there [should be|should is|should being](be) a problem, let me know. § Если вдруг будет проблема, дай знать.
+W: Write it down in case you [should forget|should forgot|should forgetting](forget). § Запиши на случай, если вдруг забудешь.
+S: Mr Ivanov: Agreed. And if anyone [should have|should has|should having](have) a better idea, they can email me. § Господин Иванов: Согласен. А если у кого-то вдруг появится идея получше, пишите мне.
+T: If the bus [should be|should is|should being](be) late, take a taxi. § Если автобус вдруг опоздает, бери такси.
+T: [Should you have|Should you had|Should you having](you / have) any questions, ask me. § Если возникнут вопросы, спрашивайте.
+
+[35]
+@ Late evening at a party. Friends Sveta and Artyom notice the time. | Поздний вечер на вечеринке. Друзья Света и Артём замечают, который час.
+why: had better ('d better) + глагол — лучше сделать, иначе будут проблемы.
+A: It's late. [We'd better go|We'd better to go|We'd better going](go). § Уже поздно. Нам лучше уйти.
+A: [You'd better take|You'd better to take|You'd better taking](take) an umbrella. § Тебе лучше взять зонт.
+B: [I'd better call|I'd better to call|I'd better calling](call) my mum. § Мне лучше позвонить маме.
+B: [She'd better hurry|She'd better to hurry|She'd better hurrying](hurry), or she'll miss the train. § Ей лучше поторопиться, иначе она опоздает на поезд.
+W: [You'd better see|You'd better to see|You'd better seeing](see) a doctor about that cough. § Тебе лучше сходить к врачу с этим кашлем.
+W: [We'd better book|We'd better to book|We'd better booking](book) a table. § Нам лучше забронировать столик.
+S: Sveta: Artyom, it's almost midnight. [We'd better leave|We'd better to leave|We'd better leaving](leave). § Света: Артём, уже почти полночь. Нам лучше уйти.
+E: [You'd better check|You'd better to check|You'd better checking](check) the address. § Тебе лучше проверить адрес.
+E: [I'd better go|I'd better to go|I'd better going](go) to bed. § Мне лучше пойти спать.
+why: had better not + глагол — лучше не делать.
+A: [You'd better not be|You'd not better be|You'd better not to be](not / be) late for the interview. § Тебе лучше не опаздывать на собеседование.
+A: [We'd better not wake|We'd not better wake|We'd better not to wake](not / wake) the baby. § Нам лучше не будить малыша.
+B: [You'd better not tell|You'd not better tell|You'd better not to tell](not / tell) anyone. § Лучше никому не говори.
+B: [I'd better not drink|I'd not better drink|I'd better not to drink](not / drink) any more — I'm driving. § Мне лучше больше не пить — я за рулём.
+W: [You'd better not touch|You'd not better touch|You'd better not to touch](not / touch) that. § Лучше это не трогай.
+W: [We'd better not miss|We'd not better miss|We'd better not to miss](not / miss) the last bus. § Нам лучше не опоздать на последний автобус.
+S: Artyom: Yes, and [we'd better not miss|we'd not better miss|we'd better not to miss](not / miss) the last metro. § Артём: Да, и нам лучше не пропустить последнее метро.
+E: [You'd better not forget|You'd not better forget|You'd better not to forget](not / forget) your keys. § Лучше не забудь ключи.
+E: [She'd better not eat|She'd not better eat|She'd better not to eat](not / eat) that — it's old. § Ей лучше это не есть — оно старое.
+why: It's time to do — пора что-то делать.
+A: It's time [to go|going|go] home. § Пора домой.
+A: It's time [to get|getting|get] up! § Пора вставать!
+B: It's time [to start|starting|start] the meeting. § Пора начинать совещание.
+B: Is it time [to leave|leaving|leave] already? § Уже пора уходить?
+W: It's time [to say|saying|say] goodbye. § Пора прощаться.
+W: It's time [to change|changing|change] the batteries. § Пора менять батарейки.
+S: Sveta: Exactly. It's time [to say|saying|say] goodbye to everyone. § Света: Точно. Пора со всеми прощаться.
+E: It's time [to go|going|go] to bed, kids. § Дети, пора спать.
+E: It's time [to eat|eating|eat]! Dinner's ready. § Пора есть! Ужин готов.
+T: It's time [to leave|leaving|leave] for the airport. § Пора ехать в аэропорт.
+T: It's time [to begin|beginning|begin] the lesson. § Пора начинать урок.
+why: It's time somebody did (прошедшее!) — давно пора, уже поздновато.
+A: It's time you [found|find|will find](find) a job. § Тебе давно пора найти работу.
+A: It's time we [went|go|will go](go) home. § Нам давно пора домой.
+B: It's time the government [did|does|will do](do) something. § Правительству давно пора что-то сделать.
+B: It's time she [stopped|stops|will stop](stop) smoking. § Ей давно пора бросить курить.
+W: It's time you [cleaned|clean|will clean](clean) your room. § Тебе давно пора убрать в комнате.
+W: It's time they [got|get|will get](get) married. § Им давно пора пожениться.
+S: Artyom: You're right. It's time we [left|leave|will leave](leave) — the hosts look tired. § Артём: Ты права. Нам давно пора уходить — хозяева выглядят уставшими.
+T: It's time you [learned|learn|will learn](learn) to cook. § Тебе давно пора научиться готовить.
+T: It's time we [bought|buy|will buy](buy) a new car. § Нам давно пора купить новую машину.
