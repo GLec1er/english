@@ -1,0 +1,406 @@
+# Units 137–145. Format: see 04-modals.txt.
+
+[137]
+@ A messy Saturday morning at home. Mum, Dad and their son Tim get ready. | Суматошное субботнее утро дома. Мама, папа и сын Тим собираются.
+why: Фразовый глагол = глагол + частица; смысл часто новый: get up, give up, find out.
+A: I usually [get up|get on|get off] at seven. § Обычно я встаю в семь.
+A: The plane [took off|took on|took up] on time. § Самолёт взлетел вовремя.
+B: Can you [find out|find up|find on] when the shop opens? § Можешь узнать, когда открывается магазин?
+B: He [gave up|gave out|gave on] smoking last year. § Он бросил курить в прошлом году.
+W: [Hurry up|Hurry on|Hurry off], or we'll miss the bus. § Поторопись, а то опоздаем на автобус.
+W: The car [broke down|broke up|broke off] on the motorway. § Машина сломалась на трассе.
+S: Mum: Tim, [get up|get on|get off]! It's nine o'clock! § Мама: Тим, вставай! Уже девять!
+E: Please [sit down|sit up|sit on]. § Пожалуйста, садитесь.
+E: We [set off|set up|set on] early in the morning. § Мы отправились рано утром.
+why: С существительным частица может стоять до или после: turn on the light / turn the light on.
+A: Can you [turn on the light|turn the on light|on turn the light]? § Включишь свет?
+A: [Take your shoes off|Take off shoes your|Your shoes take off], please. § Сними, пожалуйста, обувь.
+B: [Put your coat on|Put on coat your|Your coat put on] — it's cold. § Надень пальто — холодно.
+B: Could you [pick up the kids|pick the up kids|up pick the kids] from school? § Можешь забрать детей из школы?
+W: [Turn the music down|Turn down music the|The music turn down], please. § Сделай музыку потише, пожалуйста.
+W: I'll [fill in the form|fill the in form|in fill the form] later. § Я заполню анкету позже.
+S: Dad: And [switch off the TV|switch the off TV|off switch the TV] — we're leaving soon. § Папа: И выключи телевизор — мы скоро выходим.
+E: [Throw those old shoes away|Throw away shoes those old|Those old shoes throw away]. § Выброси эти старые туфли.
+E: Can you [turn the heating up|turn up heating the|the heating turn up]? § Можешь прибавить отопление?
+why: С местоимением (it, them, me) — только в середине: turn it on (не turn on it).
+A: The radio is too loud. Turn [it down|down it|it down it]. § Радио слишком громкое. Сделай потише.
+A: Where are my glasses? I can't find [them|out them|them out them]. § Где мои очки? Не могу их найти.
+B: Your shoes are dirty. Take [them off|off them|them off them]. § У тебя грязная обувь. Сними её.
+B: That's my phone. Give [it back|back it|it back it]! § Это мой телефон. Верни!
+W: I don't need these papers. Throw [them away|away them|them away them]. § Мне не нужны эти бумаги. Выбрось их.
+W: The kids are at school. Can you pick [them up|up them|them up them]? § Дети в школе. Можешь их забрать?
+S: Tim: Where's my jacket? — Mum: On the chair. Put [it on|on it|it on it]! § Тим: Где моя куртка? — Мама: На стуле. Надевай!
+E: It's dark in here. Turn [it on|on it|it on it]. § Здесь темно. Включи.
+E: I wrote the address on a paper but I threw [it away|away it|it away it]. § Я записал адрес на бумажке, но выбросил её.
+T: The TV is on. Switch [it off|off it|it off it]. § Телевизор включён. Выключи его.
+T: Here's the form. Fill [it in|in it|it in it], please. § Вот анкета. Заполните её, пожалуйста.
+why: Глагол + частица + предлог: run out of, look forward to, get on with, put up with.
+A: We've [run out of|run out|run off of] milk. § У нас закончилось молоко.
+A: I'm [looking forward to|looking forward|looking for to] the holiday. § Я с нетерпением жду отпуска.
+B: I [get on with|get on|get with on] my neighbours. § Я лажу со своими соседями.
+B: I can't [put up with|put up|put with up] this noise any more. § Я больше не могу терпеть этот шум.
+W: We [ran out of|ran out|ran off of] petrol. § У нас кончился бензин.
+W: She [gets on with|gets on|gets with on] everyone. § Она со всеми ладит.
+S: Dad: OK, let's go. I'm really [looking forward to|looking forward|looking for to] this picnic! § Папа: Всё, поехали. Очень жду этот пикник!
+T: We've [run out of|run out|run off of] bread. § У нас закончился хлеб.
+T: How do you [put up with|put up|put with up] him? § Как ты его терпишь?
+
+[138]
+@ A busy hotel reception. Receptionist Dasha deals with guests. | Загруженная стойка регистрации. Администратор Даша обслуживает гостей.
+why: check in / check out — заселиться / выселиться; come in / go out — войти / выйти.
+A: What time can we [check in|check out|check on]? § Во сколько можно заселиться?
+A: Guests must [check out|check in|check off] by noon. § Гости должны выселиться до полудня.
+B: Please [come in|come out|come on] and sit down. § Пожалуйста, входите и садитесь.
+B: Let's [go out|go in|go off] for a walk. § Пойдём погуляем.
+W: We [checked in|checked out|checked on] late last night. § Мы заселились поздно ночью.
+W: The door was open, so I [walked in|walked out|walked on]. § Дверь была открыта, и я вошёл.
+S: Guest: Hello, we'd like to [check in|check out|check on], please. § Гость: Здравствуйте, мы хотели бы заселиться.
+E: Don't forget to [check out|check in|check off] before twelve. § Не забудьте выселиться до двенадцати.
+E: She [went out|went in|went off] without her keys. § Она ушла без ключей.
+why: fill in a form — заполнить анкету; drop in — заскочить; join in — присоединиться.
+A: Please [fill in|fill out in|fill on] this card. § Пожалуйста, заполните эту карточку.
+A: [Drop in|Drop out|Drop on] if you're near the hotel. § Заходите, если будете рядом с отелем.
+B: The kids [joined in|joined out|joined on] the singing. § Дети подхватили песню.
+B: I'll [drop in|drop out|drop on] after work. § Я заскочу после работы.
+W: Have you [filled in|filled out in|filled on] the form? § Вы заполнили анкету?
+W: Everyone [joined in|joined out|joined on] the game. § Все присоединились к игре.
+S: Dasha: Of course. Could you [fill in|fill out in|fill on] this form? § Даша: Конечно. Заполните, пожалуйста, эту анкету.
+E: [Fill in|Fill out in|Fill on] your name and address. § Впишите имя и адрес.
+E: My friends often [drop in|drop out|drop on] on Sundays. § Друзья часто заглядывают по воскресеньям.
+why: get in / into (машину, такси) — get out (of); move in / out — въехать / съехать.
+A: [Get in|Get on|Get up] the taxi — it's waiting. § Садись в такси — оно ждёт.
+A: The new tenants [moved in|moved out|moved on] yesterday. § Новые жильцы въехали вчера.
+B: He [got out of|got off of|got out] the car and waved. § Он вышел из машины и помахал.
+B: We're [moving out|moving in|moving on] next month. § Мы съезжаем в следующем месяце.
+W: [Get out of|Get off of|Get out] my room! § Выйди из моей комнаты!
+W: When did you [move in|move out|move on]? § Когда ты въехал?
+S: Guest: Thanks. Our taxi driver is waiting — can he [get in|get on|get up] the car park? § Гость: Спасибо. Нас ждёт таксист — он может заехать на парковку?
+E: She [moved out|moved in|moved on] of her parents' flat at 20. § Она съехала от родителей в 20 лет.
+E: Can you help me [get out of|get off of|get out] this dress? § Поможешь мне вылезти из этого платья?
+T: We'll [move in|move out|move on] on Saturday. § Мы въезжаем в субботу.
+T: Quick, [get in|get on|get up] — it's raining! § Быстро садись — дождь!
+why: eat out — поесть вне дома; take in — обмануть / понять; let in — впустить.
+A: Let's [eat out|eat in out|eat off] tonight. § Давай сегодня поужинаем где-нибудь.
+A: Don't be [taken in|taken out|taken on] by his smile. § Не дай себя обмануть его улыбкой.
+B: Who [let you in|let in you|let you on]? § Кто тебя впустил?
+B: We [eat out|eat in out|eat off] once a week. § Мы ужинаем вне дома раз в неделю.
+W: I couldn't [take in|take out|take on] all the information. § Я не мог воспринять всю информацию.
+W: The guard won't [let us in|let in us|let us on]. § Охранник нас не пустит.
+S: Dasha: Yes. And if you want to [eat out|eat in out|eat off], there's a nice place next door. § Даша: Да. А если хотите поужинать вне отеля, рядом есть хорошее место.
+T: Please [let me in|let in me|let me on] — I forgot my key. § Пожалуйста, впусти меня — я забыл ключ.
+T: Do you want to [eat out|eat in out|eat off] or cook at home? § Хочешь поесть где-нибудь или приготовить дома?
+
+[139]
+@ A camping trip goes wrong. Friends Kirill and Sasha talk by the fire. | Поход пошёл не по плану. Друзья Кирилл и Саша беседуют у костра.
+why: run out (of) — закончиться; go out — погаснуть (огонь, свет).
+A: We've [run out of|run off|run over] water. § У нас кончилась вода.
+A: The fire [went out|went off|went down] in the night. § Ночью костёр погас.
+B: My phone battery [ran out|ran off|ran down out]. § У меня сел телефон.
+B: Suddenly all the lights [went out|went off out|went down]. § Вдруг погас весь свет.
+W: Time is [running out|running off|running over]. § Время на исходе.
+W: Don't let the candle [go out|go off|go down]. § Не дай свече погаснуть.
+S: Kirill: Great. The fire has [gone out|gone off|gone down] again. § Кирилл: Отлично. Костёр опять погас.
+E: We [ran out of|ran off|ran over] petrol near the lake. § Возле озера у нас кончился бензин.
+E: The fire [went out|went off|went down] because of the rain. § Костёр погас из-за дождя.
+why: find out — узнать; work out — понять, вычислить / тренироваться; sort out — уладить.
+A: I'll [find out|find up|find off] where the nearest shop is. § Я узнаю, где ближайший магазин.
+A: I can't [work out|work up|work off] how this tent works. § Не могу понять, как ставится эта палатка.
+B: Don't worry, we'll [sort it out|sort out it|sort it up]. § Не волнуйся, мы разберёмся.
+B: He [works out|works up|works off] at the gym every day. § Он каждый день занимается в спортзале.
+W: Did you [find out|find up|find off] his name? § Ты узнал, как его зовут?
+W: We need to [sort out|sort up|sort off] this problem. § Нам нужно решить эту проблему.
+S: Sasha: Relax. We'll [work out|work up|work off] how to light it with wet wood. § Саша: Спокойно. Разберёмся, как разжечь его мокрыми дровами.
+E: I [found out|found up|found off] about the party from Lena. § Я узнал о вечеринке от Лены.
+E: Can you [work out|work up|work off] the total? § Можешь подсчитать итог?
+why: turn out — оказаться; point out — указать (на ошибку); try out — опробовать.
+A: The trip [turned out|turned up|turned off] to be great. § Поездка оказалась отличной.
+A: She [pointed out|pointed up|pointed off] a mistake in my plan. § Она указала на ошибку в моём плане.
+B: Let's [try out|try up|try off] the new stove. § Давай опробуем новую горелку.
+B: It [turned out|turned up|turned off] that he was right. § Оказалось, что он был прав.
+W: The weather [turned out|turned up|turned off] nicer than expected. § Погода оказалась лучше, чем ожидали.
+W: Thanks for [pointing out|pointing up|pointing off] the problem. § Спасибо, что указал на проблему.
+S: Kirill: You said that last time, and it [turned out|turned up|turned off] to be a disaster. § Кирилл: Ты в прошлый раз так говорил, и это оказалось катастрофой.
+E: Can I [try out|try up|try off] your new bike? § Можно опробовать твой новый велосипед?
+E: The film [turned out|turned up|turned off] to be boring. § Фильм оказался скучным.
+T: It [turned out|turned up|turned off] that she was his sister. § Оказалось, что она его сестра.
+T: He [pointed out|pointed up|pointed off] that we were late. § Он заметил, что мы опаздываем.
+why: fall out (with) — поссориться; carry out — выполнить; leave out — пропустить; stand out — выделяться.
+A: I [fell out with|fell off with|fell out to] my sister. § Я поссорился с сестрой.
+A: Don't [leave out|leave off|leave up] any details. § Не упускай никаких деталей.
+B: The tests were [carried out|carried off|carried up] in May. § Тесты провели в мае.
+B: Her red coat [stands out|stands off|stands up] in the crowd. § Её красное пальто выделяется в толпе.
+W: They [fell out|fell off|fell up] over money. § Они поссорились из-за денег.
+W: You [left out|left off|left up] the last question. § Ты пропустил последний вопрос.
+S: Sasha: Come on, let's not [fall out|fall off|fall up] over a fire. Pass me the matches. § Саша: Да ладно, не будем ссориться из-за костра. Дай спички.
+T: We [carried out|carried off|carried up] the plan perfectly. § Мы безупречно выполнили план.
+T: Why did you [leave me out|leave out me|leave me off]? § Почему ты меня не включил?
+
+[140]
+@ A long flight to Thailand. Flight attendant Marina talks to passengers. | Долгий перелёт в Таиланд. Бортпроводница Марина говорит с пассажирами.
+why: turn / switch on / off — включить / выключить технику и свет.
+A: Please [switch off|switch on|switch out] your phones. § Пожалуйста, выключите телефоны.
+A: Can you [turn on|turn off|turn in] the light? I can't see. § Можешь включить свет? Я не вижу.
+B: Don't forget to [turn off|turn on|turn out] the oven. § Не забудь выключить духовку.
+B: He [switched on|switched off|switched in] the TV. § Он включил телевизор.
+W: [Turn off|Turn on|Turn out] the tap — water is everywhere! § Закрой кран — везде вода!
+W: Who [switched off|switched on|switched out] the heating? § Кто выключил отопление?
+S: Marina: Ladies and gentlemen, please [switch off|switch on|switch out] your laptops. § Марина: Дамы и господа, пожалуйста, выключите ноутбуки.
+E: I [turned off|turned on|turned out] the alarm and went back to sleep. § Я выключил будильник и снова уснул.
+E: [Switch on|Switch off|Switch in] the fan, it's hot. § Включи вентилятор, жарко.
+why: put on / take off — надеть / снять (одежду, обувь, очки).
+A: [Put on|Take off|Put off] your seatbelt, please. § Пристегните ремень, пожалуйста.
+A: He [took off|put on|took on] his jacket. § Он снял куртку.
+B: [Put on|Take off|Put off] a warm hat. § Надень тёплую шапку.
+B: Please [take off|put on|take on] your shoes at the door. § Пожалуйста, снимайте обувь у двери.
+W: She [put on|took off|put off] her glasses to read. § Она надела очки, чтобы читать.
+W: [Take off|Put on|Take on] your coat and sit down. § Снимай пальто и садись.
+S: Passenger: It's cold. Can I [put on|take off|put off] my jacket? § Пассажир: Холодно. Можно я надену куртку?
+E: Don't [take off|put on|take on] your mask yet. § Пока не снимайте маску.
+E: I [put on|took off|put off] a sweater because it was cold. § Я надел свитер, потому что было холодно.
+why: take off — взлететь (самолёт); get on / off — сесть / выйти (автобус, поезд, самолёт).
+A: The plane [took off|took on|took out] an hour late. § Самолёт взлетел с опозданием на час.
+A: Passengers can [get on|get in on|get up] now. § Пассажиры могут проходить на посадку.
+B: We [got off|got out|got down] the bus at the wrong stop. § Мы вышли из автобуса не на той остановке.
+B: The plane is about to [take off|take on|take out]. § Самолёт вот-вот взлетит.
+W: Let's [get on|get in on|get up] the next train. § Давай сядем на следующий поезд.
+W: [Get off|Get out|Get down] at the third stop. § Выходи на третьей остановке.
+S: Marina: Of course. We'll [take off|take on|take out] in ten minutes. § Марина: Конечно. Мы взлетим через десять минут.
+E: Hurry! The bus is leaving — [get on|get in on|get up]! § Быстрее! Автобус отходит — садись!
+E: We'll [get off|get out|get down] the train in Tver. § Мы выйдем из поезда в Твери.
+T: The flight [took off|took on|took out] at midnight. § Самолёт взлетел в полночь.
+T: She [got on|got in on|got up] the wrong train. § Она села не в тот поезд.
+why: call off — отменить; put off — отложить.
+A: The concert was [called off|called out|put on] because of the storm. § Концерт отменили из-за бури.
+A: Don't [put off|put on|call off] your homework until Sunday. § Не откладывай домашку до воскресенья.
+B: They [called off|called out|put on] the wedding. § Они отменили свадьбу.
+B: We [put off|put on|call off] the trip until spring. § Мы отложили поездку до весны.
+W: The match was [called off|called out|put on] — the pitch was flooded. § Матч отменили — поле затопило.
+W: Stop [putting off|putting on|calling off] the dentist! § Хватит откладывать поход к стоматологу!
+S: Passenger: Thank goodness. I was afraid they'd [call off|call out|put on] the flight. § Пассажир: Слава богу. Я боялся, что рейс отменят.
+T: The meeting has been [put off|put on|called out] until Friday. § Совещание перенесли на пятницу.
+T: They [called off|called out|put on] the strike. § Забастовку отменили.
+
+[141]
+@ A long car journey to the sea. The family sets off at dawn. | Долгая поездка на машине к морю. Семья выезжает на рассвете.
+why: go on / carry on / keep on (doing) — продолжать.
+A: Don't stop — [go on|go off|go up]! § Не останавливайся — продолжай!
+A: We [carried on|carried off|carried out] driving all night. § Мы ехали всю ночь не останавливаясь.
+B: The kids [kept on|kept off|kept up on] asking questions. § Дети всё задавали и задавали вопросы.
+B: [Carry on|Carry off|Carry out] — I'm listening. § Продолжай — я слушаю.
+W: The rain [went on|went off|went up] for three days. § Дождь шёл три дня подряд.
+W: She [kept on|kept off|kept up on] talking during the film. § Она болтала весь фильм.
+S: Dad: OK, everyone. We'll [carry on|carry off|carry out] until lunch, then stop. § Папа: Так, все. Едем до обеда, потом остановимся.
+E: Please [go on|go off|go up] with your story. § Пожалуйста, продолжай свой рассказ.
+E: The baby [kept on|kept off|kept up on] crying. § Малыш всё плакал и плакал.
+why: set off — отправиться в путь; see off — проводить; drive off — уехать.
+A: We [set off|set on|set out off] at five in the morning. § Мы выехали в пять утра.
+A: My parents came to [see me off|see off me|see me out off] at the station. § Родители приехали проводить меня на вокзал.
+B: When are you [setting off|setting on|setting out off]? § Когда вы отправляетесь?
+B: He got in the car and [drove off|drove on off|drove out off]. § Он сел в машину и уехал.
+W: Let's [set off|set on|set out off] before the traffic starts. § Давай выедем до пробок.
+W: All her friends [saw her off|saw off her|saw her out off] at the airport. § Все подруги проводили её в аэропорту.
+S: Mum: It's a good thing we [set off|set on|set out off] so early. § Мама: Хорошо, что мы выехали так рано.
+E: The thieves [drove off|drove on off|drove out off] in a white van. § Воры уехали на белом фургоне.
+E: We [set off|set on|set out off] for the lake after breakfast. § После завтрака мы отправились к озеру.
+why: go off — сработать (будильник, сигнализация) / испортиться (еда); get on (with) — ладить; hold on — подождать.
+A: My alarm [went off|went on|went out] at four. § Мой будильник зазвонил в четыре.
+A: This milk has [gone off|gone on|gone out]. § Это молоко испортилось.
+B: [Hold on|Hold off|Hold up on] — I'll get my bag. § Подожди — я возьму сумку.
+B: Do you [get on with|get off with|get on to] your brother? § Ты ладишь с братом?
+W: A car alarm [went off|went on|went out] in the night. § Ночью сработала автосигнализация.
+W: [Hold on|Hold off|Hold up on], please — I'll check. § Подождите, пожалуйста, я проверю.
+S: Kid: Dad, [hold on|hold off|hold up on]! I think I left my phone at the café! § Ребёнок: Пап, подожди! Кажется, я оставил телефон в кафе!
+E: The fish smells bad — it's [gone off|gone on|gone out]. § Рыба плохо пахнет — испортилась.
+E: My sister and I [get on|get off|get on to] really well. § Мы с сестрой отлично ладим.
+T: [Hold on|Hold off|Hold up on] a minute — I'm coming. § Подожди минутку — иду.
+T: The smoke alarm [went off|went on|went out] when I was cooking. § Пожарная сигнализация сработала, когда я готовил.
+why: get on with — продолжать заниматься (после перерыва); go on to do — перейти к следующему.
+A: Stop talking and [get on with|get off with|get on] your work. § Хватит болтать, займись работой.
+A: After the intro, she [went on to|went on|went off to] talk about prices. § После вступления она перешла к ценам.
+B: Let's [get on with|get off with|get on] the meeting. § Давайте продолжим совещание.
+B: He studied law and [went on to|went on|went off to] become a judge. § Он изучал право, а потом стал судьёй.
+W: I need to [get on with|get off with|get on] my essay. § Мне нужно заняться эссе.
+W: She [went on to|went on|went off to] win three medals. § Потом она завоевала три медали.
+S: Dad: No problem. We'll go back, then [get on with|get off with|get on] the journey. § Папа: Не страшно. Вернёмся, потом продолжим путь.
+T: OK, let's [get on with|get off with|get on] the cleaning. § Ладно, давайте продолжим уборку.
+T: He started as a waiter and [went on to|went on|went off to] open his own restaurant. § Он начинал официантом, а потом открыл свой ресторан.
+
+[142]
+@ A cooking show. Chef Oleg prepares a soup while talking to the audience. | Кулинарное шоу. Шеф Олег готовит суп и общается со зрителями.
+why: up = вверх, down = вниз: stand up / sit down, pick up / put down.
+A: Please [sit down|sit up|sit on]. § Садитесь, пожалуйста.
+A: Can you [pick up|pick down|pick on] that spoon? § Можешь поднять ту ложку?
+B: [Put down|Put up|Put on] the knife carefully. § Аккуратно положи нож.
+B: Everyone [stood up|stood down|stood on] when she came in. § Все встали, когда она вошла.
+W: He [picked up|picked down|picked on] the baby. § Он взял малыша на руки.
+W: [Put down|Put up|Put on] your bags and relax. § Поставь сумки и расслабься.
+S: Oleg: First, [cut up|cut down|cut on] the onions. § Олег: Сначала нарежьте лук.
+E: Don't [lie down|lie up|lie on] on the wet grass. § Не ложись на мокрую траву.
+E: She [looked up|looked down|looked on] from her book. § Она подняла глаза от книги.
+why: turn up / down — громче / тише (звук, газ); slow down — замедлиться.
+A: [Turn up|Turn down|Turn off up] the heat a bit. § Сделай огонь чуть сильнее.
+A: Could you [turn down|turn up|turn on down] the music? § Можешь сделать музыку потише?
+B: [Slow down|Slow up|Slow off] — there's ice on the road. § Притормози — на дороге лёд.
+B: [Turn the radio up|Turn up the radio up|Turn the radio on up] — I love this song! § Сделай радио погромче — обожаю эту песню!
+W: Please [turn down|turn up|turn on down] the TV — the baby is asleep. § Сделай телевизор потише — малыш спит.
+W: The bus [slowed down|slowed up|slowed off] at the corner. § Автобус замедлился на повороте.
+S: Oleg: Now [turn down|turn up|turn on down] the heat and let it cook for ten minutes. § Олег: Теперь убавьте огонь и варите десять минут.
+E: The train [slowed down|slowed up|slowed off] and stopped. § Поезд замедлился и остановился.
+E: I can't hear — [turn it up|turn up it|turn it on up]. § Не слышно — сделай погромче.
+why: calm down — успокоиться; cut down (on) — сократить; break down — сломаться; let down — подвести.
+A: [Calm down|Calm up|Calm off] — it's only a small fire. § Успокойся — это просто маленький огонь.
+A: I'm trying to [cut down on|cut down|cut up on] sweets this month. § В этом месяце я стараюсь есть меньше сладкого.
+B: The fridge [broke down|broke up|broke off] last night. § Холодильник сломался прошлой ночью.
+B: Don't [let me down|let down me|let me up] — I'm counting on you. § Не подведи меня — я на тебя рассчитываю.
+W: You should [cut down on|cut down|cut up on] coffee. § Тебе стоит пить меньше кофе.
+W: The kids finally [calmed down|calmed up|calmed off]. § Дети наконец успокоились.
+S: Guest: What if it burns? — Oleg: [Calm down|Calm up|Calm off]! It won't burn on low heat. § Гостья: А если пригорит? — Олег: Спокойно! На слабом огне не пригорит.
+E: Our car [broke down|broke up|broke off] in the desert. § Наша машина сломалась в пустыне.
+E: He promised to help, but he [let us down|let down us|let us up]. § Он обещал помочь, но подвёл нас.
+T: I've [cut down on|cut down|cut up on] meat. § Я стал есть меньше мяса.
+T: [Calm down|Calm up|Calm off] and tell me what happened. § Успокойся и расскажи, что случилось.
+why: write down — записать; turn down — отказать (предложение); knock / pull down — снести.
+A: [Write down|Write up down|Write off] the recipe. § Запишите рецепт.
+A: She [turned down|turned up|turned off] the offer from the bank. § Она отказалась от предложения банка.
+B: They [knocked down|knocked up|knocked off] the old cinema. § Старый кинотеатр снесли.
+B: Can you [write down|write up down|write off] your number? § Запишешь свой номер?
+W: He asked her out, but she [turned him down|turned down him|turned him up]. § Он пригласил её на свидание, но она отказала.
+W: The old factory was [pulled down|pulled up|pulled off] last year. § Старую фабрику снесли в прошлом году.
+S: Oleg: And don't forget to [write down|write up down|write off] the ingredients! § Олег: И не забудьте записать ингредиенты!
+T: I [wrote down|wrote up down|wrote off] his address. § Я записал его адрес.
+T: They [turned down|turned up|turned off] our offer. § Они отклонили наше предложение.
+
+[143]
+@ A career talk at a school. A guest, Nadia, tells students about her life. | Беседа о профессиях в школе. Гостья Надя рассказывает ученикам о своей жизни.
+why: grow up — вырасти; bring up — воспитать / поднять тему.
+A: I [grew up|grew on|grew out] in a fishing town. § Я выросла в рыбацком городке.
+A: She was [brought up|brought on|brought out] by her grandmother. § Её воспитала бабушка.
+B: What do you want to be when you [grow up|grow on|grow out]? § Кем ты хочешь стать, когда вырастешь?
+B: Don't [bring up|bring on|bring out] politics at dinner. § Не заводи разговор о политике за ужином.
+W: They [brought up|brought on|brought out] three children. § Они вырастили троих детей.
+W: Where did you [grow up|grow on|grow out]? § Где ты вырос?
+S: Nadia: I [grew up|grew on|grew out] near Lake Baikal. § Надя: Я выросла у Байкала.
+E: He [grew up|grew on|grew out] in a big family. § Он вырос в большой семье.
+E: She [brought up|brought on|brought out] an interesting point. § Она подняла интересный вопрос.
+why: take up — начать (хобби); give up — бросить (привычку, попытку).
+A: I [took up|took on|took off] yoga last year. § В прошлом году я начала заниматься йогой.
+A: Don't [give up|give in up|give off]! You can do it. § Не сдавайся! У тебя получится.
+B: He [gave up|gave in up|gave off] smoking. § Он бросил курить.
+B: Why don't you [take up|take on|take off] a sport? § Почему бы тебе не заняться спортом?
+W: She [took up|took on|took off] painting after she retired. § На пенсии она начала рисовать.
+W: I've [given up|given in up|given off] sugar. § Я отказался от сахара.
+S: Nadia: At fifteen I [took up|took on|took off] diving. § Надя: В пятнадцать я начала заниматься дайвингом.
+E: I'm thinking of [taking up|taking on|taking off] the guitar. § Я думаю начать играть на гитаре.
+E: Never [give up|give in up|give off] your dreams. § Никогда не отказывайся от своей мечты.
+why: turn up / show up — прийти, появиться; come up — возникнуть (проблема, вопрос).
+A: Only five people [turned up|turned on|turned out up] for the meeting. § На собрание пришли всего пять человек.
+A: Something [came up|came on|came off] at work, so I'll be late. § На работе кое-что возникло, так что я опоздаю.
+B: He [showed up|showed on|showed off up] an hour late. § Он появился на час позже.
+B: The same question [came up|came on|came off] again. § Снова возник тот же вопрос.
+W: She didn't [turn up|turn on|turn out up] for the interview. § Она не пришла на собеседование.
+W: A problem has [come up|come on|come off]. § Возникла проблема.
+S: Nadia: And then a job [came up|came on|came off] at a diving school in Egypt. § Надя: А потом подвернулась работа в школе дайвинга в Египте.
+E: Guess who [turned up|turned on|turned out up] at my party! § Угадай, кто пришёл ко мне на вечеринку!
+E: Call me if anything [comes up|comes on|comes off]. § Позвони, если что-то случится.
+T: Many guests [showed up|showed on|showed off up] without an invitation. § Много гостей пришло без приглашения.
+T: Your name [came up|came on|came off] in our conversation. § Твоё имя всплыло в нашем разговоре.
+why: set up — основать; make up — выдумать / помириться; look up to — уважать; keep up (with) — не отставать.
+A: She [set up|set on|set out up] her own company. § Она основала свою компанию.
+A: Stop [making up|making on|making out up] stories! § Хватит выдумывать истории!
+B: I've always [looked up to|looked up|looked on to] my older brother. § Я всегда уважал старшего брата.
+B: Walk slower — I can't [keep up|keep on up|keep off]. § Иди помедленнее — я не успеваю.
+W: They [set up|set on|set out up] a small café. § Они открыли маленькое кафе.
+W: They argued but soon [made up|made on|made out up]. § Они поссорились, но скоро помирились.
+S: Nadia: Later I [set up|set on|set out up] my own school there. § Надя: Позже я открыла там свою школу.
+T: He [made up|made on|made out up] an excuse. § Он придумал отговорку.
+T: Kids often [look up to|look up|look on to] their teachers. § Дети часто равняются на своих учителей.
+
+[144]
+@ After a big party. Housemates Liza and Vova clean up the next morning. | После большой вечеринки. Соседи Лиза и Вова убираются на следующее утро.
+why: up = до конца, полностью: use up, eat up, drink up, clean up, tidy up.
+A: Who [ate up|ate on|ate off] all the cake? § Кто съел весь торт?
+A: Let's [clean up|clean on|clean off up] this mess. § Давай уберём этот бардак.
+B: We've [used up|used on|used off] all the paper towels. § Мы извели все бумажные полотенца.
+B: [Tidy up|Tidy on|Tidy off] your room! § Прибери свою комнату!
+W: [Drink up|Drink on|Drink off up] — it's time to go. § Допивай — пора идти.
+W: I've [used up|used on|used off] all my holiday. § Я израсходовал весь отпуск.
+S: Liza: Wow. Who's going to [clean up|clean on|clean off up] all this? § Лиза: Ого. Кто будет всё это убирать?
+E: [Eat up|Eat on|Eat off up] your vegetables. § Доедай овощи.
+E: We [tidied up|tidied on|tidied off] before the guests came. § Мы прибрались до прихода гостей.
+why: wash up — помыть посуду; do up — застегнуть / отремонтировать; fix up — устроить, починить.
+A: I'll [wash up|wash on|wash off up] if you dry. § Я помою посуду, если ты вытрешь.
+A: [Do up|Do on|Do off] your coat — it's cold. § Застегни пальто — холодно.
+B: They're [doing up|doing on|doing off] an old house. § Они ремонтируют старый дом.
+B: Whose turn is it to [wash up|wash on|wash off up]? § Чья очередь мыть посуду?
+W: Can you help me [do up|do on|do off] my dress? § Поможешь застегнуть платье?
+W: We [fixed up|fixed on|fixed off] the old bike. § Мы привели в порядок старый велосипед.
+S: Vova: OK. I'll [wash up|wash on|wash off up], you take out the rubbish. § Вова: Ладно. Я помою посуду, а ты вынеси мусор.
+E: He [did up|did on|did off] his shoelaces. § Он завязал шнурки.
+E: Let's [wash up|wash on|wash off up] before we go to bed. § Давай помоем посуду перед сном.
+why: end up — в итоге оказаться; split up / break up — расстаться; cheer up — подбодрить(ся).
+A: We [ended up|ended on|ended off] dancing till 4 a.m. § В итоге мы танцевали до четырёх утра.
+A: Anna and Max have [split up|split on|split off up]. § Анна и Макс расстались.
+B: [Cheer up|Cheer on up|Cheer off]! It's only one bad mark. § Не грусти! Это всего одна плохая оценка.
+B: He [ended up|ended on|ended off] sleeping on the sofa. § В итоге он спал на диване.
+W: They [broke up|broke down|broke off up] after five years. § Они расстались через пять лет.
+W: A good film always [cheers me up|cheers up me|cheers me on up]. § Хороший фильм всегда поднимает мне настроение.
+S: Liza: Fine. By the way, did you see that Katya and Ilya [split up|split on|split off up] last night? § Лиза: Хорошо. Кстати, ты видел, что Катя с Ильёй вчера расстались?
+E: We [ended up|ended on|ended off] in a strange bar. § В итоге мы оказались в каком-то странном баре.
+E: Let's take her out to [cheer her up|cheer up her|cheer her on up]. § Давай сводим её куда-нибудь, чтобы подбодрить.
+T: I [ended up|ended on|ended off] paying for everyone. § В итоге я заплатил за всех.
+T: My parents [broke up|broke down|broke off up] when I was ten. § Мои родители расстались, когда мне было десять.
+why: look up — найти (в словаре, интернете); mix up — перепутать; make up for — возместить.
+A: [Look up|Look on|Look off up] the word in the dictionary. § Посмотри слово в словаре.
+A: I always [mix up|mix on|mix off] the twins. § Я всегда путаю близнецов.
+B: I [looked up|looked on|looked off up] the train times online. § Я посмотрел расписание поездов в интернете.
+B: Sorry, I [mixed up|mixed on|mixed off] the dates. § Извини, я перепутал даты.
+W: Can you [look up|look on|look off up] the address? § Можешь найти адрес?
+W: Don't [mix up|mix on|mix off] the keys. § Не перепутай ключи.
+S: Vova: No! Oh, I think I [mixed up|mixed on|mixed off] their names all evening! § Вова: Нет! Ой, кажется, я весь вечер путал их имена!
+T: I'll [look up|look on|look off up] the recipe. § Я поищу рецепт.
+T: They [mixed up|mixed on|mixed off] our orders. § Они перепутали наши заказы.
+
+[145]
+@ Spring cleaning. Mum and her son Danya sort out the flat. | Весенняя уборка. Мама и сын Даня разбирают квартиру.
+why: away = прочь: go away, run away, throw away, put away, give away.
+A: [Throw away|Throw back|Throw out away] those old magazines. § Выброси эти старые журналы.
+A: [Put away|Put back away|Put off] your toys, please. § Убери игрушки, пожалуйста.
+B: We [gave away|gave back away|gave off] all the baby clothes. § Мы раздали всю детскую одежду.
+B: [Go away|Go back away|Go off away] — I'm busy! § Уйди — я занят!
+W: The cat [ran away|ran back away|ran off away] when it saw the dog. § Кошка убежала, увидев собаку.
+W: Don't [throw away|throw back|throw out away] the box — we need it. § Не выбрасывай коробку — она нам нужна.
+S: Mum: Danya, let's [throw away|throw back|throw out away] everything you don't use. § Мама: Даня, давай выбросим всё, чем ты не пользуешься.
+E: [Put away|Put back away|Put off] the dishes when they're dry. § Убери посуду, когда высохнет.
+E: She [gave away|gave back away|gave off] her old books to the library. § Она отдала свои старые книги в библиотеку.
+why: back = назад: come / go back, give back, take back (в магазин), call back, pay back.
+A: I'll [call you back|call back you|call you away] in five minutes. § Я перезвоню тебе через пять минут.
+A: Can I [take this back|take back this|take this away back]? It's too small. § Можно вернуть это? Мне мало.
+B: When are you [coming back|coming away|coming off back]? § Когда ты вернёшься?
+B: Please [give me back|give back me|give me away] my pen. § Верни мне, пожалуйста, ручку.
+W: I'll [pay you back|pay back you|pay you away] on Friday. § Я верну тебе деньги в пятницу.
+W: We [went back|went away back|went off back] to the same hotel. § Мы вернулись в тот же отель.
+S: Danya: OK. But I'm keeping my old guitar — I want to [go back|go away back|go off back] to playing. § Даня: Ладно. Но старую гитару я оставлю — хочу снова начать играть.
+E: I'll [ring you back|ring back you|ring you away] later. § Я перезвоню тебе позже.
+E: When did you [get back|get away back|get off back] from Spain? § Когда ты вернулся из Испании?
+why: put back — положить на место; look back (on) — вспоминать; get away (with) — сбежать / остаться безнаказанным.
+A: [Put the books back|Put back the books back|Put the books away back] on the shelf. § Поставь книги обратно на полку.
+A: When I [look back on|look back|look on back] my childhood, I smile. § Когда я вспоминаю детство, я улыбаюсь.
+B: The thief [got away|got back|got away back]. § Вор скрылся.
+B: You won't [get away with|get away|get back with] it! § Это тебе так не сойдёт!
+W: [Put it back|Put back it|Put it away back] where you found it. § Положи туда, где взял.
+W: I often [look back on|look back|look on back] my school years. § Я часто вспоминаю школьные годы.
+S: Mum: Good idea. And [put the photos back|put back the photos back|put the photos away back] in the album. § Мама: Хорошая мысль. И положи фотографии обратно в альбом.
+E: He cheated, but he [got away with|got away|got back with] it. § Он жульничал, но ему это сошло с рук.
+E: Please [put the milk back|put back the milk back|put the milk away back] in the fridge. § Пожалуйста, поставь молоко обратно в холодильник.
+T: The robbers [got away|got back|got away back] in a car. § Грабители скрылись на машине.
+T: [Put the chair back|Put back the chair back|Put the chair away back] — Grandpa sits there. § Поставь стул на место — там сидит дедушка.
+why: turn away — отвернуться / не пустить; turn back — повернуть назад; walk / drive away — уйти / уехать.
+A: The club [turned us away|turned away us|turned us back away] — it was full. § Нас не пустили в клуб — там было полно.
+A: It started to snow, so we [turned back|turned away back|turned off back]. § Пошёл снег, и мы повернули назад.
+B: He said goodbye and [walked away|walked back away|walked off away]. § Он попрощался и ушёл.
+B: The road was closed, so we had to [turn back|turn away back|turn off back]. § Дорога была закрыта, и нам пришлось повернуть назад.
+W: She [turned away|turned back away|turned off away] and started to cry. § Она отвернулась и заплакала.
+W: The car [drove away|drove back away|drove off away] fast. § Машина быстро уехала.
+S: Danya: Look, a photo from our trip — when we [turned back|turned away back|turned off back] because of the rain! § Даня: Смотри, фото из нашей поездки — когда мы повернули назад из-за дождя!
+T: The guard [turned them away|turned away them|turned them back away]. § Охранник их не пустил.
+T: We were tired, so we [turned back|turned away back|turned off back]. § Мы устали и повернули назад.
