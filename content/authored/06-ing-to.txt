@@ -404,3 +404,318 @@ W: He [was used to|used to|was use to] criticism. § Он привык к кри
 S: Mum: Well, you [weren't used to|didn't use to|weren't use to] the sun either, and look at you now. § Мама: Ну, к солнцу ты тоже не привык, а посмотри на себя сейчас.
 T: I [wasn't used to|didn't use to|wasn't use to] the food at first. § Сначала я не привык к еде.
 T: They [were used to|used to|were use to] hard work. § Они привыкли к тяжёлой работе.
+
+[62]
+@ A small team meeting after a failed product launch. | Небольшая планёрка после неудачного запуска продукта.
+why: apologise for / thank somebody for / blame somebody for + -ing — за что извиняемся или благодарим.
+A: I apologise for [being|be|to be](be) late. § Прошу прощения за опоздание.
+A: Thanks for [helping|help|to help](help) me yesterday. § Спасибо, что помог мне вчера.
+B: She thanked us for [coming|come|to come](come). § Она поблагодарила нас за то, что пришли.
+B: He apologised for [forgetting|forget|to forget](forget) my birthday. § Он извинился, что забыл про мой день рождения.
+W: They blamed me for [losing|lose|to lose](lose) the keys. § Они обвинили меня в том, что я потерял ключи.
+W: I want to thank you for [listening|listen|to listen](listen). § Хочу поблагодарить вас за внимание.
+S: Manager: First, I want to apologise for [changing|change|to change](change) the deadline so often. § Руководитель: Сначала хочу извиниться за то, что так часто менял сроки.
+E: We apologise for [keeping|keep|to keep](keep) you waiting. § Приносим извинения за ожидание.
+E: Thank you for [sending|send|to send](send) the photos. § Спасибо, что прислал фотографии.
+why: insist on / succeed in / think of + -ing — глагол + постоянный предлог + -ing.
+A: He insisted on [paying|pay|to pay](pay) for dinner. § Он настоял на том, чтобы заплатить за ужин.
+A: Did you succeed in [finding|find|to find](find) a flat? § Тебе удалось найти квартиру?
+B: We're thinking of [moving|move|to move](move) abroad. § Мы подумываем о переезде за границу.
+B: She insisted on [driving|drive|to drive](drive) me home. § Она настояла на том, чтобы отвезти меня домой.
+W: They succeeded in [getting|get|to get](get) tickets for the final. § Им удалось достать билеты на финал.
+W: I'm thinking of [taking|take|to take](take) a week off. § Я подумываю взять неделю отпуска.
+S: Anya: Honestly, we succeeded in [finishing|finish|to finish](finish) on time — the problem was marketing. § Аня: Честно говоря, мы успели закончить вовремя — проблема была в маркетинге.
+E: My son insists on [wearing|wear|to wear](wear) shorts in winter. § Сын упорно ходит в шортах зимой.
+E: Have you thought of [asking|ask|to ask](ask) for a raise? § Ты не думал попросить прибавку?
+why: stop / prevent somebody from + -ing — не дать сделать; accuse somebody of + -ing — обвинить в чём-то.
+A: The rain prevented us from [playing|play|to play](play). § Дождь помешал нам сыграть.
+A: She accused him of [lying|lie|to lie](lie). § Она обвинила его во лжи.
+B: Nothing can stop me from [trying|try|to try](try) again. § Ничто не помешает мне попробовать снова.
+B: They accused the company of [hiding|hide|to hide](hide) the truth. § Они обвинили компанию в сокрытии правды.
+W: A fence stops the dog from [running|run|to run](run) away. § Забор не даёт собаке убежать.
+W: He was accused of [stealing|steal|to steal](steal) a car. § Его обвинили в угоне машины.
+S: Dima: But nobody stopped us from [launching|launch|to launch](launch) without proper tests. § Дима: Но никто не помешал нам выпустить продукт без нормальных тестов.
+E: The noise from the bar prevented me from [sleeping|sleep|to sleep](sleep). § Шум из бара не дал мне уснуть.
+E: Are you accusing me of [cheating|cheat|to cheat](cheat)? § Ты обвиняешь меня в жульничестве?
+T: Bad weather stopped the plane from [landing|land|to land](land). § Из-за плохой погоды самолёт не смог приземлиться.
+T: She was accused of [taking|take|to take](take) money from the till. § Её обвинили в том, что она взяла деньги из кассы.
+why: feel like + -ing — «хочется»; congratulate somebody on + -ing — поздравить с чем-то.
+A: I don't feel like [cooking|cook|to cook](cook) tonight. § Сегодня мне не хочется готовить.
+A: We congratulated her on [passing|pass|to pass](pass) her exams. § Мы поздравили её со сдачей экзаменов.
+B: Do you feel like [going|go|to go](go) for a swim? § Хочешь пойти поплавать?
+B: I congratulated him on [getting|get|to get](get) the job. § Я поздравил его с новой работой.
+W: She didn't feel like [talking|talk|to talk](talk). § Ей не хотелось разговаривать.
+W: Let me congratulate you on [winning|win|to win](win)! § Позвольте поздравить вас с победой!
+S: Manager: Fair point. Does anyone feel like [writing|write|to write](write) a list of lessons learned? § Руководитель: Справедливо. Кто-нибудь хочет составить список выводов?
+T: I feel like [having|have|to have](have) a pizza. § Мне хочется пиццы.
+T: They congratulated us on [buying|buy|to buy](buy) a house. § Они поздравили нас с покупкой дома.
+
+[63]
+@ Saturday shopping that goes wrong. Ira and her sister Zhenya are at a mall. | Неудачный субботний шопинг. Ира и её сестра Женя в торговом центре.
+why: There's no point (in) + -ing — «нет смысла»; it's no use + -ing — «бесполезно».
+A: There's no point in [arguing|argue|to argue](argue) with the referee. § Нет смысла спорить с судьёй.
+A: It's no use [crying|cry|to cry](cry) about it now. § Сейчас уже бесполезно плакать об этом.
+B: There's no point [waiting|wait|to wait](wait) any longer. § Больше ждать нет смысла.
+B: It's no use [calling|call|to call](call) her — she's on a plane. § Звонить ей бесполезно — она в самолёте.
+W: There's no point in [buying|buy|to buy](buy) a car if you never drive. § Нет смысла покупать машину, если ты никогда не водишь.
+W: It's no use [trying|try|to try](try) to fix it yourself. § Бесполезно пытаться починить это самому.
+S: Ira: There's no point in [looking|look|to look](look) for a dress here — it's all too expensive. § Ира: Нет смысла искать здесь платье — тут всё слишком дорого.
+E: There's no point [complaining|complain|to complain](complain). § Нет смысла жаловаться.
+E: It's no use [shouting|shout|to shout](shout) — nobody can hear you. § Кричать бесполезно — тебя никто не слышит.
+why: it's (not) worth + -ing — «стоит / не стоит делать».
+A: The museum is worth [visiting|visit|to visit](visit). § Музей стоит посетить.
+A: It's not worth [taking|take|to take](take) a taxi — it's very close. § Брать такси не стоит — это очень близко.
+B: Is this film worth [watching|watch|to watch](watch)? § Этот фильм стоит смотреть?
+B: It's worth [checking|check|to check](check) the price online first. § Стоит сначала проверить цену в интернете.
+W: The book is worth [reading|read|to read](read) twice. § Эту книгу стоит прочитать дважды.
+W: It isn't worth [repairing|repair|to repair](repair) that old phone. § Тот старый телефон не стоит чинить.
+S: Zhenya: OK, but the shoe shop upstairs is worth [trying|try|to try](try). § Женя: Ладно, но обувной наверху стоит проверить.
+E: Is it worth [booking|book|to book](book) in advance? § Стоит бронировать заранее?
+E: That restaurant isn't worth [going|go|to go](go) to. § В тот ресторан не стоит ходить.
+why: have trouble / difficulty + -ing — с трудом что-то делать.
+A: I had trouble [finding|find|to find](find) the entrance to your building. § Я с трудом нашёл вход в твой дом.
+A: She has difficulty [sleeping|sleep|to sleep](sleep) at night. § Ей трудно засыпать по ночам.
+B: Did you have any trouble [getting|get|to get](get) here? § У тебя были трудности с тем, чтобы добраться сюда?
+B: He's having trouble [understanding|understand|to understand](understand) the new system. § Ему трудно разобраться в новой системе.
+W: We had difficulty [parking|park|to park](park) near the centre. § Нам было трудно припарковаться у центра.
+W: I have trouble [remembering|remember|to remember](remember) passwords. § Мне трудно запоминать пароли.
+S: Ira: Fine. But we had trouble [parking|park|to park](park), so let's not stay long. § Ира: Ладно. Но нам и так было трудно припарковаться, давай не задерживаться.
+E: Many students have difficulty [pronouncing|pronounce|to pronounce](pronounce) this word. § Многим студентам трудно произносить это слово.
+E: I had trouble [opening|open|to open](open) the window. § Я с трудом открыл окно.
+T: Old people sometimes have difficulty [using|use|to use](use) apps. § Пожилым людям иногда трудно пользоваться приложениями.
+T: We had trouble [finding|find|to find](find) a hotel. § Мы с трудом нашли отель.
+why: spend / waste time (money) + -ing — потратить время на что-то; go + -ing — заняться активностью (go shopping).
+A: I spent the whole morning [cleaning|clean|to clean](clean). § Я всё утро убирался.
+A: Don't waste time [worrying|worry|to worry](worry) about it. § Не трать время на переживания.
+B: We go [skiing|ski|to ski](ski) every February. § Каждый февраль мы ездим кататься на лыжах.
+B: He spends a lot of money [buying|buy|to buy](buy) clothes. § Он тратит много денег на одежду.
+W: Let's go [swimming|swim|to swim](swim) on Sunday. § Давай в воскресенье пойдём поплавать.
+W: She wasted an hour [looking|look|to look](look) for her glasses. § Она потратила час на поиски очков.
+S: Zhenya: Agreed. We've already spent two hours [walking|walk|to walk](walk) around. § Женя: Согласна. Мы уже два часа тут ходим.
+T: I spent the evening [watching|watch|to watch](watch) old films. § Я провёл вечер за старыми фильмами.
+T: They went [shopping|shop|to shop](shop) after lunch. § После обеда они пошли по магазинам.
+
+[64]
+@ Kirill explains to his flatmate why he's packing so much for a business trip. | Кирилл объясняет соседу по квартире, зачем он берёт столько вещей в командировку.
+why: to + глагол — цель действия: I went out to buy bread («чтобы»).
+A: I went to the bank [to get|for get|for getting](get) some cash. § Я пошёл в банк, чтобы снять наличные.
+A: She called [to say|for say|for saying](say) she'd be late. § Она позвонила, чтобы сказать, что опоздает.
+B: We stopped [to have|for have|for having](have) lunch. § Мы остановились, чтобы пообедать.
+B: He's saving money [to buy|for buy|for buying](buy) a car. § Он копит деньги на машину.
+W: I opened the window [to let|for let|for letting](let) some air in. § Я открыл окно, чтобы впустить свежего воздуха.
+W: They came [to see|for see|for seeing](see) the new baby. § Они пришли посмотреть на малыша.
+S: Kirill: I'm taking a suit [to wear|for wear|for wearing](wear) at the client meeting. § Кирилл: Беру костюм, чтобы надеть на встречу с клиентом.
+E: She went to Italy [to study|for study|for studying](study) art. § Она поехала в Италию изучать искусство.
+E: I use this app [to learn|for learn|for learning](learn) new words. § Я пользуюсь этим приложением, чтобы учить новые слова.
+why: for + существительное — цель-предмет: go out for a walk, come for dinner.
+A: Let's go out [for a walk|to a walk|for walk]. § Давай выйдем прогуляться.
+A: They invited us [for dinner|to dinner for|for a dinner to]. § Они пригласили нас на ужин.
+B: I'm going to the shop [for some milk|to some milk|for milk to]. § Я иду в магазин за молоком.
+B: We stopped [for a coffee|to a coffee|for coffee to]. § Мы остановились выпить кофе.
+W: He went to the doctor [for a check-up|to a check-up|for check-up]. § Он пошёл к врачу на осмотр.
+W: Can you come in [for an interview|to an interview for|for interview] on Monday? § Можете прийти на собеседование в понедельник?
+S: Flatmate: And the trainers? — Kirill: They're [for the gym|to the gym for|for gym] at the hotel. § Сосед: А кроссовки? — Кирилл: Это для спортзала в отеле.
+E: We went to Spain [for a holiday|to a holiday|for holiday]. § Мы поехали в Испанию в отпуск.
+E: She came round [for a chat|to a chat|for chat]. § Она зашла поболтать.
+why: so that + can/could/will/would — цель, когда у второй части своё подлежащее.
+A: Speak louder [so that everyone can|so that everyone could to|for everyone can] hear you. § Говори громче, чтобы все тебя слышали.
+A: I left early [so that I wouldn't|so that I don't|for not] miss the train. § Я вышел пораньше, чтобы не опоздать на поезд.
+B: Write it down [so that you won't|so that you wouldn't to|for not] forget. § Запиши, чтобы не забыть.
+B: We whispered [so that we wouldn't|so that we don't|for not] wake the baby. § Мы шептались, чтобы не разбудить малыша.
+W: I'll give you my number [so that you can|so that you could to|for you can] call me. § Я дам тебе свой номер, чтобы ты мог мне позвонить.
+W: She took a taxi [so that she wouldn't|so that she doesn't|for not] be late. § Она взяла такси, чтобы не опоздать.
+S: Kirill: And a charger for the car [so that I can|so that I could to|for I can] work on the way. § Кирилл: И зарядку для машины, чтобы работать по дороге.
+E: Put the milk in the fridge [so that it won't|so that it wouldn't to|for not] go off. § Убери молоко в холодильник, чтобы оно не испортилось.
+E: He moved closer [so that he could|so that he can to|for he could] see better. § Он подвинулся ближе, чтобы лучше видеть.
+T: I set two alarms [so that I wouldn't|so that I don't|for not] oversleep. § Я поставил два будильника, чтобы не проспать.
+T: Let's leave now [so that we can|so that we could to|for we can] get good seats. § Давай выйдем сейчас, чтобы занять хорошие места.
+why: in order to / so as not to — более официальная цель; отрицание: so as not to.
+A: We left early [so as not to|so as to not|for not to] get stuck in traffic. § Мы выехали рано, чтобы не застрять в пробке.
+A: She studied hard [in order to|in order for|for to] pass the exam. § Она усердно занималась, чтобы сдать экзамен.
+B: He spoke quietly [so as not to|so as to not|for not to] disturb anyone. § Он говорил тихо, чтобы никому не мешать.
+B: They moved to the city [in order to|in order for|for to] find work. § Они переехали в город, чтобы найти работу.
+W: I took notes [so as not to|so as to not|for not to] forget anything. § Я делал заметки, чтобы ничего не забыть.
+W: The road was closed [in order to|in order for|for to] repair it. § Дорогу закрыли, чтобы отремонтировать её.
+S: Flatmate: Smart. I'd take snacks too, [so as not to|so as to not|for not to] spend money at the airport. § Сосед: Умно. Я бы взял ещё перекус, чтобы не тратиться в аэропорту.
+T: Turn the music down [so as not to|so as to not|for not to] wake the neighbours. § Сделай музыку тише, чтобы не разбудить соседей.
+T: We got up at five [in order to|in order for|for to] see the sunrise. § Мы встали в пять, чтобы увидеть рассвет.
+
+[65]
+@ Lena's first visit to her boyfriend Artem's parents. | Первый визит Лены к родителям её парня Артёма.
+why: It's easy / hard / nice + to … — оценка действия: It's easy to make mistakes.
+A: It's easy [to get|getting|get](get) lost in this city. § В этом городе легко заблудиться.
+A: It was hard [to say|saying|say](say) goodbye. § Было тяжело прощаться.
+B: It's nice [to meet|meeting|meet](meet) you at last. § Приятно наконец с тобой познакомиться.
+B: It's dangerous [to swim|swimming|swim](swim) here. § Здесь опасно плавать.
+W: It's important [to drink|drinking|drink](drink) enough water. § Важно пить достаточно воды.
+W: It was impossible [to sleep|sleeping|sleep](sleep) with that noise. § С таким шумом было невозможно уснуть.
+S: Mother: Lena, it's lovely [to have|having|have](have) you here. § Мама: Лена, как приятно, что вы к нам пришли.
+E: It's difficult [to find|finding|find](find) a cheap flat here. § Здесь трудно найти дешёвую квартиру.
+E: It isn't safe [to walk|walking|walk](walk) alone at night. § Ночью небезопасно ходить одному.
+why: He is easy to talk to — подлежащее — тот, с кем действие легко; it в конце не нужен.
+A: Your dad is easy [to talk to|to talk to him|talking to](talk to). § С твоим папой легко общаться.
+A: This book is hard [to put down|to put it down|putting down](put down). § От этой книги трудно оторваться.
+B: The instructions are difficult [to follow|to follow them|following](follow). § Инструкциям трудно следовать.
+B: My boss is impossible [to please|to please him|pleasing](please). § На моего начальника невозможно угодить.
+W: This word is hard [to pronounce|to pronounce it|pronouncing](pronounce). § Это слово трудно произнести.
+W: The house was easy [to find|to find it|finding](find). § Дом было легко найти.
+S: Lena: Thank you. Artem said you were very easy [to get on with|to get on with you|getting on with](get on with). § Лена: Спасибо. Артём говорил, что с вами очень легко найти общий язык.
+E: This app is easy [to use|to use it|using](use). § Этим приложением легко пользоваться.
+E: The film was hard [to understand|to understand it|understanding](understand). § Фильм было трудно понять.
+why: It's nice / kind / silly of you to … — оценка поступка человека.
+A: It's very kind [of you to help|for you to help|of you helping](help) us. § Очень мило с вашей стороны нам помочь.
+A: It was silly [of me to forget|for me to forget|of me forgetting](forget) my keys. § Глупо с моей стороны было забыть ключи.
+B: It was nice [of them to invite|for them to invite|of them inviting](invite) us. § Мило с их стороны было нас пригласить.
+B: That was brave [of her to say|for her to say|of her saying](say) no. § Смело с её стороны было отказаться.
+W: It's generous [of you to pay|for you to pay|of you paying](pay). § Щедро с твоей стороны заплатить.
+W: It was rude [of him to leave|for him to leave|of him leaving](leave) without a word. § Грубо с его стороны было уйти, не сказав ни слова.
+S: Father: That's very kind [of you to say|for you to say|of you saying](say). Sit down, please. § Папа: Очень мило с вашей стороны. Садитесь, пожалуйста.
+E: It was careless [of me to leave|for me to leave|of me leaving](leave) the door open. § С моей стороны было беспечно оставить дверь открытой.
+E: It's sweet [of you to remember|for you to remember|of you remembering](remember). § Как мило, что ты помнишь.
+T: It was clever [of you to book|for you to book|of you booking](book) early. § Умно с твоей стороны было забронировать заранее.
+T: It's kind [of you to offer|for you to offer|of you offering](offer). § Очень любезно с вашей стороны предложить.
+why: sorry / glad / surprised + to … — чувство по поводу события; the first / last / next to …
+A: I'm glad [to hear|hearing|hear](hear) you're feeling better. § Рад слышать, что тебе лучше.
+A: She was the first [to arrive|arriving|arrive](arrive). § Она пришла первой.
+B: We were surprised [to see|seeing|see](see) him there. § Мы удивились, увидев его там.
+B: He was the last [to leave|leaving|leave](leave) the party. § Он последним ушёл с вечеринки.
+W: I'm sorry [to hear|hearing|hear](hear) about your grandfather. § Мне жаль слышать о твоём дедушке.
+W: Who was the next [to speak|speaking|speak](speak)? § Кто выступал следующим?
+S: Lena: I'm really happy [to be|being|be](be) here. § Лена: Я очень рада быть здесь.
+T: I was pleased [to get|getting|get](get) your letter. § Мне было приятно получить твоё письмо.
+T: He was the only one [to notice|noticing|notice](notice) the mistake. § Он был единственным, кто заметил ошибку.
+
+[66]
+@ At a climbing gym. Polina is scared; her instructor Tim encourages her. | Скалодром. Полине страшно, инструктор Тим её подбадривает.
+why: afraid to do — боюсь и поэтому не делаю (сознательно не решаюсь).
+A: I was afraid [to tell|of telling|telling](tell) my parents the truth. § Я боялся сказать родителям правду.
+A: She's afraid [to go|of going|going](go) out alone at night. § Она боится выходить одна ночью.
+B: Don't be afraid [to ask|of asking|asking](ask) questions. § Не бойся задавать вопросы.
+B: He was afraid [to look|of looking|looking](look) down. § Он боялся посмотреть вниз.
+W: Many people are afraid [to speak|of speaking|speaking](speak) in public. § Многие боятся выступать на публике.
+W: I was afraid [to open|of opening|opening](open) the letter. § Я боялся открыть письмо.
+S: Polina: I'm afraid [to let|of letting|letting](let) go of the wall. § Полина: Я боюсь отпустить стену.
+E: The kids were afraid [to swim|of swimming|swimming](swim) in the deep water. § Дети боялись плавать на глубине.
+E: Don't be afraid [to make|of making|making](make) mistakes. § Не бойся ошибаться.
+why: afraid of + -ing — боюсь, что что-то случится само (не по моей воле).
+A: I'm afraid of [falling|to fall|fall](fall) on the ice. § Я боюсь упасть на льду.
+A: She was afraid of [missing|to miss|miss](miss) the last train. § Она боялась опоздать на последний поезд.
+B: He's afraid of [getting|to get|get](get) lost in the forest. § Он боится заблудиться в лесу.
+B: We were afraid of [losing|to lose|lose](lose) our luggage. § Мы боялись потерять багаж.
+W: I'm afraid of [forgetting|to forget|forget](forget) my lines. § Боюсь забыть слова.
+W: The dog is afraid of [being|to be|be](be) left alone. § Собака боится оставаться одна.
+S: Tim: You won't fall. Are you afraid of [slipping|to slip|slip](slip)? The rope holds you. § Тим: Ты не упадёшь. Боишься соскользнуть? Верёвка тебя держит.
+E: She's afraid of [waking|to wake|wake](wake) the baby. § Она боится разбудить малыша.
+E: I was afraid of [being|to be|be](be) late. § Я боялся опоздать.
+why: interested in + -ing — интересуюсь чем-то; interested to hear / know — с интересом узнать.
+A: I'm interested in [learning|to learn|learn](learn) how to bake bread. § Мне интересно научиться печь хлеб.
+A: I'd be interested [to hear|in hearing|hearing](hear) your opinion. § Мне было бы интересно услышать твоё мнение.
+B: Are you interested in [joining|to join|join](join) the club? § Тебе интересно вступить в клуб?
+B: We were interested [to know|in knowing|knowing](know) how the story ended. § Нам было интересно узнать, чем закончилась история.
+W: She's interested in [starting|to start|start](start) her own business. § Ей интересно открыть своё дело.
+W: I was interested [to read|in reading|reading](read) your article. § Мне было интересно прочитать твою статью.
+S: Polina: OK. I'm actually interested in [trying|to try|try](try) the blue route next time. § Полина: Ладно. Вообще-то мне интересно попробовать синюю трассу в следующий раз.
+E: He's not interested in [watching|to watch|watch](watch) football. § Ему неинтересно смотреть футбол.
+E: I'd be interested [to see|in seeing|seeing](see) the results. § Мне было бы интересно посмотреть на результаты.
+T: Are you interested in [buying|to buy|buy](buy) my old bike? § Тебе интересно купить мой старый велосипед?
+T: I was interested [to learn|in learning|learning](learn) that he used to be a pilot. § Мне было интересно узнать, что раньше он был лётчиком.
+why: sorry for / about + -ing — извиняюсь за то, что сделал; sorry to … — сожалею о том, что сейчас происходит.
+A: I'm sorry for [shouting|to shout|shout](shout) at you. § Прости, что накричал на тебя.
+A: Sorry [to bother|for bother|bothering to](bother) you, but can I ask something? § Простите за беспокойство, можно спросить?
+B: She was sorry for [being|to be|be](be) rude. § Ей было стыдно за свою грубость.
+B: I'm sorry [to hear|for hear|hearing to](hear) that your flight was cancelled. § Жаль слышать, что твой рейс отменили.
+W: He apologised and said he was sorry for [breaking|to break|break](break) the cup. § Он извинился и сказал, что ему жаль, что разбил чашку.
+W: Sorry [to interrupt|for interrupt|interrupting to](interrupt), but your taxi is here. § Простите, что перебиваю, но ваше такси приехало.
+S: Tim: Great. And sorry for [rushing|to rush|rush](rush) you at the start. § Тим: Отлично. И прости, что торопил тебя в начале.
+T: I'm sorry for [not calling|not to call|not call](not / call) you back. § Прости, что не перезвонил.
+T: Sorry [to keep|for keep|keeping to](keep) you waiting. § Простите, что заставил вас ждать.
+
+[67]
+@ A witness, Mrs Orlova, tells the police what she saw in her street last night. | Свидетельница, госпожа Орлова, рассказывает полиции, что видела вчера вечером на своей улице.
+why: see / hear / watch somebody do — видел действие целиком, от начала до конца.
+A: I saw him [get|to get|got](get) into a black car. § Я видела, как он сел в чёрную машину.
+A: We heard someone [shout|to shout|shouted](shout) "Help!" § Мы услышали, как кто-то крикнул «Помогите!»
+B: She watched the plane [land|to land|landed](land). § Она смотрела, как приземлился самолёт.
+B: Did you see the man [take|to take|took](take) my bag? § Вы видели, как мужчина взял мою сумку?
+W: I heard the door [close|to close|closed](close). § Я услышал, как закрылась дверь.
+W: We watched the sun [go|to go|went](go) down. § Мы смотрели, как садится солнце.
+S: Mrs Orlova: At about ten I saw a man [climb|to climb|climbed](climb) over the fence. § Госпожа Орлова: Около десяти я видела, как мужчина перелез через забор.
+E: I felt something [touch|to touch|touched](touch) my leg. § Я почувствовал, как что-то коснулось моей ноги.
+E: Nobody saw her [leave|to leave|left](leave). § Никто не видел, как она ушла.
+why: see / hear somebody doing — застал действие в процессе, видел только часть.
+A: I saw her [walking|walk|to walk](walk) her dog this morning. § Утром я видел, как она гуляла с собакой.
+A: I could hear the kids [playing|play|to play](play) outside. § Я слышал, как дети играют на улице.
+B: We saw a fox [running|run|to run](run) across the road. § Мы видели, как лиса бежала через дорогу.
+B: Did you notice anyone [standing|stand|to stand](stand) near the car? § Ты не заметил, стоял ли кто-нибудь возле машины?
+W: I heard someone [singing|sing|to sing](sing) in the shower. § Я слышал, как кто-то поёт в душе.
+W: She saw a man [sitting|sit|to sit](sit) on her bench. § Она увидела мужчину, сидящего на её скамейке.
+S: Officer: Did you see anyone [waiting|wait|to wait](wait) for him? § Полицейский: Вы видели, ждал ли его кто-нибудь?
+E: I could smell something [burning|burn|to burn](burn) in the kitchen. § Я почувствовал запах гари на кухне.
+E: We watched the children [building|build|to build](build) a snowman. § Мы смотрели, как дети лепят снеговика.
+why: Сравнение: did (целиком) — doing (в процессе): I saw him fall vs I saw him walking.
+A: I saw the ball [hit|hitting|to hit](hit) the window. § Я видел, как мяч ударил в окно.
+A: I saw him [crossing|cross|to cross](cross) the street, so I waved. § Я увидел, как он переходит улицу, и помахал.
+B: We heard the bomb [explode|exploding|to explode](explode). § Мы услышали, как взорвалась бомба.
+B: When I came in, I found her [crying|cry|to cry](cry). § Когда я вошёл, она плакала.
+W: Did you hear the phone [ring|ringing|to ring](ring) just now? § Ты слышал, как сейчас зазвонил телефон?
+W: I heard them [arguing|argue|to argue](argue) when I passed their door. § Проходя мимо их двери, я слышал, как они ругаются.
+S: Mrs Orlova: Yes. I heard a car engine [running|run|to run](run) the whole time. § Госпожа Орлова: Да. Я всё время слышала, как работает мотор машины.
+E: I watched him [score|scoring|to score](score) the winning goal. § Я видел, как он забил победный гол.
+E: I saw smoke [coming|come|to come](come) from the kitchen. § Я увидел дым, идущий из кухни.
+T: I heard someone [knock|knocking|to knock](knock) twice. § Я услышал, как кто-то постучал два раза.
+T: We saw people [dancing|dance|to dance](dance) in the square. § Мы видели, как люди танцуют на площади.
+why: После see / hear в пассиве to появляется: He was seen to leave. В активе to не нужен.
+A: Everybody saw her [leave|to leave|leaving to](leave) early. § Все видели, как она рано ушла.
+A: She [was seen to enter|was seen enter|saw to enter](see / enter) the building. § Видели, как она вошла в здание.
+B: I heard him [say|to say|said](say) it. § Я слышал, как он это сказал.
+B: He [was heard to say|was heard say|heard to say](hear / say) that he was leaving. § Слышали, как он говорил, что уходит.
+W: I watched the workers [paint|to paint|painted](paint) the bridge. § Я смотрел, как рабочие красят мост.
+W: The thief [was seen to run|was seen run|saw to run](see / run) towards the park. § Видели, как вор побежал к парку.
+S: Officer: Thank you. Two other people saw the man [drive|to drive|drove](drive) away. § Полицейский: Спасибо. Ещё двое видели, как этот мужчина уехал.
+T: Nobody heard the alarm [go|to go|went](go) off. § Никто не слышал, как сработала сигнализация.
+T: The suspect [was seen to leave|was seen leave|saw to leave](see / leave) at midnight. § Видели, как подозреваемый ушёл в полночь.
+
+[68]
+@ Vika writes a short story about a day in the mountains. | Вика пишет небольшой рассказ о дне в горах.
+why: -ing оборот = причина: Feeling tired, I went to bed (потому что устал).
+A: [Feeling|Felt|To feel](feel) cold, she closed the window. § Почувствовав холод, она закрыла окно.
+A: [Being|Been|To be](be) a nurse, she stayed calm. § Будучи медсестрой, она сохраняла спокойствие.
+B: [Not knowing|Knowing not|Not know](not / know) the way, we asked a local. § Не зная дороги, мы спросили местного.
+B: [Having|Had|To have](have) no money, I stayed at home. § Денег не было, и я остался дома.
+W: [Feeling|Felt|To feel](feel) hungry, we stopped at a café. § Проголодавшись, мы зашли в кафе.
+W: [Not wanting|Wanting not|Not want](not / want) to be late, he took a taxi. § Не желая опаздывать, он взял такси.
+S: Vika: [Feeling|Felt|To feel](feel) a bit nervous, we started the climb at six. § Вика: Немного волнуясь, мы начали подъём в шесть.
+E: [Being|Been|To be](be) tired, I fell asleep on the sofa. § Устав, я заснул на диване.
+E: [Knowing|Known|To know](know) she liked flowers, I bought roses. § Зная, что она любит цветы, я купил розы.
+why: -ing оборот = одновременное действие: She left smiling. He sat reading.
+A: She came into the room [smiling|smiled|to smile](smile). § Она вошла в комнату с улыбкой.
+A: He sat by the window [reading|read|to read](read) a newspaper. § Он сидел у окна и читал газету.
+B: Be careful [crossing|crossed|to cross](cross) the road. § Будь осторожен, переходя дорогу.
+B: I hurt my back [lifting|lifted|to lift](lift) the sofa. § Я повредил спину, поднимая диван.
+W: She cut her finger [cooking|cooked|to cook](cook) dinner. § Она порезала палец, готовя ужин.
+W: They walked along the beach [holding|held|to hold](hold) hands. § Они шли по пляжу, держась за руки.
+S: Vika: We walked for hours, [talking|talked|to talk](talk) and laughing. § Вика: Мы шли часами, болтая и смеясь.
+E: He fell asleep [watching|watched|to watch](watch) TV. § Он уснул, смотря телевизор.
+E: I met an old friend [walking|walked|to walk](walk) in the park. § Я встретил старого друга, гуляя в парке.
+why: Having + V3 — сначала одно действие закончилось, потом другое: Having finished work, she went home.
+A: [Having finished|Having finish|Finished having](finish) work, she went home. § Закончив работу, она пошла домой.
+A: [Having lived|Having live|Lived having](live) in Japan, he speaks Japanese well. § Пожив в Японии, он хорошо говорит по-японски.
+B: [Having read|Having readed|Read having](read) the book, I didn't want to see the film. § Прочитав книгу, я не захотел смотреть фильм.
+B: [Having lost|Having lose|Lost having](lose) his keys, he had to call his wife. § Потеряв ключи, он был вынужден позвонить жене.
+W: [Having seen|Having see|Seen having](see) the film before, I knew the ending. § Посмотрев фильм раньше, я знал, чем он кончится.
+W: [Having spent|Having spend|Spent having](spend) all her money, she went home. § Потратив все деньги, она поехала домой.
+S: Vika: [Having reached|Having reach|Reached having](reach) the top, we sat down and ate our sandwiches. § Вика: Добравшись до вершины, мы сели и съели бутерброды.
+E: [Having checked|Having check|Checked having](check) the map, we turned left. § Сверившись с картой, мы повернули налево.
+E: [Having said|Having say|Said having](say) goodbye, he left. § Попрощавшись, он ушёл.
+T: [Having missed|Having miss|Missed having](miss) the bus, I walked. § Опоздав на автобус, я пошёл пешком.
+T: [Having eaten|Having eat|Eaten having](eat) lunch, we went for a walk. § Пообедав, мы пошли гулять.
+why: -ing оборот вместо который: The man sitting next to me… = The man who was sitting…
+A: The woman [sitting|sat|to sit](sit) next to me was very talkative. § Женщина, сидевшая рядом со мной, была очень разговорчивой.
+A: Anyone [wanting|wanted|to want](want) to leave early should tell me. § Кто хочет уйти пораньше, скажите мне.
+B: The road [leading|led|to lead](lead) to the village was closed. § Дорога, ведущая в деревню, была закрыта.
+B: People [living|lived|to live](live) near the airport complain about the noise. § Люди, живущие рядом с аэропортом, жалуются на шум.
+W: The girl [wearing|weared|to wear](wear) the red coat is my sister. § Девушка в красном пальто — моя сестра.
+W: Passengers [travelling|travelled|to travel](travel) to Kazan should go to gate 5. § Пассажиры, вылетающие в Казань, проходите к выходу 5.
+S: Vika: A man [selling|sold|to sell](sell) tea at the top told us about the old path down. § Вика: Мужчина, продававший чай на вершине, рассказал нам о старой тропе вниз.
+T: The man [standing|stood|to stand](stand) at the door is our new neighbour. § Мужчина, стоящий у двери, — наш новый сосед.
+T: Students [taking|took|to take](take) the exam must arrive by nine. § Студенты, сдающие экзамен, должны прийти к девяти.
