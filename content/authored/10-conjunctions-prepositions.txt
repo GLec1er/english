@@ -1,0 +1,361 @@
+# Units 113–136. Format: see 04-modals.txt.
+
+[113]
+@ A marathon. Runner Liza tells her coach about the race. | Марафон. Бегунья Лиза рассказывает тренеру о забеге.
+why: although / though / even though + предложение (подлежащее + глагол).
+A: [Although|Despite|In spite of] it was raining, thousands of people ran. § Хотя шёл дождь, бежали тысячи людей.
+A: I finished, [even though|despite|in spite] my knee hurt. § Я финишировала, хотя у меня болело колено.
+B: [Though|Despite|In spite of] she trained hard, she was slow. § Хотя она много тренировалась, бежала она медленно.
+B: [Although|Despite|In spite of] the shop was busy, we got served quickly. § Хотя в магазине было людно, нас быстро обслужили.
+W: We enjoyed the trip, [although|despite|in spite of] the hotel was awful. § Поездка нам понравилась, хотя отель был ужасным.
+W: [Even though|Despite|In spite] he's rich, he takes the bus. § Хотя он богат, он ездит на автобусе.
+S: Liza: [Although|Despite|In spite of] I started too fast, I didn't stop once. § Лиза: Хотя я начала слишком быстро, я ни разу не остановилась.
+E: [Although|Despite|In spite of] I was exhausted after the flight, I couldn't sleep. § Хотя после перелёта я был без сил, я не мог уснуть.
+E: She smiled, [even though|despite|in spite] she was sad. § Она улыбалась, хотя ей было грустно.
+why: despite / in spite of + существительное или -ing (без подлежащего с глаголом).
+A: [Despite|Although|Though] the rain, the race started on time. § Несмотря на дождь, забег начался вовремя.
+A: [In spite of|In spite|Although] the pain, she kept running. § Несмотря на боль, она продолжала бежать.
+B: We went out [despite|although|though] the cold. § Мы пошли гулять, несмотря на холод.
+B: [In spite of|In spite|Although] being tired, he finished the work. § Несмотря на усталость, он закончил работу.
+W: [Despite|Although|Though] having no money, they were happy. § Несмотря на то что денег не было, они были счастливы.
+W: The flight left [in spite of|in spite|although] the fog. § Самолёт вылетел, несмотря на туман.
+S: Coach: Great! And [despite|although|though] the hills, your time was good. § Тренер: Отлично! И несмотря на холмы, время у тебя хорошее.
+E: [Despite|Although|Though] his age, he still works. § Несмотря на возраст, он всё ещё работает.
+E: [In spite of|In spite|Although] feeling ill, she came to work. § Несмотря на плохое самочувствие, она пришла на работу.
+why: despite the fact that / in spite of the fact that + предложение.
+A: [Despite the fact that|Despite that|Despite of the fact] it was late, we went out. § Несмотря на то что было поздно, мы пошли гулять.
+A: I failed [in spite of the fact that|in spite that|in spite of that the fact] I studied. § Я провалился, несмотря на то что готовился.
+B: [Despite the fact that|Despite that|Despite of the fact] he's young, he's very wise. § Несмотря на то что он молод, он очень мудрый.
+B: She bought it [in spite of the fact that|in spite that|in spite of that the fact] it was expensive. § Она купила это, несмотря на дорогую цену.
+W: [Despite the fact that|Despite that|Despite of the fact] we left early, we were late. § Несмотря на то что мы вышли рано, мы опоздали.
+W: He got the job [in spite of the fact that|in spite that|in spite of that the fact] he had no experience. § Он получил работу, несмотря на то что у него не было опыта.
+S: Liza: Yes, [despite the fact that|despite that|despite of the fact] I lost my water bottle at 30 km! § Лиза: Да, несмотря на то что на 30-м километре я потеряла бутылку с водой!
+E: [Despite the fact that|Despite that|Despite of the fact] it was sunny, it was cold. § Хотя было солнечно, было холодно.
+E: They stayed [in spite of the fact that|in spite that|in spite of that the fact] the hotel was noisy. § Они остались, несмотря на то что в отеле было шумно.
+T: [Despite the fact that|Despite that|Despite of the fact] she was ill, she sang. § Несмотря на болезнь, она пела.
+T: We won [in spite of the fact that|in spite that|in spite of that the fact] we played badly. § Мы выиграли, хотя играли плохо.
+why: though в конце фразы = «впрочем, однако» (разговорное).
+A: The race was hard. I loved it, [though|although|despite]. § Забег был тяжёлым. Но мне понравилось.
+A: The flat is small. It's cheap, [though|although|despite]. § Квартира маленькая. Зато дешёвая.
+B: It's a long walk. It's worth it, [though|although|despite]. § Идти далеко. Но оно того стоит.
+B: The food was nice. The service was slow, [though|although|despite]. § Еда была хорошая. Правда, обслуживали медленно.
+W: I don't like him much. He's funny, [though|although|despite]. § Он мне не очень нравится. Хотя он смешной.
+W: The test was difficult. I think I passed, [though|although|despite]. § Тест был трудный. Но, думаю, я сдал.
+S: Coach: Next time drink more. Well done, [though|although|despite]! § Тренер: В следующий раз пей больше. Но ты молодец!
+T: The film was long. It was good, [though|although|despite]. § Фильм был длинный. Зато хороший.
+T: The room was tiny. The view was amazing, [though|although|despite]. § Комната была крошечная. Зато вид потрясающий.
+
+[114]
+@ Packing for a hiking trip. Dad checks his son Misha's backpack. | Сборы в поход. Папа проверяет рюкзак сына Миши.
+why: in case = на случай, если (делаем заранее, «на всякий случай»).
+A: Take a jacket [in case|if|unless] it gets cold. § Возьми куртку на случай, если похолодает.
+A: I'll write down the hotel address [in case|if|unless] my phone dies. § Запишу адрес отеля на случай, если сядет телефон.
+B: Bring some cash [in case|if|unless] they don't take cards. § Возьми наличные на случай, если там не принимают карты.
+B: Leave a key with your neighbour [in case|if|unless] you lose yours. § Оставь ключ соседу на случай, если потеряешь свой.
+W: Charge your phone [in case|if|unless] we get lost. § Заряди телефон на случай, если мы заблудимся.
+W: I'll buy two tickets [in case|if|unless] Anna wants to come. § Куплю два билета на случай, если Анна захочет пойти.
+S: Dad: Put in a torch [in case|if|unless] we come back after dark. § Папа: Положи фонарик на случай, если вернёмся затемно.
+E: Take some water [in case|if|unless] you get thirsty. § Возьми воды на случай, если захочешь пить.
+E: I'll give you my number [in case|if|unless] you need help. § Дам тебе свой номер на случай, если понадобится помощь.
+why: После in case — настоящее время для будущего (не will).
+A: Take your gloves in case it [snows|will snow|would snow]. § Возьми перчатки на случай снега.
+A: I'll stay home in case she [calls|will call|would call]. § Останусь дома на случай, если она позвонит.
+B: Write it down in case you [forget|will forget|would forget]. § Запиши, на случай если забудешь.
+B: Let's leave early in case there [is|will be|would be] traffic. § Давай выйдем пораньше на случай пробок.
+W: Bring a map in case the phone [dies|will die|would die]. § Возьми карту на случай, если сядет телефон.
+W: Buy more bread in case the guests [stay|will stay|would stay] for dinner. § Купи ещё хлеба на случай, если гости останутся на ужин.
+S: Misha: OK. And a raincoat in case it [rains|will rain|would rain]? § Миша: Ладно. А дождевик на случай дождя?
+E: Save the file in case the computer [crashes|will crash|would crash]. § Сохрани файл на случай, если компьютер зависнет.
+E: Take a snack in case you [get|will get|would get] hungry. § Возьми перекус на случай, если проголодаешься.
+why: in case ≠ if: in case — делаем заранее; if — только когда это случится.
+A: I'll call you [if|in case|unless] I'm late. § Я позвоню, если опоздаю.
+A: I'll take my phone [in case|if|unless] you need to call me. § Возьму телефон на случай, если тебе нужно будет позвонить.
+B: We'll eat inside [if|in case|unless] it rains. § Если пойдёт дождь, поедим в доме.
+B: Take a book [in case|if|unless] the train is late. § Возьми книгу на случай, если поезд опоздает.
+W: Wake me up [if|in case|unless] the baby cries. § Разбуди меня, если малыш заплачет.
+W: I've got a spare key [in case|if|unless] I lose mine. § У меня есть запасной ключ на случай, если потеряю свой.
+S: Dad: Yes. And call me [if|in case|unless] there's a problem. § Папа: Да. И позвони мне, если будет проблема.
+E: Tell me [if|in case|unless] you need anything. § Скажи, если тебе что-то понадобится.
+E: I always carry a charger [in case|if|unless] my battery dies. § Я всегда ношу зарядку на случай, если сядет батарея.
+T: Phone me [if|in case|unless] you get lost. § Позвони мне, если заблудишься.
+T: I'll pack sun cream [in case|if|unless] it's sunny. § Возьму солнцезащитный крем на случай, если будет солнечно.
+why: in case + прошедшее — о прошлом: I took a coat in case it got cold. Также just in case — на всякий случай.
+A: I took a coat in case it [got|gets|would get] cold. § Я взял пальто на случай, если похолодает.
+A: Take some money, [just in case|just if|in case just]. § Возьми денег, на всякий случай.
+B: We booked a table in case the restaurant [was|is|will be] busy. § Мы забронировали столик на случай, если в ресторане будет людно.
+B: I'll bring a jumper, [just in case|just if|in case just]. § Возьму свитер, на всякий случай.
+W: She left early in case the roads [were|are|will be] icy. § Она выехала рано на случай гололёда.
+W: Check the door again, [just in case|just if|in case just]. § Проверь дверь ещё раз, на всякий случай.
+S: Misha: Dad, I've packed three sandwiches, [just in case|just if|in case just]. § Миша: Пап, я взял три бутерброда, на всякий случай.
+T: I wrote her number down in case I [lost|lose|will lose] my phone. § Я записал её номер на случай, если потеряю телефон.
+T: Bring a pen, [just in case|just if|in case just]. § Возьми ручку, на всякий случай.
+
+[115]
+@ Teenager Kostya asks his mum if he can go to a concert. | Подросток Костя спрашивает маму, можно ли ему пойти на концерт.
+why: unless = if … not (если не): I'll go unless it rains = if it doesn't rain.
+A: You can't go [unless|if|as long as] you finish your homework. § Ты не пойдёшь, если не сделаешь домашку.
+A: I'll walk [unless|if|in case] it's too cold. § Я пойду пешком, если не будет слишком холодно.
+B: Don't call me [unless|if|as long as] it's urgent. § Не звони мне, если это не срочно.
+B: We'll be late [unless|if|in case] we hurry. § Мы опоздаем, если не поторопимся.
+W: I won't tell her [unless|if|as long as] she asks. § Я ей не скажу, если она не спросит.
+W: You won't get a seat [unless|if|in case] you book. § Места не будет, если не забронируешь.
+S: Mum: You're not going [unless|if|as long as] I know who you're going with. § Мама: Ты не пойдёшь, если я не буду знать, с кем ты идёшь.
+E: I can't help you [unless|if|as long as] you tell me the truth. § Я не смогу помочь, если ты не скажешь правду.
+E: We'll eat outside [unless|if|in case] it rains. § Поедим на улице, если не будет дождя.
+why: as long as / provided (that) / providing — только при условии, что.
+A: You can borrow my bike [as long as|unless|in case] you bring it back tonight. § Можешь взять мой велосипед, только верни его сегодня вечером.
+A: I'll come, [provided that|unless|in case] I finish work early. § Я приду, при условии что рано закончу работу.
+B: [Providing|Unless|In case] the weather is good, we'll have a barbecue. § Если погода будет хорошей, устроим барбекю.
+B: You can stay [as long as|unless|in case] you're quiet. § Можешь остаться, только веди себя тихо.
+W: We'll go [provided|unless|in case] the tickets aren't too expensive. § Пойдём, если только билеты не слишком дорогие.
+W: The dog is friendly [as long as|unless|in case] you don't touch its food. § Собака дружелюбная, если не трогать её еду.
+S: Kostya: With Gleb and Vova. And I can go [as long as|unless|in case] I'm home by eleven, right? § Костя: С Глебом и Вовой. И мне можно, если я буду дома к одиннадцати, да?
+E: I'll lend you the money [as long as|unless|in case] you pay me back. § Я одолжу тебе денег, если ты вернёшь.
+E: [Provided|Unless|In case] you're on time, you'll get a good seat. § Если придёшь вовремя, займёшь хорошее место.
+why: После unless / as long as / provided — настоящее время для будущего (не will).
+A: Unless you [hurry|will hurry|hurried], you'll miss the bus. § Если не поторопишься, опоздаешь на автобус.
+A: As long as you [are|will be|were] careful, it's safe. § Если будешь осторожен, это безопасно.
+B: Provided it [stops|will stop|stopped] raining, we'll go. § Если дождь прекратится, мы пойдём.
+B: I won't come unless you [invite|will invite|invited] me. § Я не приду, если ты меня не пригласишь.
+W: You can go out as long as you [take|will take|took] your phone. § Можешь пойти, только возьми телефон.
+W: Unless the train [is|will be|was] late, I'll be there at six. § Если поезд не опоздает, буду там в шесть.
+S: Mum: Yes, as long as you [answer|will answer|answered] when I call. § Мама: Да, если будешь отвечать, когда я звоню.
+E: Provided you [work|will work|worked] hard, you'll pass. § Если будешь усердно заниматься, сдашь.
+E: Unless he [apologises|will apologise|apologised], I won't speak to him. § Если он не извинится, я с ним не буду разговаривать.
+T: As long as you [tell|will tell|told] me the truth, I won't be angry. § Если скажешь правду, я не буду злиться.
+T: Unless you [leave|will leave|left] now, you'll be late. § Если не выйдешь сейчас, опоздаешь.
+why: unless — не ставим с not: unless you hurry (не unless you don't hurry).
+A: I'll be at the party unless [I'm|I'm not|I don't] stuck at work. § Я буду на вечеринке, если не застряну на работе.
+A: Don't come in unless [I call|I don't call|I won't call] you. § Не входи, пока я тебя не позову.
+B: We'll go unless [it snows|it doesn't snow|it won't snow]. § Поедем, если не пойдёт снег.
+B: You'll fail unless [you study|you don't study|you won't study]. § Провалишься, если не будешь заниматься.
+W: She won't eat unless [you cook|you don't cook|you won't cook] for her. § Она не будет есть, если ты ей не приготовишь.
+W: I'll take the job unless [the pay is low|the pay isn't low|the pay won't be low]. § Я соглашусь на работу, если зарплата не будет низкой.
+S: Kostya: Deal! I'll call you unless [my phone dies|my phone doesn't die|my phone won't die]. § Костя: Договорились! Буду звонить, если телефон не сядет.
+T: I won't buy it unless [it's cheaper|it isn't cheaper|it won't be cheaper]. § Я не куплю, если не будет дешевле.
+T: We can't start unless [everyone is here|everyone isn't here|everyone won't be here]. § Мы не можем начать, пока все не соберутся.
+
+[116]
+@ Olga describes the day she lost her keys. | Ольга описывает день, когда потеряла ключи.
+why: as = в то время как, когда (одно действие на фоне другого): As I was walking, it started to rain.
+A: [As|Like|Since as] I was leaving the house, the phone rang. § Когда я выходила из дома, зазвонил телефон.
+A: The kids waved [as|like|while as] the train left. § Дети махали, когда отходил поезд.
+B: [As|Like|Since as] we were driving home, we saw a fox. § Когда мы ехали домой, мы увидели лису.
+B: She dropped her bag [as|like|while as] she got off the bus. § Она уронила сумку, выходя из автобуса.
+W: [As|Like|Since as] I opened the door, the cat ran out. § Когда я открыла дверь, кот выбежал.
+W: He slipped [as|like|while as] he was getting out of the car. § Он поскользнулся, выходя из машины.
+S: Olga: [As|Like|Since as] I was running for the bus, I dropped my keys. § Ольга: Когда я бежала к автобусу, я уронила ключи.
+E: [As|Like|Since as] we were talking, the lights went out. § Пока мы разговаривали, погас свет.
+E: I saw Lena [as|like|while as] I was crossing the road. § Я увидела Лену, когда переходила дорогу.
+why: as = так как, потому что: As it was late, we took a taxi.
+A: [As|Like|While as] it was late, we took a taxi. § Так как было поздно, мы взяли такси.
+A: [As|Like|While as] she was ill, she stayed at home. § Так как она болела, она осталась дома.
+B: [As|Like|While as] I don't have a car, I cycle. § Так как у меня нет машины, я езжу на велосипеде.
+B: We didn't go out [as|like|while as] it was raining. § Мы не пошли гулять, так как шёл дождь.
+W: [As|Like|While as] the shop was closed, we went home. § Так как магазин был закрыт, мы пошли домой.
+W: [As|Like|While as] you're here, can you help me? § Раз уж ты здесь, поможешь мне?
+S: Olga: [As|Like|While as] it was dark, I couldn't find them. § Ольга: Так как было темно, я не могла их найти.
+E: [As|Like|While as] he's my brother, I trust him. § Раз он мой брат, я ему доверяю.
+E: We ordered pizza [as|like|while as] nobody wanted to cook. § Мы заказали пиццу, так как никто не хотел готовить.
+why: just as = в тот самый момент, когда: Just as I sat down, the phone rang.
+A: [Just as|Just like|Only as] I sat down, the doorbell rang. § Как только я села, позвонили в дверь.
+A: The bus left [just as|just like|only as] we got to the stop. § Автобус ушёл как раз, когда мы подошли к остановке.
+B: [Just as|Just like|Only as] I was leaving, it started to snow. § Как раз когда я уходила, пошёл снег.
+B: He called [just as|just like|only as] I was getting into the shower. § Он позвонил как раз, когда я собиралась в душ.
+W: [Just as|Just like|Only as] we finished dinner, the guests arrived. § Как только мы доели ужин, пришли гости.
+W: The lights went out [just as|just like|only as] the film started. § Свет погас как раз, когда начался фильм.
+S: Olga: And [just as|just like|only as] I was looking for them, the bus came. § Ольга: И как раз, когда я их искала, пришёл автобус.
+E: [Just as|Just like|Only as] I got home, it started to rain. § Как только я пришла домой, пошёл дождь.
+E: She arrived [just as|just like|only as] we were leaving. § Она пришла как раз, когда мы уходили.
+T: [Just as|Just like|Only as] I opened my laptop, the battery died. § Как только я открыла ноутбук, села батарея.
+T: The phone rang [just as|just like|only as] I fell asleep. § Телефон зазвонил как раз, когда я засыпала.
+why: as + прошедшее длительное (фон) + прошедшее простое (событие).
+A: As I [was walking|walked|am walking] home, I met an old friend. § Когда я шла домой, я встретила старую подругу.
+A: As we [were having|had|have] dinner, the power went off. § Когда мы ужинали, отключили электричество.
+B: As she [was crossing|crossed|crosses] the street, a car stopped. § Когда она переходила улицу, остановилась машина.
+B: As they [were leaving|left|leave] the cinema, it started to rain. § Когда они выходили из кино, пошёл дождь.
+W: As I [was cooking|cooked|cook], I burnt my hand. § Когда я готовила, я обожгла руку.
+W: As he [was running|ran|runs] for the train, he dropped his ticket. § Когда он бежал к поезду, он уронил билет.
+S: Olga: Luckily, as I [was getting|got|get] on, a man gave them back to me! § Ольга: К счастью, когда я садилась в автобус, мужчина вернул их мне!
+T: As we [were walking|walked|walk] in the park, we saw a squirrel. § Когда мы гуляли в парке, мы увидели белку.
+T: As I [was reading|read|reads] the letter, I started to cry. § Когда я читала письмо, я заплакала.
+
+[117]
+@ A new colleague, Anton, at his first team lunch. | Новый коллега Антон на своём первом обеде с командой.
+why: like = как, похожий на (сравнение): She sings like a professional.
+A: He swims [like|as|as like] a fish. § Он плавает как рыба.
+A: This tastes [like|as|as like] chicken. § На вкус как курица.
+B: You look [like|as|as like] your dad. § Ты похож на папу.
+B: She works [like|as|as like] a machine. § Она работает как машина.
+W: It sounds [like|as|as like] a good plan. § Звучит как хороший план.
+W: The flat looks [like|as|as like] a museum. § Квартира похожа на музей.
+S: Lena: Anton, you talk [like|as|as like] a real Londoner! § Лена: Антон, ты говоришь как настоящий лондонец!
+E: He sleeps [like|as|as like] a baby. § Он спит как младенец.
+E: She's [like|as|as like] a sister to me. § Она мне как сестра.
+why: as = в качестве, будучи (кем-то на самом деле): He works as a designer.
+A: I work [as|like|as like] a designer. § Я работаю дизайнером.
+A: She used the box [as|like|as like] a table. § Она использовала коробку в качестве стола.
+B: [As|Like|As like] your friend, I must tell you the truth. § Как друг, я должна сказать тебе правду.
+B: He worked [as|like|as like] a waiter in London. § Он работал официантом в Лондоне.
+W: I'm speaking to you [as|like|as like] your manager. § Я говорю с тобой как твой руководитель.
+W: We used the sofa [as|like|as like] a bed. § Мы использовали диван как кровать.
+S: Anton: Thanks! I lived there for five years. I worked [as|like|as like] a tour guide. § Антон: Спасибо! Я прожил там пять лет. Работал гидом.
+E: She's famous [as|like|as like] a singer. § Она известна как певица.
+E: He was dressed [as|like|as like] a pirate for the party. § На вечеринке он был одет пиратом.
+why: as + предложение: as I said, as usual, as you know, as expected; do as I say.
+A: [As|Like|As like] I said, the meeting is at ten. § Как я и говорил, совещание в десять.
+A: He was late, [as usual|like usual|as usually]. § Он опоздал, как обычно.
+B: [As|Like|As like] you know, we're moving office. § Как вы знаете, мы переезжаем в другой офис.
+B: Fold the paper [as|like|as like] I showed you. § Сложи бумагу так, как я показал.
+W: [As|Like|As like] expected, the train was full. § Как и ожидалось, поезд был забит.
+W: Everything went [as|like|as like] we planned. § Всё прошло так, как мы планировали.
+S: Lena: Wow. [As|Like|As like] you can see, our team is very international too. § Лена: Ого. Как видишь, наша команда тоже очень интернациональная.
+E: [As|Like|As like] I expected, she said no. § Как я и ожидал, она отказалась.
+E: She ordered pasta, [as usual|like usual|as usually]. § Она заказала пасту, как обычно.
+T: [As|Like|As like] I told you, I can't come. § Как я тебе и говорил, я не смогу прийти.
+T: The day started [as usual|like usual|as usually]. § День начался как обычно.
+why: such as / like = например: sports such as tennis / like tennis.
+A: I like sports [such as|such like|as such] tennis and golf. § Я люблю такие виды спорта, как теннис и гольф.
+A: We visited cities [like|as|such] Rome and Florence. § Мы побывали в таких городах, как Рим и Флоренция.
+B: Avoid foods [such as|such like|as such] sugar and fried food. § Избегай таких продуктов, как сахар и жареное.
+B: She plays instruments [like|as|such] the piano and the violin. § Она играет на таких инструментах, как пианино и скрипка.
+W: Bring things [such as|such like|as such] a towel and sun cream. § Возьми такие вещи, как полотенце и солнцезащитный крем.
+W: I love writers [like|as|such] Chekhov. § Я люблю таких писателей, как Чехов.
+S: Anton: Great. I'd love to learn some phrases in languages [like|as|such] Spanish and Hindi! § Антон: Здорово. Я бы с удовольствием выучил фразы на таких языках, как испанский и хинди!
+T: We need things [such as|such like|as such] plates and cups. § Нам нужны такие вещи, как тарелки и чашки.
+T: I enjoy hobbies [like|as|such] fishing and hiking. § Мне нравятся такие хобби, как рыбалка и походы.
+
+[118]
+@ Late evening. Nina and Pavel look out of the window and talk about the weather and neighbours. | Поздний вечер. Нина и Павел смотрят в окно и обсуждают погоду и соседей.
+why: look / sound / feel like + существительное: It looks like a storm.
+A: It looks [like|as|as though] a storm. § Похоже на бурю.
+A: That sounds [like|as|as though] a great idea. § Звучит как отличная идея.
+B: It feels [like|as|as though] a Monday today. § Сегодня ощущение, будто понедельник.
+B: She looks [like|as|as though] a film star. § Она выглядит как кинозвезда.
+W: The music sounds [like|as|as though] jazz. § Музыка похожа на джаз.
+W: This coat feels [like|as|as though] silk. § Это пальто на ощупь как шёлк.
+S: Nina: Look at those clouds. It looks [like|as|as though] snow. § Нина: Посмотри на тучи. Похоже на снег.
+E: It sounds [like|as|as though] a car alarm. § Похоже на автомобильную сигнализацию.
+E: He looks [like|as|as though] a teacher. § Он похож на учителя.
+why: as if / as though + предложение: It looks as if it's going to rain.
+A: It looks [as if|like as|as] the bus isn't coming. § Похоже, автобус не придёт.
+A: You sound [as though|like as|as] you've got a cold. § Судя по голосу, ты простудился.
+B: She looked [as if|like as|as] she was tired. § Она выглядела уставшей.
+B: I feel [as though|like as|as] I'm getting ill. § У меня такое чувство, что я заболеваю.
+W: It sounds [as if|like as|as] they're having a party. § Похоже, у них вечеринка.
+W: He looks [as though|like as|as] he hasn't slept. § Он выглядит так, будто не спал.
+S: Pavel: And it sounds [as if|like as|as] the neighbours are moving furniture again. § Павел: И похоже, что соседи опять двигают мебель.
+E: You look [as if|like as|as] you've seen a ghost. § Ты выглядишь так, будто увидел привидение.
+E: It feels [as though|like as|as] we've known each other for years. § Такое чувство, будто мы знакомы много лет.
+why: as if + прошедшее = нереальное: He talks as if he knew everything (а на самом деле нет).
+A: He talks as if he [knew|knows|had know] everything. § Он говорит так, будто всё знает.
+A: She acts as if she [were|is|be] the boss. § Она ведёт себя так, будто она начальник.
+B: He spends money as if he [were|is|be] a millionaire. § Он тратит деньги, будто он миллионер.
+B: They treat me as if I [was|am|be] a child. § Они обращаются со мной, как с ребёнком.
+W: You look at me as if I [were|am|be] crazy. § Ты смотришь на меня, будто я сумасшедший.
+W: She drives as if she [owned|owns|had own] the road. § Она водит так, будто дорога её собственная.
+S: Nina: At midnight? They act as if they [lived|live|had live] alone in the building! § Нина: В полночь? Они ведут себя так, будто живут в доме одни!
+E: He behaves as if nothing [happened|happens|had happen]. § Он ведёт себя так, будто ничего не случилось.
+E: She talks to her dog as if it [understood|understands|had understand] her. § Она говорит с собакой, будто та её понимает.
+T: He laughed as if it [were|is|be] a joke. § Он засмеялся, будто это шутка.
+T: You eat as if you [hadn't eaten|haven't eat|didn't ate] for days. § Ты ешь так, будто не ел несколько дней.
+why: like вместо as if — разговорное: It looks like it's going to snow. It's like…
+A: It looks [like|as|so] it's going to snow. § Похоже, будет снег.
+A: It seems [like|as|so] nobody is home. § Кажется, дома никого нет.
+B: It sounds [like|as|so] you had a great time. § Похоже, ты отлично провёл время.
+B: You look [like|as|so] you need a coffee. § Похоже, тебе нужен кофе.
+W: It felt [like|as|so] the night would never end. § Казалось, ночь никогда не кончится.
+W: It looks [like|as|so] we're lost. § Похоже, мы заблудились.
+S: Pavel: Well, it looks [like|as|so] they've stopped. Let's go to bed. § Павел: Ну, похоже, они перестали. Пойдём спать.
+T: It looks [like|as|so] the shop is closed. § Похоже, магазин закрыт.
+T: It sounds [like|as|so] he's angry. § Похоже, он злится.
+
+[119]
+@ A long-haul flight. Tanya tells a friend about her trip to Bali. | Долгий перелёт. Таня рассказывает подруге о поездке на Бали.
+why: during + существительное — когда (в течение события): during the flight.
+A: I slept [during|while|for] the flight. § Я спала во время полёта.
+A: Nobody spoke [during|while|for] the film. § Во время фильма никто не разговаривал.
+B: It snowed heavily [during|while|for] the night. § Ночью шёл сильный снег.
+B: Please switch off your phones [during|while|for] the concert. § Пожалуйста, выключите телефоны во время концерта.
+W: I met him [during|while|for] my holiday. § Я познакомилась с ним во время отпуска.
+W: He fell asleep [during|while|for] the lesson. § Он уснул на уроке.
+S: Tanya: [During|While|For] the flight, I watched four films. § Таня: За время полёта я посмотрела четыре фильма.
+E: The lights went out [during|while|for] the storm. § Во время бури погас свет.
+E: I drank a lot of water [during|while|for] the race. § Во время забега я пила много воды.
+why: for + период — как долго: for two hours, for a week.
+A: The flight lasted [for|during|while] fourteen hours. § Полёт длился четырнадцать часов.
+A: We stayed there [for|during|while] two weeks. § Мы пробыли там две недели.
+B: I've lived here [for|during|while] ten years. § Я живу здесь десять лет.
+B: She waited [for|during|while] an hour. § Она ждала час.
+W: They were married [for|during|while] fifty years. § Они были женаты пятьдесят лет.
+W: I studied [for|during|while] three hours yesterday. § Вчера я занималась три часа.
+S: Friend: Wow. And how long were you there? — Tanya: [For|During|While] ten days. § Подруга: Ого. А сколько ты там была? — Таня: Десять дней.
+E: He was ill [for|during|while] a week. § Он болел неделю.
+E: Cook the pasta [for|during|while] eight minutes. § Вари пасту восемь минут.
+why: while + предложение (подлежащее + глагол): while I was sleeping.
+A: Somebody stole my bag [while|during|for] I was sleeping. § Кто-то украл мою сумку, пока я спала.
+A: [While|During|For] we were in Bali, it rained twice. § Пока мы были на Бали, дождь шёл дважды.
+B: I read a book [while|during|for] I was waiting. § Я читала книгу, пока ждала.
+B: Don't use your phone [while|during|for] you're driving. § Не пользуйся телефоном за рулём.
+W: She called [while|during|for] I was in the shower. § Она позвонила, пока я была в душе.
+W: [While|During|For] the kids were at school, I cleaned. § Пока дети были в школе, я убирала.
+S: Tanya: [While|During|For] I was there, I learned to surf. § Таня: Пока я была там, я научилась сёрфингу.
+E: I met Anna [while|during|for] I was working in Paris. § Я познакомилась с Анной, когда работала в Париже.
+E: He cooked dinner [while|during|for] she was reading. § Он готовил ужин, пока она читала.
+T: The postman came [while|during|for] you were out. § Почтальон приходил, пока тебя не было.
+T: [While|During|For] I was cleaning, I found an old photo. § Пока я убиралась, я нашла старую фотографию.
+why: Сравни: during the film / while I was watching the film / for two hours.
+A: I fell asleep [during|while|for] the lecture. § Я уснула на лекции.
+A: I fell asleep [while|during|for] the professor was speaking. § Я уснула, пока профессор говорил.
+B: The lecture went on [for|during|while] three hours. § Лекция шла три часа.
+B: My phone rang [during|while|for] the meeting. § Мой телефон зазвонил во время совещания.
+W: We talked [for|during|while] hours. § Мы разговаривали часами.
+W: [While|During|For] I was at university, I worked in a bar. § Пока я училась в университете, я работала в баре.
+S: Tanya: And I got sunburnt [during|while|for] the first day! § Таня: И я обгорела в первый же день!
+T: He worked as a waiter [during|while|for] the summer. § Летом он работал официантом.
+T: We didn't speak [for|during|while] a long time. § Мы долго не разговаривали.
+
+[120]
+@ A busy office. Manager Svetlana gives deadlines to her assistant Kolya. | Загруженный офис. Начальница Светлана даёт сроки своему помощнику Коле.
+why: by = не позже чем (к какому-то моменту): Send it by Friday.
+A: Please send the report [by|until|till] Friday. § Пожалуйста, пришли отчёт до пятницы.
+A: I'll be home [by|until|till] seven. § Я буду дома к семи.
+B: The work must be finished [by|until|till] the end of the month. § Работа должна быть закончена к концу месяца.
+B: Can you pay me back [by|until|till] Monday? § Сможешь вернуть мне деньги к понедельнику?
+W: We need an answer [by|until|till] tomorrow. § Нам нужен ответ до завтра.
+W: The guests will arrive [by|until|till] eight. § Гости приедут к восьми.
+S: Svetlana: Kolya, I need the slides [by|until|till] three o'clock. § Светлана: Коля, мне нужны слайды к трём часам.
+E: Tell me [by|until|till] Thursday if you can come. § Скажи мне до четверга, сможешь ли прийти.
+E: The shop will be ready [by|until|till] June. § Магазин будет готов к июню.
+why: until / till = до (продолжается вплоть до момента): I'll wait until six.
+A: I'll wait [until|by|to by] six. § Я подожду до шести.
+A: The shop is open [until|by|to by] ten. § Магазин работает до десяти.
+B: We stayed [until|by|to by] the end of the film. § Мы остались до конца фильма.
+B: Let's wait [till|by|to by] the rain stops. § Давай подождём, пока кончится дождь.
+W: I worked [until|by|to by] midnight. § Я работал до полуночи.
+W: Don't open it [until|by|to by] your birthday. § Не открывай до дня рождения.
+S: Kolya: OK. But the printer won't work [until|by|to by] someone fixes it. § Коля: Хорошо. Но принтер не будет работать, пока его кто-нибудь не починит.
+E: She slept [until|by|to by] noon. § Она спала до полудня.
+E: I'll be in the office [until|by|to by] five. § Я буду в офисе до пяти.
+why: by the time + предложение = к тому времени как: By the time we arrived, the film had started.
+A: [By the time|Until the time|By time] we got there, the shop had closed. § К тому времени, как мы приехали, магазин уже закрылся.
+A: [By the time|Until the time|By time] you get this message, I'll be on the plane. § Когда ты получишь это сообщение, я уже буду в самолёте.
+B: [By the time|Until the time|By time] I woke up, everyone had left. § К тому времени, как я проснулся, все уже ушли.
+B: [By the time|Until the time|By time] he called, I'd already gone to bed. § К тому времени, как он позвонил, я уже лёг спать.
+W: [By the time|Until the time|By time] we finish, it will be dark. § К тому времени, как мы закончим, стемнеет.
+W: [By the time|Until the time|By time] the police came, the thief had gone. § К приезду полиции вор уже скрылся.
+S: Svetlana: Well, [by the time|until the time|by time] they fix it, the meeting will be over. § Светлана: Ну, к тому времени, как его починят, совещание закончится.
+E: [By the time|Until the time|By time] I found my keys, the bus had left. § Пока я нашёл ключи, автобус ушёл.
+E: [By the time|Until the time|By time] we arrive, the party will have started. § К тому времени, как мы приедем, вечеринка уже начнётся.
+T: [By the time|Until the time|By time] I got home, the pizza was cold. § Когда я вернулся домой, пицца уже остыла.
+T: [By the time|Until the time|By time] she's eighteen, she'll speak three languages. § К восемнадцати годам она будет говорить на трёх языках.
+why: not … until = только когда; by then / by now = к тому времени, к этому моменту.
+A: I didn't start work [until|by|by then] ten. § Я начал работать только в десять.
+A: He should be home [by now|until now|till now]. § Он уже должен быть дома.
+B: The office doesn't open [until|by|by then] nine. § Офис открывается только в девять.
+B: We'll finish at five. [By then|Until then|Till then] everyone will be tired. § Закончим в пять. К тому времени все устанут.
+W: I didn't know [until|by|by then] yesterday. § Я узнал только вчера.
+W: The film starts at eight. We'll be there [by then|until then|till then]. § Фильм начинается в восемь. Мы будем там к этому времени.
+S: Kolya: Then I'll print them at the copy shop. They'll be ready [by then|until then|till then]. § Коля: Тогда распечатаю в копицентре. К этому времени будут готовы.
+T: She didn't call [until|by|by then] midnight. § Она позвонила только в полночь.
+T: The train left at six. [By then|Until then|Till then] it was already dark. § Поезд ушёл в шесть. К тому времени уже стемнело.
