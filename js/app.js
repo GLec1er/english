@@ -1744,7 +1744,7 @@
   const speakUI = window.EGIUSpeakUI({app,$,$$,esc,icon,plural,S:window.EGIUSpeak,P:window.EGIUSpeakData,Study,today:todayKey,dateLabel,toast,go,
     load:()=>Store.get('speak',{}),save:s=>Store.set('speak',s),
     rerender:()=>{const y=window.scrollY;route();window.scrollTo(0,y);},
-    speak,listen:(a,b)=>listen(a,b),SR:!!SR,wordDiff,same,wireRecorder,
+    speak,listen:(a,b)=>listen(a,b),SR:!!SR,lang:()=>settings.accent,wordDiff,same,wireRecorder,
     grammar:{closed:d=>course.closed[d]||null,postponed:d=>Course.isPostponed(course,d),canPostpone:d=>Course.canPostpone(course,d,todayKey()),
       movedTo:d=>Course.nextLessonDay(course,Study.shift(d,1)),postponeButton,title:n=>D.units[n]?D.units[n].title:'',planned:plannedSpeakUnit,
       status:n=>{if(!bookReady(n))return 'сначала книга';const c=unitCompletion(D.units[n]);return Exam.status(exams,n).passed?'экзамен сдан':c.complete?'ждёт экзамена':`${c.done} / ${c.total} упражнений`;},

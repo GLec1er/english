@@ -139,6 +139,7 @@
       return `<div class="sp-tube" role="img" aria-label="${pd.before ? 'План ещё не начался' : pd.after ? 'План завершён' : `День ${pd.n} из ${pd.total}`}"><div class="sp-tube-line"><i style="width:${f * 100}%"></i></div>${st.map((x) => `<span class="sp-station${x.d <= todayKey ? ' is-past' : ''}" style="left:${pos(x.d) * 100}%"><b>${esc(x.t)}</b><small>${short(x.d)}</small></span>`).join('')}${!pd.before && !pd.after ? `<span class="sp-you" style="left:${f * 100}%"><b>ты здесь</b><small>день ${pd.n} из ${pd.total}</small></span>` : ''}</div>`;
     }
     const DIAGRAMS = {
+      fluency: () => `<figure class="sp-fig sp-432"><div><i style="--w:100%"></i><b>4 мин</b><span>ищешь слова</span></div><div><i style="--w:75%"></i><b>3 мин</b><span>то же, плотнее</span></div><div><i style="--w:50%"></i><b>2 мин</b><span>быстро и связно</span></div><figcaption>Одно и то же содержание трижды, каждый раз меньше времени: мозг перестаёт искать слова и начинает их выдавать.</figcaption></figure>`,
       cycle: () => `<figure class="sp-fig sp-cycle"><ol><li><b>EN</b><span>текст</span></li><li><b>RU</b><span>свой пересказ</span></li><li><b>EN</b><span>вслух, без текста</span></li><li><b>≠</b><span>сверка: 3 отличия</span></li></ol><figcaption>Круг обратного перевода: каждое отличие от оригинала — готовая фраза, которой у тебя не было.</figcaption></figure>`,
       lanes: () => `<figure class="sp-fig sp-lanes"><div class="lane"><b>Диктор</b><span class="bar s1">I've been learning</span><span class="gap"></span><span class="bar s2">English for a while</span></div><div class="lane"><b>1 · Эхо</b><span class="gap"></span><span class="bar you s1">I've been learning</span><span class="gap"></span></div><div class="lane"><b>2 · С текстом</b><span class="bar you s1 sync">I've been learning</span><span class="gap"></span><span class="bar you s2 sync">English for a while</span></div><div class="lane"><b>3 · Тень</b><span class="lag"></span><span class="bar you s1">I've been learning</span><span class="bar you s2">English for a while</span></div><figcaption>От повтора с паузой к «тени» с отставанием в полслова. Цель — ритм, а не идеальные слова.</figcaption></figure>`,
       murphy: () => `<figure class="sp-fig sp-flow"><ol><li>Книга</li><li>Упражнения</li><li>Экзамен 80%</li><li>Своя речь</li></ol><figcaption>Юнит по пн, ср, пт. Последний шаг превращает правило в твою фразу.</figcaption></figure>`,
@@ -455,7 +456,8 @@
     }
     function methodCard(kk) {
       const m = P.METHODS[kk], drills = { shadow: [['shadow', 'Тренажёр shadowing'], ['stress', 'Ударения']], translate: [['translate', 'Перевод с русского']], talk: [['errors', 'Мои ошибки']], repeat: [['errors', 'Колода ошибок']] }[kk] || [];
-      return `<article class="sp-method k-${kk}"><header><span class="sp-kind">${esc(P.KINDS[kk].label)}</span><h2>${esc(m.title)}</h2><p>${esc(m.why)}</p></header>${DIAGRAMS[m.diagram]()}
+      const kind = P.KINDS[kk] ? kk : 'talk';
+      return `<article class="sp-method k-${kind}"><header><span class="sp-kind">${esc(kk === 'monologue' ? 'Каждый день' : P.KINDS[kind].label)}</span><h2>${esc(m.title)}</h2><p>${esc(m.why)}</p></header>${DIAGRAMS[m.diagram]()}
         <ol class="sp-steps">${m.steps.map(([t, b]) => `<li><b>${esc(t)}</b><span>${esc(b)}</span></li>`).join('')}</ol>
         <div class="sp-method-foot"><div><h4>Частые ловушки</h4><ul>${m.traps.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>Сложнее</h4><p>${esc(m.harder)}</p><h4>Легче, если мало сил</h4><p>${esc(m.lighter)}</p></div></div>
         ${m.example ? exampleBlock(m.example) : ''}
@@ -466,7 +468,7 @@
       ex.notes.forEach(([bad]) => { attempt = attempt.replace(esc(bad), `<mark>${esc(bad)}</mark>`); });
       return `<details class="sp-example"><summary>Пример: как выглядит один круг</summary><div class="sp-ex-grid"><div><span>1 · Оригинал</span><p lang="en">${esc(ex.original)}</p></div><div><span>2 · Твой русский пересказ</span><p>${esc(ex.ru)}</p></div><div><span>3 · Что сказал вслух</span><p lang="en">${attempt}</p></div><div><span>4 · Сверка</span><ul>${ex.notes.map(([bad, good, why]) => `<li><s lang="en">${esc(bad)}</s> → <b lang="en">${esc(good)}</b><small>${esc(why)}</small></li>`).join('')}</ul></div></div></details>`;
     }
-    const methodsTab = () => `<div class="sp-methods">${['translate', 'shadow', 'grammar', 'repeat', 'watch', 'talk'].map(methodCard).join('')}</div>`;
+    const methodsTab = () => `<div class="sp-methods">${['monologue', 'translate', 'shadow', 'grammar', 'repeat', 'talk', 'watch'].map(methodCard).join('')}</div>`;
     function textsTab() {
       const typeFor = { first: 'translate', video: 'translateScript', memory: 'prep', repeat: 'repeatWeek', final: 'repeatAll' };
       return `<p class="sp-lead">Текст недели проходит четыре круга: первый проход во вторник, пересказ по памяти в субботу, повтор в пятницу следующей недели и итоговый — в конце декабря. В четверг — видео той же недели: живая разговорная речь вместо книжной.</p>${DIAGRAMS.curve()}
@@ -505,12 +507,12 @@
       const t = S.task(id);
       if (!t) return go('#/today');
       const day = t.date, done = S.isDone(state, t, ctx), w = S.weekOf(day), list = S.tasksFor(day), next = list[t.index + 1];
-      const m = P.METHODS[t.kind];
+      const m = P.METHODS[t.type] || P.METHODS[t.kind];
       app.innerHTML = `<div class="sp-page sp-do ${k(t)}"><div class="crumbs"><a href="#/today">Сегодня</a> / <a href="#/plan/${day}">${esc(short(day))}</a> / ${esc(t.name)}</div>
         <header class="sp-do-head"><div><span class="sp-kind">${esc(P.KINDS[t.kind].label)} · ${t.min} мин · ${esc(long(day))}${w ? ' · ' + weekLabelOf(day) : ''}</span><h1>${esc(t.name)}</h1><p class="sp-lead">${esc(t.how)}</p><p class="sp-gain"><b>Прокачиваешь:</b> ${esc(t.gain)}</p>${t.links ? `<div class="sp-links">${t.links.map(([u, n, l]) => `${ext(u, n)}${l ? `<small>${esc(l)}</small>` : ''}`).join('')}</div>` : ''}</div><div class="sp-do-timer"></div></header>
         <div class="sp-do-body"></div>
         <footer class="sp-do-foot"><button class="btn ${done ? '' : 'primary'} sp-big" type="button" data-task-toggle="${t.id}">${done ? icon('check') + ' Выполнено · снять отметку' : 'Отметить выполненным'}</button>${next ? `<a class="btn ghost" href="#/do/${next.id}">Дальше: ${esc(next.name)} ${icon('arrow')}</a>` : `<a class="btn ghost" href="#/today">К плану на сегодня</a>`}</footer></div>`;
-      timer($('.sp-do-timer', app), t.min, t.type === 'talk' ? P.TALK_PHASES : null);
+      if (t.type !== 'monologue') timer($('.sp-do-timer', app), t.min, t.type === 'talk' ? P.TALK_PHASES : null);
       const body = $('.sp-do-body', app);
       const W = WORKOUTS[t.type];
       body.innerHTML = W ? W.html(t, w, m) : '';
@@ -670,10 +672,80 @@
           $$('[data-del]', body).forEach((b) => { b.onclick = () => { set((s) => S.removeError(s, t.date, b.dataset.del)); h.rerender(); }; });
         }
       },
+      monologue: {
+        html: (t, w, m) => {
+          const mo = S.mono(state, t.date), ti = S.monoTopic(state, t.date), tp = P.MONO_TOPICS[ti], hist = S.monoHistory(state).filter((r) => r.day !== t.date).slice(-10);
+          const unit = h.grammar.closed(t.date) || h.grammar.planned(t.date), unitTitle = unit ? h.grammar.title(unit) : '';
+          return `<div class="sp-work"><section class="sp-card sp-mono-topic"><span class="eyebrow">Тема дня</span><h2 lang="en">${esc(tp.en)}</h2><p class="muted">${esc(tp.ru)}</p><p><b>Грамматика в помощь:</b> <span lang="en">${esc(tp.hook)}</span>${unit && Study.isLessonDay(t.date) ? ` · и юнит дня: Unit ${unit} <span lang="en">${esc(unitTitle)}</span>` : ''}</p><ul class="sp-mono-q">${tp.q.map((q) => `<li lang="en">${esc(q)}</li>`).join('')}</ul>
+              <div class="actions"><button class="btn small ghost sp-topic-next" type="button"${mo.rounds.length ? ' disabled title="Тема закреплена после первого раунда"' : ''}>Другая тема</button></div>
+              ${t.optional ? `<details class="small"><summary>Видео по желанию — не входит в 10 минут</summary><div class="sp-links">${t.optional.map(([u, n, l]) => `${ext(u, n)}${l ? `<small>${esc(l)}</small>` : ''}`).join('')}</div><p class="muted">Можно взять темой пересказ ролика: что за люди, о чём говорили, что запомнилось.</p></details>` : ''}</section>
+            <section class="sp-card"><span class="eyebrow">Три раунда, одно содержание</span><h2>4 → 3 → 2 минуты</h2>${h.SR ? '<p class="muted small">Нажми «Старт» и говори. Текст пишется сам, по окончании раунда считаются слова в минуту. Говори в полный голос, не останавливайся.</p>' : '<p class="muted small">Браузер не распознаёт речь — таймер и запись работают, слова в минуту не посчитаются. Распознавание есть в Chrome.</p>'}
+              <div class="sp-rounds">${S.MONO_ROUNDS.map((sec, i) => { const r = mo.rounds[i], v = S.wpm(r); return `<div class="sp-round${r && r.sec ? ' is-done' : ''}" data-round="${i}"><header><b>Раунд ${i + 1}</b><span>${sec / 60} мин</span></header><div class="sp-round-clock">${r && r.sec ? (v ? `<b>${v}</b><small>слов/мин</small>` : `<b>${Math.round(r.sec / 60 * 10) / 10}</b><small>мин</small>`) : `<b>${sec / 60}:00</b><small>не начат</small>`}</div><button class="btn small ${r && r.sec ? 'ghost' : 'primary'} sp-round-go" type="button">${r && r.sec ? 'Заново' : 'Старт'}</button><p class="sp-round-text" lang="en">${r && r.text ? esc(r.text.slice(0, 400)) + (r.text.length > 400 ? '…' : '') : ''}</p></div>`; }).join('')}</div>
+              ${recorderBlock('Записать звук (по желанию)')}</section>
+            <section class="sp-card"><span class="eyebrow">Разбор последнего раунда</span><div class="sp-mono-out" aria-live="polite"></div>
+              <ul class="sp-errs">${mo.errors.map((e) => `<li class="c-${e.cat}"><span class="sp-dot c-${e.cat}"></span><div><s lang="en">${esc(e.said)}</s> → <b lang="en">${esc(e.fix)}</b></div><small>${esc(P.ERROR_CATS[e.cat])}</small></li>`).join('')}</ul>
+              <form class="sp-err-form sp-mono-err"><input name="said" lang="en" placeholder="Как сказал" aria-label="Как сказал"><input name="fix" lang="en" required placeholder="Как правильно" aria-label="Как правильно"><input name="ru" placeholder="По-русски" aria-label="По-русски"><select name="cat" aria-label="Тип">${Object.entries(P.ERROR_CATS).map(([kk, v]) => `<option value="${kk}">${esc(v)}</option>`).join('')}</select><button class="btn small primary" type="submit">В колоду</button></form><p class="small muted">Заметил ошибку сам — впиши. Она придёт карточкой в понедельник вместе с ошибками из разговоров.</p></section>
+            ${hist.length ? `<section class="sp-card"><span class="eyebrow">Беглость по дням</span><h2>Слова в минуту, последний раунд</h2><div class="sp-wpm">${hist.map((r) => `<div><i style="height:${Math.min(100, r.wpm / 1.6)}%"></i><b>${r.wpm}</b><small>${esc(short(r.day))}</small></div>`).join('')}</div><p class="small muted">Ориентир: 80–100 — медленно, но связно; 110–130 — уверенный разговорный темп.</p></section>` : ''}
+            ${methodAside(m)}</div>`;
+        },
+        wire: (t, w, body) => {
+          const nt = $('.sp-topic-next', body);
+          nt.onclick = () => { set((s) => S.setMono(s, t.date, { topic: (S.monoTopic(s, t.date) + 1) % P.MONO_TOPICS.length })); h.rerender(); };
+          const out = $('.sp-mono-out', body), mo = () => S.mono(state, t.date);
+          const addErr = (e) => { set((s) => S.addMonoError(s, t.date, e)); h.rerender(); toast('Ошибка добавлена в колоду понедельника'); };
+          const showAnalysis = () => {
+            const last = mo().rounds.filter((r) => r.text).pop();
+            if (!last) { out.innerHTML = '<p class="muted small">Появится после раунда с распознанным текстом.</p>'; return; }
+            const a = S.analyze(last.text), f = a.fillers.reduce((n, x) => n + x[1], 0), vs = mo().rounds.map(S.wpm);
+            out.innerHTML = `<div class="sp-stats sp-mini"><div><b>${S.wpm(last) || '—'}</b><span>слов в минуту</span></div><div><b>${a.words}</b><span>слов</span></div><div><b>${f}</b><span>слов-паразитов</span></div><div><b>${vs.filter(Boolean).length > 1 ? (vs.filter(Boolean).pop() - vs.filter(Boolean)[0] >= 0 ? '+' : '') + (vs.filter(Boolean).pop() - vs.filter(Boolean)[0]) : '—'}</b><span>темп: последний раунд к первому</span></div></div>
+              ${a.fillers.length ? `<p>Паразиты: ${a.fillers.map(([x, n]) => `<span class="sp-tag" lang="en">${esc(x)} ×${n}</span>`).join(' ')}</p>` : ''}
+              ${a.repeated.length ? `<p>Повторяешь: ${a.repeated.map(([x, n]) => `<span class="sp-tag" lang="en">${esc(x)} ×${n}</span>`).join(' ')}</p>` : ''}
+              ${a.flags.length ? `<ul class="sp-flags">${a.flags.map((fl, i) => `<li><p lang="en">«${esc(fl.sentence)}»</p><p><s lang="en">${esc(fl.wrong)}</s> → <b lang="en">${esc(fl.right)}</b> <small>${esc(fl.why)}</small></p><button class="btn small" type="button" data-flag="${i}">+ В колоду</button></li>`).join('')}</ul>` : '<p class="muted small">Типичных ошибок из базы не найдено. Распознавание само «исправляет» часть ошибок, так что слушай запись и вписывай замеченное ниже.</p>'}`;
+            $$('[data-flag]', out).forEach((b) => { b.onclick = () => { const fl = a.flags[+b.dataset.flag]; addErr({ said: fl.sentence, fix: fl.right, ru: P.COMMON_ERRORS[fl.i].ru, cat: fl.cat, note: fl.why }); }; });
+          };
+          showAnalysis();
+          const f = $('.sp-mono-err', body);
+          f.onsubmit = (e) => { e.preventDefault(); addErr({ said: f.elements.said.value, fix: f.elements.fix.value, ru: f.elements.ru.value, cat: f.elements.cat.value }); };
+          // One active round at a time: countdown + continuous recognition, restarted if the browser ends it on a pause.
+          const Rec = root.SpeechRecognition || root.webkitSpeechRecognition;
+          let active = null;
+          const finish = (save = true) => {
+            if (!active) return;
+            const a = active; active = null;
+            clearInterval(a.tick); a.stopRec();
+            const sec = Math.round((Date.now() - a.start) / 1000);
+            if (save && sec >= 5) { set((s) => S.setRound(s, t.date, a.i, sec, a.text())); toast(`Раунд ${a.i + 1} записан`); }
+            h.rerender();
+          };
+          cleanups.push(() => finish(false));
+          $$('.sp-round', body).forEach((el) => {
+            const i = +el.dataset.round, limit = S.MONO_ROUNDS[i], btn = $('.sp-round-go', el), clock = $('.sp-round-clock', el), txt = $('.sp-round-text', el);
+            btn.onclick = () => {
+              if (active && active.i === i) return finish(true);
+              if (active) finish(true);
+              let finals = '', interim = '', rec = null, live = true;
+              const start = Date.now();
+              const startRec = () => {
+                if (!Rec || !live) return;
+                rec = new Rec(); rec.lang = h.lang ? h.lang() : 'en-US'; rec.continuous = true; rec.interimResults = true;
+                rec.onresult = (e) => { interim = ''; for (let j = e.resultIndex; j < e.results.length; j++) { if (e.results[j].isFinal) finals += ' ' + e.results[j][0].transcript; else interim += ' ' + e.results[j][0].transcript; } txt.textContent = (finals + interim).trim().split(/\s+/).slice(-60).join(' '); };
+                rec.onerror = (e) => { if (e.error === 'not-allowed') { toast('Нет доступа к микрофону — раунд идёт без распознавания'); live = false; } };
+                rec.onend = () => { if (live && active && active.i === i) { try { startRec(); } catch (err) { /* ignore */ } } };
+                try { rec.start(); } catch (err) { /* ignore */ }
+              };
+              active = { i, start, text: () => (finals + ' ' + interim).trim(), stopRec: () => { live = false; if (rec) try { rec.stop(); } catch (err) { /* ignore */ } } };
+              startRec();
+              el.classList.add('is-live'); btn.textContent = 'Стоп'; btn.className = 'btn small primary sp-round-go';
+              const draw = () => { const left = Math.max(0, limit - Math.round((Date.now() - start) / 1000)); clock.innerHTML = `<b>${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}</b><small>${Rec ? 'говори — слушаю' : 'говори'}</small>`; if (!left) finish(true); };
+              active.tick = setInterval(draw, 500); draw();
+            };
+          });
+        }
+      },
       errors: {
         html: (t) => {
           const last = S.lastTalkBefore(state, t.date), unused = phrases().filter((p) => !p.used).slice(0, 10);
-          return `<div class="sp-work"><section class="sp-card"><span class="eyebrow">${last ? 'Разбор ' + short(last) : 'Своих ошибок пока нет'}</span><h2>Переведи с русского вслух, потом впиши</h2><p class="muted small">${last ? 'Карточки из твоего воскресного разбора. Ошибся — вернётся завтра, верно — через 3, 7, 14 дней.' : 'Пока нет внесённого разбора — колода из типичных ошибок русскоговорящих. Внеси свой разбор в задании воскресенья, и здесь будут твои фразы.'}</p><div class="sp-drill-host"></div></section>
+          return `<div class="sp-work"><section class="sp-card"><span class="eyebrow">${last ? 'Разбор ' + short(last) : 'Своих ошибок пока нет'}</span><h2>Переведи с русского вслух, потом впиши</h2><p class="muted small">${last ? 'Карточки из твоих разборов и монологов. Ошибся — вернётся завтра, верно — через 3, 7, 14 дней.' : 'Пока нет внесённого разбора — колода из типичных ошибок русскоговорящих. Внеси свой разбор в задании воскресенья, и здесь будут твои фразы.'}</p><div class="sp-drill-host"></div></section>
             <section class="sp-card"><span class="eyebrow">Банк фраз</span><h2>Перечитай вслух то, что ещё не говорил в разговоре</h2>${unused.length ? `<ul class="sp-bank-list">${unused.map((p) => `<li><div><b lang="en">${esc(p.phrase)}</b><span>${esc(p.meaning === '—' ? '' : p.meaning)}</span></div>${sayBtns(p.phrase, '')}</li>`).join('')}</ul>` : '<p class="muted">Все фразы уже использованы — отличный знак.</p>'}</section></div>`;
         },
         wire: (t, w, body) => drillErrors($('.sp-drill-host', body), today())

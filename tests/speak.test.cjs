@@ -110,3 +110,32 @@ test('a postponed Murphy task leaves the day tally instead of staying undone', (
   assert.equal(S.dayProgress(s, day, {}).complete, false);
   assert.equal(S.isMoved(s, murphy, { ...ctx, grammarClosed: (d) => d === day }), false);
 });
+
+test('from December the daily watch slot becomes a 4-3-2 monologue whose errors join the Monday deck', () => {
+  const tasks = S.allTasks();
+  assert.equal(tasks.filter((t) => t.type === 'watch' && t.date >= '2026-12-01').length, 0);
+  assert.ok(tasks.filter((t) => t.type === 'monologue').length >= 30);
+  assert.ok(S.task('w1-1124-3').type === 'watch', 'week 1 stays as it was done');
+  let s = S.normalize(null);
+  const day = '2026-12-01', topic = S.monoTopic(s, day);
+  assert.equal(S.monoTopic(s, day), topic, 'stable topic for the day');
+  s = S.setRound(s, day, 0, 240, 'I work as a developer. '.repeat(40));
+  s = S.setRound(s, day, 2, 120, 'I work as a developer. '.repeat(40));
+  assert.equal(S.wpm(S.mono(s, day).rounds[0]), 50);
+  assert.equal(S.wpm(S.mono(s, day).rounds[2]), 100);
+  assert.equal(S.mono(s, day).rounds[1].sec, 0, 'a skipped round is a placeholder');
+  assert.deepEqual(S.monoHistory(s), [{ day, wpm: 100, rounds: [50, 100] }]);
+  assert.equal(S.mono(S.normalize(JSON.parse(JSON.stringify(s))), day).topic, topic, 'survives storage');
+  s = S.addMonoError(s, day, { said: 'I am agree', fix: 'I agree', cat: 'verb' });
+  const deck = S.deck(s, '2026-12-07');
+  assert.equal(deck.length, 1); assert.equal(deck[0].own, true); assert.equal(deck[0].right, 'I agree');
+});
+
+test('an unpunctuated recognised monologue flags a short fragment, not the whole round', () => {
+  const text = 'so today I want to tell you about my work and um I am agree with my boss that we need more time for testing because it depends of the team and the project';
+  const a = S.analyze(text);
+  const f = a.flags.find((x) => x.right === 'I agree with you.');
+  assert.ok(f);
+  assert.ok(f.sentence.split(' ').length < 18, f.sentence);
+  assert.ok(f.sentence.includes('I am agree'));
+});

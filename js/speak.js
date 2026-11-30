@@ -23,7 +23,7 @@
   }
   function normalize(raw) {
     raw = object(raw);
-    const s = { version: 1, done: {}, notes: {}, checks: {}, talks: {}, drill: {}, imported: raw.imported === true };
+    const s = { version: 1, done: {}, notes: {}, checks: {}, talks: {}, drill: {}, mono: {}, imported: raw.imported === true };
     Object.entries(object(raw.done)).forEach(([id, v]) => { if (TASKS.has(id) && (v === 1 || v === true)) s.done[id] = 1; });
     Object.entries(object(raw.notes)).forEach(([k, v]) => { if (/^[\w:.-]{1,80}$/.test(k) && typeof v === 'string' && v.trim()) s.notes[k] = v.slice(0, 8000); });
     Object.entries(object(raw.checks)).forEach(([k, v]) => { if (/^[\w:.-]{1,80}$/.test(k) && Array.isArray(v)) s.checks[k] = [...new Set(v.filter((x) => Number.isInteger(x) && x >= 0 && x < 50))].sort((a, b) => a - b); });
@@ -38,8 +38,40 @@
       v = object(v);
       if (/^[\w:.-]{1,80}$/.test(k) && Number.isInteger(v.stage) && v.stage >= 0 && v.stage <= 4 && Study.date(v.due)) s.drill[k] = { stage: v.stage, due: v.due, last: Study.date(v.last) ? v.last : null };
     });
+    Object.entries(object(raw.mono)).forEach(([day, m]) => {
+      if (!Study.date(day)) return;
+      m = object(m);
+      const rounds = (Array.isArray(m.rounds) ? m.rounds : []).slice(0, 3).map((r) => {
+        r = object(r);
+        return { sec: Number.isInteger(r.sec) && r.sec > 0 && r.sec <= 600 ? r.sec : 0, words: Number.isInteger(r.words) && r.words >= 0 && r.words < 5000 ? r.words : 0, text: str(r.text, 6000) };
+      });
+      s.mono[day] = { topic: Number.isInteger(m.topic) && m.topic >= 0 ? m.topic % P.MONO_TOPICS.length : null, rounds, errors: (Array.isArray(m.errors) ? m.errors : []).map(cleanError).filter(Boolean).slice(0, 20) };
+    });
     return s;
   }
+
+  // ---------- daily 4-3-2 monologue ----------
+  const MONO_ROUNDS = [240, 180, 120];
+  const mono = (s, day) => s.mono[day] || { topic: null, rounds: [], errors: [] };
+  const setMono = (s, day, patch) => normalize({ ...s, mono: { ...s.mono, [day]: { ...mono(s, day), ...patch } } });
+  // A day's topic: the saved choice, otherwise a stable pick by date so the whole day talks about one thing.
+  const monoTopic = (s, day) => { const m = mono(s, day); if (m.topic != null) return m.topic; const d = Study.date(day); return d ? Math.round(d / 864e5) % P.MONO_TOPICS.length : 0; };
+  function setRound(s, day, i, sec, text) {
+    const rounds = mono(s, day).rounds.slice();
+    while (rounds.length < i) rounds.push({ sec: 0, words: 0, text: '' });
+    const clean = String(text || '').trim();
+    rounds[i] = { sec: Math.max(1, Math.round(sec)), words: clean ? clean.split(/\s+/).filter((w) => /[a-z]/i.test(w)).length : 0, text: clean };
+    return setMono(s, day, { rounds, topic: monoTopic(s, day) });
+  }
+  const wpm = (r) => r && r.sec >= 10 && r.words ? Math.round(r.words / r.sec * 60) : null;
+  // Fluency per day: words per minute of the shortest (last recorded) round.
+  function monoHistory(s) {
+    return Object.keys(s.mono).sort().map((day) => {
+      const rs = mono(s, day).rounds.filter((r) => wpm(r));
+      return rs.length ? { day, wpm: wpm(rs[rs.length - 1]), rounds: rs.map(wpm) } : null;
+    }).filter(Boolean);
+  }
+  const addMonoError = (s, day, e) => { const row = cleanError(e); return row ? setMono(s, day, { errors: mono(s, day).errors.concat(row) }) : s; };
 
   // ---------- marks and progress ----------
   // ctx.grammarClosed(day): Murphy tasks count as done when the grammar course closed a unit that day.
@@ -110,11 +142,13 @@
   const addError = (s, day, e) => { const row = cleanError(e); return row ? setTalk(s, day, { errors: talk(s, day).errors.concat(row) }) : s; };
   const removeError = (s, day, id) => setTalk(s, day, { errors: talk(s, day).errors.filter((e) => e.id !== id) });
   function lastTalkBefore(s, day) {
-    return Object.keys(s.talks).filter((d) => d <= day && talk(s, d).errors.length).sort().pop() || null;
+    return [...Object.keys(s.talks), ...Object.keys(s.mono)].filter((d) => d <= day && (talk(s, d).errors.length || mono(s, d).errors.length)).sort().pop() || null;
   }
   // Own errors first (newest talk first), then the common deck as a warm-up when nothing personal is logged.
   function deck(s, day, { limit = 12 } = {}) {
-    const own = Object.keys(s.talks).sort().reverse().flatMap((d) => talk(s, d).errors.map((e) => ({ key: 'own:' + e.id, own: true, day: d, wrong: e.said, right: e.fix, ru: e.ru, cat: e.cat, why: e.note })));
+    const row = (d) => (e) => ({ key: 'own:' + e.id, own: true, day: d, wrong: e.said, right: e.fix, ru: e.ru, cat: e.cat, why: e.note });
+    const own = [...new Set([...Object.keys(s.talks), ...Object.keys(s.mono)])].sort().reverse()
+      .flatMap((d) => talk(s, d).errors.map(row(d)).concat(mono(s, d).errors.map(row(d))));
     const common = P.COMMON_ERRORS.map((e, i) => ({ key: 'common:' + i, own: false, ...e }));
     const due = (r) => !s.drill[r.key] || s.drill[r.key].due <= day;
     const fresh = own.filter(due).concat(own.length ? [] : common.filter(due));
@@ -144,6 +178,12 @@
   const matches = (answer, accepted) => !!norm(answer) && accepted.some((a) => norm(a) === norm(answer));
 
   // ---------- transcript analysis (local, no network) ----------
+  // Speech recognition gives no punctuation: show ~8 words around a hit instead of the whole "sentence".
+  function around(text, at, len) {
+    if (text.split(/\s+/).length <= 20) return text.slice(0, 300);
+    const before = text.slice(0, at).split(/\s+/).filter(Boolean).slice(-6).join(' '), after = text.slice(at + len).split(/\s+/).filter(Boolean).slice(0, 6).join(' ');
+    return ('… ' + before + ' ' + text.slice(at, at + len) + ' ' + after + ' …').replace(/\s+/g, ' ').trim();
+  }
   function analyze(text) {
     const raw = String(text || '').slice(0, 20000), lower = ' ' + raw.toLowerCase().replace(/[’`]/g, "'") + ' ';
     const words = raw.split(/\s+/).filter((w) => /[a-z]/i.test(w));
@@ -154,7 +194,8 @@
     }).filter(([f, n]) => n > (['so', 'well', 'like', 'actually'].includes(f) ? 2 : 0)).sort((a, b) => b[1] - a[1]);
     const flags = [];
     sentences.forEach((sent) => P.COMMON_ERRORS.forEach((e, i) => {
-      if (new RegExp(e.re, 'im').test(sent.replace(/[’`]/g, "'"))) flags.push({ i, sentence: sent.slice(0, 300), wrong: e.wrong, right: e.right, cat: e.cat, why: e.why });
+      const clean = sent.replace(/[’`]/g, "'"), hit = new RegExp(e.re, 'im').exec(clean);
+      if (hit) flags.push({ i, sentence: around(clean, hit.index, hit[0].length), wrong: e.wrong, right: e.right, cat: e.cat, why: e.why });
     }));
     const STOP = new Set(['the', 'a', 'an', 'and', 'to', 'of', 'i', 'you', 'it', 'is', 'in', 'that', 'was', 'for', 'on', 'my', 'me', 'we', 'he', 'she', 'they', 'but', 'so', 'with', 'be', 'have', 'do', 'at', 'this', 'are', 'not', 'it\'s', 'i\'m', 'like', 'just', 'what', 'yeah', 'yes', 'no', 'or', 'um', 'uh']);
     const freq = {};
@@ -208,7 +249,7 @@
     return n % P.PHRASES.length;
   };
 
-  const api = { task, tasksFor, allTasks, inPlan, weekOf, normalize, isDone, isMoved, setDone, dayProgress, progress, streak, weekMinutes, nextTalk, planDay, textFor, textPasses,
+  const api = { task, tasksFor, allTasks, inPlan, weekOf, normalize, isDone, isMoved, setDone, MONO_ROUNDS, mono, setMono, monoTopic, setRound, wpm, monoHistory, addMonoError, dayProgress, progress, streak, weekMinutes, nextTalk, planDay, textFor, textPasses,
     setNote, toggleCheck, talk, setTalk, addError, removeError, lastTalkBefore, deck, drill, errorStats, norm, matches, analyze, parseCsv, importCsv, importLegacy, buildCsv, phraseOfDay };
   if (node) module.exports = api; else root.EGIUSpeak = api;
 })(typeof window === 'undefined' ? globalThis : window);
