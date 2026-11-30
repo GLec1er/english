@@ -719,3 +719,273 @@ W: [There's|It's|Is] no need to call — just text me. § Не нужно зво
 S: Lyosha: Fine. [There's|It's|Is] no need to look for anything better tonight. § Лёша: Хорошо. Сегодня нет смысла искать что-то получше.
 T: [It's|There's|Is] important to drink water in the heat. § В жару важно пить воду.
 T: [There's|It's|Is] no need to take a coat. § Не нужно брать пальто.
+
+[85]
+@ Friends arrive at Kirill's flat for a film night. | Друзья приходят к Кириллу на вечер кино.
+why: some — в утверждениях; any — в отрицаниях и вопросах.
+A: I've made [some|any|a] popcorn. § Я сделал попкорн.
+A: There isn't [any|some|no] cola left. § Колы не осталось.
+B: Have you got [any|some|a] plates? § У тебя есть тарелки?
+B: We bought [some|any|a] snacks on the way. § Мы по дороге купили закуски.
+W: I don't have [any|some|no] cash on me. § У меня нет с собой наличных.
+W: She found [some|any|a] old photos in the drawer. § Она нашла в ящике старые фотографии.
+S: Kirill: Come in! There's [some|any|a] pizza in the kitchen. § Кирилл: Заходите! На кухне есть пицца.
+E: Did you get [any|some|no] tickets? § Ты достал билеты?
+E: I need [some|any|a] fresh air. § Мне нужно подышать свежим воздухом.
+why: some — в просьбах и предложениях, когда ждём «да»: Would you like some…? Can I have some…?
+A: Would you like [some|any|a] hot chocolate? § Хочешь горячего шоколада?
+A: Can I have [some|any|a] napkins, please? § Можно мне салфеток?
+B: Could you lend me [some|any|a] money? § Можешь одолжить мне денег?
+B: Shall I bring [some|any|a] chairs from the balcony? § Принести стулья с балкона?
+W: Do you want [some|any|a] help with that? § Тебе помочь с этим?
+W: Can we get [some|any|a] more ice? § Можно нам ещё льда?
+S: Anya: Thanks! Would you like [some|any|a] of my cookies? § Аня: Спасибо! Хочешь моего печенья?
+E: Would you like [some|any|a] cake? § Хочешь торта?
+E: Can I ask you [some|any|a few of] questions? § Можно задать тебе несколько вопросов?
+why: somebody / something / somewhere — в утверждениях; anybody / anything / anywhere — в вопросах и отрицаниях.
+A: [Somebody|Anybody|Nobody's] left a jacket on the sofa. § Кто-то оставил куртку на диване.
+A: I can't find my phone [anywhere|somewhere|nowhere]. § Я нигде не могу найти телефон.
+B: Is there [anything|something|nothing] good on Netflix? § На Нетфликсе есть что-нибудь хорошее?
+B: Let's go [somewhere|anywhere|nowhere] warm in March. § Давай поедем куда-нибудь, где тепло, в марте.
+W: Did [anybody|somebody|nobody] call me? § Мне кто-нибудь звонил?
+W: I want to tell you [something|anything|nothing] important. § Я хочу сказать тебе кое-что важное.
+S: Kirill: Has [anybody|somebody|nobody] seen the remote? § Кирилл: Кто-нибудь видел пульт?
+E: I didn't hear [anything|something|nothing] strange. § Я ничего странного не слышал.
+E: There's [something|anything|nothing] in my eye. § Мне что-то попало в глаз.
+T: Is there [anywhere|somewhere|nowhere] to park? § Здесь есть где припарковаться?
+T: [Somebody|Anybody|Nobody's] is knocking at the door. § Кто-то стучит в дверь.
+why: any = «любой, всё равно какой» в утверждениях: Take any seat. Anybody can do it.
+A: Sit [anywhere|somewhere|nowhere] you like. § Садись куда хочешь.
+A: [Any|Some|A] bus from here goes to the centre. § Любой автобус отсюда идёт в центр.
+B: Call me [any|some|a] time. § Звони мне в любое время.
+B: [Anybody|Somebody|Nobody] can learn to cook. § Готовить может научиться кто угодно.
+W: You can choose [any|some|a] film. § Можешь выбрать любой фильм.
+W: I'll eat [anything|something|nothing] — I'm starving. § Я съем что угодно — умираю от голода.
+S: Anya: Here it is. Now pick [any|some|a] film — but not a horror! § Аня: Вот он. Теперь выбирай любой фильм — только не ужастик!
+T: Ask [anyone|someone|no one] — they'll tell you the way. § Спроси любого — тебе покажут дорогу.
+T: Come [any|some|a] day next week. § Приходи в любой день на следующей неделе.
+
+[86]
+@ A tired traveller arrives at an empty hotel late at night. | Уставший путешественник приезжает поздно ночью в пустой отель.
+why: no + существительное = not any: There's no milk = There isn't any milk.
+A: There's [no|not|none] hot water in my room. § В моём номере нет горячей воды.
+A: We have [no|not|none] free rooms tonight. § Сегодня у нас нет свободных номеров.
+B: I've got [no|not|none] idea where we are. § Понятия не имею, где мы.
+B: There were [no|not|none] taxis at the station. § На вокзале не было такси.
+W: She has [no|not|none] time for hobbies. § У неё нет времени на хобби.
+W: There's [no|not|none] signal here. § Здесь нет связи.
+S: Receptionist: I'm sorry, there's [no|not|none] restaurant open at this hour. § Администратор: Извините, в это время ресторан не работает.
+E: There's [no|not|none] reason to worry. § Нет причин волноваться.
+E: I have [no|not|none] money left. § У меня не осталось денег.
+why: none — без существительного или none of + the/my…: How many? — None.
+A: "How many towels are left?" "[None|No|Not]." § — Сколько осталось полотенец? — Ни одного.
+A: [None of|No of|Not of] my friends came. § Ни один из моих друзей не пришёл.
+B: I wanted some cake, but there was [none|no|not] left. § Я хотел торта, но его не осталось.
+B: [None of|No of|Not of] the shops were open. § Ни один из магазинов не был открыт.
+W: "Any messages?" "[None|No|Not], sorry." § — Сообщения есть? — Нет, извини.
+W: [None of|No of|Not of] us knew the answer. § Никто из нас не знал ответа.
+S: Traveller: And the shops nearby? — Receptionist: [None of|No of|Not of] them are open after ten. § Путешественник: А магазины рядом? — Администратор: После десяти ни один не работает.
+E: [None of|No of|Not of] these keys work. § Ни один из этих ключей не подходит.
+E: I looked for eggs, but there were [none|no|not]. § Я искал яйца, но их не было.
+why: nobody / nothing / nowhere — без второго отрицания: I saw nobody (не I didn't see nobody).
+A: I [saw nobody|didn't see nobody|saw anybody] in the street. § На улице я никого не видел.
+A: There's [nothing|anything|something] in the fridge. § В холодильнике ничего нет.
+B: [Nobody|Anybody|Somebody] answered the phone. § Никто не ответил на звонок.
+B: There's [nowhere|anywhere|somewhere] to sit. § Негде сесть.
+W: I [said nothing|didn't say nothing|said anything]. § Я ничего не сказал.
+W: She [knows nobody|doesn't know nobody|knows anybody] in this town. § В этом городе она никого не знает.
+S: Traveller: So there's [nothing|anything|something] to eat at all? § Путешественник: То есть поесть вообще нечего?
+E: [Nothing|Anything|Something] happened. § Ничего не произошло.
+E: We [went nowhere|didn't go nowhere|went anywhere] at the weekend. § На выходных мы никуда не ходили.
+T: [Nobody|Anybody|Somebody] told me about the meeting. § Никто не сказал мне о совещании.
+T: I [have nothing|don't have nothing|have anything] to wear. § Мне нечего надеть.
+why: Ответ одним словом — nobody / nothing / nowhere; в полном предложении с not — anybody / anything.
+A: "Who did you meet?" "[Nobody|Anybody|Not anybody]." § — С кем ты встретился? — Ни с кем.
+A: I didn't buy [anything|nothing|something]. § Я ничего не купил.
+B: "Where are you going?" "[Nowhere|Anywhere|Not anywhere]." § — Куда ты идёшь? — Никуда.
+B: She didn't tell [anybody|nobody|somebody]. § Она никому не сказала.
+W: "What did you eat?" "[Nothing|Anything|Not anything]." § — Что ты ел? — Ничего.
+W: We didn't go [anywhere|nowhere|somewhere] last summer. § Прошлым летом мы никуда не ездили.
+S: Receptionist: Well, I didn't see [anything|nothing|something] in the kitchen, but I've got some biscuits. § Администратор: Ну, на кухне я ничего не видел, но у меня есть печенье.
+T: I don't know [anybody|nobody|somebody] here. § Я здесь никого не знаю.
+T: "What's wrong?" "[Nothing|Anything|Not anything]. I'm fine." § — Что случилось? — Ничего. Всё нормально.
+
+[87]
+@ Planning a picnic. Katya and her flatmate Rita check what they've got. | Планируют пикник. Катя и соседка Рита проверяют, что у них есть.
+why: much — с неисчисляемыми; many — с исчисляемыми (обычно в вопросах и отрицаниях).
+A: We don't have [much|many|a few] bread. § У нас мало хлеба.
+A: How [many|much|lot] sandwiches should we make? § Сколько бутербродов сделать?
+B: There isn't [much|many|a few] juice in the bottle. § В бутылке мало сока.
+B: Did you take [many|much|lot] photos? § Ты много сфотографировал?
+W: How [much|many|lot] sugar do you take? § Сколько тебе сахара?
+W: I don't have [many|much|lot] friends here. § У меня здесь немного друзей.
+S: Katya: How [many|much|lot] people are coming? § Катя: Сколько человек придёт?
+E: There wasn't [much|many|a few] traffic this morning. § Утром машин было немного.
+E: How [many|much|lot] languages do you speak? § На скольких языках ты говоришь?
+why: a lot of / lots of / plenty of — с любыми и чаще в утверждениях; plenty = более чем достаточно.
+A: We've got [plenty of|plenty|many of] time before the film. § До фильма у нас полно времени.
+A: She has [a lot of|a lot|much of] friends. § У неё много друзей.
+B: There's [plenty of|plenty|much of] food for everyone. § Еды хватит на всех.
+B: He drinks [lots of|lots|much of] coffee. § Он пьёт много кофе.
+W: I've got [a lot of|a lot|many of] work today. § У меня сегодня много работы.
+W: There are [plenty of|plenty|many of] seats. § Мест полно.
+S: Rita: About ten. Don't worry, we've got [plenty of|plenty|many of] cheese. § Рита: Человек десять. Не волнуйся, сыра у нас полно.
+E: We saw [a lot of|a lot|much of] birds. § Мы видели много птиц.
+E: There's [plenty of|plenty|many of] room in the car. § В машине полно места.
+why: a little / a few — немного (хватает); little / few — мало (почти нет, не хватает).
+A: I speak [a little|a few|few] Italian. § Я немного говорю по-итальянски.
+A: [Few|A few|A little] people came — the room was almost empty. § Пришло мало людей — зал был почти пуст.
+B: We have [a few|a little|little] minutes before the bus. § У нас есть пара минут до автобуса.
+B: There's [little|a little|a few] hope now. § Надежды теперь мало.
+W: Add [a little|a few|few] salt. § Добавь немного соли.
+W: He has [few|a few|a little] friends, so he's often lonely. § У него мало друзей, поэтому ему часто одиноко.
+S: Katya: OK, but there's [little|a little|a few] water — we need to buy more. § Катя: Хорошо, но воды мало — надо купить ещё.
+E: I've got [a few|a little|little] questions. § У меня есть несколько вопросов.
+E: There was [little|a little|a few] time, so we hurried. § Времени было мало, поэтому мы торопились.
+T: Can I have [a little|a few|few] milk in my tea? § Можно немного молока в чай?
+T: [Few|A few|A little] tourists visit this village in winter. § Зимой эту деревню посещают немногие туристы.
+why: too much / too many / so many — «слишком много, так много».
+A: I ate [too much|too many|too lot] cake. § Я съел слишком много торта.
+A: There were [too many|too much|too lot] people on the beach. § На пляже было слишком много людей.
+B: Don't put [too much|too many|too lot] pepper in. § Не клади слишком много перца.
+B: I have [so many|so much|so lot] emails to answer. § Мне надо ответить на столько писем.
+W: You spend [too much|too many|too lot] time on your phone. § Ты проводишь слишком много времени в телефоне.
+W: We bought [too many|too much|too lot] bananas. § Мы купили слишком много бананов.
+S: Rita: Fine. But let's not buy [too much|too many|too lot] food again — we wasted half last time. § Рита: Ладно. Только давай опять не покупать слишком много еды — в прошлый раз половину выбросили.
+T: There's [too much|too many|too lot] noise here. § Здесь слишком шумно.
+T: She has [so many|so much|so lot] shoes! § У неё столько обуви!
+
+[88]
+@ An office survey. Manager Oleg reports the results to the team. | Опрос в офисе. Менеджер Олег рассказывает команде о результатах.
+why: most / some / all + существительное без the — люди и вещи вообще: Most people like holidays.
+A: [Most|Most of|The most] people prefer working from home. § Большинство людей предпочитают работать из дома.
+A: [Some|Some of|The some] cafés close early on Sunday. § Некоторые кафе по воскресеньям закрываются рано.
+B: [All|All of the|The all] children need sleep. § Всем детям нужен сон.
+B: [Most|Most of|The most] shops accept cards. § Большинство магазинов принимают карты.
+W: [Some|Some of|The some] birds can't fly. § Некоторые птицы не умеют летать.
+W: [Most|Most of|The most] teenagers love their phones. § Большинство подростков обожают свои телефоны.
+S: Oleg: First, [most|most of|the most] employees are happy with the new office. § Олег: Во-первых, большинство сотрудников довольны новым офисом.
+E: [Most|Most of|The most] tourists visit in summer. § Большинство туристов приезжает летом.
+E: [Some|Some of|The some] people never read the instructions. § Некоторые никогда не читают инструкций.
+why: most of / some of / none of + the / my / these — когда речь о конкретной группе.
+A: [Most of|Most|The most of] my colleagues cycle to work. § Большинство моих коллег ездят на работу на велосипеде.
+A: [Some of|Some|The some of] the photos are blurry. § Некоторые фотографии размытые.
+B: [None of|No|None] the windows were open. § Ни одно окно не было открыто.
+B: [Most of|Most|The most of] the food was cold. § Большая часть еды была холодной.
+W: [Some of|Some|The some of] these books are mine. § Некоторые из этих книг мои.
+W: [Many of|Many|The many of] the guests left early. § Многие гости ушли рано.
+S: Oleg: But [some of|some|the some of] you said the kitchen is too small. § Олег: Но некоторые из вас сказали, что кухня слишком маленькая.
+E: [Half of|Half|The half of] the team is on holiday. § Половина команды в отпуске.
+E: [None of|No|None] my friends smoke. § Никто из моих друзей не курит.
+why: of + местоимение (us, them, it) — of обязателен: all of us, most of them, some of it.
+A: [All of us|All us|Us all of] were tired. § Мы все устали.
+A: I liked the songs, but [some of them|some them|them some of] were too long. § Песни мне понравились, но некоторые были слишком длинными.
+B: [None of them|None them|No of them] answered. § Ни один из них не ответил.
+B: There was a cake. I ate [most of it|most it|the most of it]. § Был торт. Я съел большую часть.
+W: [Both of us|Both us|Us both of] like jazz. § Мы оба любим джаз.
+W: I've read [all of them|all them|them all of]. § Я прочитал их все.
+S: Oleg: And [none of us|none us|no of us] wants the old printer back! § Олег: И никто из нас не хочет назад старый принтер!
+E: [Most of them|Most them|The most of them] live nearby. § Большинство из них живут поблизости.
+E: Can [any of you|any you|you any of] help me? § Кто-нибудь из вас может мне помочь?
+T: [Some of us|Some us|Us some of] are going to the pub. § Некоторые из нас идут в паб.
+T: [Half of it|Half it|The half of it] was wrong. § Половина этого была неправильной.
+why: all (of) the — of можно опустить; all / most / none могут стоять отдельно: Most of them? — Most.
+A: [All the|All of|The all] students passed. § Все студенты сдали.
+A: "Did they enjoy it?" "[Most|Most of|The most] did." § — Им понравилось? — Большинству.
+B: I spent [all the|all of|the all] money. § Я потратил все деньги.
+B: "How many emails did you answer?" "[None|No|None of]." § — На сколько писем ты ответил? — Ни на одно.
+W: [All the|All of|The all] lights were on. § Весь свет горел.
+W: "Are the shops open?" "[Some|Some of|The some] are." § — Магазины открыты? — Некоторые.
+S: Marina: Great. So will [all the|all of|the all] desks be moved next week? § Марина: Отлично. Значит, на следующей неделе все столы переставят?
+T: [All the|All of|The all] tickets are sold. § Все билеты проданы.
+T: "Do you know the neighbours?" "[Most|Most of|The most] of them." § — Ты знаешь соседей? — Большинство из них.
+
+[89]
+@ Choosing between two flats. Max and Lera discuss them. | Выбирают между двумя квартирами. Макс и Лера их обсуждают.
+why: both — оба; neither — ни один (из двух); either — любой (из двух).
+A: [Both|Neither|Either] flats have a balcony. § В обеих квартирах есть балкон.
+A: [Neither|Both|Either] bedroom is very big. § Ни одна из спален не очень большая.
+B: You can take [either|both|neither] road — they both go to the lake. § Можешь поехать по любой дороге — обе ведут к озеру.
+B: [Both|Neither|Either] my grandparents are doctors. § Мои бабушка и дедушка оба врачи.
+W: [Neither|Both|Either] answer is correct. § Ни один ответ не верный.
+W: I don't mind — [either|both|neither] day is fine. § Мне всё равно — подходит любой день.
+S: Lera: [Both|Neither|Either] flats are near the metro, at least. § Лера: По крайней мере, обе квартиры рядом с метро.
+E: [Both|Neither|Either] sisters live abroad. § Обе сестры живут за границей.
+E: There are two seats. Sit in [either|both|neither] one. § Есть два места. Садись на любое.
+why: both of / neither of / either of + the / my / them / us (с of — местоимение или артикль).
+A: [Both of|Both|Neither] them were late. § Оба опоздали.
+A: [Neither of|Neither|Both] us knew the way. § Никто из нас двоих не знал дороги.
+B: Do [either of|either|both] you speak French? § Кто-нибудь из вас двоих говорит по-французски?
+B: [Neither of|Neither|Either] my brothers can cook. § Ни один из моих братьев не умеет готовить.
+W: I liked [both of|both|neither] the films. § Мне понравились оба фильма.
+W: [Neither of|Neither|Both] them called. § Ни один из них не позвонил.
+S: Max: True, but [neither of|neither|both] them has a dishwasher. § Макс: Да, но ни в одной нет посудомойки.
+E: [Either of|Either|Both] us can drive. § Любой из нас может вести машину.
+E: [Neither of|Neither|Both] the hotels had a pool. § Ни в одном из отелей не было бассейна.
+why: both… and…, neither… nor…, either… or… — пары.
+A: She speaks [both|either|neither] English and German. § Она говорит и по-английски, и по-немецки.
+A: We can [either|both|neither] take a taxi or walk. § Мы можем либо взять такси, либо пойти пешком.
+B: [Neither|Either|Both] Tom nor Anna came. § Ни Том, ни Анна не пришли.
+B: The hotel was [both|either|neither] cheap and clean. § Отель был и дешёвым, и чистым.
+W: You can pay [either|both|neither] by card or in cash. § Можно заплатить картой или наличными.
+W: He [neither|either|both] smokes nor drinks. § Он не курит и не пьёт.
+S: Lera: The first one is [both|either|neither] bigger and cheaper. § Лера: Первая и больше, и дешевле.
+E: I'll call you [either|both|neither] tonight or tomorrow. § Я позвоню тебе либо вечером, либо завтра.
+E: [Neither|Either|Both] the bus nor the train was on time. § Ни автобус, ни поезд не пришли вовремя.
+T: It was [both|either|neither] funny and sad. § Это было и смешно, и грустно.
+T: [Neither|Either|Both] my phone nor my laptop works. § Не работает ни телефон, ни ноутбук.
+why: Короткие ответы: So do I / Me too; Me neither / Neither do I; «а ты?» — Either is fine.
+A: "Which one do you want?" "[Either|Both|Neither] is fine." § — Какой хочешь? — Любой подойдёт.
+A: "I don't like the kitchen." "[Neither do I|Neither I do|Either do I]." § — Мне не нравится кухня. — Мне тоже.
+B: "Tea or coffee?" "[Either|Both|Neither], thanks." § — Чай или кофе? — Что угодно, спасибо.
+B: "I can't swim." "[Me neither|Me either too|Me too neither]." § — Я не умею плавать. — Я тоже.
+W: "Do you want the red or the blue?" "[Both|Either|Neither]! I can't choose." § — Хочешь красный или синий? — Оба! Не могу выбрать.
+W: "I've never been to Paris." "[Neither have I|Neither I have|Either have I]." § — Я никогда не был в Париже. — Я тоже.
+S: Max: So let's take the first one. — Lera: Agreed. I don't want to see any more flats. — Max: [Neither do I|Neither I do|Either do I]. § Макс: Тогда берём первую. — Лера: Согласна. Больше не хочу смотреть квартиры. — Макс: Я тоже.
+T: "I'm not hungry." "[Neither am I|Neither I am|Either am I]." § — Я не голоден. — Я тоже.
+T: "Which day suits you?" "[Either|Both|Neither] — I'm free all week." § — Какой день тебе удобен? — Любой — я всю неделю свободен.
+
+[90]
+@ A long Sunday at home. Mum talks to her teenage son Gleb. | Долгое воскресенье дома. Мама разговаривает с сыном-подростком Глебом.
+why: every + единственное число = каждый (все по очереди); all + множественное = все.
+A: I check my email [every|all|whole] morning. § Я проверяю почту каждое утро.
+A: [All|Every|Whole] the rooms have air conditioning. § Во всех комнатах есть кондиционер.
+B: [Every|All|Whole] student gets a free coffee. § Каждый студент получает бесплатный кофе.
+B: [All|Every|Whole] my friends are married now. § Все мои друзья уже женаты.
+W: She goes swimming [every|all|whole] Saturday. § Она ходит плавать каждую субботу.
+W: [All|Every|Whole] the trains were late. § Все поезда опаздывали.
+S: Mum: Gleb, you play that game [every|all|whole] evening! § Мама: Глеб, ты играешь в эту игру каждый вечер!
+E: [Every|All|Whole] room in the house was cold. § Все комнаты в доме были холодными.
+E: [All|Every|Whole] the cafés were full. § Все кафе были забиты.
+why: all day = весь день (целиком); every day = каждый день.
+A: It rained [all day|every day|whole day] yesterday. § Вчера весь день шёл дождь.
+A: I walk to work [every day|all day|whole day]. § Я каждый день хожу на работу пешком.
+B: We were at the beach [all morning|every morning|whole morning]. § Мы всё утро были на пляже.
+B: He calls his mum [every week|all week|whole week]. § Он звонит маме каждую неделю.
+W: I've been working [all week|every week|whole week]. § Я работаю всю неделю.
+W: She feeds the cat [every evening|all evening|whole evening]. § Она каждый вечер кормит кошку.
+S: Gleb: That's not true. Yesterday I was out [all day|every day|whole day]. § Глеб: Неправда. Вчера меня весь день не было дома.
+E: The baby cried [all night|every night|whole night]. § Ребёнок плакал всю ночь.
+E: We go to the cinema [every Friday|all Friday|whole Friday]. § Мы каждую пятницу ходим в кино.
+why: the whole + существительное в единственном числе = целый, весь: the whole day, the whole cake.
+A: He ate [the whole|all whole|the all] pizza. § Он съел пиццу целиком.
+A: I spent [the whole|all whole|the all] weekend cleaning. § Я все выходные убирался.
+B: [The whole|All whole|The all] family came to the wedding. § Вся семья приехала на свадьбу.
+B: She read [the whole|all whole|the all] book in one night. § Она прочитала всю книгу за одну ночь.
+W: I didn't sleep [the whole|all whole|the all] night. § Я не спал всю ночь.
+W: [The whole|All whole|The all] town knows about it. § Весь город знает об этом.
+S: Mum: Out? You spent [the whole|all whole|the all] day at Artyom's, playing the same game! § Мама: Не было дома? Ты весь день просидел у Артёма, играя в ту же игру!
+E: We watched [the whole|all whole|the all] series in a week. § Мы посмотрели весь сериал за неделю.
+E: [The whole|All whole|The all] building shook. § Всё здание тряслось.
+T: She told me [the whole|all whole|the all] story. § Она рассказала мне всю историю.
+T: I cleaned [the whole|all whole|the all] house. § Я убрал весь дом.
+why: everybody / everyone / everything + глагол в единственном числе: Everybody is here.
+A: Everybody [is|are|were] waiting for you. § Все тебя ждут.
+A: Everything [was|were|are] ready. § Всё было готово.
+B: Everyone [knows|know|knowing] the answer. § Все знают ответ.
+B: Is everything [OK|OKs|are OK]? § Всё в порядке?
+W: Everybody [loves|love|loving] her cooking. § Все обожают её стряпню.
+W: Everything in this shop [costs|cost|costing] a pound. § Всё в этом магазине стоит фунт.
+S: Gleb: Mum, everybody in my class [plays|play|playing] it. § Глеб: Мам, в нашем классе все в неё играют.
+T: Everyone [was|were|are] tired after the trip. § После поездки все устали.
+T: Everything [seems|seem|seeming] fine. § Вроде всё нормально.
