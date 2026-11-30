@@ -1,0 +1,361 @@
+# Units 69–90. Format: see 04-modals.txt. "-" in a cloze means "no word".
+
+[69]
+@ Packing for a ski trip. Oksana and her husband Timur check what they need. | Сборы на горнолыжный курорт. Оксана и её муж Тимур проверяют, что взять.
+why: Неисчисляемые (advice, information, money, music) — без a/an и без -s.
+A: Can I give you [some advice|an advice|advices]? § Можно дам тебе совет?
+A: We need [some information|an information|informations] about the hotel. § Нам нужна информация об отеле.
+B: I don't have [much money|many money|many moneys] on me. § У меня с собой немного денег.
+B: She listens to [music|a music|musics] while she works. § Она слушает музыку, когда работает.
+W: He gave me [some useful advice|a useful advice|useful advices]. § Он дал мне полезный совет.
+W: Do you have [any news|a news|any newses] from Pavel? § У тебя есть новости от Павла?
+S: Oksana: I've got [some money|a money|moneys] for the lift passes. § Оксана: У меня есть деньги на ски-пассы.
+E: I need [some help|a help|helps] with this form. § Мне нужна помощь с этой анкетой.
+E: There's [too much traffic|too many traffic|too many traffics] today. § Сегодня слишком много машин.
+why: Исчисляемые в единственном числе — обязательно с a/an (или the, my…): a ticket, an umbrella.
+A: I need [a new phone|new phone|a new phones]. § Мне нужен новый телефон.
+A: Have you got [an umbrella|umbrella|a umbrella]? § У тебя есть зонт?
+B: She's looking for [a job|job|a jobs] in Berlin. § Она ищет работу в Берлине.
+B: We stayed in [a small hotel|small hotel|a small hotels]. § Мы остановились в небольшом отеле.
+W: Is there [a pharmacy|pharmacy|a pharmacies] near here? § Здесь поблизости есть аптека?
+W: I bought [an orange|orange|a orange] and two apples. § Я купил апельсин и два яблока.
+S: Timur: Good. Do we need [a lock|lock|a locks] for the locker? § Тимур: Хорошо. Нам нужен замок для шкафчика?
+E: He has [a big dog|big dog|a big dogs]. § У него большая собака.
+E: I'm waiting for [a taxi|taxi|a taxis]. § Я жду такси.
+why: Одно слово бывает и исчисляемым, и нет: a coffee (чашка) — coffee (напиток вообще); a paper (газета) — paper (бумага).
+A: Two [coffees|coffee|coffeees], please. § Два кофе, пожалуйста.
+A: I don't drink [coffee|a coffee|coffees] after six. § Я не пью кофе после шести.
+B: Can you buy [a paper|paper|papers] on your way? I want to read the news. § Купишь по дороге газету? Хочу почитать новости.
+B: The printer is out of [paper|a paper|papers]. § В принтере закончилась бумага.
+W: There's [a hair|hair|hairs] in my soup! § В моём супе волос!
+W: She has long dark [hair|hairs|a hair]. § У неё длинные тёмные волосы.
+S: Oksana: Yes. And let's get [a coffee|coffee|coffees] at the station before the train. § Оксана: Да. И давай возьмём кофе на вокзале перед поездом.
+E: I had [a great time|great time|a great times] at the party. § Я отлично провёл время на вечеринке.
+E: We don't have [time|a time|times] for lunch today. § Сегодня у нас нет времени на обед.
+T: I'd like [a glass|glass|a glasses] of water. § Мне стакан воды.
+T: The window is made of [glass|a glass|glasses]. § Окно сделано из стекла.
+why: Неисчисляемое + глагол в единственном числе: The news is good. My luggage is heavy.
+A: The news [is|are|were] surprising. § Новости удивительные.
+A: Your advice [was|were|are] very helpful. § Твой совет очень помог.
+B: The weather [is|are|were] terrible today. § Погода сегодня ужасная.
+B: The information on the website [is|are|were] wrong. § Информация на сайте неверная.
+W: Money [isn't|aren't|weren't] everything. § Деньги — это не всё.
+W: The furniture in this room [is|are|were] very old. § Мебель в этой комнате очень старая.
+S: Timur: Fine. But our luggage [is|are|were] already too heavy. § Тимур: Ладно. Но наш багаж и так слишком тяжёлый.
+T: The traffic [was|were|are] awful this morning. § Утром движение было ужасным.
+T: All the equipment [is|are|were] in the car. § Всё снаряжение в машине.
+
+[70]
+@ Moving day. Yulia and the removal man, Steve, organise everything. | День переезда. Юля и грузчик Стив всё организуют.
+why: furniture, luggage, equipment — неисчисляемые; для одной штуки — a piece of.
+A: We need to move [a piece of furniture|a furniture|furnitures]. § Нам нужно передвинуть один предмет мебели.
+A: How [much luggage|many luggages|many luggage] do you have? § Сколько у вас багажа?
+B: They sold all their [furniture|furnitures|a furniture]. § Они продали всю свою мебель.
+B: You can take one [piece of luggage|luggage|luggages] on board. § На борт можно взять одно место багажа.
+W: The gym has a lot of new [equipment|equipments|an equipment]. § В спортзале много нового оборудования.
+W: That's [a nice piece of furniture|a nice furniture|nice furnitures]. § Это красивый предмет мебели.
+S: Yulia: Careful — that box has some old [furniture|furnitures|a furniture] parts. § Юля: Осторожно — в этой коробке детали от старой мебели.
+E: We bought some new [furniture|furnitures|a furniture] for the kitchen. § Мы купили новую мебель на кухню.
+E: My [luggage|luggages|a luggage] didn't arrive. § Мой багаж не прилетел.
+why: work (работа вообще, неисчисляемое) — a job (конкретное место работы).
+A: I have a lot of [work|works|a work] this week. § На этой неделе у меня много работы.
+A: She's got [a new job|a new work|new job] at a bank. § У неё новая работа в банке.
+B: Are you looking for [a job|a work|job]? § Ты ищешь работу?
+B: I can't go out — I've got too much [work|works|a work]. § Не могу выйти — у меня слишком много работы.
+W: He found [a job|a work|job] in a hotel. § Он нашёл работу в отеле.
+W: Finishing this needs [more work|more works|a more work]. § Чтобы это закончить, нужно ещё поработать.
+S: Steve: No problem. It's [hard work|a hard work|hard works], but we're nearly done. § Стив: Не страшно. Работа тяжёлая, но мы почти закончили.
+E: It was [a difficult job|a difficult work|difficult job] but we did it. § Это была трудная задача, но мы справились.
+E: There's a lot of [work|works|a work] to do in the garden. § В саду много работы.
+why: a loaf of bread, a bar of chocolate, a bottle of water — так считаем неисчисляемое.
+A: Can you get [a loaf of bread|a bread|breads]? § Купишь буханку хлеба?
+A: I ate [a bar of chocolate|a chocolate bar of|a chocolate] for lunch. § На обед я съел плитку шоколада.
+B: We need [two cartons of milk|two milks carton|two milks]. § Нам нужны два пакета молока.
+B: She bought [a bottle of olive oil|an olive oil|olive oils]. § Она купила бутылку оливкового масла.
+W: I'll have [a cup of tea|a tea of cup|teas cup], please. § Мне чашку чая, пожалуйста.
+W: Pass me [a sheet of paper|a paper sheet of|a paper]. § Передай мне лист бумаги.
+S: Yulia: Great. I'll make [a pot of tea|a tea pot of|a tea] when the van is empty. § Юля: Отлично. Как разгрузим машину, заварю чайник чая.
+E: Can I have [a slice of cake|a cake slice of|a cakes]? § Можно мне кусочек торта?
+E: He drank [a glass of juice|a juice glass of|a juices]. § Он выпил стакан сока.
+T: I need [a tube of toothpaste|a toothpaste tube of|a toothpastes]. § Мне нужен тюбик зубной пасты.
+T: She gave me [a jar of honey|a honey jar of|a honeys]. § Она дала мне банку мёда.
+why: Неисчисляемые не бывают во множественном числе: information, advice, news, progress, damage.
+A: The storm caused a lot of [damage|damages|a damage]. § Буря нанесла большой ущерб.
+A: You're making good [progress|progresses|a progress]. § Ты делаешь хорошие успехи.
+B: Thanks for the [information|informations|an information]. § Спасибо за информацию.
+B: We had [lovely weather|a lovely weather|lovely weathers]. § У нас была прекрасная погода.
+W: I need [permission|a permission|permissions] to leave early. § Мне нужно разрешение уйти пораньше.
+W: The [scenery|sceneries|a scenery] in Norway is amazing. § Природа в Норвегии потрясающая.
+S: Steve: Don't worry, there's no [damage|damages|a damage] to anything. § Стив: Не переживайте, ничего не повреждено.
+T: Their [behaviour|behaviours|a behaviour] was terrible. § Их поведение было ужасным.
+T: He gave me some good [advice|advices|an advice] about my CV. § Он дал мне хороший совет насчёт резюме.
+
+[71]
+@ A school reunion. Old classmates Kolya and Vera catch up. | Встреча выпускников. Бывшие одноклассники Коля и Вера рассказывают о себе.
+why: Профессия — всегда с a/an: She's a doctor. He's an engineer.
+A: My sister is [a vet|vet|the vet] in a small town. § Моя сестра — ветеринар в маленьком городе.
+A: He works as [an architect|architect|a architect]. § Он работает архитектором.
+B: I'd like to be [a pilot|pilot|the pilot]. § Я хотел бы стать пилотом.
+B: Is your dad [an engineer|engineer|a engineer]? § Твой папа инженер?
+W: She's [a lawyer|lawyer|the lawyer] in a big firm. § Она юрист в крупной фирме.
+W: He wants to become [an actor|actor|a actor]. § Он хочет стать актёром.
+S: Vera: So, Kolya, I hear you're [a teacher|teacher|the teacher] now! § Вера: Коля, слышала, ты теперь учитель!
+E: My uncle is [a taxi driver|taxi driver|the taxi driver]. § Мой дядя — таксист.
+E: She worked as [a waitress|waitress|the waitress] during university. § В университете она работала официанткой.
+why: a/an — с одним предметом; во множественном числе — some или ничего.
+A: I saw [some birds|a birds|some bird] in the garden. § Я видел в саду несколько птиц.
+A: There are [-|a|an] mice in the kitchen! § На кухне мыши!
+B: I bought [some tulips|a tulips|some tulip] for my grandma. § Я купил бабушке тюльпанов.
+B: We met [some nice people|a nice people|some nice peoples] on holiday. § В отпуске мы познакомились с приятными людьми.
+W: She has [-|a|an] beautiful eyes. § У неё красивые глаза.
+W: I need [some new shoes|a new shoes|some new shoe]. § Мне нужна новая обувь.
+S: Kolya: Yes, and I've got [some great students|a great students|some great student] this year. § Коля: Да, и в этом году у меня отличные ученики.
+E: Dogs are [-|a|an] loyal animals. § Собаки — преданные животные.
+E: We ate [some cherries|a cherries|some cherry] from the tree. § Мы поели вишни с дерева.
+why: a/an + прилагательное + существительное: a nice day, an old house. What a…! — восклицание с исчисляемым.
+A: What [a beautiful view|beautiful view|a beautiful views]! § Какой красивый вид!
+A: It was [an amazing trip|amazing trip|a amazing trip]. § Это была потрясающая поездка.
+B: She lives in [a tiny flat|tiny flat|a tiny flats]. § Она живёт в крошечной квартире.
+B: What [a lovely surprise|lovely surprise|a lovely surprises]! § Какой приятный сюрприз!
+W: That's [an interesting idea|interesting idea|a interesting idea]. § Это интересная идея.
+W: What [a terrible film|terrible film|a terrible films]! § Какой ужасный фильм!
+S: Vera: What [a nice change|nice change|a nice changes]! You hated school. § Вера: Вот это перемена! Ты же ненавидел школу.
+E: He drives [an old car|old car|a old car]. § Он ездит на старой машине.
+E: It's [a long story|long story|a long stories]. § Это долгая история.
+T: What [a strange question|strange question|a strange questions]! § Какой странный вопрос!
+T: We had [an early dinner|early dinner|a early dinner]. § Мы рано поужинали.
+why: an — перед гласным звуком (an hour, an MBA), a — перед согласным звуком (a university, a European city).
+A: I'll be back in [an hour|a hour|hour]. § Я вернусь через час.
+A: She studies at [a university|an university|university] in Prague. § Она учится в университете в Праге.
+B: It's [an honour|a honour|honour] to meet you. § Для меня честь познакомиться с вами.
+B: He has [a European passport|an European passport|European passport]. § У него европейский паспорт.
+W: We waited for [an hour|a hour|hour] and a half. § Мы ждали полтора часа.
+W: It's [a one-way street|an one-way street|one-way street]. § Это улица с односторонним движением.
+S: Kolya: True. Now I even have [an MA|a MA|MA] in history. § Коля: Правда. А теперь у меня даже магистерская степень по истории.
+T: She's [an honest person|a honest person|honest person]. § Она честный человек.
+T: I bought [a used car|an used car|used car]. § Я купил подержанную машину.
+
+[72]
+@ Sonya tells her friend about a strange evening at a restaurant. | Соня рассказывает подруге о странном вечере в ресторане.
+why: a/an — впервые упоминаем «какой-то один»; the — когда уже ясно, о каком речь.
+A: I saw a film last night. [The|A|-] film was about a lighthouse. § Вчера я смотрел фильм. Фильм был о маяке.
+A: We stayed in [a|the|-] small hotel. The hotel had a pool. § Мы остановились в небольшом отеле. В отеле был бассейн.
+B: A man and a woman came in. [The|A|-] woman was carrying a cat. § Вошли мужчина и женщина. Женщина несла кошку.
+B: I bought [a|the|-] jacket and a scarf. The scarf was cheap. § Я купил куртку и шарф. Шарф был дешёвый.
+W: She has a son and a daughter. [The|A|-] son lives in Minsk. § У неё сын и дочь. Сын живёт в Минске.
+W: There's [a|the|-] letter for you on the table. § На столе для тебя письмо.
+S: Sonya: So we went to [a|the|-] new restaurant near my office. § Соня: В общем, мы пошли в один новый ресторан рядом с моей работой.
+E: I ordered a salad and a soup. [The|A|-] soup was cold. § Я заказал салат и суп. Суп был холодный.
+E: We have [a|the|-] cat and two dogs. § У нас кошка и две собаки.
+why: the — когда в ситуации понятно, о каком предмете речь: Close the door. Where's the bathroom?
+A: Can you close [the|a|-] window, please? § Закрой, пожалуйста, окно.
+A: Excuse me, where's [the|a|-] toilet? § Извините, где туалет?
+B: I left my keys on [the|a|-] kitchen table. § Я оставил ключи на кухонном столе.
+B: Did you feed [the|a|-] cat? § Ты покормил кошку?
+W: Turn off [the|a|-] lights when you leave. § Выключи свет, когда уходишь.
+W: How was [the|a|-] meeting? § Как прошло совещание?
+S: Friend: And how was [the|a|-] food? § Подруга: А как еда?
+E: Could you pass [the|a|-] salt? § Передай, пожалуйста, соль.
+E: Who's at [the|a|-] door? § Кто там у двери?
+why: a/an = «какой-нибудь, любой из многих»; the = «тот самый, единственный здесь».
+A: Is there [a|the|-] cash machine near here? § Здесь рядом есть банкомат?
+A: I need [a|the|-] pen. Has anyone got one? § Мне нужна ручка. У кого-нибудь есть?
+B: She works in [a|the|-] shop in the centre. § Она работает в одном магазине в центре.
+B: Let's take [a|the|-] taxi. § Давай возьмём такси.
+W: He's staying with [a|the|-] friend. § Он живёт у друга.
+W: Can I ask you [a|the|-] question? § Можно задать тебе вопрос?
+S: Sonya: Great, but [a|the|-] waiter spilled wine on me! § Соня: Отличная, но официант пролил на меня вино!
+E: We need [a|the|-] new fridge. § Нам нужен новый холодильник.
+E: She's waiting for [a|the|-] bus. § Она ждёт автобус.
+T: I'd like to open [an|the|-] account. § Я хотел бы открыть счёт.
+T: There's [a|the|-] problem with my order. § С моим заказом проблема.
+why: the + единственный в своём роде: the sun, the moon, the internet, the capital, the president.
+A: [The|A|-] moon is very bright tonight. § Луна сегодня очень яркая.
+A: I found the recipe on [the|a|-] internet. § Я нашёл рецепт в интернете.
+B: Rome is [the|a|-] capital of Italy. § Рим — столица Италии.
+B: Look at [the|a|-] sky! It's going to rain. § Посмотри на небо! Будет дождь.
+W: [The|A|-] sun rises in the east. § Солнце встаёт на востоке.
+W: Who is [the|a|-] president of the club? § Кто президент клуба?
+S: Friend: Oh no! — Sonya: And then [the|a|-] manager gave us dessert for free. § Подруга: Ой! — Соня: А потом управляющий дал нам десерт бесплатно.
+T: [The|A|-] earth goes round the sun. § Земля вращается вокруг Солнца.
+T: We sat and looked at [the|a|-] sea. § Мы сидели и смотрели на море.
+
+[73]
+@ A lazy Sunday. Roma and his girlfriend Ksenia make plans. | Ленивое воскресенье. Рома и его девушка Ксения строят планы.
+why: the с единственными в своём роде и с местами «вообще»: the sea, the sky, the cinema, the theatre.
+A: Let's go to [the cinema|cinema|a cinema] tonight. § Пойдём сегодня в кино.
+A: I love swimming in [the sea|sea|a sea]. § Обожаю плавать в море.
+B: We went to [the theatre|theatre|a theatre] last weekend. § На прошлых выходных мы ходили в театр.
+B: The kids are playing on [the beach|beach|a beach]. § Дети играют на пляже.
+W: I'd love to live in [the countryside|countryside|a countryside]. § Я бы с удовольствием жил за городом.
+W: There wasn't a cloud in [the sky|sky|a sky]. § На небе не было ни облачка.
+S: Ksenia: The weather's nice. Shall we drive to [the seaside|seaside|a seaside]? § Ксения: Погода хорошая. Может, съездим на море?
+E: She called [the police|police|a police] when she saw the broken window. § Увидев разбитое окно, она вызвала полицию.
+E: There's a good football match on [the radio|radio|a radio] tonight. § Сегодня вечером по радио хороший футбольный матч.
+why: Без the: watch TV / on television, breakfast / lunch / dinner (обычно), next / last week.
+A: We watched [-|the|a] TV all evening. § Мы весь вечер смотрели телевизор.
+A: What are we having for [-|the|a] dinner tonight? § Что у нас сегодня на ужин?
+B: I'll see you [-|the|a] next Friday. § Увидимся в следующую пятницу.
+B: Was there anything good on [-|the|a] television? § Было что-нибудь интересное по телевизору?
+W: Let's have [-|the|a] lunch together. § Давай пообедаем вместе.
+W: She moved to Riga [-|the|a] last year. § В прошлом году она переехала в Ригу.
+S: Roma: Maybe [-|the|a] next weekend. Today I just want to watch TV. § Рома: Может, на следующих выходных. Сегодня хочу просто посмотреть телевизор.
+E: We had [-|the|a] dinner at eight. § Мы поужинали в восемь.
+E: I'm busy [-|the|a] next week. § На следующей неделе я занят.
+why: the + same / first / best / only: всегда с the — «единственный такой».
+A: We were born on [the same day|same day|a same day]. § Мы родились в один день.
+A: It was [the best day|best day|a best day] of my life. § Это был лучший день в моей жизни.
+B: She was [the first person|first person|a first person] to call. § Она позвонила первой.
+B: You're [the only one|only one|an only one] who knows. § Ты единственный, кто знает.
+W: Is this [the right way|right way|a right way] to the station? § Это правильная дорога к вокзалу?
+W: That's [the worst idea|worst idea|a worst idea] I've ever heard. § Это худшая идея, что я слышал.
+S: Ksenia: You say [the same thing|same thing|a same thing] every Sunday! § Ксения: Ты каждое воскресенье говоришь одно и то же!
+E: He's [the tallest boy|tallest boy|a tallest boy] in the class. § Он самый высокий мальчик в классе.
+E: It's [the last train|last train|a last train] tonight. § Это последний поезд сегодня.
+T: We stayed at [the same hotel|same hotel|a same hotel] as last year. § Мы остановились в том же отеле, что и в прошлом году.
+T: This is [the only shop|only shop|an only shop] that's open on Sunday. § Это единственный магазин, открытый в воскресенье.
+why: the + стороны света и места в целом: the north, the city centre, the mountains; но go to bed / go home — без the.
+A: They live in [the north|north|a north] of Scotland. § Они живут на севере Шотландии.
+A: We spent a week in [the mountains|mountains|a mountains]. § Мы провели неделю в горах.
+B: Is this bus going to [the city centre|city centre|a city centre]? § Этот автобус идёт в центр города?
+B: It's late. I'm going to [-|the|a] bed. § Поздно. Я иду спать.
+W: The wind is coming from [the east|east|an east]. § Ветер дует с востока.
+W: What time did you get [-|the|a] home? § Во сколько ты вернулся домой?
+S: Roma: OK, OK. Let's drive to [the mountains|mountains|a mountains] next Sunday, I promise. § Рома: Ладно, ладно. Обещаю, в следующее воскресенье поедем в горы.
+T: The hotel is in [the city centre|city centre|a city centre]. § Отель в центре города.
+T: She lives in [the south|south|a south] of Spain. § Она живёт на юге Испании.
+
+[74]
+@ A busy family week. Mum (Tanya) writes a message to her sister. | Насыщенная неделя в семье. Мама (Таня) пишет сообщение сестре.
+why: go to school / work / university / bed — без the, когда речь о назначении (учиться, работать, спать).
+A: My son starts [-|the|a] school in September. § Мой сын идёт в школу в сентябре.
+A: What time do you go to [-|the|a] work? § Во сколько ты уходишь на работу?
+B: She wants to go to [-|the|a] university in Tomsk. § Она хочет поступить в университет в Томске.
+B: The kids go to [-|the|a] bed at nine. § Дети ложатся спать в девять.
+W: I usually walk to [-|the|a] work. § Обычно я хожу на работу пешком.
+W: He left [-|the|a] school at sixteen. § Он закончил школу в шестнадцать.
+S: Tanya: Misha finally started [-|the|a] school on Monday! § Таня: Миша наконец пошёл в школу в понедельник!
+E: Are you still at [-|the|a] university? § Ты ещё учишься в университете?
+E: I was too tired, so I went to [-|the|a] bed early. § Я слишком устал, поэтому рано лёг спать.
+why: hospital / prison / church — без the, когда человек там по назначению (лечится, сидит, молится).
+A: My grandma is in [-|the|a] hospital with a broken leg. § Бабушка в больнице со сломанной ногой.
+A: He was sent to [-|the|a] prison for two years. § Его посадили в тюрьму на два года.
+B: They go to [-|the|a] church every Sunday. § Они каждое воскресенье ходят в церковь.
+B: She was taken to [-|the|a] hospital after the accident. § После аварии её отвезли в больницу.
+W: He's been in [-|the|a] hospital since Monday. § Он в больнице с понедельника.
+W: The thief went to [-|the|a] prison. § Вора посадили в тюрьму.
+S: Tanya: But Dad is in [-|the|a] hospital again — his back. § Таня: Но папа опять в больнице — спина.
+E: She came out of [-|the|a] hospital yesterday. § Вчера её выписали из больницы.
+E: Do you go to [-|the|a] church? § Ты ходишь в церковь?
+why: the school / the hospital — конкретное здание, если мы идём туда по другому делу.
+A: I went to [the|-|a] school to talk to Misha's teacher. § Я ходил в школу поговорить с учителем Миши.
+A: We visited Grandpa in [the|-|a] hospital. § Мы навещали дедушку в больнице.
+B: The workers are repairing the roof of [the|-|a] church. § Рабочие чинят крышу церкви.
+B: Parents waited outside [the|-|a] school. § Родители ждали у школы.
+W: She went to [the|-|a] prison to visit her brother. § Она поехала в тюрьму навестить брата.
+W: The car park at [the|-|a] hospital is full. § Парковка у больницы забита.
+S: Tanya: I go to [the|-|a] hospital every evening to see him. § Таня: Я каждый вечер езжу в больницу к нему.
+E: The meeting is at [the|-|a] school at six. § Собрание в школе в шесть.
+E: Is there a café near [the|-|a] hospital? § Рядом с больницей есть кафе?
+T: I went to [the|-|a] university to pick up some documents. § Я ездил в университет забрать документы.
+T: The tourists took photos of [the|-|a] church. § Туристы фотографировали церковь.
+why: go home / at home / at work / at sea — без артикля и без to перед home.
+A: I'm tired. Let's go [home|to home|the home]. § Я устал. Пойдём домой.
+A: Is your sister [at home|at the home|in home]? § Твоя сестра дома?
+B: He's still [at work|at the work|on work]. § Он ещё на работе.
+B: We got [home|to home|the home] at midnight. § Мы вернулись домой в полночь.
+W: I left my laptop [at home|at the home|in home]. § Я оставил ноутбук дома.
+W: She called me [at work|at the work|on work]. § Она позвонила мне на работу.
+S: Tanya: So I usually get [home|to home|the home] after ten. Wish us luck! § Таня: Так что я обычно возвращаюсь домой после десяти. Пожелай нам удачи!
+T: Are you [at home|at the home|in home] tonight? § Ты сегодня вечером дома?
+T: My husband is [at work|at the work|on work] until seven. § Муж на работе до семи.
+
+[75]
+@ A cooking class. The chef, Marco, talks to his students. | Кулинарный мастер-класс. Шеф Марко говорит с учениками.
+why: Говорим вообще — без the: I like music. Vegetables are good for you.
+A: I don't like [-|the|a] spicy food. § Я не люблю острую еду.
+A: [-|The|A] Children learn languages quickly. § Дети быстро учат языки.
+B: [-|The|A] Fresh herbs make a big difference. § Свежая зелень сильно меняет вкус.
+B: She's afraid of [-|the|a] dogs. § Она боится собак.
+W: [-|The|A] Life is too short to be bored. § Жизнь слишком коротка, чтобы скучать.
+W: I'm not interested in [-|the|a] politics. § Мне неинтересна политика.
+S: Marco: First rule: [-|the|a] good food starts with good shopping. § Марко: Первое правило: хорошая еда начинается с хороших покупок.
+E: [-|The|A] Coffee keeps me awake. § Кофе не даёт мне спать.
+E: Most people like [-|the|a] chocolate. § Большинство людей любит шоколад.
+why: Говорим о конкретных — с the: the music in this film, the children in my class.
+A: [The|-|A] vegetables we bought yesterday are already soft. § Овощи, которые мы вчера купили, уже размякли.
+A: I loved [the|-|a] music at the wedding. § Мне очень понравилась музыка на свадьбе.
+B: [The|-|A] people next door are very friendly. § Соседи очень дружелюбные.
+B: [The|-|A] water in this lake is very clean. § Вода в этом озере очень чистая.
+W: [The|-|A] children in my class are noisy. § Дети в моём классе шумные.
+W: [The|-|A] coffee in this café is excellent. § Кофе в этом кафе отличный.
+S: Marco: [The|-|A] tomatoes on your table come from a farm near here. § Марко: Помидоры на вашем столе — с фермы неподалёку.
+E: [The|-|A] food at the hotel was terrible. § Еда в отеле была ужасной.
+E: Where's [the|-|a] money I gave you? § Где деньги, которые я тебе дал?
+why: of + конкретное → the: most of the people, the history of Russia; общее понятие — без the.
+A: I'm reading a book about [-|the|a] history. § Я читаю книгу об истории.
+A: [The|-|A] history of this city is fascinating. § История этого города захватывающая.
+B: She studies [-|the|a] art. § Она изучает искусство.
+B: [The|-|A] art in this museum is mostly modern. § Искусство в этом музее в основном современное.
+W: [-|The|A] Crime is a big problem in some cities. § Преступность — большая проблема в некоторых городах.
+W: [The|-|A] crime he committed was serious. § Преступление, которое он совершил, было серьёзным.
+S: Student: And what about [the|-|a] olive oil you're using? § Ученик: А что насчёт оливкового масла, которое вы используете?
+E: [The|-|A] nature of the problem is unclear. § Суть проблемы неясна.
+E: I love [-|the|a] nature. § Я люблю природу.
+T: [The|-|A] life of a chef isn't easy. § Жизнь шеф-повара непростая.
+T: [-|The|A] Exercise is good for your heart. § Физическая нагрузка полезна для сердца.
+why: Обобщение с исчисляемыми — множественное число без the: Cats sleep a lot. Tourists love it.
+A: [-|The|A] Cats sleep about sixteen hours a day. § Кошки спят около шестнадцати часов в сутки.
+A: [-|The|A] Tourists love this street. § Туристы обожают эту улицу.
+B: [-|The|A] Teachers work very hard. § Учителя очень много работают.
+B: [-|The|A] Bikes are banned in the park. § В парке нельзя на велосипедах.
+W: [-|The|A] Doctors say we should sleep eight hours. § Врачи говорят, что надо спать восемь часов.
+W: [-|The|A] Smartphones have changed our lives. § Смартфоны изменили нашу жизнь.
+S: Marco: Italian, of course. [-|The|A] Italians are very serious about oil! § Марко: Итальянское, конечно. Итальянцы очень серьёзно относятся к маслу!
+T: [-|The|A] Babies cry a lot. § Младенцы много плачут.
+T: [-|The|A] Trains are more comfortable than buses. § Поезда удобнее автобусов.
+
+[76]
+@ A quiz night in a pub. Team captain Nadia reads the questions. | Вечер викторины в пабе. Капитан команды Надя читает вопросы.
+why: the + животное или изобретение как вид целиком: The tiger is in danger. Who invented the wheel?
+A: [The|A|-] tiger is an endangered animal. § Тигр — вымирающий вид.
+A: Who invented [the|a|-] light bulb? § Кто изобрёл лампочку?
+B: [The|A|-] bicycle changed how people travel. § Велосипед изменил то, как люди путешествуют.
+B: [The|A|-] whale is the biggest animal on earth. § Кит — самое большое животное на Земле.
+W: When was [the|a|-] computer invented? § Когда был изобретён компьютер?
+W: [The|A|-] eagle is a symbol of power. § Орёл — символ силы.
+S: Nadia: Question one: in which country was [the|a|-] printing press invented? § Надя: Вопрос первый: в какой стране изобрели печатный станок?
+E: [The|A|-] dolphin is a very clever animal. § Дельфин — очень умное животное.
+E: [The|A|-] smartphone has changed the world. § Смартфон изменил мир.
+why: play the piano / the guitar — с the перед музыкальным инструментом.
+A: She plays [the violin|violin|a violin] in an orchestra. § Она играет на скрипке в оркестре.
+A: I'm learning to play [the guitar|guitar|a guitar]. § Я учусь играть на гитаре.
+B: Can you play [the drums|drums|a drums]? § Ты умеешь играть на барабанах?
+B: He played [the piano|piano|a piano] at the party. § Он играл на пианино на вечеринке.
+W: My daughter wants to play [the flute|flute|a flute]. § Дочь хочет играть на флейте.
+W: Who's playing [the trumpet|trumpet|a trumpet]? § Кто играет на трубе?
+S: Pavel: Germany. And who in our team can play [the piano|piano|a piano] for the music round? § Павел: Германия. А кто у нас может сыграть на пианино в музыкальном раунде?
+E: I used to play [the cello|cello|a cello] at school. § В школе я играл на виолончели.
+E: She sings and plays [the guitar|guitar|a guitar]. § Она поёт и играет на гитаре.
+why: the + прилагательное = группа людей: the rich, the poor, the young, the elderly, the unemployed.
+A: [The|-|A] rich should pay more tax. § Богатые должны платить больше налогов.
+A: The city built new homes for [the|-|a] elderly. § Город построил новые дома для пожилых.
+B: [The|-|A] young often don't vote. § Молодёжь часто не голосует.
+B: This charity helps [the|-|a] homeless. § Этот фонд помогает бездомным.
+W: Life is hard for [the|-|a] unemployed. § Безработным живётся тяжело.
+W: [The|-|A] injured were taken to hospital. § Пострадавших отвезли в больницу.
+S: Nadia: Me. Next: which country gives free trains to [the|-|a] old? § Надя: Я. Дальше: в какой стране пожилым бесплатные поезда?
+E: [The|-|A] poor were hit hardest by the crisis. § Сильнее всего кризис ударил по бедным.
+E: Schools should help [the|-|a] disabled more. § Школы должны больше помогать людям с инвалидностью.
+T: Seats near the door are for [the|-|a] elderly. § Места у двери — для пожилых.
+T: [The|-|A] blind can use this app to read. § Незрячие могут читать с помощью этого приложения.
+why: the + национальность на -sh/-ch/-ese = весь народ: the French, the Japanese; иначе — множественное: Russians.
+A: [The|-|A] French are famous for their cheese. § Французы славятся своими сырами.
+A: [-|The|A] Russians drink a lot of tea. § Русские пьют много чая.
+B: [The|-|A] Japanese eat a lot of fish. § Японцы едят много рыбы.
+B: [-|The|A] Italians love good coffee. § Итальянцы любят хороший кофе.
+W: [The|-|A] Dutch are very good at English. § Голландцы очень хорошо говорят по-английски.
+W: [-|The|A] Brazilians are crazy about football. § Бразильцы без ума от футбола.
+S: Pavel: Luxembourg! [The|-|A] Swiss do something similar too. § Павел: Люксембург! Швейцарцы тоже делают нечто похожее.
+T: [The|-|A] Chinese invented paper. § Бумагу изобрели китайцы.
+T: [-|The|A] Germans usually arrive on time. § Немцы обычно приходят вовремя.
