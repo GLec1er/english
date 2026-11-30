@@ -8,6 +8,8 @@
   const str = (v, max) => typeof v === 'string' ? v.slice(0, max) : '';
   const TASKS = new Map();
   P.DAYS.forEach((d) => d.tasks.forEach((t, i) => TASKS.set(t.id, { ...P.TYPES[t.type], ...t, date: d.date, index: i })));
+  // Sunday hour-long talks plus the short Wednesday ones.
+  const TALK_DAYS = [...new Set(P.TALKS.concat(P.DAYS.filter((d) => d.tasks.some((t) => t.type === 'midTalk')).map((d) => d.date)))].sort();
   const DAY_BY = new Map(P.DAYS.map((d) => [d.date, d]));
   const task = (id) => TASKS.get(id) || null;
   const tasksFor = (day) => (DAY_BY.get(day) ? DAY_BY.get(day).tasks.map((t) => TASKS.get(t.id)) : []);
@@ -103,7 +105,7 @@
     return Study.weekDays(today).reduce((n, d) => n + dayProgress(s, d, ctx).doneMin, 0);
   }
   function nextTalk(today) {
-    const day = P.TALKS.find((d) => d >= today);
+    const day = TALK_DAYS.find((d) => d >= today);
     return day ? { day, days: Math.round((Study.date(day) - Study.date(today)) / 864e5) } : null;
   }
   function planDay(today) {

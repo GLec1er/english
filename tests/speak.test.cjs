@@ -4,8 +4,8 @@ const S = require('../js/speak.js');
 const P = require('../js/speak-data.js');
 const Study = require('../js/study.js');
 
-test('the plan keeps all 114 tasks of the old tracker with their ids and Murphy only on lesson days', () => {
-  assert.equal(S.allTasks().length, 114);
+test('the plan keeps the old tracker ids (110 tasks after the Wednesday talks) of the old tracker with their ids and Murphy only on lesson days', () => {
+  assert.equal(S.allTasks().length, 110);
   assert.ok(S.task('w1-1124-1'));
   const murphy = S.allTasks().filter((t) => t.type === 'murphy');
   assert.ok(murphy.length > 0);
@@ -93,8 +93,8 @@ test('texts know their passes and the plan clock is bounded', () => {
   assert.equal(S.textFor('2026-12-04').pass, 'repeat');
   assert.equal(S.planDay('2026-11-24').n, 1);
   assert.equal(S.planDay('2027-02-01').after, true);
-  assert.equal(S.nextTalk('2026-11-30').day, '2026-12-06');
-  assert.equal(S.nextTalk('2026-11-30').days, 6);
+  assert.equal(S.nextTalk('2026-11-30').day, '2026-12-02');
+  assert.equal(S.nextTalk('2026-11-30').days, 2);
   assert.equal(S.nextTalk('2026-12-28'), null);
 });
 
@@ -114,7 +114,7 @@ test('a postponed Murphy task leaves the day tally instead of staying undone', (
 test('from December the daily watch slot becomes a 4-3-2 monologue whose errors join the Monday deck', () => {
   const tasks = S.allTasks();
   assert.equal(tasks.filter((t) => t.type === 'watch' && t.date >= '2026-12-01').length, 0);
-  assert.ok(tasks.filter((t) => t.type === 'monologue').length >= 30);
+  assert.equal(tasks.filter((t) => t.type === 'monologue').length, 27);
   assert.ok(S.task('w1-1124-3').type === 'watch', 'week 1 stays as it was done');
   let s = S.normalize(null);
   const day = '2026-12-01', topic = S.monoTopic(s, day);
@@ -138,4 +138,13 @@ test('an unpunctuated recognised monologue flags a short fragment, not the whole
   assert.ok(f);
   assert.ok(f.sentence.split(' ').length < 18, f.sentence);
   assert.ok(f.sentence.includes('I am agree'));
+});
+
+test('Wednesdays 2–23 December hold a 30-minute talk next to Murphy and count as talk days', () => {
+  ['2026-12-02', '2026-12-09', '2026-12-16', '2026-12-23'].forEach((d) => {
+    assert.deepEqual(S.tasksFor(d).map((t) => [t.type, t.min]), [['murphy', 40], ['midTalk', 30]]);
+  });
+  assert.equal(S.task('w2-1202-2').type, 'midTalk');
+  assert.equal(S.nextTalk('2026-11-30').day, '2026-12-02');
+  assert.equal(S.nextTalk('2026-12-03').day, '2026-12-06');
 });

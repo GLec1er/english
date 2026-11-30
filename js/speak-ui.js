@@ -512,7 +512,7 @@
         <header class="sp-do-head"><div><span class="sp-kind">${esc(P.KINDS[t.kind].label)} · ${t.min} мин · ${esc(long(day))}${w ? ' · ' + weekLabelOf(day) : ''}</span><h1>${esc(t.name)}</h1><p class="sp-lead">${esc(t.how)}</p><p class="sp-gain"><b>Прокачиваешь:</b> ${esc(t.gain)}</p>${t.links ? `<div class="sp-links">${t.links.map(([u, n, l]) => `${ext(u, n)}${l ? `<small>${esc(l)}</small>` : ''}`).join('')}</div>` : ''}</div><div class="sp-do-timer"></div></header>
         <div class="sp-do-body"></div>
         <footer class="sp-do-foot"><button class="btn ${done ? '' : 'primary'} sp-big" type="button" data-task-toggle="${t.id}">${done ? icon('check') + ' Выполнено · снять отметку' : 'Отметить выполненным'}</button>${next ? `<a class="btn ghost" href="#/do/${next.id}">Дальше: ${esc(next.name)} ${icon('arrow')}</a>` : `<a class="btn ghost" href="#/today">К плану на сегодня</a>`}</footer></div>`;
-      if (t.type !== 'monologue') timer($('.sp-do-timer', app), t.min, t.type === 'talk' ? P.TALK_PHASES : null);
+      if (t.type !== 'monologue') timer($('.sp-do-timer', app), t.min, t.type === 'talk' ? P.TALK_PHASES : t.type === 'midTalk' ? P.MID_PHASES : null);
       const body = $('.sp-do-body', app);
       const W = WORKOUTS[t.type];
       body.innerHTML = W ? W.html(t, w, m) : '';
@@ -669,6 +669,33 @@
           $$('.sp-stumble', body).forEach((inp) => { inp.onchange = () => { const st = S.talk(state, t.date).stumbles.slice(); st[+inp.dataset.i] = inp.value; set((s) => S.setTalk(s, t.date, { stumbles: [0, 1, 2].map((i) => st[i] || '') })); }; });
           const f = $('.sp-err-form', body);
           f.onsubmit = (e) => { e.preventDefault(); addErr({ said: f.elements.said.value, fix: f.elements.fix.value, ru: f.elements.ru.value, cat: f.elements.cat.value }); };
+          $$('[data-del]', body).forEach((b) => { b.onclick = () => { set((s) => S.removeError(s, t.date, b.dataset.del)); h.rerender(); }; });
+        }
+      },
+      midTalk: {
+        html: (t) => {
+          const tk = S.talk(state, t.date), done = Object.keys(state.mono).filter((d) => d < t.date && S.mono(state, d).rounds.some((r) => r.sec)).sort();
+          const topics = [...new Set(done.slice(-3).map((d) => S.monoTopic(state, d)))].map((i) => P.MONO_TOPICS[i]);
+          const fallback = S.allTasks().filter((x) => x.type === 'monologue' && x.date < t.date).pop();
+          const five = phrases().filter((p) => !p.used).slice(0, 5);
+          return `<div class="sp-work"><section class="sp-card"><span class="eyebrow">Собеседник</span><h2>Договорись заранее — в понедельник или вторник</h2><p class="small">Полчаса проще найти, чем час: ${P.PARTNERS.map(([n, u]) => ext(u, n)).join(', ')}, коллега, разговорный клуб. Удобнее всего — постоянный партнёр на каждую среду.</p>
+              <div class="sp-two"><label class="sp-note"><span>С кем / где</span><input class="sp-partner" value="${esc(tk.partner)}" placeholder="Tandem, коллега, клуб…"></label>${checklist('midbefore:' + t.date, ['Время договорено', 'Запись включена — по желанию', 'Правило: не останавливаюсь на ошибке'])}</div>
+              <p class="muted small">Не нашёлся собеседник? Не пропускай: сделай два монолога 4-3-2 на разные темы${fallback ? ` в <a href="#/do/${fallback.id}">тренажёре монолога</a>` : ''} и найди партнёра к следующей среде.</p></section>
+            <section class="sp-card sp-cheat"><span class="eyebrow">Тема — ты её уже проговаривал</span>${topics.length ? topics.map((tp) => `<div class="sp-mid-topic"><h3 lang="en">${esc(tp.en)}</h3><ul lang="en">${tp.q.map((q) => `<li>${esc(q)}</li>`).join('')}</ul></div>`).join('') : `<p class="muted small">Монологов пока нет — возьми любую тему из списка вопросов.</p><ul lang="en">${P.QUESTIONS[0].q.slice(0, 4).map((q) => `<li>${esc(q)}</li>`).join('')}</ul>`}
+              <h3>Вопросы собеседнику</h3><ul lang="en"><li>What about you — how is it in your country?</li><li>Have you ever…?</li><li>What would you do if…?</li><li>What do you usually do on weekdays after work?</li></ul>
+              ${five.length ? `<h3>Вставь 2–3 фразы из банка</h3><ul class="sp-five">${five.map((p) => `<li><label><input type="checkbox" data-used="${esc(p.id)}"> <b lang="en">${esc(p.phrase)}</b></label><small>${esc(p.meaning === '—' ? '' : p.meaning)}</small></li>`).join('')}</ul>` : ''}
+              <h3>Последние 5 минут — попроси исправить</h3><div class="sp-survival">${[["Could you correct two or three mistakes I made today?", 'Исправишь 2–3 моих ошибки?'], ["Was there anything that sounded unnatural?", 'Что звучало неестественно?'], ["How would you say what I tried to say about…?", 'Как бы ты сказал то, что я пытался про…?']].map(([en, ru]) => `<button type="button" data-say="${esc(en)}"><b lang="en">${esc(en)}</b><small>${esc(ru)}</small></button>`).join('')}</div>
+              <h3>Если застрял</h3><div class="sp-survival">${P.SURVIVAL.slice(0, 6).map(([en, ru]) => `<button type="button" data-say="${esc(en)}"><b lang="en">${esc(en)}</b><small>${esc(ru)}</small></button>`).join('')}</div></section>
+            <section class="sp-card"><span class="eyebrow">Сразу после — 3 минуты</span><h2>Что исправил собеседник или что не смог сказать</h2><p class="muted small">Каждая строка — карточка в колоду понедельника.</p>
+              <form class="sp-err-form"><input name="said" lang="en" placeholder="Как сказал" aria-label="Как сказал"><input name="fix" lang="en" required placeholder="Как правильно" aria-label="Как правильно"><input name="ru" placeholder="По-русски" aria-label="По-русски"><select name="cat" aria-label="Тип">${Object.entries(P.ERROR_CATS).map(([kk, v]) => `<option value="${kk}">${esc(v)}</option>`).join('')}</select><button class="btn small primary" type="submit">В колоду</button></form>
+              <ul class="sp-errs">${tk.errors.map((e) => `<li class="c-${e.cat}"><span class="sp-dot c-${e.cat}"></span><div><s lang="en">${esc(e.said)}</s> → <b lang="en">${esc(e.fix)}</b>${e.ru ? `<small>${esc(e.ru)}</small>` : ''}</div><small>${esc(P.ERROR_CATS[e.cat])}</small><button class="btn small ghost" type="button" data-del="${e.id}" aria-label="Убрать">×</button></li>`).join('')}</ul></section>
+            ${methodAside(P.METHODS.talk)}</div>`;
+        },
+        wire: (t, w, body) => {
+          $$('[data-used]', body).forEach((c) => { c.onchange = () => h.phrases.setUsed(c.dataset.used, c.checked); });
+          const pi = $('.sp-partner', body); pi.onchange = () => set((s) => S.setTalk(s, t.date, { partner: pi.value.slice(0, 80) }));
+          const f = $('.sp-err-form', body);
+          f.onsubmit = (e) => { e.preventDefault(); set((s) => S.addError(s, t.date, { said: f.elements.said.value, fix: f.elements.fix.value, ru: f.elements.ru.value, cat: f.elements.cat.value })); h.rerender(); toast('Ошибка добавлена в колоду понедельника'); };
           $$('[data-del]', body).forEach((b) => { b.onclick = () => { set((s) => S.removeError(s, t.date, b.dataset.del)); h.rerender(); }; });
         }
       },
