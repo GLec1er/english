@@ -1,0 +1,316 @@
+# Units 91–97. Format: see 04-modals.txt.
+
+[91]
+@ A football coach, Andrey, talks to his youth team before a match. | Тренер Андрей говорит со своей юношеской командой перед матчем.
+why: each — каждый по отдельности (часто о небольшом числе); every — все вместе, без исключения.
+A: [Each|Every|All] player gets a new shirt. § Каждый игрок получает новую футболку.
+A: I've been to [every|each|all] country in Europe. § Я был во всех странах Европы.
+B: The teacher spoke to [each|every|all] student in turn. § Учитель поговорил с каждым учеником по очереди.
+B: [Every|Each|All] house in the street has a garden. § У каждого дома на улице есть сад.
+W: There's a lamp on [each|every|all] side of the bed. § С каждой стороны кровати стоит лампа.
+W: She knows [every|each|all] song by this band. § Она знает все песни этой группы.
+S: Andrey: [Each|Every|All] of you has a job today. § Андрей: У каждого из вас сегодня своя задача.
+E: [Each|Every|All] team has eleven players. § В каждой команде одиннадцать игроков.
+E: He goes running [every|each|all] morning. § Он бегает каждое утро.
+why: each of + the / my / them (every of — нельзя); every one of — можно.
+A: [Each of|Every of|Each] the rooms has a TV. § В каждой из комнат есть телевизор.
+A: I gave a present to [each of|every of|each] them. § Я дал подарок каждому из них.
+B: [Each of|Every of|Every] us has a key. § У каждого из нас есть ключ.
+B: [Every one of|Every of|Each one] the answers was wrong. § Каждый ответ был неверным.
+W: [Each of|Every of|Each] my children has a bike. § У каждого из моих детей есть велосипед.
+W: I read [every one of|every of|each one] his books. § Я прочитал все до одной его книги.
+S: Andrey: I've watched [each of|every of|each] your last games. § Андрей: Я посмотрел каждую вашу последнюю игру.
+E: [Each of|Every of|Each] the students got a certificate. § Каждый из студентов получил сертификат.
+E: [Every one of|Every of|Each one] the tickets was sold. § Все билеты до одного были проданы.
+why: each можно поставить в конце или после подлежащего: The tickets cost ten euros each. We each got one.
+A: The tickets cost twelve euros [each|every|all]. § Билеты стоят по двенадцать евро.
+A: We [each|every|all each] had a slice. § Каждый из нас съел по кусочку.
+B: The apples are fifty cents [each|every|all]. § Яблоки по пятьдесят центов.
+B: They [each|every|all each] got a medal. § Каждый из них получил медаль.
+W: I gave the kids two sweets [each|every|all]. § Я дал детям по две конфеты.
+W: The rooms [each|every|all each] have a sea view. § Из каждой комнаты вид на море.
+S: Andrey: You [each|every|all each] know your position. § Андрей: Каждый из вас знает свою позицию.
+E: These cups are three pounds [each|every|all]. § Эти чашки по три фунта.
+E: We [each|every|all each] paid twenty dollars. § Каждый из нас заплатил по двадцать долларов.
+T: The books cost five euros [each|every|all]. § Книги стоят по пять евро.
+T: The children [each|every|all each] have their own room. § У каждого из детей своя комната.
+why: every + число / период = регулярность: every two hours, every other day, every ten minutes.
+A: Take this medicine [every six hours|each six hours|every six hour]. § Принимай это лекарство каждые шесть часов.
+A: The buses run [every ten minutes|each ten minutes|every ten minute]. § Автобусы ходят каждые десять минут.
+B: I go to the gym [every other day|each other day|every others day]. § Я хожу в спортзал через день.
+B: We visit my grandma [every two weeks|each two weeks|every two week]. § Мы навещаем бабушку раз в две недели.
+W: The Olympics happen [every four years|each four years|every four year]. § Олимпиада проходит раз в четыре года.
+W: She calls [every other evening|each other evening|every others evening]. § Она звонит через вечер.
+S: Andrey: And drink water [every fifteen minutes|each fifteen minutes|every fifteen minute] in the break. § Андрей: И пейте воду каждые пятнадцать минут в перерыве.
+T: The plants need water [every three days|each three days|every three day]. § Цветы нужно поливать каждые три дня.
+T: There's a train [every half hour|each half hour|every half hours]. § Поезд ходит каждые полчаса.
+
+[92]
+@ Two neighbours, Inna and Boris, chat in the lift. | Соседи Инна и Борис болтают в лифте.
+why: who / that — о людях, когда это подлежащее придаточного: the man who lives upstairs.
+A: The woman [who|which|what] lives on the fifth floor is a pilot. § Женщина, которая живёт на пятом этаже, — пилот.
+A: I know a guy [who|which|what] repairs bikes. § Я знаю парня, который чинит велосипеды.
+B: The boy [who|which|what] broke the window has said sorry. § Мальчик, который разбил окно, извинился.
+B: People [who|which|what] smoke here will be fined. § Курящих здесь оштрафуют.
+W: The nurse [who|which|what] helped me was very kind. § Медсестра, которая мне помогла, была очень добра.
+W: Do you know anyone [who|which|what] speaks Greek? § Ты знаешь кого-нибудь, кто говорит по-гречески?
+S: Inna: Have you met the family [who|which|what] moved into flat 12? § Инна: Ты знаком с семьёй, которая въехала в 12-ю квартиру?
+E: The man [who|which|what] owns this shop is my uncle. § Хозяин этого магазина — мой дядя.
+E: I have a friend [who|which|what] works at the zoo. § У меня есть друг, который работает в зоопарке.
+why: which / that — о предметах и животных: the dog that barks all night.
+A: The dog [that|who|what] barks all night belongs to them. § Собака, которая лает всю ночь, — их.
+A: The lift [which|who|what] stopped yesterday is working again. § Лифт, который вчера остановился, снова работает.
+B: I lost the umbrella [that|who|what] you gave me. § Я потерял зонт, который ты мне подарил.
+B: This is the bus [which|who|what] goes to the airport. § Это автобус, который идёт в аэропорт.
+W: Where's the parcel [that|who|what] came this morning? § Где посылка, которая пришла утром?
+W: The flat [which|who|what] they bought is huge. § Квартира, которую они купили, огромная.
+S: Boris: Yes — they have a cat [that|who|what] sits on the stairs all day. § Борис: Да — у них кот, который весь день сидит на лестнице.
+E: The car [which|who|what] was parked outside has gone. § Машина, которая стояла у дома, уехала.
+E: It's a film [that|who|what] everyone talks about. § Это фильм, о котором все говорят.
+why: what = the thing(s) that — «то, что»; после существительного what не ставится.
+A: [What|That|Which] he said wasn't true. § То, что он сказал, было неправдой.
+A: Did you get everything [that|what|who] you need? § Ты взял всё, что тебе нужно?
+B: I didn't understand [what|that|which] she meant. § Я не понял, что она имела в виду.
+B: The thing [that|what|who] annoys me is the noise. § Меня раздражает шум.
+W: Show me [what|that|which] you bought. § Покажи, что ты купил.
+W: This is the book [that|what|who] I told you about. § Это книга, о которой я тебе рассказывал.
+S: Inna: Really? [What|That|Which] I heard is that the cat bit the postman! § Инна: Правда? А я слышала, что кот укусил почтальона!
+E: [What|That|Which] I need is a long holiday. § Мне нужен долгий отпуск.
+E: Everything [that|what|who] happened at the party was a secret. § Всё, что было на вечеринке, осталось секретом.
+T: Tell me [what|that|which] you think. § Скажи мне, что ты думаешь.
+T: I can't find the keys [that|what|who] were on the table. § Не могу найти ключи, которые лежали на столе.
+why: who / which / that заменяют he / it — второе местоимение не нужно: the man who lives (не who he lives).
+A: The girl who [sits|she sits|sitting she] next to me is from Brazil. § Девушка, которая сидит рядом со мной, из Бразилии.
+A: The phone that [I bought|I bought it|bought I] last week is broken. § Телефон, который я купил на прошлой неделе, сломан.
+B: The man who [called|he called|calling he] yesterday wants to see you. § Мужчина, который звонил вчера, хочет тебя видеть.
+B: The cake which [she made|she made it|made she] was delicious. § Торт, который она испекла, был вкусным.
+W: The people who [live|they live|living they] upstairs are noisy. § Люди сверху шумные.
+W: The jacket that [you lent me|you lent me it|lent you me] is too big. § Куртка, которую ты мне одолжил, великовата.
+S: Boris: Ha! The postman who [comes|he comes|coming he] here is scared of cats anyway. § Борис: Ха! Почтальон, который сюда ходит, всё равно боится кошек.
+T: The song that [we heard|we heard it|heard we] on the radio is stuck in my head. § Песня, которую мы слышали по радио, застряла у меня в голове.
+T: The woman who [helped|she helped|helping she] me was a doctor. § Женщина, которая мне помогла, была врачом.
+
+[93]
+@ Back from a holiday in Portugal. Sveta shows her photos to her colleague Kostya. | Вернулась из отпуска в Португалии. Света показывает фото коллеге Косте.
+why: Если who / that / which — дополнение (после него есть своё подлежащее), его можно опустить: the hotel (that) we stayed at.
+A: The hotel [we stayed in|we stayed in it|stayed in we] was by the sea. § Отель, в котором мы жили, был у моря.
+A: Is this the guy [you met|you met him|met you] in Lisbon? § Это тот парень, с которым ты познакомилась в Лиссабоне?
+B: The food [they served|they served it|served they] was amazing. § Еда, которую там подавали, была потрясающая.
+B: The book [I'm reading|I'm reading it|reading I'm] is about Portugal. § Книга, которую я читаю, — о Португалии.
+W: The wine [we tried|we tried it|tried we] was cheap but good. § Вино, которое мы пробовали, было дешёвое, но хорошее.
+W: The photos [you took|you took them|took you] are beautiful. § Фотографии, которые ты сделала, красивые.
+S: Sveta: This is the little town [we visited|we visited it|visited we] on Tuesday. § Света: Это городок, который мы посетили во вторник.
+E: The film [we saw|we saw it|saw we] was too long. § Фильм, который мы смотрели, был слишком длинным.
+E: The woman [I asked|I asked her|asked I] at the station didn't know. § Женщина, которую я спросила на вокзале, не знала.
+why: Если who / that — подлежащее придаточного, опускать нельзя: the woman who sold us the tickets.
+A: The waiter [who served|served|he served] us was from Brazil. § Официант, который нас обслуживал, был из Бразилии.
+A: Is there a train [that goes|goes|it goes] to Porto? § Есть поезд, который идёт до Порту?
+B: The woman [who sold|sold|she sold] us the tickets was rude. § Женщина, которая продала нам билеты, была грубой.
+B: I took a photo of a tram [that was|was|it was] bright yellow. § Я сфотографировала трамвай, который был ярко-жёлтым.
+W: I met a couple [who live|live|they live] in our town! § Я познакомилась с парой, которая живёт в нашем городе!
+W: We found a café [that sells|sells|it sells] amazing cakes. § Мы нашли кафе, где продают потрясающие пирожные.
+S: Kostya: Who's the man [who is|is|he is] standing next to you? § Костя: Кто этот мужчина, который стоит рядом с тобой?
+E: The bus [that goes|goes|it goes] to the beach is number 7. § К пляжу идёт седьмой автобус.
+E: The guide [who showed|showed|he showed] us around was funny. § Гид, который водил нас, был смешной.
+why: Предлог — в конце придаточного: the man I talked to, the town she comes from.
+A: The guide we went [with|with him|with who] spoke five languages. § Гид, с которым мы ездили, говорил на пяти языках.
+A: This is the village my grandma comes [from|from it|from where]. § Это деревня, откуда родом моя бабушка.
+B: The friends I stayed [with|with them|with who] were very kind. § Друзья, у которых я жила, были очень добры.
+B: Is this the bag you were looking [for|for it|for which]? § Это та сумка, которую ты искала?
+W: The music we listened [to|to it|to which] was fado. § Музыка, которую мы слушали, была фаду.
+W: The beach we went [to|to it|to where] was empty. § Пляж, на который мы ездили, был пустой.
+S: Sveta: Oh, that's Paulo — the man we rented the flat [from|from him|from who]. § Света: А, это Паулу — человек, у которого мы снимали квартиру.
+E: The chair you're sitting [on|on it|on which] is broken. § Стул, на котором ты сидишь, сломан.
+E: The people I work [with|with them|with who] are great. § Люди, с которыми я работаю, классные.
+T: That's the café we talked [about|about it|about which]. § Это то кафе, о котором мы говорили.
+T: The flat we live [in|in it|in where] is small. § Квартира, в которой мы живём, маленькая.
+why: all / everything / the only / the best + (that) — после них which не ставится: all (that) I have.
+A: That's all [I know|what I know|which I know]. § Это всё, что я знаю.
+A: It's the best meal [I've ever had|what I've ever had|which I've ever had it]. § Это лучшая еда в моей жизни.
+B: Everything [she said|what she said|which she said it] was true. § Всё, что она сказала, было правдой.
+B: The only thing [I forgot|what I forgot|which I forgot it] was my hat. § Единственное, что я забыла, — шляпа.
+W: Is there anything [I can do|what I can do|which I can do it]? § Могу я что-нибудь сделать?
+W: It's the most beautiful place [I've ever seen|what I've ever seen|which I've ever seen it]. § Это самое красивое место из всех, что я видела.
+S: Kostya: Looks great. — Sveta: Honestly, it's the best holiday [I've ever had|what I've ever had|which I've ever had it]. § Костя: Выглядит классно. — Света: Честно, это мой лучший отпуск.
+T: That's all [I wanted|what I wanted|which I wanted it] to say. § Это всё, что я хотела сказать.
+T: The only person [I trust|what I trust|which I trust him] is you. § Единственный человек, которому я доверяю, — ты.
+
+[94]
+@ Grandpa Lev shows his grandson Artem around his home town. | Дедушка Лев показывает внуку Артёму свой родной город.
+why: whose = чей (вместо his / her / their): a man whose car was stolen.
+A: That's the girl [whose|who's|who] brother plays for Spartak. § Это девушка, чей брат играет за «Спартак».
+A: I met a man [whose|who's|who] dog can open doors. § Я познакомился с мужчиной, чья собака умеет открывать двери.
+B: The family [whose|who's|who] house burned down are staying with us. § Семья, у которой сгорел дом, живёт у нас.
+B: She's the writer [whose|who's|who] books are in every shop. § Это писательница, чьи книги в каждом магазине.
+W: I have a friend [whose|who's|who] parents are both doctors. § У меня есть друг, у которого оба родителя врачи.
+W: The student [whose|who's|who] phone rang had to leave. § Студенту, у которого зазвонил телефон, пришлось выйти.
+S: Grandpa Lev: That's the house of Dr Belov, [whose|who's|who] son was my best friend. § Дедушка Лев: Это дом доктора Белова, чей сын был моим лучшим другом.
+E: He's the man [whose|who's|who] wife won the lottery. § Это тот, чья жена выиграла в лотерею.
+E: Children [whose|who's|who] parents work late can stay at school. § Дети, чьи родители работают допоздна, могут оставаться в школе.
+why: where — место (the town where I was born); when — время (the day when we met).
+A: This is the street [where|which|when] I grew up. § Это улица, где я вырос.
+A: Do you remember the night [when|where|which] the lights went out? § Помнишь ночь, когда погас свет?
+B: The restaurant [where|which|when] we had dinner has closed. § Ресторан, где мы ужинали, закрылся.
+B: I'll never forget the year [when|where|which] I lived in Rome. § Никогда не забуду год, когда я жил в Риме.
+W: Is there a shop [where|which|when] I can buy batteries? § Есть ли магазин, где можно купить батарейки?
+W: Summer is the time [when|where|which] everyone goes on holiday. § Лето — время, когда все уезжают в отпуск.
+S: Grandpa Lev: And here's the park [where|which|when] I learned to ride a bike. § Дедушка Лев: А вот парк, где я научился кататься на велосипеде.
+E: The hotel [where|which|when] we stayed was near the station. § Отель, где мы жили, был у вокзала.
+E: That was the moment [when|where|which] I knew I loved her. § Именно тогда я понял, что люблю её.
+why: the reason (why) — причина: The reason why I called is…
+A: The reason [why|which|where] I'm late is the snow. § Я опоздал из-за снега.
+A: Tell me the reason [why|which|where] you left. § Скажи мне, почему ты ушёл.
+B: That's not the reason [why|which|where] I'm upset. § Я расстроен не поэтому.
+B: Is there a reason [why|which|where] you didn't call? § Есть причина, почему ты не позвонил?
+W: The reason [why|which|where] she moved was her job. § Она переехала из-за работы.
+W: I don't understand the reason [why|which|where] he lied. § Не понимаю, почему он соврал.
+S: Artem: Is that the reason [why|which|where] you always say this park is special? § Артём: Поэтому ты всегда говоришь, что этот парк особенный?
+E: The reason [why|which|where] we came early is the concert. § Мы пришли рано из-за концерта.
+E: Nobody knows the reason [why|which|where] the bridge closed. § Никто не знает, почему закрыли мост.
+T: The reason [why|which|where] I called is to say thank you. § Я звоню, чтобы сказать спасибо.
+T: Is that the reason [why|which|where] you're tired? § Поэтому ты устал?
+why: whom — формальный вариант who после предлога (to whom, with whom); в разговоре — who + предлог в конце.
+A: The man to [whom|who|which] I spoke was the manager. § Человек, с которым я говорил, был менеджером.
+A: The person [who|whom|which] I talked to was very kind. § Человек, с которым я говорил, был очень добр.
+B: The colleague with [whom|who|which] I share an office is on holiday. § Коллега, с которым я делю кабинет, в отпуске.
+B: The girl [who|whom|which] I sat next to was friendly. § Девушка, рядом с которой я сидел, была дружелюбной.
+W: The person to [whom|who|which] this letter is addressed has moved. § Адресат этого письма переехал.
+W: The guy [who|whom|which] I went to school with is now famous. § Парень, с которым я учился в школе, теперь знаменит.
+S: Grandpa Lev: Yes — and because of the girl with [whom|who|which] I rode there. Your grandma. § Дедушка Лев: Да — и из-за девушки, с которой я там катался. Твоей бабушки.
+T: The doctor to [whom|who|which] I was sent was excellent. § Врач, к которому меня направили, был превосходный.
+T: The neighbour [who|whom|which] we borrowed the ladder from is away. § Сосед, у которого мы брали лестницу, уехал.
+
+[95]
+@ Ira writes a post about her family for her English course blog. | Ира пишет пост о своей семье для блога курсов английского.
+why: Дополнительная информация в запятых — только who / which, не that: My sister, who lives in Kazan, …
+A: My brother, [who|that|which] lives in Kazan, is a chef. § Мой брат, который живёт в Казани, — шеф-повар.
+A: Our car, [which|that|who] is twenty years old, still works. § Наша машина, которой двадцать лет, всё ещё на ходу.
+B: My mum, [who|that|which] is a nurse, works nights. § Моя мама, которая работает медсестрой, работает по ночам.
+B: Moscow, [which|that|who] is huge, never sleeps. § Москва, которая огромна, никогда не спит.
+W: My grandma, [who|that|which] is 85, still swims. § Моя бабушка, которой 85, всё ещё плавает.
+W: Our flat, [which|that|who] has three rooms, is near the river. § Наша квартира, в которой три комнаты, у реки.
+S: Ira: My dad, [who|that|which] is a pilot, is often away. § Ира: Мой папа, который работает пилотом, часто в отъезде.
+E: Our dog, [which|that|who] is very old, sleeps all day. § Наша собака, которая очень старая, спит весь день.
+E: My best friend, [who|that|which] lives in Spain, is visiting me. § Моя лучшая подруга, которая живёт в Испании, приезжает ко мне.
+why: В уточняющих придаточных (без запятых) можно that и можно опустить; в дополнительных (с запятыми) — нельзя.
+A: The book [I'm reading|, I'm reading,|, that I'm reading,] is great. § Книга, которую я читаю, отличная.
+A: Mr Petrov, [whom I met yesterday|I met yesterday|that I met yesterday], is our new boss. § Господин Петров, с которым я вчера познакомилась, — наш новый начальник.
+B: The shoes [I bought|, I bought,|, that I bought,] are too small. § Туфли, которые я купила, малы.
+B: This house, [which my grandpa built|my grandpa built|that my grandpa built], is a hundred years old. § Этому дому, который построил мой дедушка, сто лет.
+W: The man [we met|, we met,|, that we met,] at the party is a writer. § Мужчина, с которым мы познакомились на вечеринке, писатель.
+W: My laptop, [which I bought in 2019|I bought in 2019|that I bought in 2019], is very slow. § Мой ноутбук, который я купила в 2019 году, очень медленный.
+S: Ira: Our house, [which my parents built themselves|my parents built themselves|that my parents built themselves], is outside the city. § Ира: Наш дом, который родители построили сами, — за городом.
+E: The film [we watched|, we watched,|, that we watched,] was boring. § Фильм, который мы посмотрели, был скучным.
+E: My uncle, [whom you met at my birthday|you met at my birthday|that you met at my birthday], is a vet. § Мой дядя, с которым ты познакомился у меня на дне рождения, — ветеринар.
+why: Запятые меняют смысл: My sister who lives in Paris (у меня несколько сестёр) vs My sister, who lives in Paris (сестра одна).
+A: My sister[, who|who|that] is my only sister, is a dentist. § Моя сестра — она у меня одна — стоматолог.
+A: The students [who|, who|, that] failed the test must take it again. § Студенты, которые не сдали тест, должны пересдать.
+B: Anna[, whose|whose|that] husband is Italian, cooks great pasta. § Анна, у которой муж итальянец, отлично готовит пасту.
+B: People [who|, who|, that] exercise live longer. § Люди, которые занимаются спортом, живут дольше.
+W: The Volga[, which|which|that] flows into the Caspian, is very long. § Волга, которая впадает в Каспий, очень длинная.
+W: The trains [that|, which|, that] leave after midnight are slow. § Поезда, которые отходят после полуночи, медленные.
+S: Ira: My younger brother[, who|who|that] is fifteen, wants to be a gamer. § Ира: Мой младший брат, которому пятнадцать, хочет быть геймером.
+E: My father[, who|who|that] was born in Minsk, moved here in 1990. § Мой отец, родившийся в Минске, переехал сюда в 1990 году.
+E: Paris[, which|which|that] I visited in May, was crowded. § Париж, где я была в мае, был переполнен.
+T: My grandfather[, who|who|that] is 90, still drives. § Мой дедушка, которому 90, всё ещё водит машину.
+T: The bus [that|, which|, that] goes to the airport is late. § Автобус, который идёт в аэропорт, опаздывает.
+why: where / when тоже бывают в дополнительных придаточных: in Sochi, where we spend summers…
+A: We went to Sochi, [where|which|when] my aunt lives. § Мы поехали в Сочи, где живёт моя тётя.
+A: In 2020, [when|which|where] everything closed, I learned to bake. § В 2020 году, когда всё закрылось, я научилась печь.
+B: We met at the airport, [where|which|when] I was working then. § Мы познакомились в аэропорту, где я тогда работала.
+B: Come in July, [when|which|where] the weather is best. § Приезжай в июле, когда лучшая погода.
+W: She moved to Kazan, [where|which|when] she found a job. § Она переехала в Казань, где нашла работу.
+W: I'll call you on Friday, [when|which|where] I'm free. § Я позвоню тебе в пятницу, когда освобожусь.
+S: Ira: Every summer we go to the Black Sea, [where|which|when] my grandma has a little house. § Ира: Каждое лето мы ездим на Чёрное море, где у бабушки маленький домик.
+T: We stayed in Rome, [where|which|when] my cousin lives. § Мы остановились в Риме, где живёт мой двоюродный брат.
+T: Let's meet on Sunday, [when|which|where] the shops are quiet. § Давай встретимся в воскресенье, когда в магазинах тихо.
+
+[96]
+@ A team leader, Natasha, writes a short report about a difficult week. | Руководитель команды Наташа пишет короткий отчёт о трудной неделе.
+why: предлог + whom / which — формальный стиль: the people with whom I work.
+A: The client, with [whom|who|which] we had a meeting, was unhappy. § Клиент, с которым у нас была встреча, был недоволен.
+A: The project, on [which|that|whom] we spent months, was cancelled. § Проект, на который мы потратили месяцы, отменили.
+B: Mr Kim, to [whom|who|which] I sent the report, hasn't replied. § Господин Ким, которому я отправила отчёт, не ответил.
+B: The office, in [which|that|whom] we work, is being repaired. § Офис, в котором мы работаем, ремонтируют.
+W: The supplier, from [whom|who|which] we buy paper, has raised prices. § Поставщик, у которого мы покупаем бумагу, поднял цены.
+W: The system, on [which|that|whom] everything depends, crashed. § Система, от которой всё зависит, упала.
+S: Natasha: On Monday the server, on [which|that|whom] all our files are stored, stopped working. § Наташа: В понедельник сервер, на котором хранятся все наши файлы, перестал работать.
+E: The manager, to [whom|who|which] I complained, apologised. § Менеджер, которому я пожаловалась, извинился.
+E: The hotel, at [which|that|whom] we stayed, was excellent. § Отель, в котором мы останавливались, был превосходный.
+why: most of which / some of whom / none of which / both of whom — часть группы.
+A: I have many colleagues, most of [whom|who|them] are great. § У меня много коллег, большинство из которых — отличные.
+A: He bought three phones, none of [which|that|them] work. § Он купил три телефона, ни один из которых не работает.
+B: She has two brothers, both of [whom|who|them] are lawyers. § У неё два брата, оба юристы.
+B: We received fifty emails, some of [which|that|them] were urgent. § Мы получили пятьдесят писем, некоторые из которых были срочными.
+W: There were ten candidates, three of [whom|who|them] got the job. § Было десять кандидатов, трое из которых получили работу.
+W: I've read his books, all of [which|that|them] are funny. § Я прочитала его книги, все они смешные.
+S: Natasha: We lost thirty files, most of [which|that|them] we recovered later. § Наташа: Мы потеряли тридцать файлов, большую часть которых позже восстановили.
+E: The team has six people, two of [whom|who|them] are new. § В команде шесть человек, двое из которых новички.
+E: She made several suggestions, none of [which|that|them] were accepted. § Она внесла несколько предложений, ни одно из которых не приняли.
+why: which относится ко всему предложению: He was late, which annoyed me.
+A: The train was late, [which|what|that] meant we missed the meeting. § Поезд опоздал, из-за чего мы пропустили совещание.
+A: She passed the exam, [which|what|that] surprised everyone. § Она сдала экзамен, что всех удивило.
+B: He didn't call, [which|what|that] was strange. § Он не позвонил, что было странно.
+B: It rained all weekend, [which|what|that] was a pity. § Все выходные шёл дождь, что очень жаль.
+W: The shop was closed, [which|what|that] was annoying. § Магазин был закрыт, что раздражало.
+W: My neighbour plays drums at night, [which|what|that] drives me crazy. § Сосед по ночам играет на барабанах, что сводит меня с ума.
+S: Natasha: Then two people got ill, [which|what|that] made everything harder. § Наташа: Потом двое заболели, что всё усложнило.
+E: They gave us free tickets, [which|what|that] was very kind. § Нам дали бесплатные билеты, что было очень мило.
+E: He fixed the car himself, [which|what|that] saved us money. § Он сам починил машину, что сэкономило нам деньги.
+T: She smiled at me, [which|what|that] made me feel better. § Она мне улыбнулась, и мне стало лучше.
+T: The flight was cancelled, [which|what|that] ruined our plans. § Рейс отменили, что разрушило наши планы.
+why: what ≠ which: what = «то, что» в начале смысловой части; which = «что» о целом предложении после запятой.
+A: [What|Which|That] surprised me was his calm. § Меня удивило его спокойствие.
+A: He apologised, [which|what|that] I didn't expect. § Он извинился, чего я не ожидала.
+B: [What|Which|That] we need now is more time. § Сейчас нам нужно больше времени.
+B: She forgot my birthday, [which|what|that] hurt me. § Она забыла про мой день рождения, что меня задело.
+W: I'll tell you [what|which|that] happened. § Я расскажу тебе, что случилось.
+W: The meeting ended early, [which|what|that] was great. § Совещание закончилось рано, что было здорово.
+S: Natasha: But by Friday everything worked again, [which|what|that] is [what|which|that] matters. § Наташа: Но к пятнице всё снова заработало, а это главное.
+T: [What|Which|That] I like about this job is the people. § Что мне нравится в этой работе, так это люди.
+T: He came on time, [which|what|that] is unusual for him. § Он пришёл вовремя, что для него необычно.
+
+[97]
+@ A news report about a storm in a small town. | Репортаж о буре в небольшом городе.
+why: -ing оборот = who / which + is / was doing: the man standing at the door = who is standing.
+A: The man [standing|stood|who standing] by the door is a reporter. § Мужчина, стоящий у двери, — репортёр.
+A: People [living|lived|who living] near the river had to leave. § Людям, живущим у реки, пришлось уехать.
+B: The woman [talking|talked|who talking] to the police is the owner. § Женщина, которая разговаривает с полицией, — владелица.
+B: Cars [parking|parked|who parking] here will be removed. § Машины, которые паркуются здесь, будут эвакуированы.
+W: Anyone [needing|needed|who needing] help should call this number. § Всем, кому нужна помощь, звоните по этому номеру.
+W: The road [leading|led|who leading] to the school is blocked. § Дорога, ведущая к школе, перекрыта.
+S: Reporter: Trees [falling|fallen|who falling] on cars were the biggest problem. § Репортёр: Падающие на машины деревья были главной проблемой.
+E: The kids [playing|played|who playing] in the yard are mine. § Дети, играющие во дворе, — мои.
+E: There's a woman [waiting|waited|who waiting] for you downstairs. § Внизу тебя ждёт женщина.
+why: -ed (V3) оборот = пассив: the car stolen last night = which was stolen.
+A: The bridge [damaged|damaging|was damaged] in the storm is closed. § Мост, повреждённый бурей, закрыт.
+A: Most of the people [injured|injuring|were injured] were drivers. § Большинство пострадавших были водителями.
+B: The car [stolen|stealing|was stolen] last night was found. § Машину, угнанную ночью, нашли.
+B: Goods [made|making|were made] in China are cheap. § Товары, сделанные в Китае, дешёвые.
+W: The money [raised|raising|was raised] will go to families. § Собранные деньги пойдут семьям.
+W: The house [built|building|was built] in 1900 survived. § Дом, построенный в 1900 году, уцелел.
+S: Reporter: The school, [closed|closing|was closed] since Monday, will open next week. § Репортёр: Школа, закрытая с понедельника, откроется на следующей неделе.
+E: The documents [sent|sending|were sent] yesterday never arrived. § Документы, отправленные вчера, так и не дошли.
+E: A man [called|calling|was called] Ivan found the dog. § Собаку нашёл мужчина по имени Иван.
+why: -ing — активно (человек сам делает); -ed — пассивно (с ним сделали): people waiting vs people invited.
+A: The guests [invited|inviting|invite] to the wedding were all family. § Все приглашённые на свадьбу гости были родственниками.
+A: Students [wanting|wanted|want] to join should sign here. § Студенты, желающие записаться, распишитесь здесь.
+B: The workers [repairing|repaired|repair] the roof are from Kazan. § Рабочие, которые чинят крышу, из Казани.
+B: The roof [repaired|repairing|repair] last year is leaking again. § Крыша, отремонтированная в прошлом году, снова течёт.
+W: The letter [written|writing|write] by my grandfather is very old. § Письмо, написанное моим дедушкой, очень старое.
+W: The man [writing|written|write] the report is my boss. § Человек, который пишет отчёт, — мой начальник.
+S: Reporter: Volunteers [helping|helped|help] the town come from all over the region. § Репортёр: Добровольцы, помогающие городу, приехали со всей области.
+E: Food [given|giving|give] to the families came from local shops. § Еда, выданная семьям, поступила из местных магазинов.
+E: The police [investigating|investigated|investigate] the case want to talk to you. § Полиция, расследующая дело, хочет с вами поговорить.
+T: The houses [destroyed|destroying|destroy] by the storm will be rebuilt. § Дома, разрушенные бурей, будут отстроены.
+T: People [watching|watched|watch] the news were shocked. § Люди, смотревшие новости, были шокированы.
+why: there is / are + существительное + -ing / -ed: There's a man waiting outside. There were two people killed.
+A: There's a bus [waiting|waited|wait] outside. § На улице ждёт автобус.
+A: There were three people [hurt|hurting|hurts] in the accident. § В аварии пострадали три человека.
+B: Is there anybody [sitting|sat|sit] here? § Здесь кто-нибудь сидит?
+B: There was a lot of glass [broken|breaking|break] on the floor. § На полу было много битого стекла.
+W: There's a car [blocking|blocked|block] the gate. § Ворота загораживает машина.
+W: There were no trains [cancelled|cancelling|cancel] today. § Сегодня ни один поезд не отменили.
+S: Reporter: Right now there are still fifty homes [left|leaving|leave] without power. § Репортёр: Сейчас без света всё ещё остаются пятьдесят домов.
+T: There's somebody [knocking|knocked|knock] at the door. § Кто-то стучит в дверь.
+T: There were two windows [broken|breaking|break] in the storm. § Во время бури разбились два окна.
