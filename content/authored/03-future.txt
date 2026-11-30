@@ -1,0 +1,316 @@
+# Units 19–25. Format: see 04-modals.txt.
+
+[19]
+@ Friday afternoon. Colleagues Yulia and Denis compare weekend plans. | Пятница, вторая половина дня. Коллеги Юля и Денис сравнивают планы на выходные.
+why: Present continuous — договорённость на будущее (уже решено, есть время/место): I'm meeting Sam tomorrow.
+A: I [am meeting|meet|will meeting](meet) my sister for lunch tomorrow. § Завтра я обедаю с сестрой.
+A: We [are flying|fly|will flying](fly) to Rome on Saturday. § В субботу мы летим в Рим.
+B: What [are you doing|do you do|will you doing](you / do) this evening? § Что ты делаешь сегодня вечером?
+B: She [is starting|starts|will starting](start) her new job on Monday. § В понедельник она выходит на новую работу.
+W: They [are getting|get|will getting](get) married in June. § Они женятся в июне.
+W: I [am not working|don't work|won't working](not / work) next week. § На следующей неделе я не работаю.
+S: Yulia: Any plans for the weekend? — Denis: Yes, I [am going|go|will going](go) to a concert on Saturday. § Юля: Есть планы на выходные? — Денис: Да, в субботу я иду на концерт.
+E: We [are having|have|will having](have) a party on Friday. § В пятницу у нас вечеринка.
+E: He [is coming|comes|will coming](come) back next Tuesday. § Он возвращается в следующий вторник.
+why: Present simple — расписания и программы: The train leaves at 7.30. The film starts at eight.
+A: The train [leaves|is leaving soon|will leaving](leave) at 7.30. § Поезд отправляется в 7:30.
+A: What time [does the film start|is the film start|the film starts](the film / start)? § Во сколько начинается фильм?
+B: The museum [opens|is open at|will opening](open) at ten tomorrow. § Завтра музей открывается в десять.
+B: Our flight [lands|is land|will landing](land) at midnight. § Наш рейс приземляется в полночь.
+W: The course [starts|is start|will starting](start) on 1 March. § Курс начинается 1 марта.
+W: When [does the shop close|is the shop close|the shop closes](the shop / close) today? § Во сколько сегодня закрывается магазин?
+S: Denis: It [starts|is start|will starting](start) at eight, so I'm leaving work early. § Денис: Он начинается в восемь, так что я уйду с работы пораньше.
+E: The bus [arrives|is arrive|will arriving](arrive) at 6.15. § Автобус прибывает в 6:15.
+E: The concert [finishes|is finish|will finishing](finish) at eleven. § Концерт заканчивается в одиннадцать.
+why: Вопрос о планах: What are you doing tonight? (не What do you do tonight?)
+A: [Are you doing|Do you do|Will you doing](you / do) anything on Sunday? § У тебя есть планы на воскресенье?
+A: Who [are you travelling|do you travel|will you travelling](you / travel) with? § С кем ты едешь?
+B: Where [are you staying|do you stay|will you staying](you / stay) in Paris? § Где ты остановишься в Париже?
+B: [Is Max coming|Does Max come|Will Max coming](Max / come) to the party? § Макс придёт на вечеринку?
+W: What time [are you leaving|do you leave|will you leaving](you / leave) tomorrow? § Во сколько ты завтра уезжаешь?
+W: [Are they visiting|Do they visit|Will they visiting](they / visit) us next month? § Они приедут к нам в следующем месяце?
+S: Yulia: Cool! Who [are you going|do you go|will you going](you / go) with? § Юля: Круто! С кем идёшь?
+E: What [are you having|do you have|will you having](you / have) for dinner tonight? § Что у тебя сегодня на ужин?
+E: When [are your parents arriving|do your parents arrive|will your parents arriving](your parents / arrive)? § Когда приезжают твои родители?
+T: [Are you working|Do you work|Will you working](you / work) tomorrow? § Ты завтра работаешь?
+T: Where [are you going|do you go|will you going](you / go) on holiday? § Куда ты едешь в отпуск?
+why: Сравни: I'm meeting him at six (договорились) / The meeting starts at six (расписание).
+A: I [am seeing|see|will seeing](see) the doctor at four. § В четыре я иду к врачу.
+A: The doctor's office [opens|is opening|will opening](open) at eight every day. § Кабинет врача открывается в восемь каждый день.
+B: We [are playing|play|will playing](play) tennis with Oleg on Sunday. § В воскресенье мы играем в теннис с Олегом.
+B: The match [starts|is starting at|will starting](start) at three. § Матч начинается в три.
+W: She [is visiting|visits|will visiting](visit) her grandma next weekend. § На следующих выходных она едет к бабушке.
+W: The next train to Tver [leaves|is leave|will leaving](leave) in ten minutes. § Следующий поезд до Твери отправляется через десять минут.
+S: Denis: With Anya. We [are meeting|meet|will meeting](meet) at the metro at seven. § Денис: С Аней. Встречаемся у метро в семь.
+T: I [am having|have|will having](have) lunch with a client tomorrow. § Завтра я обедаю с клиентом.
+T: The lesson [begins|is begin|will beginning](begin) at nine. § Урок начинается в девять.
+
+[20]
+@ New Year's resolutions. Friends at a café share their plans. | Новогодние обещания. Друзья в кафе делятся планами.
+why: be going to — намерение, решение уже принято: I'm going to learn Spanish.
+A: I'm [going to learn|go to learn|going learn](learn) to swim this year. § В этом году я собираюсь научиться плавать.
+A: She's [going to change|go to change|going change](change) her job. § Она собирается сменить работу.
+B: We're [going to buy|go to buy|going buy](buy) a new car. § Мы собираемся купить новую машину.
+B: They're [going to move|go to move|going move](move) to the country. § Они собираются переехать за город.
+W: He's [going to run|go to run|going run](run) a marathon. § Он собирается пробежать марафон.
+W: I'm [going to read|go to read|going read](read) more books. § Я собираюсь больше читать.
+S: Nastya: This year I'm [going to stop|go to stop|going stop](stop) eating sugar. § Настя: В этом году я собираюсь отказаться от сахара.
+E: I'm [going to call|go to call|going call](call) my grandma more often. § Я собираюсь чаще звонить бабушке.
+E: We're [going to save|go to save|going save](save) money for a trip. § Мы собираемся копить на поездку.
+why: Отрицание и вопрос: I'm not going to…; Are you going to…?
+A: I'm [not going to eat|going not to eat|not go to eat](not / eat) fast food. § Я не собираюсь есть фастфуд.
+A: [Are you going to tell|Do you going to tell|Are you go to tell](you / tell) her? § Ты собираешься ей сказать?
+B: He [isn't going to come|doesn't going to come|isn't go to come](not / come) to the party. § Он не собирается приходить на вечеринку.
+B: What [are you going to do|do you going to do|are you go to do](you / do) this summer? § Что ты собираешься делать летом?
+W: We [aren't going to stay|don't going to stay|aren't go to stay](not / stay) long. § Мы не собираемся задерживаться.
+W: [Is she going to sell|Does she going to sell|Is she go to sell](she / sell) her flat? § Она собирается продавать квартиру?
+S: Ilya: Really? And [are you going to give up|do you going to give up|are you go to give up](you / give up) coffee too? § Илья: Правда? А кофе ты тоже собираешься бросить?
+E: I'm [not going to wait|going not to wait|not go to wait](not / wait) any longer. § Я больше не собираюсь ждать.
+E: When [are you going to fix|do you going to fix|are you go to fix](you / fix) the tap? § Когда ты собираешься починить кран?
+why: going to — прогноз по признакам сейчас: Look at the clouds. It's going to rain.
+A: Look at those clouds. It's [going to rain|go to rain|going rain](rain). § Посмотри на тучи. Сейчас пойдёт дождь.
+A: Watch out! You're [going to fall|go to fall|going fall](fall)! § Осторожно! Ты сейчас упадёшь!
+B: The car is very old. It's [going to break|go to break|going break](break) down. § Машина очень старая. Она скоро сломается.
+B: She's pregnant. She's [going to have|go to have|going have](have) a baby. § Она беременна. У неё будет ребёнок.
+W: We're late. We're [going to miss|go to miss|going miss](miss) the train. § Мы опаздываем. Мы опоздаем на поезд.
+W: I feel sick. I think I'm [going to be|go to be|going be](be) ill. § Меня тошнит. Кажется, я заболеваю.
+S: Nastya: No way! Look at me — I'm [going to fall|go to fall|going fall](fall) asleep without it! § Настя: Ни за что! Посмотри на меня — я же без него усну!
+E: Look at the sky — it's [going to snow|go to snow|going snow](snow). § Посмотри на небо — пойдёт снег.
+E: He's driving too fast. He's [going to crash|go to crash|going crash](crash). § Он едет слишком быстро. Он разобьётся.
+T: Hurry! The film is [going to start|go to start|going start](start). § Быстрее! Фильм вот-вот начнётся.
+T: That glass is [going to fall|go to fall|going fall](fall) off the table. § Этот стакан сейчас упадёт со стола.
+why: was / were going to — собирался, но не сделал (или не уверен, что сделает).
+A: I [was going to call|am going to call|was go to call](call) you, but I forgot. § Я собирался тебе позвонить, но забыл.
+A: We [were going to go|are going to go|were go to go](go) out, but it rained. § Мы собирались выйти, но пошёл дождь.
+B: She [was going to buy|is going to buy|was go to buy](buy) the dress, but it was too expensive. § Она собиралась купить платье, но оно было слишком дорогим.
+B: I [was going to tell|am going to tell|was go to tell](tell) you, I promise! § Я собирался тебе сказать, честно!
+W: They [were going to get|are going to get|were go to get](get) married in May, but they changed the date. § Они собирались пожениться в мае, но перенесли дату.
+W: He [was going to study|is going to study|was go to study](study) law, but he became an actor. § Он собирался изучать право, но стал актёром.
+S: Ilya: Ha! Last year I [was going to learn|am going to learn|was go to learn](learn) Italian, but I never started. § Илья: Ха! В прошлом году я собирался учить итальянский, но так и не начал.
+T: I [was going to cook|am going to cook|was go to cook](cook), but I was too tired. § Я собирался приготовить ужин, но слишком устал.
+T: We [were going to fly|are going to fly|were go to fly](fly), but we took the train. § Мы собирались лететь, но поехали поездом.
+
+[21]
+@ A busy kitchen at home. The family prepares for guests. | Суета на кухне дома. Семья готовится к приходу гостей.
+why: will — решение в момент речи: The phone's ringing. — I'll get it!
+A: The doorbell! — [I'll get|I'm getting|I get](get) it. § Звонок! — Я открою.
+A: I'm thirsty. — [I'll make|I'm making|I make](make) some tea. § Хочу пить. — Сейчас заварю чай.
+B: We need bread. — OK, [I'll go|I'm going|I go](go) to the shop. § Нам нужен хлеб. — Хорошо, я схожу в магазин.
+B: It's cold in here. — [I'll close|I'm closing|I close](close) the window. § Здесь холодно. — Я закрою окно.
+W: I don't know how to do this. — Don't worry, [I'll help|I'm helping|I help](help) you. § Я не знаю, как это сделать. — Не волнуйся, я помогу.
+W: This bag is heavy. — Give it to me, [I'll carry|I'm carrying|I carry](carry) it. § Сумка тяжёлая. — Давай мне, я понесу.
+S: Mum: Oh no, we've run out of salt! — Dad: [I'll buy|I'm buying|I buy](buy) some. § Мама: О нет, соль закончилась! — Папа: Я куплю.
+E: I'm tired. — [I'll drive|I'm driving|I drive](drive), then. § Я устал. — Тогда я поведу.
+E: What would you like? — [I'll have|I'm having|I have](have) the fish, please. § Что будете? — Мне рыбу, пожалуйста.
+why: will — предложение, обещание, согласие: I'll lend you some money. I won't tell anyone.
+A: I [won't tell|don't tell|am not telling](not / tell) anyone, I promise. § Я никому не скажу, обещаю.
+A: [I'll lend|I'm lending|I lend](lend) you my bike if you want. § Я одолжу тебе велосипед, если хочешь.
+B: I promise I [will call|call|am calling](call) you every day. § Обещаю, буду звонить тебе каждый день.
+B: Don't worry, I [won't be|am not|don't be](not / be) late. § Не волнуйся, я не опоздаю.
+W: [I'll pay|I'm paying|I pay](pay) you back tomorrow. § Я верну тебе деньги завтра.
+W: OK, [I'll come|I'm coming|I come](come) with you. § Ладно, я пойду с тобой.
+S: Kid: I [won't eat|don't eat|am not eating](not / eat) the cake before the guests come, I promise! § Ребёнок: Я не буду есть торт до прихода гостей, обещаю!
+E: [I'll do|I'm doing|I do](do) the washing-up tonight. § Сегодня я помою посуду.
+E: I [won't forget|don't forget|am not forgetting](not / forget) your birthday this time. § В этот раз я не забуду твой день рождения.
+why: won't — отказ (о людях и вещах): The car won't start. She won't listen.
+A: The door [won't open|doesn't open will|isn't opening won't](not / open). § Дверь никак не открывается.
+A: My son [won't eat|doesn't eat will|isn't eating won't](not / eat) vegetables. § Мой сын отказывается есть овощи.
+B: The car [won't start|doesn't start will|isn't starting won't](not / start). § Машина не заводится.
+B: I asked her, but she [won't tell|doesn't tell will|isn't telling won't](not / tell) me. § Я спросил, но она не хочет говорить.
+W: The baby [won't sleep|doesn't sleep will|isn't sleeping won't](not / sleep). § Малыш никак не засыпает.
+W: This window [won't close|doesn't close will|isn't closing won't](not / close). § Это окно не закрывается.
+S: Dad: And the oven [won't turn|doesn't turn will|isn't turning won't](not / turn) on! § Папа: А духовка не включается!
+E: My laptop [won't switch|doesn't switch will|isn't switching won't](not / switch) on. § Ноутбук не включается.
+E: He [won't listen|doesn't listen will|isn't listening won't](not / listen) to me. § Он не желает меня слушать.
+T: The key [won't turn|doesn't turn will|isn't turning won't](not / turn). § Ключ не поворачивается.
+T: My cat [won't come|doesn't come will|isn't coming won't](not / come) out from under the bed. § Кошка не хочет вылезать из-под кровати.
+why: Shall I / Shall we …? — предложить помощь или спросить совета.
+A: [Shall I|Will I|Do I] open the window? § Открыть окно?
+A: Where [shall we|will we|do we] go tonight? § Куда пойдём сегодня вечером?
+B: [Shall I|Will I|Do I] help you with your bags? § Помочь тебе с сумками?
+B: What [shall we|will we|do we] have for dinner? § Что приготовим на ужин?
+W: [Shall I|Will I|Do I] call a taxi? § Вызвать такси?
+W: What time [shall we|will we|do we] meet? § Во сколько встретимся?
+S: Mum: [Shall I|Will I|Do I] check it? Maybe it's not plugged in. § Мама: Мне проверить? Может, не включено в розетку.
+T: [Shall I|Will I|Do I] turn on the heating? § Включить отопление?
+T: Which film [shall we|will we|do we] watch? § Какой фильм посмотрим?
+
+[22]
+@ A fortune teller at a fair. Madame Rosa makes predictions for a young couple. | Гадалка на ярмарке. Мадам Роза делает предсказания для молодой пары.
+why: will — предсказание, мнение о будущем: You'll be rich. It will be cold tomorrow.
+A: You [will meet|meet|are meeting](meet) a tall stranger. § Вы встретите высокого незнакомца.
+A: Tomorrow [will be|is being|be](be) sunny. § Завтра будет солнечно.
+B: Prices [will go|go|are going](go) up next year. § В следующем году цены вырастут.
+B: You [will have|have|are having](have) three children. § У вас будет трое детей.
+W: The new road [will be|is being|be](be) ready in 2027. § Новая дорога будет готова в 2027 году.
+W: I'm sure you [will love|love|are loving](love) Paris. § Уверен, Париж тебе понравится.
+S: Madame Rosa: You [will travel|travel|are travelling](travel) to a hot country soon. § Мадам Роза: Скоро вы отправитесь в жаркую страну.
+E: The exam [will be|is being|be](be) difficult. § Экзамен будет трудным.
+E: You [will find|find|are finding](find) a good job. § Ты найдёшь хорошую работу.
+why: I think / I'm sure / probably / I expect / I hope + will.
+A: I think it [will rain|rains|is raining](rain) later. § Думаю, позже будет дождь.
+A: She'll [probably be|be probably|probably is](probably / be) late. § Она, наверное, опоздает.
+B: I'm sure you [will pass|pass|are passing](pass) the exam. § Уверен, ты сдашь экзамен.
+B: I hope the weather [will be|is being|be](be) nice. § Надеюсь, погода будет хорошей.
+W: I expect they [will win|win|are winning](win). § Думаю, они победят.
+W: We'll [probably stay|stay probably|probably are staying](probably / stay) at home. § Мы, наверное, останемся дома.
+S: Vlad: I think she [will say|says|is saying](say) that to everyone. § Влад: Думаю, она всем это говорит.
+E: I think you [will like|like|are liking](like) this book. § Думаю, тебе понравится эта книга.
+E: He'll [probably forget|forget probably|probably forgets](probably / forget). § Он, наверное, забудет.
+why: I don't think … will (а не I think … won't): I don't think it will rain.
+A: I [don't think he'll come|think he won't come|don't think he comes](think / come). § Не думаю, что он придёт.
+A: I [don't think it'll snow|think it won't snow|don't think it snows](think / snow) tonight. § Не думаю, что сегодня будет снег.
+B: I [don't think she'll agree|think she won't agree|don't think she agrees](think / agree). § Не думаю, что она согласится.
+B: I [don't think we'll be|think we won't be|don't think we are](think / be) late. § Не думаю, что мы опоздаем.
+W: I [don't think you'll need|think you won't need|don't think you need](think / need) a coat. § Не думаю, что тебе понадобится пальто.
+W: I [don't think they'll win|think they won't win|don't think they win](think / win). § Не думаю, что они выиграют.
+S: Madame Rosa: Young man, I [don't think you'll laugh|think you won't laugh|don't think you laugh](think / laugh) next year. § Мадам Роза: Молодой человек, не думаю, что в следующем году вам будет смешно.
+E: I [don't think it'll be|think it won't be|don't think it is](think / be) expensive. § Не думаю, что это будет дорого.
+E: I [don't think he'll pass|think he won't pass|don't think he passes](think / pass) his driving test. § Не думаю, что он сдаст на права.
+T: I [don't think I'll go|think I won't go|don't think I go](think / go) out tonight. § Не думаю, что пойду куда-нибудь сегодня вечером.
+T: I [don't think the shop will be|think the shop won't be|don't think the shop is](think / be) open. § Не думаю, что магазин будет открыт.
+why: Вопрос: Will you …? / Do you think … will …?; will be able to — сможет.
+A: Do you think it [will be|is being|be](be) cold tomorrow? § Как думаешь, завтра будет холодно?
+A: [Will you be|Are you being|Do you be](you / be) at home tonight? § Ты будешь дома сегодня вечером?
+B: Do you think she [will like|likes is|is liking](like) the present? § Как думаешь, ей понравится подарок?
+B: I'll [be able to|can|able to] help you tomorrow. § Завтра я смогу тебе помочь.
+W: When [will you know|are you knowing|do you know will](you / know) the results? § Когда ты узнаешь результаты?
+W: Will you [be able to|can|able to] come on Sunday? § Ты сможешь прийти в воскресенье?
+S: Lena: Do you think we [will really go|really go will|are really going will](really / go) to a hot country? § Лена: Думаешь, мы правда поедем в жаркую страну?
+T: Do you think they [will get|get will|are getting will](get) married? § Думаешь, они поженятся?
+T: Will you [be able to|can|able to] finish it by Friday? § Ты сможешь закончить это к пятнице?
+
+[23]
+@ Planning a birthday party. Flatmates Dasha and Vera decide who does what. | Планируют день рождения. Соседки Даша и Вера решают, кто что делает.
+why: will — решаем прямо сейчас; going to — решение было принято раньше.
+A: I've decided. I'm [going to buy|will buy|buying to](buy) a cake. § Я решила. Я куплю торт.
+A: We've run out of juice. — Oh, [I'll get|I'm going to get|I get](get) some. § Сок закончился. — О, я сейчас куплю.
+B: Why are you buying paint? — I'm [going to paint|will paint|painting to](paint) the kitchen. § Зачем ты покупаешь краску? — Я собираюсь покрасить кухню.
+B: There's no milk. — Really? [I'll buy|I'm going to buy|I buy](buy) some. § Молока нет. — Правда? Я куплю.
+W: Have you decided where to go? — Yes, we're [going to go|will go|going go](go) to Spain. § Решили, куда поехать? — Да, мы едем в Испанию.
+W: I can't open this jar. — Give it to me. [I'll try|I'm going to try|I try](try). § Не могу открыть банку. — Дай мне. Я попробую.
+S: Dasha: I've already decided — I'm [going to invite|will invite|inviting to](invite) everyone from work. § Даша: Я уже решила — приглашу всех с работы.
+E: Did you buy tickets? — No, I forgot. [I'll buy|I'm going to buy|I buy](buy) them now. § Ты купила билеты? — Нет, забыла. Сейчас куплю.
+E: Why have you got a suitcase? — I'm [going to visit|will visit|visiting to](visit) my parents. § Зачем тебе чемодан? — Я еду к родителям.
+why: Прогноз: going to — есть видимые признаки сейчас; will — мнение, ожидание.
+A: Look at the sky! It's [going to rain|will rain|raining to](rain). § Посмотри на небо! Сейчас будет дождь.
+A: I think it [will rain|is going raining|rains to](rain) tomorrow. § Думаю, завтра будет дождь.
+B: Be careful! You're [going to drop|will drop|dropping to](drop) the plates! § Осторожно! Ты сейчас уронишь тарелки!
+B: Don't worry. I'm sure everything [will be|is going being|is to](be) fine. § Не волнуйся. Уверена, всё будет хорошо.
+W: She's very pale. She's [going to faint|will faint|fainting to](faint). § Она очень бледная. Сейчас упадёт в обморок.
+W: In the future, people [will live|are going living|live to](live) longer. § В будущем люди будут жить дольше.
+S: Vera: Good idea. And I'm sure everyone [will love|is going loving|loves to](love) your lasagne. § Вера: Хорошая идея. И уверена, всем понравится твоя лазанья.
+E: We're very late. We're [going to miss|will miss|missing to](miss) the start. § Мы сильно опаздываем. Мы пропустим начало.
+E: I think you [will enjoy|are going enjoying|enjoy to](enjoy) the party. § Думаю, тебе понравится вечеринка.
+why: Предложение помощи — will (решение сейчас): I'll help you. План — going to.
+A: Your hands are full. [I'll open|I'm going to open|I open](open) the door for you. § У тебя руки заняты. Я открою дверь.
+A: Next year we're [going to visit|will visit|visit to](visit) Japan. We've booked it. § В следующем году мы едем в Японию. Уже забронировали.
+B: Oh, you're busy. [I'll come|I'm going to come|I come](come) back later. § О, ты занят. Я зайду позже.
+B: She's [going to start|will start|start to](start) university in September. § В сентябре она поступает в университет.
+W: That box looks heavy. [I'll help|I'm going to help|I help](help) you. § Коробка выглядит тяжёлой. Я тебе помогу.
+W: We've saved enough. We're [going to buy|will buy|buy to](buy) a flat. § Мы накопили достаточно. Мы купим квартиру.
+S: Dasha: Thanks! Oh, the oven is beeping. — Vera: [I'll check|I'm going to check|I check](check) it. § Даша: Спасибо! Ой, духовка пищит. — Вера: Я посмотрю.
+E: You look tired. [I'll cook|I'm going to cook|I cook](cook) tonight. § Ты выглядишь уставшей. Сегодня приготовлю я.
+E: He's [going to become|will become|become to](become) a doctor. He's studying medicine. § Он станет врачом. Он учится на медицинском.
+T: The phone's ringing. — [I'll answer|I'm going to answer|I answer](answer) it. § Телефон звонит. — Я отвечу.
+T: They've decided. They're [going to sell|will sell|sell to](sell) the house. § Они решили. Они продадут дом.
+why: Вопрос о намерениях: Are you going to …? О решении прямо сейчас: Will you …? (просьба).
+A: [Will you pass|Are you going to pass|Do you pass](you / pass) me the salt, please? § Передай мне, пожалуйста, соль.
+A: [Are you going to invite|Will you invite|Do you invite](you / invite) Kolya? I'm just curious. § Ты собираешься пригласить Колю? Просто интересно.
+B: [Will you help|Are you going to help|Do you help](you / help) me with this box? § Поможешь мне с этой коробкой?
+B: What [are you going to wear|will you wear|do you wear](you / wear) to the party? Have you decided? § Что ты наденешь на вечеринку? Уже решила?
+W: [Will you close|Are you going to close|Do you close](you / close) the door, please? § Закроешь дверь, пожалуйста?
+W: [Are you going to cook|Will you cook|Do you cook](you / cook) tonight, or shall we order? § Ты собираешься сегодня готовить или закажем?
+S: Dasha: [Will you take|Are you going to take|Do you take](you / take) it out? My hands are covered in flour. § Даша: Вытащишь? У меня руки в муке.
+T: [Will you turn|Are you going to turn|Do you turn](you / turn) the music down, please? § Сделаешь музыку потише, пожалуйста?
+T: [Are you going to study|Will you study|Do you study](you / study) abroad next year? § Ты собираешься учиться за границей в следующем году?
+
+[24]
+@ A tired manager, Pavel, dreams about his holiday next week. | Уставший менеджер Павел мечтает об отпуске на следующей неделе.
+why: will be doing — будет в процессе в определённый момент будущего: This time tomorrow I'll be lying on a beach.
+A: This time next week [I'll be lying|I'll lie|I'm lying](lie) on a beach. § В это время на следующей неделе я буду лежать на пляже.
+A: At eight tomorrow [I'll be driving|I'll drive|I'm drive](drive) to work. § Завтра в восемь я буду ехать на работу.
+B: Don't call at seven — [we'll be having|we'll have|we're have](have) dinner. § Не звони в семь — мы будем ужинать.
+B: At midnight [I'll be sleeping|I'll sleep|I'm sleep](sleep). § В полночь я буду спать.
+W: This time tomorrow [she'll be flying|she'll fly|she's fly](fly) to Tokyo. § Завтра в это время она будет лететь в Токио.
+W: At ten [I'll be working|I'll work|I'm work](work), so call me later. § В десять я буду работать, так что позвони позже.
+S: Pavel: This time next Monday, [I'll be swimming|I'll swim|I'm swim](swim) in the sea. § Павел: В следующий понедельник в это время я буду плавать в море.
+E: At five o'clock [I'll be waiting|I'll wait|I'm wait](wait) for you at the station. § В пять я буду ждать тебя на вокзале.
+E: Tomorrow at this time [they'll be playing|they'll play|they're play](play) the final. § Завтра в это время они будут играть финал.
+why: will be doing — то, что и так произойдёт по плану: I'll be passing the shop anyway.
+A: [I'll be going|I'll go now|I'm go](go) to the shop anyway. Do you need anything? § Я всё равно пойду в магазин. Тебе что-нибудь нужно?
+A: [Will you be using|Will you use it|Are you use](you / use) your car tonight? § Ты будешь пользоваться машиной сегодня вечером?
+B: [We'll be seeing|We'll see it|We're see](see) Anna tomorrow, so we can give it to her. § Мы завтра увидимся с Анной, так что можем передать ей.
+B: [Will you be passing|Will you pass it|Are you pass](you / pass) the post office? § Ты будешь проходить мимо почты?
+W: [I'll be working|I'll work it|I'm work](work) late anyway, so I can do it. § Я всё равно буду работать допоздна, так что могу это сделать.
+W: [Will you be going|Will you go it|Are you go](you / go) into town later? § Ты будешь позже в городе?
+S: Colleague: Lucky you! [Will you be checking|Will you check it|Are you check](you / check) your emails? § Коллега: Везёт тебе! Ты будешь проверять почту?
+E: [Will you be needing|Will you need it|Are you need](you / need) the laptop tomorrow? § Тебе завтра понадобится ноутбук?
+E: [I'll be driving|I'll drive it|I'm drive](drive) past your house anyway. § Я всё равно буду проезжать мимо твоего дома.
+why: will have done — будет закончено к моменту в будущем: By June I'll have finished the course.
+A: By Friday [I'll have finished|I'll finish|I'm finished](finish) the presentation. § К пятнице я закончу презентацию.
+A: By 2030 [they'll have built|they'll build|they're built](build) a new airport. § К 2030 году построят новый аэропорт.
+B: By the time you arrive, [we'll have eaten|we'll eat|we're eaten](eat). § К твоему приезду мы уже поедим.
+B: Next month [I'll have worked|I'll work|I'm worked](work) here for ten years. § В следующем месяце будет десять лет, как я здесь работаю.
+W: By the end of the day [I'll have answered|I'll answer|I'm answered](answer) all the emails. § К концу дня я отвечу на все письма.
+W: By next summer [she'll have saved|she'll save|she's saved](save) enough money. § К следующему лету она накопит достаточно денег.
+S: Pavel: No way! By Friday [I'll have handed|I'll hand|I'm handed](hand) everything over to Olga. § Павел: Ни за что! К пятнице я всё передам Ольге.
+E: By the time we get there, the film [will have started|will start|has started](start). § К нашему приходу фильм уже начнётся.
+E: By June he [will have finished|will finish|has finished](finish) university. § К июню он закончит университет.
+T: By midnight I [will have read|will read|have read](read) the whole book. § К полуночи я прочитаю всю книгу.
+T: In a year we [will have paid|will pay|have paid](pay) off the loan. § Через год мы выплатим кредит.
+why: Сравни: I'll be doing (в процессе) / I'll have done (уже закончено).
+A: At 9 [I'll be cooking|I'll have cooked|I'm cooking will](cook). Come at 10 — I'll have finished. § В девять я буду готовить. Приходи в десять — я закончу.
+A: At 10 [I'll have finished|I'll be finishing|I'm finished will](finish) cooking. § В десять я уже закончу готовить.
+B: At six [she'll be packing|she'll have packed|she's packing will](pack). § В шесть она будет собирать вещи.
+B: By seven [she'll have packed|she'll be packing|she's packed will](pack). § К семи она соберётся.
+W: Tomorrow morning [I'll be travelling|I'll have travelled|I'm travelling will](travel). § Завтра утром я буду в дороге.
+W: By tomorrow evening [I'll have arrived|I'll be arriving|I'm arrived will](arrive). § К завтрашнему вечеру я уже приеду.
+S: Colleague: Great. And in two weeks [you'll have forgotten|you'll be forgetting|you're forgotten will](forget) all about work! § Коллега: Отлично. А через две недели ты совсем забудешь о работе!
+T: At noon [we'll be having|we'll have had|we're having will](have) lunch. § В полдень мы будем обедать.
+T: By one [we'll have had|we'll be having|we're had will](have) lunch. § К часу мы уже пообедаем.
+
+[25]
+@ A nervous student, Nikita, talks to his mum before a big exam. | Взволнованный студент Никита говорит с мамой перед важным экзаменом.
+why: После when / if / as soon as / before / after / until — настоящее время для будущего (не will).
+A: I'll call you when I [get|will get|got](get) to the airport. § Я позвоню тебе, когда доберусь до аэропорта.
+A: We'll start as soon as everyone [arrives|will arrive|arrived](arrive). § Мы начнём, как только все придут.
+B: Wait in the car until I [come|will come|came](come) back. § Подожди в машине, пока я не вернусь.
+B: If it [rains|will rain|rained](rain), we'll stay inside. § Если будет дождь, мы останемся дома.
+W: Before you [leave|will leave|left](leave), turn off the lights. § Перед уходом выключи свет.
+W: After I [finish|will finish|finished](finish) work, I'll go to the gym. § После работы я пойду в спортзал.
+S: Mum: Text me as soon as the exam [finishes|will finish|finished](finish). § Мама: Напиши мне, как только закончится экзамен.
+E: I'll tell her when I [see|will see|saw](see) her. § Я скажу ей, когда увижу.
+E: Don't go out until the rain [stops|will stop|stopped](stop). § Не выходи, пока не закончится дождь.
+why: when + Present perfect — подчёркивает, что одно закончится раньше: when I've finished.
+A: I'll lend you the book when [I've read|I'll read|I'm reading](read) it. § Я дам тебе книгу, когда прочитаю.
+A: You can go out when [you've done|you'll do|you're doing](do) your homework. § Пойдёшь гулять, когда сделаешь домашку.
+B: Call me after [you've spoken|you'll speak|you're speaking](speak) to the doctor. § Позвони, после того как поговоришь с врачом.
+B: We'll leave as soon as [we've packed|we'll pack|we're packing](pack). § Мы поедем, как только соберём вещи.
+W: I'll tell you when [I've decided|I'll decide|I'm deciding](decide). § Я скажу, когда решу.
+W: Don't say anything until [I've finished|I'll finish|I'm finishing](finish). § Ничего не говори, пока я не закончу.
+S: Nikita: OK. And I'll call you when [I've seen|I'll see|I'm seeing](see) my results. § Никита: Хорошо. И позвоню, когда увижу результаты.
+E: When [you've finished|you'll finish|you're finishing](finish) with the laptop, give it to me. § Когда закончишь с ноутбуком, отдай его мне.
+E: I'll make dinner after [I've had|I'll have|I'm having](have) a shower. § Я приготовлю ужин после того, как приму душ.
+why: if — может быть, а может и нет; when — точно случится.
+A: [When|If|Unless when] I get up tomorrow, I'll make coffee. § Когда я завтра встану, я сварю кофе.
+A: [If|When|As soon if] I see Max, I'll tell him. § Если увижу Макса, скажу ему.
+B: [When|If|Unless when] the film ends, we'll go home. § Когда фильм закончится, мы пойдём домой.
+B: [If|When|As soon if] you're hungry, there's soup in the fridge. § Если проголодаешься, в холодильнике суп.
+W: [When|If|Unless when] I'm 30, I'll travel more. § Когда мне будет 30, я буду больше путешествовать.
+W: [If|When|As soon if] it's sunny tomorrow, let's go to the beach. § Если завтра будет солнечно, поедем на пляж.
+S: Mum: And [if|when|as soon if] you fail, don't worry — you can take it again. § Мама: А если не сдашь, не переживай — можно пересдать.
+E: [When|If|Unless when] the plane lands, I'll text you. § Когда самолёт приземлится, напишу тебе.
+E: [If|When|As soon if] you need help, ask me. § Если понадобится помощь, обращайся.
+T: [When|If|Unless when] I get to the hotel, I'll call you. § Когда доберусь до отеля, позвоню тебе.
+T: [If|When|As soon if] the shop is closed, we'll go to the market. § Если магазин будет закрыт, пойдём на рынок.
+why: Главная часть — с will / imperative; придаточная (when / if …) — в настоящем.
+A: When I get the results, I [will call|call|am calling](call) you. § Когда получу результаты, я тебе позвоню.
+A: If you need anything, [ask|will ask|asked](ask) me. § Если что-то понадобится, спрашивай.
+B: As soon as he arrives, we [will have|have|are having](have) dinner. § Как только он приедет, мы поужинаем.
+B: Before you go, [lock|will lock|locked](lock) the door. § Перед уходом запри дверь.
+W: If the bus is late, I [will take|take|am taking](take) a taxi. § Если автобус опоздает, я возьму такси.
+W: When you see her, [say|will say|said](say) hello from me. § Когда увидишь её, передай от меня привет.
+S: Nikita: Thanks, Mum. When I get home, I [will sleep|sleep|am sleeping](sleep) for twelve hours! § Никита: Спасибо, мам. Когда приду домой, буду спать двенадцать часов!
+T: If you are late, I [will wait|wait|am waiting](wait) for you. § Если опоздаешь, я тебя подожду.
+T: When you get to the station, [call|will call|called](call) me. § Когда доберёшься до вокзала, позвони мне.
