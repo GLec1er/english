@@ -359,3 +359,363 @@ W: [-|The|A] Brazilians are crazy about football. § Бразильцы без �
 S: Pavel: Luxembourg! [The|-|A] Swiss do something similar too. § Павел: Люксембург! Швейцарцы тоже делают нечто похожее.
 T: [The|-|A] Chinese invented paper. § Бумагу изобрели китайцы.
 T: [-|The|A] Germans usually arrive on time. § Немцы обычно приходят вовремя.
+
+[77]
+@ Planning a round-the-world trip. Sasha and Nika look at a map. | Планы на кругосветку. Саша и Ника смотрят на карту.
+why: Без the: большинство стран, городов, континентов: Spain, Paris, Asia.
+A: We flew from [-|the|a] Moscow to Tokyo. § Мы полетели из Москвы в Токио.
+A: I've never been to [-|the|a] Africa. § Я никогда не был в Африке.
+B: My cousin lives in [-|the|a] Canada. § Мой двоюродный брат живёт в Канаде.
+B: [-|The|A] Portugal is famous for its tiles. § Португалия славится своей плиткой.
+W: She was born in [-|the|a] Brazil. § Она родилась в Бразилии.
+W: [-|The|A] Vienna is full of cafés. § В Вене полно кафе.
+S: Sasha: Let's start in [-|the|a] Japan and go east. § Саша: Давай начнём с Японии и двинемся на восток.
+E: We spent a month in [-|the|a] Australia. § Мы провели месяц в Австралии.
+E: [-|The|A] Istanbul is bigger than I thought. § Стамбул больше, чем я думал.
+why: С the: страны со словами states, kingdom, republic и во множественном числе: the USA, the UK, the Netherlands.
+A: He works in [the|-|a] United States. § Он работает в США.
+A: We drove through [the|-|a] Netherlands. § Мы проехали через Нидерланды.
+B: London is the capital of [the|-|a] UK. § Лондон — столица Великобритании.
+B: Prague is in [the|-|a] Czech Republic. § Прага находится в Чехии.
+W: [The|-|A] Philippines has thousands of islands. § На Филиппинах тысячи островов.
+W: Have you ever been to [the|-|a] United Arab Emirates? § Ты бывал в ОАЭ?
+S: Nika: Then [the|-|a] USA — I want to see Chicago. § Ника: Потом США — хочу увидеть Чикаго.
+E: My sister studies in [the|-|a] UK. § Моя сестра учится в Великобритании.
+E: They moved to [the|-|a] Netherlands for work. § Они переехали в Нидерланды по работе.
+why: Горы и озёра по одному — без the (Everest, Lake Baikal); горные цепи и группы островов — с the (the Alps, the Canaries).
+A: We want to see [-|the|a] Lake Baikal in winter. § Мы хотим увидеть Байкал зимой.
+A: They went skiing in [the|-|a] Alps. § Они катались на лыжах в Альпах.
+B: [-|The|A] Mount Elbrus is the highest mountain in Europe. § Эльбрус — самая высокая гора в Европе.
+B: We spent a week in [the|-|a] Canary Islands. § Мы провели неделю на Канарах.
+W: The Andes are longer than [the|-|a] Rockies. § Анды длиннее Скалистых гор.
+W: They climbed [-|the|a] Mont Blanc last summer. § Прошлым летом они поднялись на Монблан.
+S: Sasha: And after that, [the|-|a] Andes. I've always wanted to go hiking there. § Саша: А после — Анды. Всегда мечтал там походить.
+E: We went hiking in [the|-|a] Pyrenees. § Мы ходили в поход в Пиренеях.
+E: [-|The|A] Lake Geneva is very deep. § Женевское озеро очень глубокое.
+T: Have you been to [the|-|a] Maldives? § Ты был на Мальдивах?
+T: [-|The|A] Mount Fuji is beautiful at sunrise. § Фудзи прекрасна на рассвете.
+why: Имена людей и названия городов — без the, даже с прилагательным: old London, little Anna.
+A: I met [-|the|a] Professor Smith at the conference. § Я встретил профессора Смита на конференции.
+A: [-|The|A] Doctor Ivanova will see you now. § Доктор Иванова сейчас вас примет.
+B: We visited [-|the|a] old Tbilisi. § Мы побывали в старом Тбилиси.
+B: [-|The|A] President Lincoln was born in a log cabin. § Президент Линкольн родился в бревенчатой хижине.
+W: [-|The|A] Uncle Pete sends his love. § Дядя Петя передаёт привет.
+W: I love [-|the|a] central Rome at night. § Обожаю центр Рима ночью.
+S: Nika: Perfect. And at the end, a week with [-|the|a] Aunt Olga in Montreal. § Ника: Отлично. А в конце неделя у тёти Оли в Монреале.
+T: [-|The|A] Queen Elizabeth visited the town in 1960. § Королева Елизавета посетила город в 1960 году.
+T: We walked around [-|the|a] old Riga. § Мы гуляли по старой Риге.
+
+[78]
+@ A weekend in London. Tour guide Emma shows a group around. | Выходные в Лондоне. Гид Эмма водит группу по городу.
+why: С the: реки, моря, океаны, каналы: the Thames, the Black Sea, the Atlantic.
+A: We took a boat trip on [the|-|a] Thames. § Мы прокатились на лодке по Темзе.
+A: They sailed across [the|-|a] Atlantic. § Они переплыли Атлантический океан.
+B: Sochi is on [the|-|a] Black Sea. § Сочи стоит на Чёрном море.
+B: [The|-|A] Neva flows through St Petersburg. § Нева течёт через Петербург.
+W: Ships go through [the|-|a] Suez Canal. § Корабли проходят через Суэцкий канал.
+W: We swam in [the|-|a] Mediterranean. § Мы купались в Средиземном море.
+S: Emma: On your left you can see [the|-|a] Thames. § Эмма: Слева от вас — Темза.
+E: [The|-|A] Pacific is the biggest ocean. § Тихий океан — самый большой.
+E: Budapest is on [the|-|a] Danube. § Будапешт стоит на Дунае.
+why: С the: отели, театры, музеи, кинотеатры: the Ritz, the British Museum, the Bolshoi.
+A: We stayed at [the|-|a] Grand Hotel by the river. § Мы остановились в отеле «Гранд» у реки.
+A: Have you been to [the|-|a] Tretyakov Gallery? § Ты был в Третьяковской галерее?
+B: Let's meet outside [the|-|a] Odeon cinema. § Давай встретимся у кинотеатра «Одеон».
+B: She sang at [the|-|a] Bolshoi Theatre. § Она пела в Большом театре.
+W: [The|-|A] Hermitage has three million objects. § В Эрмитаже три миллиона экспонатов.
+W: We had tea at [the|-|a] Savoy. § Мы пили чай в «Савое».
+S: Emma: And that building is [the|-|a] National Gallery. § Эмма: А это здание — Национальная галерея.
+E: I bought tickets for [the|-|a] Globe Theatre. § Я купил билеты в театр «Глобус».
+E: They got married at [the|-|a] Plaza Hotel. § Они поженились в отеле «Плаза».
+why: Без the: улицы, площади, парки, вокзалы, аэропорты: Oxford Street, Hyde Park, Heathrow.
+A: The shop is on [-|the|a] Oxford Street. § Магазин на Оксфорд-стрит.
+A: We had a picnic in [-|the|a] Regent's Park. § Мы устроили пикник в Риджентс-парке.
+B: Our train leaves from [-|the|a] King's Cross. § Наш поезд отправляется с вокзала Кингс-Кросс.
+B: We landed at [-|the|a] Heathrow at six. § Мы приземлились в Хитроу в шесть.
+W: She lives near [-|the|a] Gorky Park. § Она живёт рядом с парком Горького.
+W: Meet me in [-|the|a] Trafalgar Square. § Встретимся на Трафальгарской площади.
+S: Tourist: Is it far from [-|the|a] Piccadilly Circus? § Турист: Это далеко от Пикадилли-серкус?
+E: The café is on [-|the|a] Baker Street. § Кафе на Бейкер-стрит.
+E: Let's walk through [-|the|a] Central Park. § Давай пройдёмся через Центральный парк.
+T: The bus goes to [-|the|a] Victoria Station. § Автобус идёт до вокзала Виктория.
+T: We flew from [-|the|a] Sheremetyevo. § Мы вылетели из Шереметьево.
+why: Университеты: Oxford University (без the), но the University of Oxford (с of — с the); магазины по имени — без the: Harrods.
+A: He studied at [-|the|a] Yale University. § Он учился в Йельском университете.
+A: She works at [the|-|a] University of Tokyo. § Она работает в Токийском университете.
+B: Let's go shopping at [-|the|a] Harrods. § Давай пойдём за покупками в «Хэрродс».
+B: The lecture is at [the|-|a] University of Edinburgh. § Лекция в Эдинбургском университете.
+W: My brother got into [-|the|a] Harvard. § Мой брат поступил в Гарвард.
+W: I had lunch at [-|the|a] McDonald's. § Я пообедал в «Макдоналдсе».
+S: Emma: Not at all. And after lunch we'll visit [the|-|a] University of London. § Эмма: Совсем нет. А после обеда посетим Лондонский университет.
+T: My daughter goes to [-|the|a] Moscow State University. § Моя дочь учится в МГУ.
+T: They met at [the|-|a] University of Warsaw. § Они познакомились в Варшавском университете.
+
+[79]
+@ Getting ready for a job interview. Gosha asks his flatmate for help. | Подготовка к собеседованию. Гоша просит соседа о помощи.
+why: trousers, jeans, glasses, scissors, pyjamas — всегда во множественном: these jeans are, a pair of glasses.
+A: My new jeans [are|is|was] too long. § Мои новые джинсы слишком длинные.
+A: Where [are|is|was] my reading glasses? § Где мои очки для чтения?
+B: These trousers [don't|doesn't|isn't] fit me any more. § Эти брюки мне больше не подходят.
+B: I need [a pair of|a|one] scissors to open this box. § Мне нужны ножницы, чтобы открыть эту коробку.
+W: Your pyjamas [are|is|was] on the bed. § Твоя пижама на кровати.
+W: I bought [a pair of|a|one] new sunglasses. § Я купил новые солнечные очки.
+S: Gosha: Help! My only good trousers [are|is|was] too tight. § Гоша: Спасите! Мои единственные приличные брюки малы.
+E: These shorts [are|is|was] really comfortable. § Эти шорты очень удобные.
+E: Those scissors [aren't|isn't|wasn't] sharp. § Эти ножницы тупые.
+why: police, people, staff — множественное: The police are…, People are…
+A: The police [are|is|was] looking for the driver. § Полиция ищет водителя.
+A: Some people [are|is|was] never on time. § Некоторые люди никогда не приходят вовремя.
+B: How many people [were|was|is] at the concert? § Сколько людей было на концерте?
+B: The police [have|has|is] closed the road. § Полиция перекрыла дорогу.
+W: The people next door [are|is|was] very quiet. § Соседи очень тихие.
+W: The police [were|was|is] very helpful. § Полиция очень помогла.
+S: Flatmate: Calm down. People [are|is|was] usually nervous before interviews. § Сосед: Успокойся. Люди обычно нервничают перед собеседованием.
+E: The police [want|wants|is want] to talk to you. § Полиция хочет с тобой поговорить.
+E: People [don't|doesn't|isn't] like waiting. § Люди не любят ждать.
+why: news, physics, economics, athletics — на -s, но в единственном числе: The news is good.
+A: The news [is|are|were] on at nine. § Новости в девять.
+A: Physics [was|were|are] my favourite subject. § Физика была моим любимым предметом.
+B: Economics [is|are|were] hard to understand. § Экономику трудно понять.
+B: Athletics [is|are|were] popular in Kenya. § Лёгкая атлетика популярна в Кении.
+W: Maths [is|are|were] easier than I thought. § Математика оказалась проще, чем я думал.
+W: No news [is|are|were] good news. § Отсутствие новостей — хорошая новость.
+S: Gosha: I know, but the news [is|are|were] full of stories about job cuts. § Гоша: Знаю, но в новостях одни истории о сокращениях.
+E: Gymnastics [is|are|were] a beautiful sport. § Гимнастика — красивый вид спорта.
+E: The news [wasn't|weren't|aren't] very good. § Новости были не очень хорошие.
+T: Politics [doesn't|don't|aren't] interest me. § Политика меня не интересует.
+T: Statistics [was|were|are] my worst exam. § Статистика была моим худшим экзаменом.
+why: Сумма денег, время, расстояние — одно целое, глагол в единственном: Ten pounds is enough.
+A: Fifty euros [is|are|were] too much for a T-shirt. § Пятьдесят евро — слишком много за футболку.
+A: Three hours [is|are|were] a long time to wait. § Три часа — это долго ждать.
+B: Five kilometres [isn't|aren't|weren't] far. § Пять километров — это недалеко.
+B: Two weeks [is|are|were] enough for a holiday. § Двух недель хватит на отпуск.
+W: A thousand roubles [is|are|were] all I have. § Тысяча рублей — это всё, что у меня есть.
+W: Ten minutes [is|are|were] enough to get there. § Десяти минут хватит, чтобы туда дойти.
+S: Flatmate: Relax. Twenty minutes [is|are|were] enough to iron your other trousers. § Сосед: Расслабься. Двадцати минут хватит, чтобы погладить твои другие брюки.
+T: Two hundred dollars [is|are|were] a fair price. § Двести долларов — честная цена.
+T: Six hours [is|are|were] not enough sleep. § Шести часов сна недостаточно.
+
+[80]
+@ Booking a holiday. Vanya and Dasha look at offers online. | Бронируют отпуск. Ваня и Даша смотрят предложения в интернете.
+why: Существительное + существительное: первое работает как прилагательное и стоит в единственном числе: a bus stop, a shoe shop.
+A: Is there [a bus stop|a buses stop|a stop bus] near the hotel? § Рядом с отелем есть автобусная остановка?
+A: I bought it in [a shoe shop|a shoes shop|a shop shoe]. § Я купил это в обувном магазине.
+B: We need [a tin opener|a tins opener|an opener tin]. § Нам нужна открывашка для консервов.
+B: She works in [a car factory|a cars factory|a factory car]. § Она работает на автомобильном заводе.
+W: Where's [the train station|the trains station|the station train]? § Где железнодорожный вокзал?
+W: He's [a football fan|a footballs fan|a fan football]. § Он футбольный болельщик.
+S: Dasha: This one has [a tennis court|a tennis's court|a court tennis] and a pool. § Даша: В этом есть теннисный корт и бассейн.
+E: I lost my [door key|doors key|key door]. § Я потерял ключ от двери.
+E: Let's meet at [the hotel entrance|the hotels entrance|the entrance hotel]. § Встретимся у входа в отель.
+why: Число + существительное через дефис — в единственном числе: a two-hour flight, a ten-minute walk.
+A: It's [a ten-minute walk|a ten-minutes walk|a ten minutes walk] from the beach. § Это десять минут пешком от пляжа.
+A: We had [a three-hour delay|a three-hours delay|a three hours delay]. § У нас была трёхчасовая задержка.
+B: She has [a five-year-old son|a five-years-old son|a five years old son]. § У неё пятилетний сын.
+B: It was [a two-day trip|a two-days trip|a two days trip]. § Это была двухдневная поездка.
+W: I've got [a twenty-euro note|a twenty-euros note|a twenty euros note]. § У меня купюра в двадцать евро.
+W: It's [a six-hour flight|a six-hours flight|a six hours flight]. § Это шестичасовой перелёт.
+S: Vanya: And only [a four-hour flight|a four-hours flight|a four hours flight]! § Ваня: И всего четыре часа лететь!
+E: We took [a two-week holiday|a two-weeks holiday|a two weeks holiday]. § Мы взяли двухнедельный отпуск.
+E: He wrote [a ten-page report|a ten-pages report|a ten pages report]. § Он написал отчёт на десять страниц.
+why: Порядок важен: главное слово — второе. a coffee cup (чашка для кофе) ≠ a cup of coffee (чашка с кофе).
+A: Can I have [a cup of tea|a tea cup|a cup tea]? I'm thirsty. § Можно мне чашку чая? Хочу пить.
+A: The [tea cups|cups tea|cups of tea] are in the cupboard. § Чайные чашки в шкафу.
+B: I opened [a bottle of wine|a wine bottle of|a bottle wine]. § Я открыл бутылку вина.
+B: Put the empty [wine bottles|bottles wine|bottles of wine] in the recycling. § Пустые винные бутылки положи в переработку.
+W: She brought [a box of chocolates|a chocolates box of|a box chocolates]. § Она принесла коробку конфет.
+W: Can you get some [shopping bags|bags shopping|bags of shopping] from the car? § Можешь принести из машины пакеты для покупок?
+S: Dasha: And look — there's [a bottle of champagne|a champagne bottle of|a bottle champagne] in the room! § Даша: А смотри — в номере бутылка шампанского!
+E: He drank [a glass of milk|a milk glass of|a glass milk]. § Он выпил стакан молока.
+E: Where are the [wine glasses|glasses wine|glasses of wine]? § Где бокалы для вина?
+T: She gave me [a bag of apples|an apples bag of|a bag apples]. § Она дала мне пакет яблок.
+T: I need a new [toothbrush holder|toothbrushes holder|holder toothbrush]. § Мне нужен новый стаканчик для зубных щёток.
+why: Существительное + существительное о месте и времени: a city map, the kitchen window, a night bus.
+A: I bought [a city map|a map city|a city's map] at the airport. § Я купил карту города в аэропорту.
+A: We missed the last train, so we took [a night bus|a bus night|a night's bus]. § Мы опоздали на последний поезд и поехали ночным автобусом.
+B: The [kitchen window|window kitchen|kitchen's window] is broken. § Окно на кухне разбито.
+B: Our [summer holiday|holiday summer|summer's holiday] was in Greece. § Летний отпуск у нас был в Греции.
+W: Turn left at the [traffic lights|lights traffic|traffic's lights]. § Поверните налево на светофоре.
+W: My [phone number|number phone|phone's number] has changed. § У меня поменялся номер телефона.
+S: Vanya: Great. I'll book it with my [credit card|card credit|credit's card] now. § Ваня: Отлично. Сейчас забронирую своей кредиткой.
+T: I left my [car keys|keys car|car's keys] in the office. § Я оставил ключи от машины в офисе.
+T: The [hotel manager|manager hotel|hotel's manager] was very kind. § Управляющий отеля был очень любезен.
+
+[81]
+@ A big family birthday. Granny Vera's 80th party at a country house. | Большой семейный праздник. Восьмидесятилетие бабушки Веры на даче.
+why: 's — принадлежность людям и животным: my brother's car, the dog's bowl.
+A: We borrowed [my brother's|my brother|of my brother] van for the move. § Мы одолжили фургон брата для переезда.
+A: Have you seen [the cat's|the cat|of the cat] toy? § Ты не видел игрушку кошки?
+B: [Anna's|Anna|Of Anna] flat is on the top floor. § Квартира Анны на последнем этаже.
+B: I forgot [my boss's|my boss|of my boss] birthday. § Я забыл про день рождения начальника.
+W: [Tom's|Tom|Of Tom] sister is a pilot. § Сестра Тома — пилот.
+W: Where is [the dog's|the dog|of the dog] lead? § Где поводок собаки?
+S: Uncle Ivan: Everyone, a toast to [Granny's|Granny|of Granny] eighty years! § Дядя Иван: Все, тост за восемьдесят лет бабушки!
+E: That's [my neighbour's|my neighbour|of my neighbour] garage. § Это гараж моего соседа.
+E: I'm wearing [my dad's|my dad|of my dad] old watch. § Я ношу старые часы отца.
+why: Множественное на -s → только апостроф: my parents' house; не на -s → 's: the children's room.
+A: We're staying at [my parents'|my parents's|my parent's] house. § Мы живём у моих родителей.
+A: The [children's|childrens'|childrens] bedroom is next to ours. § Детская спальня рядом с нашей.
+B: The [students'|students's|student's] results were great this year. § Результаты студентов в этом году отличные.
+B: Where is the [women's|womens'|womens] changing room? § Где женская раздевалка?
+W: My [grandparents'|grandparents's|grandparent's] garden is huge. § Сад моих бабушки и дедушки огромный.
+W: The [men's|mens'|mens] toilets are upstairs. § Мужской туалет наверху.
+S: Aunt Lida: And the [grandchildren's|grandchildrens'|grandchildrens] present is in the car. § Тётя Лида: А подарок от внуков в машине.
+E: The [girls'|girls's|girl's] bikes are in the shed. § Велосипеды девочек в сарае.
+E: The [people's|peoples'|peoples] reaction surprised me. § Реакция людей меня удивила.
+why: of — с вещами и местами: the end of the film, the top of the hill, the name of the street.
+A: I didn't understand [the end of the film|the film's end of|the film end]. § Я не понял конец фильма.
+A: What's [the name of the village|the village's name of|the village name of]? § Как называется деревня?
+B: We sat at [the back of the bus|the bus's back of|the bus back of]. § Мы сели в конце автобуса.
+B: Write your name at [the top of the page|the page's top of|the page top of]. § Напиши своё имя вверху страницы.
+W: The view from [the top of the hill|the hill's top of|the hill top of] is amazing. § Вид с вершины холма потрясающий.
+W: I put it in [the middle of the table|the table's middle of|the table middle of]. § Я поставил это в центр стола.
+S: Granny: Bring the cake to [the middle of the table|the table's middle of|the table middle of], please. § Бабушка: Поставьте, пожалуйста, торт в центр стола.
+E: There's a shop at [the end of the road|the road's end of|the road end of]. § В конце улицы есть магазин.
+E: I can't remember [the title of the book|the book's title of|the book title of]. § Не помню название книги.
+T: The bathroom is at [the end of the corridor|the corridor's end of|the corridor end of]. § Ванная в конце коридора.
+T: Read [the first line of the letter|the letter's first line of|the letter first line of]. § Прочитай первую строчку письма.
+why: 's со временем: yesterday's news, next week's meeting, a week's holiday.
+A: Did you read [yesterday's|yesterday|of yesterday] news? § Ты читал вчерашние новости?
+A: I'm taking [a week's|a week|week's] holiday in May. § В мае я беру неделю отпуска.
+B: [Next month's|Next month|Of next month] meeting is cancelled. § Совещание в следующем месяце отменили.
+B: It's about [two hours'|two hour's|two hours] drive from here. § Это примерно два часа езды отсюда.
+W: Have you seen [today's|today|of today] weather forecast? § Ты видел прогноз погоды на сегодня?
+W: She needs [a good night's|a good night|good night's] sleep. § Ей нужно как следует выспаться.
+S: Cousin Pasha: And after [today's|today|of today] party, we all need [a week's|a week|week's] rest! § Двоюродный брат Паша: А после сегодняшнего праздника нам всем нужна неделя отдыха!
+T: [Last year's|Last year|Of last year] summer was very hot. § Прошлое лето было очень жарким.
+T: I got [a month's|a month|month's] salary as a bonus. § Мне дали месячную зарплату в качестве премии.
+
+[82]
+@ A camping trip with friends. Things go a bit wrong. | Поход с друзьями. Кое-что идёт не так.
+why: Возвратные местоимения — когда подлежащее делает что-то с самим собой: I cut myself.
+A: Be careful, you'll hurt [yourself|you|yourselves]. § Осторожно, поранишься.
+A: She taught [herself|her|himself] to knit from videos. § Она научилась вязать сама по видео.
+B: We really enjoyed [ourselves|us|ourself] at the festival. § Мы отлично провели время на фестивале.
+B: He looked at [himself|him|hisself] in the mirror. § Он посмотрел на себя в зеркало.
+W: I burnt [myself|me|meself] on the pan. § Я обжёгся о сковородку.
+W: The kids made breakfast [themselves|them|theirselves]. § Дети сами приготовили завтрак.
+S: Ilya: Ouch! I've just cut [myself|me|meself] with the knife. § Илья: Ай! Я порезался ножом.
+E: Help [yourselves|you|yourself] to drinks, everyone. § Угощайтесь напитками.
+E: She introduced [herself|her|himself] to the group. § Она представилась группе.
+why: feel, relax, concentrate, meet, wash, dress — обычно без -self в английском.
+A: I don't feel [well|myself well|me well] today. § Мне сегодня нехорошо.
+A: Just sit down and [relax|relax yourself|relax you]. § Просто сядь и расслабься.
+B: Let's [meet|meet ourselves|meet us] at seven. § Давай встретимся в семь.
+B: I can't [concentrate|concentrate myself|concentrate me] with this noise. § Не могу сосредоточиться с этим шумом.
+W: He got up, [washed|washed himself|washed him] and went out. § Он встал, умылся и вышел.
+W: Do you [feel|feel yourself|feel you] nervous? § Ты нервничаешь?
+S: Masha: Don't panic. [Relax|Relax yourself|Relax you] — I've got a first-aid kit. § Маша: Не паникуй. Успокойся — у меня есть аптечка.
+E: I usually [shave|shave myself|shave me] in the morning. § Я обычно бреюсь по утрам.
+E: The kids [got dressed|dressed themselves up|got dressed themselves] quickly. § Дети быстро оделись.
+why: each other — друг друга (два действия навстречу); ourselves — каждый сам себя.
+A: They've known [each other|themselves|theirselves] since school. § Они знают друг друга со школы.
+A: We send [each other|ourselves|us] messages every day. § Мы каждый день пишем друг другу.
+B: The two brothers don't talk to [each other|themselves|them]. § Братья не разговаривают друг с другом.
+B: Sam and Jo looked at [each other|themselves|them] and laughed. § Сэм и Джо посмотрели друг на друга и засмеялись.
+W: We help [each other|ourselves|us] with homework. § Мы помогаем друг другу с домашкой.
+W: They hugged [each other|themselves|them] at the airport. § Они обнялись в аэропорту.
+S: Ilya: Thanks. Good thing we look after [each other|ourselves|us] on these trips. § Илья: Спасибо. Хорошо, что в таких походах мы присматриваем друг за другом.
+E: Do you and your sister call [each other|yourselves|you] often? § Вы с сестрой часто созваниваетесь?
+E: The players shook hands with [each other|themselves|them]. § Игроки пожали друг другу руки.
+T: They write to [each other|themselves|them] every week. § Они пишут друг другу каждую неделю.
+T: We've known [each other|ourselves|us] for years. § Мы знаем друг друга много лет.
+why: by myself = сам, один; myself после глагола/в конце — «сам, лично»: I did it myself.
+A: I painted the room [myself|me|by me]. § Я сам покрасил комнату.
+A: She lives [by herself|by her|by hers] in a big house. § Она живёт одна в большом доме.
+B: Did you make this cake [yourself|you|by you]? § Ты сам испёк этот торт?
+B: He went to the cinema [by himself|by him|by his]. § Он пошёл в кино один.
+W: The manager [herself|her|hers] answered the phone. § Сама менеджер ответила на звонок.
+W: I don't like travelling [by myself|by me|by mine]. § Я не люблю путешествовать один.
+S: Masha: Next time we'll put up the tent [ourselves|us|by us] — no more help from Ilya! § Маша: В следующий раз поставим палатку сами — больше никакой помощи от Ильи!
+T: We built the house [ourselves|us|by us]. § Мы сами построили дом.
+T: The little girl walked to school [by herself|by her|by hers]. § Девочка сама дошла до школы.
+
+[83]
+@ Dima shows his new flat to his friend Liza. | Дима показывает свою новую квартиру подруге Лизе.
+why: a friend of mine / yours / Tom's — «один из моих (твоих, Тома) друзей».
+A: She's [a friend of mine|a friend of me|a my friend] from work. § Она моя подруга с работы.
+A: Is he [a cousin of yours|a cousin of you|a your cousin]? § Он твой двоюродный брат?
+B: I met [a colleague of Anna's|a colleague of Anna|an Anna's colleague] at the party. § На вечеринке я встретил коллегу Анны.
+B: [A neighbour of ours|A neighbour of us|An our neighbour] has a boat. § У одного из наших соседей есть лодка.
+W: That's [a friend of his|a friend of him|a his friend] from school. § Это его школьный друг.
+W: [A student of mine|A student of me|A my student] won the competition. § Мой ученик выиграл конкурс.
+S: Dima: The flat belongs to [a friend of my dad's|a friend of my dad|a my dad's friend]. § Дима: Квартира принадлежит одному другу моего папы.
+E: [A relative of hers|A relative of her|A her relative] works in Paris. § Один её родственник работает в Париже.
+E: Is she [a friend of theirs|a friend of them|a their friend]? § Она их подруга?
+why: my own / your own — «собственный»; own всегда после притяжательного: my own room.
+A: I'd love to have [my own|an own|own my] garden. § Я бы очень хотел собственный сад.
+A: She runs [her own|an own|own her] business. § У неё собственный бизнес.
+B: Each child has [their own|an own|own their] room. § У каждого ребёнка своя комната.
+B: Bring [your own|an own|own your] towel. § Возьми своё полотенце.
+W: He wants [his own|an own|own his] car. § Он хочет свою машину.
+W: We grow [our own|an own|own our] vegetables. § Мы выращиваем свои овощи.
+S: Liza: Nice! So you finally have [your own|an own|own your] place! § Лиза: Классно! Значит, у тебя наконец своё жильё!
+E: She makes [her own|an own|own her] clothes. § Она сама шьёт себе одежду.
+E: I need [my own|an own|own my] space. § Мне нужно своё пространство.
+why: on my own = by myself — «один, сам, без помощи».
+A: I live [on my own|on myself|on me]. § Я живу один.
+A: Did you do it [on your own|on yourself|on you]? § Ты сделал это сам?
+B: She travelled round India [on her own|on herself|on her]. § Она объездила Индию в одиночку.
+B: The kids can't stay at home [on their own|on themselves|on them]. § Детям нельзя оставаться дома одним.
+W: He fixed the car [on his own|on himself|on him]. § Он сам починил машину.
+W: I prefer working [on my own|on myself|on me]. § Я предпочитаю работать один.
+S: Dima: Yes, and for the first time I'm living [on my own|on myself|on me]. § Дима: Да, и впервые живу один.
+E: Can you get home [on your own|on yourself|on you]? § Ты сможешь сам добраться до дома?
+E: She learned Spanish [on her own|on herself|on her]. § Она сама выучила испанский.
+T: My grandma still lives [on her own|on herself|on her]. § Бабушка до сих пор живёт одна.
+T: We can't finish this [on our own|on ourselves|on us]. § Мы не сможем закончить это сами.
+why: own + существительное или само по себе: a room of my own, the car is my own.
+A: I want [a room of my own|a room of me own|an own room of mine]. § Я хочу свою комнату.
+A: She has [a style of her own|a style of her|an own style of her]. § У неё свой стиль.
+B: They have no children [of their own|of them own|of themselves]. § У них нет своих детей.
+B: He has [a mind of his own|a mind of him own|an own mind of his]. § У него своя голова на плечах.
+W: I'd like [a car of my own|a car of me own|an own car of mine]. § Я бы хотел свою машину.
+W: This app has [a design of its own|a design of it own|an own design of its]. § У этого приложения свой собственный дизайн.
+S: Liza: Lucky you. I still don't have [a place of my own|a place of me own|an own place of mine]. § Лиза: Повезло тебе. А у меня до сих пор нет своего угла.
+T: Every cat has [a personality of its own|a personality of it own|an own personality of its]. § У каждой кошки свой характер.
+T: He wants [a business of his own|a business of him own|an own business of his]. § Он хочет своё дело.
+
+[84]
+@ Two friends arrive in a new town in the evening. | Двое друзей приезжают в новый город вечером.
+why: there is / there are — сообщаем, что что-то есть (существует): There's a café round the corner.
+A: [There's|It's|Is] a nice café round the corner. § За углом есть хорошее кафе.
+A: [There are|They are|It are] two bedrooms in the flat. § В квартире две спальни.
+B: [Is there|Is it|There is] a cash machine near here? § Здесь рядом есть банкомат?
+B: [There wasn't|It wasn't|Wasn't] any milk in the fridge. § В холодильнике не было молока.
+W: [There's|It's|Is] a problem with my booking. § С моим бронированием проблема.
+W: [There were|They were|It were] a lot of people at the station. § На вокзале было много народу.
+S: Petya: Look, [there's|it's|is] a little hotel opposite the station. § Петя: Смотри, напротив вокзала есть маленькая гостиница.
+E: [There's|It's|Is] a good film on TV tonight. § Сегодня по телевизору хороший фильм.
+E: [There are|They are|It are] many museums in this city. § В этом городе много музеев.
+why: it — о конкретном, уже упомянутом: There's a café. It's very cosy.
+A: There's a new restaurant in town. [It's|There's|Is] very expensive. § В городе новый ресторан. Он очень дорогой.
+A: I've read the book. [It's|There's|Is] really good. § Я прочитал книгу. Она очень хорошая.
+B: We visited a castle. [It was|There was|Was] built in 1400. § Мы посетили замок. Он построен в 1400 году.
+B: I bought a new lamp. [It doesn't|There doesn't|Doesn't] work. § Я купил новую лампу. Она не работает.
+W: There's a market on Sundays. [It's|There's|Is] very popular. § По воскресеньям здесь рынок. Он очень популярный.
+W: Have you seen the film? [It's|There's|Is] about two sisters. § Ты видел фильм? Он о двух сёстрах.
+S: Lyosha: OK, but [it looks|there looks|looks] a bit old. § Лёша: Ладно, но она выглядит старенькой.
+E: I like my job. [It's|There's|Is] never boring. § Мне нравится моя работа. Она никогда не бывает скучной.
+E: We stayed in a flat. [It was|There was|Was] near the beach. § Мы жили в квартире. Она была рядом с пляжем.
+why: it — о погоде, времени, расстоянии: It's raining. It's late. It's 5 km to the lake.
+A: [It's|There's|Is] raining again. § Опять идёт дождь.
+A: [It's|There's|Is] ten kilometres to the next village. § До следующей деревни десять километров.
+B: [It's|There's|Is] already midnight. § Уже полночь.
+B: [It was|There was|Was] very windy yesterday. § Вчера было очень ветрено.
+W: How far [is it|is there|it is] to the airport? § Далеко до аэропорта?
+W: [It's|There's|Is] getting dark. § Темнеет.
+S: Petya: Never mind — [it's|there's|is] late and [it's|there's|is] cold. Let's just go in. § Петя: Ничего — уже поздно и холодно. Давай просто зайдём.
+E: [It's|There's|Is] too hot to work outside. § Слишком жарко, чтобы работать на улице.
+E: [It takes|There takes|Takes] an hour to get there. § Дорога туда занимает час.
+T: [It's|There's|Is] a long way to the station. § До вокзала далеко.
+T: [It was|There was|Was] sunny all week. § Всю неделю было солнечно.
+why: it's + прилагательное + to / that — оценка: It's a shame that…, It's easy to…; there's no need to …
+A: [It's|There's|Is] a shame that you can't come. § Жаль, что ты не можешь прийти.
+A: [There's|It's|Is] no need to book a table. § Столик бронировать не нужно.
+B: [It's|There's|Is] easy to get lost here. § Здесь легко заблудиться.
+B: [There's|It's|Is] no point in waiting. § Нет смысла ждать.
+W: [It's|There's|Is] nice to see you again. § Приятно снова тебя видеть.
+W: [There's|It's|Is] no need to call — just text me. § Не нужно звонить — просто напиши.
+S: Lyosha: Fine. [There's|It's|Is] no need to look for anything better tonight. § Лёша: Хорошо. Сегодня нет смысла искать что-то получше.
+T: [It's|There's|Is] important to drink water in the heat. § В жару важно пить воду.
+T: [There's|It's|Is] no need to take a coat. § Не нужно брать пальто.
