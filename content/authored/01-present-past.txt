@@ -1,0 +1,361 @@
+# Units 1–18. Format: see 04-modals.txt.
+
+[1]
+@ A video call. Anya calls her friend Lesha, who has just moved to Berlin. | Видеозвонок. Аня звонит другу Лёше, который только что переехал в Берлин.
+why: am / is / are + -ing — действие происходит прямо сейчас, в момент речи.
+A: Sorry, I can't talk — I [am driving|drive|drove](drive). § Извини, не могу говорить — я за рулём.
+A: Look! It [is snowing|snows|snowed](snow). § Смотри! Идёт снег.
+B: Shh! The baby [is sleeping|sleeps|slept](sleep). § Тише! Малыш спит.
+B: Where are the kids? — They [are playing|play|played](play) in the garden. § Где дети? — Играют в саду.
+W: Why [are you laughing|do you laugh|you laughing](you / laugh)? § Почему ты смеёшься?
+W: Turn off the TV — nobody [is watching|watches|watched](watch) it. § Выключи телевизор — никто его не смотрит.
+S: Anya: Hi, Lesha! What [are you doing|do you do|you doing](you / do) right now? § Аня: Привет, Лёша! Что ты сейчас делаешь?
+E: Listen! Someone [is knocking|knocks|knocked](knock) at the door. § Слушай! Кто-то стучит в дверь.
+E: I [am cooking|cook|cooked](cook) dinner — can I call you back? § Я готовлю ужин — можно я перезвоню?
+why: Continuous — для периода вокруг «сейчас»: today, this week, these days (не обязательно в эту секунду).
+A: I [am reading|read|readed](read) a great book this week. § На этой неделе я читаю отличную книгу.
+A: She [is working|works|worked](work) from home today. § Сегодня она работает из дома.
+B: We [are staying|stay|stayed](stay) with friends until Friday. § До пятницы мы живём у друзей.
+B: He [is learning|learns|learned](learn) to drive these days. § Он сейчас учится водить.
+W: My sister [is studying|studies|studied](study) in Spain this year. § Моя сестра в этом году учится в Испании.
+W: Are you [looking|look|looked](look) for a new job? § Ты ищешь новую работу?
+S: Lesha: I'm unpacking boxes. I [am staying|stay|stayed](stay) in a friend's flat this month. § Лёша: Разбираю коробки. Этот месяц я живу в квартире друга.
+E: I [am taking|take|took](take) a German course this term. § В этом семестре я хожу на курсы немецкого.
+E: They [are building|build|built](build) a new bridge in our town. § В нашем городе строят новый мост.
+why: Continuous — для изменений, которые происходят сейчас: is getting, are rising, is changing.
+A: The weather [is getting|gets|got](get) warmer. § Погода становится теплее.
+A: Prices [are going|go|went](go) up all the time. § Цены всё время растут.
+B: Your English [is improving|improves|improved](improve). § Твой английский становится лучше.
+B: The city [is changing|changes|changed](change) very fast. § Город очень быстро меняется.
+W: The population of the town [is growing|grows|grew](grow). § Население города растёт.
+W: My son [is getting|gets|got](get) taller every month. § Мой сын с каждым месяцем растёт.
+S: Anya: And how is your German? — Lesha: It [is getting|gets|got](get) better slowly. § Аня: А как твой немецкий? — Лёша: Понемногу становится лучше.
+E: The days [are getting|get|got](get) shorter. § Дни становятся короче.
+E: The climate [is changing|changes|changed](change). § Климат меняется.
+T: It [is getting|gets|got](get) dark. § Темнеет.
+T: Rents in the city [are rising|rise|rose](rise). § Аренда в городе дорожает.
+why: Отрицание и вопрос: isn't / aren't + -ing; Are you …-ing? Is she …-ing?
+A: I [am not working|don't work|not working](not / work) today — it's my day off. § Я сегодня не работаю — у меня выходной.
+A: [Is it raining|Does it rain|It is raining](it / rain) outside? § На улице идёт дождь?
+B: She [isn't listening|doesn't listen|not listening](not / listen) to me. § Она меня не слушает.
+B: [Are you enjoying|Do you enjoy|You are enjoying](you / enjoy) the party? § Тебе нравится вечеринка?
+W: We [aren't going|don't go|not going](not / go) anywhere this weekend. § На этих выходных мы никуда не едем.
+W: [Is anybody sitting|Does anybody sit|Anybody is sitting](anybody / sit) here? § Здесь кто-нибудь сидит?
+S: Anya: Great! [Are you enjoying|Do you enjoy|You are enjoying](you / enjoy) Berlin so far? § Аня: Отлично! Тебе пока нравится Берлин?
+T: He [isn't answering|doesn't answer|not answering](not / answer) his phone. § Он не отвечает на телефон.
+T: What [are you looking|do you look|you are looking](you / look) at? § На что ты смотришь?
+
+[2]
+@ A blog post. Dima, a bus driver, describes his normal working day. | Пост в блоге. Водитель автобуса Дима описывает свой обычный рабочий день.
+why: Present simple — регулярные действия и привычки: I get up at six. She drinks tea every morning.
+A: I [get|am getting|got](get) up at half past five. § Я встаю в половине шестого.
+A: My wife [works|work|is work](work) in a hospital. § Моя жена работает в больнице.
+B: We [have|are having|has](have) breakfast together on Sundays. § По воскресеньям мы завтракаем вместе.
+B: He [goes|go|is go](go) to the gym three times a week. § Он ходит в спортзал три раза в неделю.
+W: The kids [walk|walks|are walk](walk) to school. § Дети ходят в школу пешком.
+W: She [watches|watch|watchs](watch) the news every evening. § Она каждый вечер смотрит новости.
+S: Dima: Every day I [drive|am driving|drives](drive) the number 42 bus. § Дима: Каждый день я вожу 42-й автобус.
+E: My dad [reads|read|is read](read) the paper every morning. § Папа каждое утро читает газету.
+E: I [take|am taking|takes](take) the metro to work. § Я езжу на работу на метро.
+why: he / she / it + -s (-es, -ies): works, goes, watches, studies, has.
+A: She [teaches|teachs|teach](teach) English at a school. § Она преподаёт английский в школе.
+A: My brother [studies|studys|study](study) law. § Мой брат учится на юриста.
+B: The shop [closes|close|closs](close) at nine. § Магазин закрывается в девять.
+B: He [has|haves|have](have) two cats. § У него две кошки.
+W: The baby [cries|crys|cry](cry) at night. § Малыш плачет по ночам.
+W: Grandma [does|dos|do](do) the crossword every day. § Бабушка каждый день разгадывает кроссворд.
+S: Dima: My first bus [leaves|leave|is leave](leave) the depot at six. § Дима: Мой первый рейс выходит из парка в шесть.
+E: The film [finishes|finishs|finish](finish) at ten. § Фильм заканчивается в десять.
+E: My cat [catches|catchs|catch](catch) mice. § Моя кошка ловит мышей.
+why: Отрицание — don't / doesn't + глагол без -s: She doesn't drive.
+A: I [don't eat|not eat|doesn't eat](not / eat) meat. § Я не ем мясо.
+A: He [doesn't like|don't like|doesn't likes](not / like) mornings. § Он не любит утро.
+B: My parents [don't watch|doesn't watch|not watch](not / watch) TV. § Мои родители не смотрят телевизор.
+B: It [doesn't snow|don't snow|doesn't snows](not / snow) much here. § Здесь мало снега.
+W: She [doesn't drink|don't drink|doesn't drinks](not / drink) coffee. § Она не пьёт кофе.
+W: We [don't live|doesn't live|not live](not / live) in the centre. § Мы живём не в центре.
+S: Dima: Passengers often [don't say|doesn't say|not say](not / say) hello, but some do. § Дима: Пассажиры часто не здороваются, но некоторые здороваются.
+E: The bus [doesn't stop|don't stop|doesn't stops](not / stop) here on Sundays. § По воскресеньям автобус здесь не останавливается.
+E: I [don't understand|doesn't understand|not understand](not / understand) this word. § Я не понимаю это слово.
+T: My boss [doesn't work|don't work|doesn't works](not / work) on Fridays. § Мой начальник не работает по пятницам.
+T: They [don't speak|doesn't speak|not speak](not / speak) Russian. § Они не говорят по-русски.
+why: Вопрос — Do / Does + подлежащее + глагол без -s: Does she drive?
+A: [Do you like|Does you like|You like](you / like) your job? § Тебе нравится твоя работа?
+A: What time [does the shop open|does the shop opens|the shop opens](the shop / open)? § Во сколько открывается магазин?
+B: [Does your sister live|Do your sister live|Does your sister lives](your sister / live) near you? § Твоя сестра живёт рядом с тобой?
+B: How often [do you go|does you go|you go](you / go) swimming? § Как часто ты ходишь плавать?
+W: What [does this word mean|does this word means|this word means](this word / mean)? § Что значит это слово?
+W: Where [do they work|does they work|they work](they / work)? § Где они работают?
+S: Passenger: Excuse me, [does this bus go|does this bus goes|this bus goes](this bus / go) to the station? § Пассажир: Извините, этот автобус идёт до вокзала?
+T: How much [does it cost|does it costs|it costs](it / cost)? § Сколько это стоит?
+T: [Do you speak|Does you speak|You speak](you / speak) English? § Вы говорите по-английски?
+
+[3]
+@ Two neighbours, Olya and Mark, chat at the bus stop. | Соседи Оля и Марк болтают на остановке.
+why: Simple — постоянно, обычно; Continuous — сейчас или временно.
+A: I usually [walk|am walking|walks](walk) to work, but today I'm taking the bus. § Обычно я хожу на работу пешком, но сегодня еду на автобусе.
+A: Today I [am taking|take|took](take) the bus because it's raining. § Сегодня я еду на автобусе, потому что идёт дождь.
+B: She [lives|is living|live](live) in Kazan. § Она живёт в Казани.
+B: She [is living|lives|live](live) with her aunt for a few weeks. § Она несколько недель живёт у тёти.
+W: He [plays|is playing|play](play) football every Saturday. § Он каждую субботу играет в футбол.
+W: Right now he [is playing|plays|play](play) a computer game. § Сейчас он играет в компьютерную игру.
+S: Olya: You're late today! You usually [catch|are catching|catches](catch) the 8 o'clock bus. § Оля: Ты сегодня поздно! Обычно ты садишься на восьмичасовой.
+E: Water [boils|is boiling|boil](boil) at 100 degrees. § Вода кипит при ста градусах.
+E: Can you turn off the kettle? The water [is boiling|boils|boil](boil). § Выключишь чайник? Вода кипит.
+why: always + Continuous — раздражение: He's always losing his keys!
+A: You're always [complaining|complain|complained](complain)! § Ты вечно жалуешься!
+A: He's always [losing|loses|lost](lose) his keys. § Он вечно теряет ключи.
+B: My neighbour is always [playing|plays|played](play) loud music. § Мой сосед постоянно включает громкую музыку.
+B: She's always [borrowing|borrows|borrowed](borrow) my clothes! § Она вечно берёт мою одежду!
+W: You're always [interrupting|interrupt|interrupted](interrupt) me. § Ты меня постоянно перебиваешь.
+W: The kids are always [fighting|fight|fought](fight). § Дети вечно дерутся.
+S: Mark: I know. My alarm clock is always [stopping|stops|stopped](stop) in the night! § Марк: Знаю. Мой будильник постоянно останавливается ночью!
+E: He's always [leaving|leaves|left](leave) dirty cups everywhere. § Он вечно оставляет везде грязные чашки.
+E: You're always [checking|check|checked](check) your phone! § Ты вечно проверяешь телефон!
+why: Вопросы: What do you do? (профессия) / What are you doing? (сейчас).
+A: "What [do you do|are you doing|you do](you / do)?" "I'm a nurse." § — Кем ты работаешь? — Я медсестра.
+A: "What [are you doing|do you do|you are doing](you / do)?" "I'm making tea." § — Что ты делаешь? — Завариваю чай.
+B: "Where [do you come|are you coming|you come](you / come) from?" "From Riga." § — Ты откуда? — Из Риги.
+B: "Where [are you going|do you go|you going](you / go)?" "To the shop." § — Ты куда? — В магазин.
+W: How often [does he call|is he calling|he calls](he / call) you? § Как часто он тебе звонит?
+W: Why [is he shouting|does he shout|he is shouting](he / shout)? § Почему он кричит?
+S: Olya: Ha! So what [do you do|are you doing|you do](you / do) now? Buy a new one? § Оля: Ха! И что ты теперь делаешь? Купишь новый?
+E: What time [do you usually finish|are you usually finishing|you usually finish](you / usually / finish) work? § Во сколько ты обычно заканчиваешь работу?
+E: Who [are you talking|do you talk|you talking](you / talk) to? § С кем ты разговариваешь?
+T: What [does your brother do|is your brother doing|your brother does](your brother / do)? § Кем работает твой брат?
+T: What [are you reading|do you read|you are reading](you / read)? § Что ты читаешь?
+why: Наречия частоты (always, usually, often, never) — обычно с Simple.
+A: I [never eat|am never eating|never eats](never / eat) breakfast. § Я никогда не завтракаю.
+A: She [often travels|is often travelling|often travel](often / travel) for work. § Она часто ездит в командировки.
+B: We [usually go|are usually going|usually goes](usually / go) to bed at eleven. § Обычно мы ложимся спать в одиннадцать.
+B: He [rarely calls|is rarely calling|rarely call](rarely / call) his parents. § Он редко звонит родителям.
+W: I [sometimes work|am sometimes working|sometimes works](sometimes / work) on Saturdays. § Я иногда работаю по субботам.
+W: They [always forget|are always forget|always forgets](always / forget) my name. § Они всегда забывают моё имя.
+S: Mark: No, I [usually fix|am usually fixing|usually fixes](usually / fix) things myself. § Марк: Нет, обычно я всё чиню сам.
+T: My dad [never drives|is never driving|never drive](never / drive) at night. § Папа никогда не водит ночью.
+T: We [often eat|are often eating|often eats](often / eat) out on Fridays. § По пятницам мы часто ужинаем вне дома.
+
+[4]
+@ A first date in a restaurant. Polina and Kirill get to know each other. | Первое свидание в ресторане. Полина и Кирилл знакомятся.
+why: Глаголы состояния (know, like, want, need, mean, believe) — без continuous: I know (не I'm knowing).
+A: I [know|am knowing|knows](know) this restaurant well. § Я хорошо знаю этот ресторан.
+A: Do you [want|wanting|are want](want) some wine? § Хочешь вина?
+B: I [need|am needing|needs](need) a new laptop. § Мне нужен новый ноутбук.
+B: What does this word [mean|meaning|means](mean)? § Что значит это слово?
+W: I don't [believe|believing|believes](believe) you. § Я тебе не верю.
+W: She [prefers|is preferring|prefer](prefer) tea to coffee. § Она предпочитает чай кофе.
+S: Kirill: I [like|am liking|likes](like) this place. Do you come here often? § Кирилл: Мне нравится это место. Ты часто сюда приходишь?
+E: I [understand|am understanding|understands](understand) what you mean. § Я понимаю, что ты имеешь в виду.
+E: This bag [belongs|is belonging|belong](belong) to my sister. § Эта сумка принадлежит моей сестре.
+why: think: I think (= считаю, мнение) — Simple; I'm thinking (= обдумываю) — Continuous.
+A: I [think|am thinking|thinks](think) you're right. § Я думаю, ты прав.
+A: I [am thinking|think|thinks](think) about changing jobs. § Я подумываю сменить работу.
+B: What [do you think|are you thinking|you think](you / think) of the film? § Как тебе фильм?
+B: Be quiet — I'm [thinking|think|thought](think). § Тихо — я думаю.
+W: I don't [think|thinking|thinks](think) it's a good idea. § Не думаю, что это хорошая идея.
+W: What [are you thinking|do you think|you are thinking](you / think) about? § О чём ты думаешь?
+S: Polina: Sometimes. And I [think|am thinking|thinks](think) the fish here is the best in town. § Полина: Иногда. И я думаю, что рыба здесь лучшая в городе.
+E: We [are thinking|think|thinks](think) of moving to the coast. § Мы подумываем переехать на побережье.
+E: I [think|am thinking|thinks](think) she's very clever. § Я считаю, что она очень умная.
+why: have: have = иметь — Simple; have breakfast / a shower / a good time — можно Continuous.
+A: We [are having|have|has](have) dinner — can I call you later? § Мы ужинаем — можно перезвоню позже?
+A: She [has|is having|have](have) three brothers. § У неё три брата.
+B: [Are you having|Do you have|You having](you / have) a good time? § Тебе весело?
+B: He [has|is having|have](have) a big house in the country. § У него большой дом за городом.
+W: I [am having|have|has](have) a shower — can you get the door? § Я в душе — откроешь дверь?
+W: [Do you have|Are you having|You have](you / have) a pen? § У тебя есть ручка?
+S: Kirill: Me too. I'm [having|have|had](have) a really nice evening, by the way. § Кирилл: Я тоже. Кстати, я провожу чудесный вечер.
+E: They [are having|have|has](have) a party next door. § У соседей вечеринка.
+E: My car [has|is having|have](have) a problem with the brakes. § У моей машины проблема с тормозами.
+T: [Do you have|Are you having|You have](you / have) any brothers or sisters? § У тебя есть братья или сёстры?
+T: Sorry, Dad is [having|has|have](have) a shower. § Извини, папа в душе.
+why: see (видеть) — Simple; see somebody (встречаться) — может быть Continuous. taste / smell / look — состояние → Simple.
+A: I [see|am seeing|sees](see) what you mean. § Понимаю, что ты имеешь в виду.
+A: I'm [seeing|see|seen](see) the dentist tomorrow. § Завтра я иду к стоматологу.
+B: This soup [tastes|is tasting|taste](taste) amazing. § Этот суп потрясающий на вкус.
+B: The flowers [smell|are smelling|smells](smell) lovely. § Цветы прекрасно пахнут.
+W: You [look|are look|looks](look) tired. § Ты выглядишь усталым.
+W: Is she [seeing|see|seen](see) anyone at the moment? § Она сейчас с кем-нибудь встречается?
+S: Polina: Thanks. I [see|am seeing|sees](see) the dessert menu is here. Shall we share something? § Полина: Спасибо. Вижу, принесли меню десертов. Возьмём что-нибудь на двоих?
+T: I [see|am seeing|sees](see) the problem now. § Теперь я вижу проблему.
+T: This coffee [smells|is smelling|smell](smell) great. § Этот кофе прекрасно пахнет.
+
+[5]
+@ Back from holiday. Katya tells her colleague about her trip to Georgia. | Вернулась из отпуска. Катя рассказывает коллеге о поездке в Грузию.
+why: Past simple — законченное действие в прошлом (yesterday, last week, ago, in 2020).
+A: We [flew|flied|have flown](fly) to Tbilisi last Monday. § Мы прилетели в Тбилиси в прошлый понедельник.
+A: I [visited|visit|have visited](visit) my grandparents two weeks ago. § Две недели назад я навестила бабушку и дедушку.
+B: She [started|starts|has started](start) her new job in March. § Она вышла на новую работу в марте.
+B: They [moved|move|have moved](move) to Minsk in 2019. § Они переехали в Минск в 2019 году.
+W: He [called|calls|has called](call) me yesterday. § Он вчера мне звонил.
+W: We [watched|watch|have watched](watch) a great film last night. § Вчера вечером мы посмотрели отличный фильм.
+S: Katya: We [stayed|stay|have stayed](stay) in a small hotel in the old town. § Катя: Мы жили в маленьком отеле в старом городе.
+E: I [finished|finish|have finished](finish) the report an hour ago. § Я закончил отчёт час назад.
+E: The museum [opened|opens|has opened](open) in 1995. § Музей открылся в 1995 году.
+why: Неправильные глаголы — 2-я форма: go → went, see → saw, eat → ate, buy → bought.
+A: We [ate|eated|eat](eat) khachapuri every day. § Мы каждый день ели хачапури.
+A: I [bought|buyed|buy](buy) a lot of spices. § Я купила много специй.
+B: She [saw|seed|see](see) the mountains for the first time. § Она впервые увидела горы.
+B: They [went|goed|go](go) to the sea in July. § В июле они ездили на море.
+W: He [took|taked|take](take) hundreds of photos. § Он сделал сотни фотографий.
+W: I [met|meeted|meet](meet) a nice couple from Spain. § Я познакомилась с милой парой из Испании.
+S: Katya: And we [drove|drived|drive](drive) to Kazbegi — the views were incredible! § Катя: А ещё мы ездили в Казбеги — виды были невероятные!
+E: She [wrote|writed|write](write) a postcard to her mum. § Она написала маме открытку.
+E: We [found|finded|find](find) a lovely little café. § Мы нашли милое маленькое кафе.
+why: Отрицание — didn't + глагол в начальной форме: I didn't go (не didn't went).
+A: I [didn't sleep|didn't slept|not slept](not / sleep) well on the plane. § Я плохо спала в самолёте.
+A: We [didn't have|didn't had|hadn't](not / have) time to see everything. § У нас не было времени всё посмотреть.
+B: She [didn't call|didn't called|not called](not / call) me back. § Она мне не перезвонила.
+B: They [didn't like|didn't liked|not liked](not / like) the hotel. § Им не понравился отель.
+W: He [didn't come|didn't came|not came](not / come) to the party. § Он не пришёл на вечеринку.
+W: I [didn't understand|didn't understood|not understood](not / understand) the menu. § Я не поняла меню.
+S: Colleague: Wow! [Did you try|Did you tried|You tried](you / try) the wine there? § Коллега: Ого! А ты пробовала там вино?
+E: We [didn't see|didn't saw|not saw](not / see) the waterfall — it was too far. § Мы не увидели водопад — было слишком далеко.
+E: I [didn't buy|didn't bought|not bought](not / buy) any souvenirs. § Я не купила ни одного сувенира.
+T: She [didn't tell|didn't told|not told](not / tell) me about it. § Она мне об этом не рассказала.
+T: We [didn't go|didn't went|not went](not / go) out last night. § Вчера вечером мы никуда не ходили.
+why: Вопрос — Did + подлежащее + глагол в начальной форме: Did you see…? Where did you go?
+A: [Did you enjoy|Did you enjoyed|You enjoyed](you / enjoy) the trip? § Тебе понравилась поездка?
+A: Where [did you stay|did you stayed|you stayed](you / stay)? § Где ты жила?
+B: What [did she say|did she said|she said](she / say)? § Что она сказала?
+B: [Did they find|Did they found|They found](they / find) the keys? § Они нашли ключи?
+W: When [did you get|did you got|you got](you / get) back? § Когда ты вернулась?
+W: How much [did it cost|did it cost it|it cost](it / cost)? § Сколько это стоило?
+S: Katya: Of course! And guess what [I brought|did I bring|did I brought](I / bring) you? A bottle! § Катя: Конечно! И угадай, что я тебе привезла? Бутылку!
+T: What time [did the film start|did the film started|the film started](the film / start)? § Во сколько начался фильм?
+T: [Did you see|Did you saw|You saw](you / see) the news? § Ты видел новости?
+
+[6]
+@ A power cut. Neighbours tell each other what they were doing when the lights went out. | Отключили свет. Соседи рассказывают друг другу, что делали, когда погас свет.
+why: was / were + -ing — действие было в процессе в определённый момент прошлого.
+A: At eight o'clock I [was cooking|cooked|am cooking](cook) dinner. § В восемь часов я готовила ужин.
+A: What [were you doing|did you do|you were doing](you / do) at 10 last night? § Что ты делал вчера в десять вечера?
+B: This time yesterday we [were flying|flew|are flying](fly) to Rome. § Вчера в это время мы летели в Рим.
+B: The kids [were sleeping|slept|are sleeping](sleep) at midnight. § В полночь дети спали.
+W: She [was working|worked|is working](work) all evening. § Она весь вечер работала.
+W: At six we [were sitting|sat|are sitting](sit) in a traffic jam. § В шесть мы стояли в пробке.
+S: Mrs Kim: I [was watching|watched|am watching](watch) the football. § Миссис Ким: Я смотрела футбол.
+E: At midnight I [was still reading|still read|am still reading](still / read). § В полночь я всё ещё читала.
+E: They [were having|had|are having](have) lunch at one o'clock. § В час дня они обедали.
+why: Длительное (фон) + Simple (короткое событие): I was cooking when the lights went out.
+A: I was having a shower when the lights [went|were going|go](go) out. § Я была в душе, когда погас свет.
+A: We [were walking|walked|are walking](walk) home when it started to rain. § Мы шли домой, когда пошёл дождь.
+B: He [was driving|drove|is driving](drive) when his phone rang. § Он был за рулём, когда зазвонил телефон.
+B: When I arrived, they [were eating|ate|are eating](eat). § Когда я пришла, они ели.
+W: The phone [rang|was ringing|rings](ring) while I was cooking. § Телефон зазвонил, пока я готовила.
+W: She [was crossing|crossed|is crossing](cross) the road when she saw him. § Она переходила дорогу, когда увидела его.
+S: Mr Petrov: I [was taking|took|am taking](take) a bath when everything went dark! § Господин Петров: Я принимал ванну, когда всё погасло!
+E: I [was sleeping|slept|am sleeping](sleep) when you called. § Я спал, когда ты позвонил.
+E: When the teacher came in, the students [were talking|talked|are talking](talk). § Когда вошёл учитель, ученики разговаривали.
+why: when + Simple + Simple — одно действие сразу за другим: When she arrived, we started dinner.
+A: When the lights went out, I [lit|was lighting|light](light) a candle. § Когда погас свет, я зажгла свечу.
+A: When he saw me, he [waved|was waving|waves](wave). § Когда он меня увидел, он помахал.
+B: When the film ended, we [went|were going|go](go) home. § Когда фильм закончился, мы пошли домой.
+B: When I heard the news, I [called|was calling|call](call) my mum. § Когда я услышала новость, я позвонила маме.
+W: When the alarm rang, I [got|was getting|get](get) up. § Когда зазвонил будильник, я встал.
+W: When she came in, everyone [stood|was standing|stand](stand) up. § Когда она вошла, все встали.
+S: Mrs Kim: Oh no! What [did you do|were you doing|you did](you / do) then? § Миссис Ким: Ой! И что вы тогда сделали?
+E: When the bus came, we [got|were getting|get](get) on. § Когда пришёл автобус, мы сели.
+E: When I saw the price, I [laughed|was laughing|laugh](laugh). § Когда я увидела цену, я рассмеялась.
+T: When the rain stopped, we [went|were going|go](go) out. § Когда дождь закончился, мы вышли на улицу.
+T: When he opened the door, the cat [ran|was running|run](run) out. § Когда он открыл дверь, кот выбежал.
+why: while + Continuous — два длительных действия одновременно: While I was cooking, he was cleaning.
+A: While I was cooking, my husband [was cleaning|cleaned|is cleaning](clean). § Пока я готовила, муж убирался.
+A: [While|During|When while] we were talking, the kids were playing. § Пока мы разговаривали, дети играли.
+B: While she was reading, he [was watching|watched|is watching](watch) TV. § Пока она читала, он смотрел телевизор.
+B: [While|During|When while] I was waiting, I was listening to music. § Пока я ждала, я слушала музыку.
+W: While you were sleeping, I [was working|worked|am working](work). § Пока ты спал, я работал.
+W: They were laughing [while|during|when while] we were trying to sleep. § Они смеялись, пока мы пытались уснуть.
+S: Mr Petrov: I sat in the dark bath while my wife [was looking|looked|is looking](look) for a torch. § Господин Петров: Я сидел в тёмной ванной, пока жена искала фонарик.
+T: While I was driving, she [was sleeping|slept|is sleeping](sleep). § Пока я вёл машину, она спала.
+T: [While|During|When while] the kids were swimming, we were lying on the beach. § Пока дети плавали, мы лежали на пляже.
+
+[7]
+@ Moving into a new flat. Sasha shows his friend Ilya around. | Переезд в новую квартиру. Саша показывает другу Илье квартиру.
+why: have / has + V3 — действие в прошлом, результат виден сейчас: I've lost my keys (и их нет).
+A: I [have lost|lost|have lose](lose) my keys. § Я потерял ключи.
+A: Someone [has broken|broke|has broke](break) the window. § Кто-то разбил окно.
+B: She [has cut|cut|has cutted](cut) her hair. § Она подстриглась.
+B: The price of petrol [has gone|went|has went](go) up. § Бензин подорожал.
+W: We [have painted|painted|have paint](paint) the kitchen. § Мы покрасили кухню.
+W: Look! It [has stopped|stopped|has stop](stop) raining. § Смотри! Дождь перестал.
+S: Sasha: Come in! We [have finished|finished|have finish](finish) the bedroom. § Саша: Заходи! Мы доделали спальню.
+E: The bus [has left|left|has leave](leave) — we'll take a taxi. § Автобус ушёл — поедем на такси.
+E: I [have forgotten|forgot|have forget](forget) his name. § Я забыл его имя.
+why: just / already / yet — свежие новости: I've just eaten. Have you finished yet?
+A: I've [just|yet|still] had lunch. § Я только что пообедал.
+A: Have you found a job [yet|just|already yet]? § Ты уже нашёл работу?
+B: They've [already|yet|still] sold the house. § Они уже продали дом.
+B: We haven't decided [yet|just|already]. § Мы ещё не решили.
+W: The film has [just|yet|still] started. § Фильм только что начался.
+W: Has the post arrived [yet|just|already yet]? § Почта уже пришла?
+S: Ilya: Wow, you've [already|yet|still] hung pictures! § Илья: Ого, ты уже картины повесил!
+E: I've [just|yet|still] seen your brother. § Я только что видел твоего брата.
+E: She's [already|yet|still] gone home. § Она уже ушла домой.
+why: has gone (ушёл и сейчас там) / has been (был и вернулся).
+A: Mum isn't here. She's [gone|been|went] to the shop. § Мамы нет. Она ушла в магазин.
+A: I've [been|gone|went] to the shop. Here's your milk. § Я сходил в магазин. Вот твоё молоко.
+B: Where's Oleg? — He's [gone|been|went] to Paris for a week. § Где Олег? — Он уехал в Париж на неделю.
+B: Have you ever [been|gone|went] to Japan? § Ты когда-нибудь был в Японии?
+W: They've [gone|been|went] on holiday. They're back next month. § Они уехали в отпуск. Вернутся в следующем месяце.
+W: Hi! Where have you [been|gone|went]? § Привет! Где ты был?
+S: Sasha: Yes. And Lena has [gone|been|went] to IKEA for more! § Саша: Да. А Лена уехала в «Икею» за новыми!
+E: She's [been|gone|went] to the gym — she looks tired. § Она была в спортзале — выглядит уставшей.
+E: Dad has [gone|been|went] to work. He'll be back at six. § Папа ушёл на работу. Вернётся в шесть.
+T: My parents have [gone|been|went] to the seaside. § Мои родители уехали на море.
+T: I've [been|gone|went] to the doctor. I'm OK. § Я сходил к врачу. Всё в порядке.
+why: Отрицание и вопрос: haven't / hasn't + V3; Have you …? Has she …?
+A: I [haven't seen|didn't seen|haven't saw](not / see) the new kitchen yet. § Я ещё не видел новую кухню.
+A: [Have you met|Did you met|Have you meet](you / meet) our new neighbours? § Ты познакомился с нашими новыми соседями?
+B: She [hasn't called|didn't called|hasn't call](not / call) me back. § Она мне не перезвонила.
+B: [Has the parcel arrived|Did the parcel arrived|Has the parcel arrive](the parcel / arrive)? § Посылка пришла?
+W: We [haven't unpacked|didn't unpacked|haven't unpack](not / unpack) the boxes. § Мы не распаковали коробки.
+W: [Have you seen|Did you seen|Have you see](you / see) my phone? § Ты не видел мой телефон?
+S: Ilya: Nice. But [have you fixed|did you fixed|have you fix](you / fix) the shower? § Илья: Здорово. А душ ты починил?
+T: He [hasn't finished|didn't finished|hasn't finish](not / finish) his homework. § Он не доделал домашнее задание.
+T: [Have you eaten|Did you eaten|Have you eat](you / eat)? § Ты поел?
+
+[8]
+@ A job interview. HR manager Elena asks the candidate, Vadim, about his experience. | Собеседование. HR-менеджер Елена расспрашивает кандидата Вадима об опыте.
+why: Present perfect — опыт в жизни (без указания, когда): Have you ever…? I've never…
+A: Have you ever [worked|work|working](work) abroad? § Вы когда-нибудь работали за границей?
+A: I've never [been|went|go](be) to Australia. § Я никогда не был в Австралии.
+B: She's [visited|visit|visiting](visit) fifteen countries. § Она побывала в пятнадцати странах.
+B: Have you ever [eaten|ate|eat](eat) frogs' legs? § Ты когда-нибудь ел лягушачьи лапки?
+W: I've never [seen|saw|see](see) snow. § Я никогда не видел снега.
+W: Has she ever [lived|live|living](live) alone? § Она когда-нибудь жила одна?
+S: Elena: Vadim, have you ever [managed|manage|managing](manage) a team? § Елена: Вадим, вам доводилось руководить командой?
+E: I've [read|readed|reading](read) all his books. § Я прочитал все его книги.
+E: We've never [tried|try|trying](try) Thai food. § Мы никогда не пробовали тайскую еду.
+why: It's the first time I've … — с этой фразой всегда perfect.
+A: It's the first time I've [driven|drove|drive](drive) a car. § Я впервые веду машину.
+A: This is the first time she's [flown|flew|fly](fly). § Она летит впервые.
+B: It's the first time we've [been|went|go](be) here. § Мы здесь впервые.
+B: Is this the first time you've [tried|tried it|try](try) it? § Ты пробуешь это впервые?
+W: It's the second time he's [lost|losed|lose](lose) his passport. § Он теряет паспорт уже второй раз.
+W: This is the best pizza I've ever [had|haved|have](have). § Это лучшая пицца, что я ел.
+S: Vadim: Yes, but this is the first time I've [applied|apply|applying](apply) for a manager's job. § Вадим: Да, но на должность руководителя я подаюсь впервые.
+E: It's the first time I've [seen|saw|see](see) a real volcano. § Я впервые вижу настоящий вулкан.
+E: This is the third time you've [asked|ask|asking](ask) me! § Ты спрашиваешь меня уже третий раз!
+why: today / this week / this year — период ещё не закончился → perfect.
+A: I've [drunk|drank|drink](drink) four coffees today. § Сегодня я выпил четыре кофе.
+A: We haven't [had|have|has](have) any rain this month. § В этом месяце не было дождя.
+B: She's [called|call|calling](call) me three times this morning. § Она звонила мне сегодня утром три раза.
+B: Have you [done|did|do](do) anything interesting this week? § Ты делал что-нибудь интересное на этой неделе?
+W: I haven't [seen|saw|see](see) Max today. § Я сегодня не видел Макса.
+W: He's [missed|miss|missing](miss) two lessons this week. § На этой неделе он пропустил два урока.
+S: Elena: Good. How many interviews have you [had|have|has](have) this month? § Елена: Хорошо. Сколько собеседований было у вас в этом месяце?
+E: I've [written|wrote|write](write) twenty emails today. § Сегодня я написал двадцать писем.
+E: We haven't [spoken|spoke|speak](speak) this week. § Мы на этой неделе не разговаривали.
+T: How many cups of tea have you [had|have|has](have) today? § Сколько чашек чая ты сегодня выпил?
+T: It's [rained|rain|raining](rain) every day this week. § На этой неделе дождь шёл каждый день.
+why: ever (когда-нибудь) — в вопросах; never (никогда) — в утверждениях без not.
+A: Have you [ever|never|yet] met a famous person? § Ты когда-нибудь встречал знаменитость?
+A: I've [never|ever|not ever] been in a helicopter. § Я никогда не летал на вертолёте.
+B: She's [never|ever|not never] said sorry. § Она ни разу не извинилась.
+B: Has he [ever|never|yet] been late? § Он когда-нибудь опаздывал?
+W: We've [never|ever|not ever] had a pet. § У нас никогда не было домашних животных.
+W: Have they [ever|never|yet] been to your house? § Они когда-нибудь бывали у тебя дома?
+S: Vadim: Four. But I've [never|ever|not ever] met such a friendly team as yours. § Вадим: Четыре. Но такой дружелюбной команды, как ваша, я ещё не встречал.
+T: Have you [ever|never|yet] broken a bone? § Ты когда-нибудь ломал кость?
+T: I've [never|ever|not ever] seen the sea. § Я никогда не видел моря.
