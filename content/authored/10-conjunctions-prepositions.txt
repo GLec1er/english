@@ -359,3 +359,363 @@ W: The film starts at eight. We'll be there [by then|until then|till then]. § �
 S: Kolya: Then I'll print them at the copy shop. They'll be ready [by then|until then|till then]. § Коля: Тогда распечатаю в копицентре. К этому времени будут готовы.
 T: She didn't call [until|by|by then] midnight. § Она позвонила только в полночь.
 T: The train left at six. [By then|Until then|Till then] it was already dark. § Поезд ушёл в шесть. К тому времени уже стемнело.
+
+[121]
+@ Planning a year of events. Event manager Alisa talks to her client. | Планируют события на год. Ивент-менеджер Алиса говорит с клиентом.
+why: at — время на часах и праздники: at 7.30, at noon, at night, at Christmas, at the weekend.
+A: The party starts [at|on|in] eight o'clock. § Вечеринка начинается в восемь.
+A: We usually go skiing [at|on|in] Christmas. § На Рождество мы обычно ездим кататься на лыжах.
+B: I can't sleep [at|on|in] night. § Я не могу спать по ночам.
+B: Let's meet [at|on|in] lunchtime. § Давай встретимся в обед.
+W: The shop closes [at|on|in] midnight. § Магазин закрывается в полночь.
+W: What are you doing [at|on|in] the weekend? § Что делаешь на выходных?
+S: Alisa: The office party will start [at|on|in] seven. § Алиса: Корпоратив начнётся в семь.
+E: The film starts [at|on|in] half past nine. § Фильм начинается в половине десятого.
+E: I'll see you [at|on|in] Easter. § Увидимся на Пасху.
+why: on — дни и даты: on Monday, on 5 May, on my birthday, on Friday evening.
+A: The meeting is [on|at|in] Tuesday. § Совещание во вторник.
+A: She was born [on|at|in] 3 March. § Она родилась 3 марта.
+B: We're having dinner [on|at|in] Friday evening. § В пятницу вечером мы ужинаем.
+B: What did you do [on|at|in] your birthday? § Что ты делал в свой день рождения?
+W: The shop is closed [on|at|in] Sundays. § По воскресеньям магазин закрыт.
+W: We got married [on|at|in] 12 June. § Мы поженились 12 июня.
+S: Client: Great. And the summer picnic? — Alisa: [On|At|In] Saturday, 14 June. § Клиент: Отлично. А летний пикник? — Алиса: В субботу, 14 июня.
+E: I have a dentist appointment [on|at|in] Monday morning. § У меня приём у стоматолога в понедельник утром.
+E: They arrived [on|at|in] New Year's Day. § Они приехали первого января.
+why: in — месяцы, годы, сезоны, века, части дня: in May, in 2010, in winter, in the morning.
+A: My birthday is [in|on|at] April. § Мой день рождения в апреле.
+A: They moved here [in|on|at] 2015. § Они переехали сюда в 2015 году.
+B: It snows a lot [in|on|at] winter. § Зимой много снега.
+B: I work best [in|on|at] the morning. § Лучше всего я работаю утром.
+W: The castle was built [in|on|at] the 14th century. § Замок построили в XIV веке.
+W: We'll go to the sea [in|on|at] August. § Мы поедем на море в августе.
+S: Alisa: And the big conference will be [in|on|at] October. § Алиса: А большая конференция будет в октябре.
+E: I'm always tired [in|on|at] the afternoon. § Днём я всегда устаю.
+E: She started school [in|on|at] 2019. § Она пошла в школу в 2019 году.
+T: We met [in|on|at] the summer of 2020. § Мы познакомились летом 2020 года.
+T: The garden is beautiful [in|on|at] spring. § Сад прекрасен весной.
+why: in + период = через (in two weeks); без предлога: next / last / this / every: next Monday.
+A: The train leaves [in|after|on] ten minutes. § Поезд отходит через десять минут.
+A: I'll see you [-|on|at] next Friday. § Увидимся в следующую пятницу.
+B: The results will be ready [in|after|on] two days. § Результаты будут готовы через два дня.
+B: We went to Spain [-|in|on] last summer. § Прошлым летом мы ездили в Испанию.
+W: I'll call you back [in|after|on] five minutes. § Перезвоню тебе через пять минут.
+W: She visits her parents [-|in|on] every weekend. § Она навещает родителей каждые выходные.
+S: Client: Perfect. So we'll speak again [in|after|on] a week? § Клиент: Отлично. Значит, созвонимся через неделю?
+T: The shop opens [in|after|on] half an hour. § Магазин откроется через полчаса.
+T: We're busy [-|in|on] this weekend. § На этих выходных мы заняты.
+
+[122]
+@ A train journey to a wedding. Dima and Vika nearly miss it. | Поездка на поезде на свадьбу. Дима и Вика чуть не опоздали.
+why: on time = точно вовремя, по расписанию (не раньше, не позже).
+A: Our flight took off exactly [on time|in time|at time]. § Наш самолёт взлетел точно по расписанию.
+A: She's never [on time|in time|at time] for meetings. § Она никогда не приходит на совещания вовремя.
+B: Did the plane land [on time|in time|at time]? § Самолёт приземлился вовремя?
+B: The buses here always run [on time|in time|at time]. § Автобусы здесь всегда ходят по расписанию.
+W: Please be [on time|in time|at time] tomorrow. § Пожалуйста, приходи завтра вовремя.
+W: The meeting started [on time|in time|at time]. § Совещание началось вовремя.
+S: Dima: Great, the train is [on time|in time|at time] for once! § Дима: Отлично, поезд хоть раз идёт по расписанию!
+E: The concert didn't start [on time|in time|at time]. § Концерт начался не вовремя.
+E: He pays his rent [on time|in time|at time] every month. § Он каждый месяц вовремя платит за аренду.
+why: in time (for / to do) = вовремя, успеть (не опоздать).
+A: We got to the station just [in time|on time|at time]. § Мы успели на вокзал в последний момент.
+A: Will you be home [in time|on time|at time] for dinner? § Ты успеешь домой к ужину?
+B: I hope we get there [in time|on time|at time] to see the start. § Надеюсь, мы успеем к началу.
+B: He stopped the car just [in time|on time|at time]. § Он успел остановить машину.
+W: She finished the cake [in time|on time|at time] for the party. § Она успела испечь торт к вечеринке.
+W: We won't arrive [in time|on time|at time] to catch the ferry. § Мы не успеем на паром.
+S: Vika: Good. Will we be [in time|on time|at time] for the ceremony? § Вика: Хорошо. Мы успеем к церемонии?
+E: I got to the airport [in time|on time|at time] to say goodbye. § Я успел в аэропорт, чтобы попрощаться.
+E: The ambulance came just [in time|on time|at time]. § Скорая приехала как раз вовремя.
+why: at the end (of) = в конце (в момент окончания): at the end of the film.
+A: We clapped [at the end|in the end|on the end] of the show. § Мы аплодировали в конце шоу.
+A: Pay [at the end|in the end|on the end] of the month. § Плати в конце месяца.
+B: The toilets are [at the end|in the end|on the end] of the corridor. § Туалеты в конце коридора.
+B: I'm on holiday [at the end|in the end|on the end] of July. § В конце июля я в отпуске.
+W: Sign your name [at the end|in the end|on the end] of the letter. § Подпишись в конце письма.
+W: Everyone cried [at the end|in the end|on the end] of the film. § В конце фильма все плакали.
+S: Dima: Yes, if we're not stuck [at the end|in the end|on the end] of the queue for taxis. § Дима: Да, если не застрянем в конце очереди на такси.
+E: There's a quiz [at the end|in the end|on the end] of the lesson. § В конце урока тест.
+E: Turn left [at the end|in the end|on the end] of the road. § В конце улицы поверни налево.
+T: I'll be free [at the end|in the end|on the end] of the week. § Я буду свободен в конце недели.
+T: The answers are [at the end|in the end|on the end] of the book. § Ответы в конце книги.
+why: in the end = в итоге, в конце концов (после долгого процесса).
+A: We waited for a taxi, but [in the end|at the end|on the end] we walked. § Мы ждали такси, но в итоге пошли пешком.
+A: It was hard, but [in the end|at the end|on the end] I passed. § Было трудно, но в итоге я сдал.
+B: They argued for hours, but [in the end|at the end|on the end] they agreed. § Они спорили часами, но в итоге договорились.
+B: I couldn't decide, so [in the end|at the end|on the end] I bought both. § Я не мог решить, так что в итоге купил оба.
+W: We looked everywhere and [in the end|at the end|on the end] we found it. § Мы искали везде и в конце концов нашли.
+W: [In the end|At the end|On the end], everything was fine. § В итоге всё было хорошо.
+S: Vika: Well, [in the end|at the end|on the end] a friend picked us up — we made it! § Вика: Ну, в итоге нас подхватил друг — мы успели!
+T: The car broke down, but [in the end|at the end|on the end] we got home. § Машина сломалась, но в итоге мы добрались домой.
+T: She didn't want to come, but [in the end|at the end|on the end] she enjoyed it. § Она не хотела идти, но в итоге ей понравилось.
+
+[123]
+@ A messy flat. Flatmates Gena and Roma look for the TV remote. | Бардак в квартире. Соседи Гена и Рома ищут пульт от телевизора.
+why: in — внутри (чего-то закрытого): in a box, in the room, in my pocket, in the water.
+A: Your keys are [in|on|at] my pocket. § Твои ключи у меня в кармане.
+A: There's some cold juice [in|on|at] the fridge. § В холодильнике есть холодный сок.
+B: The kids are playing [in|on|at] the garden. § Дети играют в саду.
+B: I put the documents [in|on|at] a folder. § Я положил документы в папку.
+W: There's a fly [in|on|at] my soup! § У меня в супе муха!
+W: Two boys were swimming [in|on|at] the lake. § Двое мальчиков плавали в озере.
+S: Gena: Did you look [in|on|at] the drawer? § Гена: Ты смотрел в ящике?
+E: The cat is asleep [in|on|at] the box. § Кошка спит в коробке.
+E: I left my umbrella [in|on|at] the car. § Я оставил зонт в машине.
+why: on — на поверхности: on the table, on the wall, on the floor, on the sofa.
+A: There's a calendar [on|in|at] the kitchen wall. § На стене кухни висит календарь.
+A: Don't put your feet [on|in|at] the table! § Не клади ноги на стол!
+B: Your bag is [on|in|at] the floor. § Твоя сумка на полу.
+B: He was lying [on|in|at] the sofa. § Он лежал на диване.
+W: There's a spider [on|in|at] the ceiling. § На потолке паук.
+W: I left a note [on|in|at] the fridge door. § Я оставил записку на дверце холодильника.
+S: Roma: Yes. And [on|in|at] the shelf. Nothing. § Рома: Да. И на полке. Ничего.
+E: There are some books [on|in|at] the chair. § На стуле книги.
+E: She put a plate [on|in|at] the table. § Она поставила тарелку на стол.
+why: at — точка, место (где-то рядом): at the door, at the bus stop, at the traffic lights, at the desk.
+A: Somebody is [at|in|on] the door. § Кто-то у двери.
+A: I'll wait for you [at|in|on] the bus stop. § Я подожду тебя на остановке.
+B: Turn right [at|in|on] the traffic lights. § На светофоре поверните направо.
+B: She was sitting [at|in|on] her desk. § Она сидела за своим столом.
+W: Let's meet [at|in|on] the entrance. § Встретимся у входа.
+W: There's a queue [at|in|on] the checkout. § На кассе очередь.
+S: Gena: Wait, someone's [at|in|on] the door. § Гена: Подожди, кто-то у двери.
+E: The taxi is waiting [at|in|on] the corner. § Такси ждёт на углу.
+E: I'll see you [at|in|on] the gate. § Увидимся у ворот.
+T: Write your name [at|in|on] the top of the page. § Напиши имя вверху страницы.
+T: Who's that man [at|in|on] the window? § Кто этот мужчина у окна?
+why: Сравни: in the corner of a room (в углу), at / on the corner of a street (на углу улицы).
+A: The TV is [in|at|on] the corner of the room. § Телевизор в углу комнаты.
+A: There's a café [on/at|in|by] the corner of our street. § На углу нашей улицы есть кафе.
+B: Put the plant [in|at|on] the corner. § Поставь растение в угол.
+B: The bank is [at/on|in|by] the corner of Lenin Street. § Банк на углу улицы Ленина.
+W: The dog sleeps [in|at|on] the corner of the kitchen. § Собака спит в углу кухни.
+W: I'll wait for you [on/at|in|by] the corner. § Подожду тебя на углу.
+S: Roma: It's Mrs Lee from downstairs. She found our remote [in|at|on] the corner of the lift! § Рома: Это миссис Ли снизу. Она нашла наш пульт в углу лифта!
+T: There's a desk [in|at|on] the corner of my bedroom. § В углу моей спальни стол.
+T: The shop is [on/at|in|by] the corner of the square. § Магазин на углу площади.
+
+[124]
+@ A school trip to an art gallery. Teacher Marina describes the paintings. | Школьная экскурсия в галерею. Учительница Марина описывает картины.
+why: in — in the sky, in the world, in a photo / picture, in a book, in a line / row.
+A: Look at the birds [in|on|at] the sky. § Посмотри на птиц в небе.
+A: It's the biggest museum [in|on|at] the world. § Это самый большой музей в мире.
+B: Who's that girl [in|on|at] the photo? § Кто эта девочка на фото?
+B: Please stand [in|on|at] a line. § Пожалуйста, встаньте в линию.
+W: I read about it [in|on|at] a magazine. § Я прочитал об этом в журнале.
+W: We sat [in|on|at] the front row. § Мы сидели в первом ряду.
+S: Marina: In this picture you can see a ship [in|on|at] the sea. § Марина: На этой картине корабль в море.
+E: There isn't a cloud [in|on|at] the sky. § На небе ни облачка.
+E: The answer is [in|on|at] chapter 5. § Ответ в пятой главе.
+why: on — on a page, on a map, on the left / right, on the first floor, on the way.
+A: Look at the picture [on|in|at] page 12. § Посмотрите на картинку на странице 12.
+A: The museum is [on|in|at] the left. § Музей слева.
+B: Can you find Malta [on|in|at] the map? § Ты можешь найти Мальту на карте?
+B: Our classroom is [on|in|at] the second floor. § Наш класс на третьем этаже.
+W: I'll buy some bread [on|in|at] the way home. § Куплю хлеба по дороге домой.
+W: The café is [on|in|at] the right. § Кафе справа.
+S: Marina: And [on|in|at] the left there's a small boat. § Марина: А слева маленькая лодка.
+E: Write the answers [on|in|at] page 30. § Запишите ответы на 30-й странице.
+E: The toilets are [on|in|at] the ground floor. § Туалеты на первом этаже.
+why: at — at the top / bottom / end of, at the front / back of (комнаты, автобуса, очереди).
+A: Sign [at|in|on] the bottom of the page. § Подпишитесь внизу страницы.
+A: Let's sit [at|in|on] the back. § Давай сядем сзади.
+B: The kids were [at|in|on] the front of the queue. § Дети стояли в начале очереди.
+B: There's a castle [at|in|on] the top of the hill. § На вершине холма замок.
+W: Our house is [at|in|on] the end of the street. § Наш дом в конце улицы.
+W: I like sitting [at|in|on] the front of the bus. § Я люблю сидеть в начале автобуса.
+S: Marina: Can you see the man [at|in|on] the back of the boat? § Марина: Видите человека на корме лодки?
+E: The date is [at|in|on] the top of the letter. § Дата вверху письма.
+E: He was standing [at|in|on] the back of the room. § Он стоял в конце зала.
+T: There's a lake [at|in|on] the bottom of the hill. § У подножия холма озеро.
+T: Put your bags [at|in|on] the back of the car. § Положи сумки в багажник.
+why: in the front / back of a car — в машине (на переднем / заднем сиденье).
+A: The dog always sits [in|at|on] the back of the car. § Собака всегда сидит на заднем сиденье.
+A: Can I sit [in|at|on] the front? § Можно я сяду спереди?
+B: The kids were sleeping [in|at|on] the back. § Дети спали на заднем сиденье.
+B: There was a man [in|at|on] the front of the taxi with the driver. § Впереди в такси с водителем сидел мужчина.
+W: Put the shopping [in|at|on] the back seat. § Положи покупки на заднее сиденье.
+W: She always sits [in|at|on] the front when I drive. § Когда я за рулём, она всегда сидит впереди.
+S: Pupil: Is that a dog [in|at|on] the front of the boat? § Ученик: Это собака на носу лодки?
+T: My little brother sat [in|at|on] the back. § Мой младший брат сидел сзади.
+T: I prefer to sit [in|at|on] the front of a car. § В машине я предпочитаю сидеть спереди.
+
+[125]
+@ A family group chat. Everyone reports where they are. | Семейный групповой чат. Все сообщают, где находятся.
+why: at — at home, at work, at school, at university, at the station, at the airport.
+A: I'm still [at|in|on] work. § Я ещё на работе.
+A: Dad is [at|in|on] the airport. § Папа в аэропорту.
+B: The kids are [at|in|on] school until three. § Дети в школе до трёх.
+B: Are you [at|in|on] home? § Ты дома?
+W: My sister is [at|in|on] university in Tomsk. § Моя сестра учится в университете в Томске.
+W: I'll meet you [at|in|on] the station. § Встречу тебя на вокзале.
+S: Mum: Where is everybody? I'm [at|in|on] home. § Мама: Где все? Я дома.
+E: She's [at|in|on] the dentist's. § Она у стоматолога.
+E: We were [at|in|on] a concert last night. § Вчера вечером мы были на концерте.
+why: at — events and someone's house: at a party, at a wedding, at Anna's (house).
+A: I'm [at|in|on] a party. § Я на вечеринке.
+A: We stayed [at|in|on] my aunt's for a week. § Мы неделю жили у тёти.
+B: Were you [at|in|on] the meeting? § Ты был на совещании?
+B: I saw her [at|in|on] Olga's wedding. § Я видел её на свадьбе Ольги.
+W: Let's have dinner [at|in|on] my place. § Давай поужинаем у меня.
+W: There were a lot of people [at|in|on] the conference. § На конференции было много людей.
+S: Lena: I'm [at|in|on] Katya's. We're doing homework. § Лена: Я у Кати. Делаем домашку.
+E: He was [at|in|on] a football match. § Он был на футбольном матче.
+E: I'm [at|in|on] my grandparents'. § Я у бабушки с дедушкой.
+why: in — in hospital, in prison, in bed; in a town / country; in a shop / restaurant (внутри).
+A: Grandpa is still [in|at|on] hospital. § Дедушка всё ещё в больнице.
+A: She's [in|at|on] bed with a cold. § Она лежит в постели с простудой.
+B: They live [in|at|on] a small village. § Они живут в маленькой деревне.
+B: I'm [in|at|on] the supermarket. Need anything? § Я в супермаркете. Что-нибудь нужно?
+W: We had lunch [in|at|on] a little café. § Мы пообедали в маленьком кафе.
+W: My cousin works [in|at|on] Berlin. § Мой двоюродный брат работает в Берлине.
+S: Dad: I'm [in|at|on] the supermarket. Shall I get some pizza? § Папа: Я в супермаркете. Взять пиццу?
+E: It's raining [in|at|on] Moscow. § В Москве идёт дождь.
+E: Don't read [in|at|on] bed — you'll ruin your eyes. § Не читай в кровати — испортишь глаза.
+T: The kids are already [in|at|on] bed. § Дети уже в постели.
+T: She's waiting [in|at|on] the car. § Она ждёт в машине.
+why: on a bus / train / plane / ship / bike, но in a car / taxi.
+A: I'm [on|in|at] the bus now. § Я сейчас в автобусе.
+A: She left her phone [in|on|at] the taxi. § Она забыла телефон в такси.
+B: We met [on|in|at] a plane to Rome. § Мы познакомились в самолёте до Рима.
+B: The kids are sleeping [in|on|at] the car. § Дети спят в машине.
+W: There were no seats [on|in|at] the train. § В поезде не было мест.
+W: Get [in|on|at] the car — it's raining! § Садись в машину — дождь!
+S: Lena: Yes! I'm [on|in|at] the metro — home in twenty minutes. § Лена: Да! Я в метро — буду дома через двадцать минут.
+T: I read a lot [on|in|at] the train. § Я много читаю в поезде.
+T: We were stuck [in|on|at] a taxi for an hour. § Мы час просидели в такси.
+
+[126]
+@ A business trip. Assistant Polina explains Mr Orlov's travel plan. | Командировка. Помощница Полина объясняет план поездки господина Орлова.
+why: go / come / travel / fly to + место: go to Paris, fly to Rome, go to the bank. Но go home.
+A: Mr Orlov is flying [to|in|at] Berlin tomorrow. § Господин Орлов завтра летит в Берлин.
+A: I need to go [to|in|at] the bank. § Мне нужно сходить в банк.
+B: When did you come [to|in|at] Russia? § Когда ты приехал в Россию?
+B: It's late — let's go [home|to home|at home]. § Поздно — пойдём домой.
+W: We travelled [to|in|at] Japan last year. § В прошлом году мы ездили в Японию.
+W: What time do you go [home|to home|at home]? § Во сколько ты идёшь домой?
+S: Polina: On Monday he flies [to|in|at] Berlin. § Полина: В понедельник он летит в Берлин.
+E: She walked [to|in|at] the shop. § Она пошла в магазин пешком.
+E: I'm going [home|to home|at home] early today. § Сегодня я иду домой пораньше.
+why: arrive in + город / страна; arrive at + здание, аэропорт, вокзал; get to + любое место.
+A: We arrived [in|at|to] Rome late at night. § Мы приехали в Рим поздно ночью.
+A: The train arrived [at|in|to] the station on time. § Поезд прибыл на вокзал вовремя.
+B: When did you get [to|in|at] the office? § Когда ты добрался до офиса?
+B: They arrived [in|at|to] Spain on Monday. § Они приехали в Испанию в понедельник.
+W: What time does the plane arrive [at|in|to] the airport? § Во сколько самолёт прилетает в аэропорт?
+W: How do I get [to|in|at] the museum? § Как добраться до музея?
+S: Polina: He arrives [at|in|to] the hotel at about six. § Полина: В отель он прибудет около шести.
+E: I'll call you when I arrive [in|at|to] London. § Позвоню, когда прилечу в Лондон.
+E: We got [to|in|at] the party at nine. § Мы пришли на вечеринку в девять.
+why: into — движение внутрь: go into the room, get into the car, fall into the water.
+A: She walked [into|in|to] the meeting room and sat down. § Она вошла в переговорную и села.
+A: Get [into|in to|to] the car, quick! § Быстро садись в машину!
+B: He jumped [into|onto|to] the pool. § Он прыгнул в бассейн.
+B: I put the money [into|to|at] my wallet. § Я положил деньги в кошелёк.
+W: The cat ran [into|to|at] the garden. § Кошка убежала в сад.
+W: She poured the milk [into|to|at] a glass. § Она налила молоко в стакан.
+S: Polina: Then a driver takes him [into|to|at] the city centre. § Полина: Потом водитель везёт его в центр города.
+E: A bird flew [into|to|at] the kitchen. § В кухню залетела птица.
+E: He fell [into|to|at] the river. § Он упал в реку.
+T: Don't go [into|to|at] my room! § Не заходи в мою комнату!
+T: She put the keys [into|to|at] her bag. § Она положила ключи в сумку.
+why: get on / off a bus, train, plane; get into / out of a car, taxi.
+A: We got [on|in|into] the train at the last minute. § Мы сели в поезд в последнюю минуту.
+A: She got [out of|off|out] the taxi. § Она вышла из такси.
+B: Get [off|out of|out] the bus at the next stop. § Выходи из автобуса на следующей остановке.
+B: He got [into|on|onto] his car and drove off. § Он сел в машину и уехал.
+W: I got [on|in|into] the wrong bus. § Я сел не на тот автобус.
+W: The kids got [out of|off|out] the car and ran to the beach. § Дети вылезли из машины и побежали на пляж.
+S: Polina: On Thursday he gets [on|in|into] the plane back home. § Полина: В четверг он садится в самолёт и летит домой.
+T: Don't get [off|out of|out] the train until it stops. § Не выходи из поезда, пока он не остановится.
+T: Get [into|on|onto] the taxi — I'll pay. § Садись в такси — я заплачу.
+
+[127]
+@ A first date at a café. Ira and Stas get to know each other. | Первое свидание в кафе. Ира и Стас знакомятся.
+why: on holiday / on business / on a trip / on a diet / on fire / on purpose / on foot.
+A: I'm going to Italy [on|in|at] holiday. § Я еду в Италию в отпуск.
+A: He went to Berlin [on|in|at] business. § Он поехал в Берлин по работе.
+B: Did you break it [on|in|by] purpose? § Ты сломал это нарочно?
+B: We came here [on|by|in] foot. § Мы пришли сюда пешком.
+W: She's [on|in|at] a diet. § Она на диете.
+W: The house was [on|in|at] fire. § Дом горел.
+S: Ira: So, Stas, do you travel a lot [on|in|at] business? § Ира: Ну что, Стас, ты много ездишь по работе?
+E: I hurt him, but not [on|in|by] purpose. § Я сделал ему больно, но не нарочно.
+E: Are you here [on|in|at] holiday? § Вы здесь в отпуске?
+why: in + язык, погода, чувства, чернила: in English, in the rain, in love, in a hurry, in pencil, in my opinion.
+A: Can you say it [in|on|by] English? § Можешь сказать это по-английски?
+A: We walked home [in|on|under] the rain. § Мы шли домой под дождём.
+B: They're [in|on|at] love. § Они влюблены.
+B: Sorry, I'm [in|on|at] a hurry. § Извини, я спешу.
+W: [In|On|At] my opinion, the film was too long. § По-моему, фильм был слишком длинный.
+W: Please write [in|on|with] pen. § Пожалуйста, пишите ручкой.
+S: Stas: Yes, and I always write my notes [in|on|by] English. § Стас: Да, и я всегда веду заметки на английском.
+E: Don't sit [in|on|under] the sun too long. § Не сиди долго на солнце.
+E: The letter was written [in|on|with] pencil. § Письмо было написано карандашом.
+why: on TV / on the radio / on the phone / on the internet; at + возраст, скорость: at 16, at 100 km an hour.
+A: I saw it [on|in|at] TV. § Я видел это по телевизору.
+A: She was [on|in|at] the phone for an hour. § Она проговорила по телефону час.
+B: He started working [at|in|on] the age of sixteen. § Он начал работать в шестнадцать лет.
+B: The car was going [at|in|with] 120 kilometres an hour. § Машина ехала со скоростью 120 километров в час.
+W: I heard the song [on|in|at] the radio. § Я услышал песню по радио.
+W: She got married [at|in|on] 25. § Она вышла замуж в 25.
+S: Ira: Wow. I only speak English [on|in|at] the phone with clients. § Ира: Ого. Я говорю по-английски только по телефону с клиентами.
+E: Is there anything good [on|in|at] TV tonight? § Сегодня по телевизору есть что-нибудь хорошее?
+E: He left school [at|in|on] sixteen. § Он закончил школу в шестнадцать.
+T: I found the recipe [on|in|at] the internet. § Я нашёл рецепт в интернете.
+T: She learned to read [at|in|on] the age of four. § Она научилась читать в четыре года.
+why: on strike, on a tour, on a course, on sale (в продаже), on average.
+A: The train drivers are [on|in|at] strike. § Машинисты бастуют.
+A: Tickets go [on|in|at] sale tomorrow. § Билеты поступят в продажу завтра.
+B: We went [on|in|at] a tour of the city. § Мы ездили на экскурсию по городу.
+B: [On|In|At] average, I sleep seven hours. § В среднем я сплю семь часов.
+W: She's [on|in|at] a cooking course. § Она на кулинарных курсах.
+W: The new phone is [on|in|at] sale in all shops. § Новый телефон продаётся во всех магазинах.
+S: Stas: Then let's go [on|in|at] a trip to London together one day! § Стас: Тогда давай как-нибудь съездим вместе в Лондон!
+T: [On|In|At] average, people check their phones 80 times a day. § В среднем люди проверяют телефон 80 раз в день.
+T: The airport staff were [on|in|at] strike. § Персонал аэропорта бастовал.
+
+[128]
+@ A detective, Inspector Kuzmin, investigates a theft at a museum. | Детектив, инспектор Кузьмин, расследует кражу в музее.
+why: by + транспорт (by car, by train); но on foot, in my car, on the 8.15 train.
+A: The thief escaped [by|on|in] car. § Вор скрылся на машине.
+A: The guard came [on|by|in] foot. § Охранник пришёл пешком.
+B: I usually go to the gym [by|on|in] bus. § В спортзал я обычно езжу на автобусе.
+B: She came [in|by|on] her dad's car. § Она приехала на папиной машине.
+W: It's quicker to go [by|on|in] train. § Быстрее поехать поездом.
+W: We went there [in|by|on] a taxi. § Мы поехали туда на такси.
+S: Kuzmin: So the thief left [by|on|in] car? § Кузьмин: Значит, вор уехал на машине?
+E: They travelled [by|on|in] plane. § Они летели самолётом.
+E: He came [on|by|in] his bike. § Он приехал на велосипеде.
+why: by + способ: by card, by email, by post, by phone, by mistake, by chance, by hand.
+A: Can I pay [by|with|in] card? § Можно оплатить картой?
+A: I took your umbrella [by|in|on] mistake. § Я по ошибке взял твой зонт.
+B: Send it [by|with|on] email. § Пришли по электронной почте.
+B: We met [by|in|on] chance. § Мы встретились случайно.
+W: This bag was made [by|with|on] hand. § Эта сумка сделана вручную.
+W: She sent the documents [by|with|on] post. § Она отправила документы почтой.
+S: Guard: No, I think he left [by|on|in] mistake through the wrong door — the one with the camera. § Охранник: Нет, думаю, он по ошибке вышел не в ту дверь — в ту, где камера.
+E: I found this café [by|in|on] chance. § Я нашёл это кафе случайно.
+E: You can contact us [by|with|on] phone. § Можно связаться с нами по телефону.
+why: by + автор / исполнитель (особенно в пассиве): a song by the Beatles, painted by Monet.
+A: This picture was painted [by|from|with] a young artist. § Эту картину написал молодой художник.
+A: Have you read anything [by|from|of] Tolstoy? § Ты читал что-нибудь Толстого?
+B: The window was broken [by|from|with] a ball. § Окно разбили мячом.
+B: It's a film [by|from|of] a Korean director. § Это фильм корейского режиссёра.
+W: The museum was opened [by|from|with] the mayor. § Музей открыл мэр.
+W: We listened to music [by|from|of] Bach. § Мы слушали музыку Баха.
+S: Kuzmin: And the painting? — Guard: It's a small picture [by|from|of] Levitan. § Кузьмин: А картина? — Охранник: Это небольшая картина Левитана.
+E: The thief was caught [by|from|with] a security guard. § Вора поймал охранник.
+E: This song is [by|from|of] my favourite band. § Это песня моей любимой группы.
+T: The bridge was designed [by|from|with] a famous engineer. § Мост спроектировал известный инженер.
+T: I'd like a book [by|from|of] Agatha Christie. § Мне книгу Агаты Кристи.
+why: by = рядом (by the window); by + разница (by 10%, by two points); by + время = не позже.
+A: She was sitting [by|at by|near by] the window. § Она сидела у окна.
+A: Prices went up [by|on|with] ten per cent. § Цены выросли на десять процентов.
+B: We have a house [by|at by|near by] the sea. § У нас дом у моря.
+B: We lost the game [by|on|with] two points. § Мы проиграли с разницей в два очка.
+W: Come and sit [by|at by|near by] me. § Иди сядь рядом со мной.
+W: He missed the train [by|on|with] a minute. § Он опоздал на поезд на минуту.
+S: Kuzmin: Then the camera will help us. Show me the video [by|until|till] tomorrow morning. § Кузьмин: Тогда нам поможет камера. Покажите мне видео до завтрашнего утра.
+T: The hotel is right [by|at by|near by] the river. § Отель прямо у реки.
+T: Sales fell [by|on|with] 5% last year. § В прошлом году продажи упали на 5%.
