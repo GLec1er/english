@@ -719,3 +719,363 @@ W: He missed the train [by|on|with] a minute. § Он опоздал на пое
 S: Kuzmin: Then the camera will help us. Show me the video [by|until|till] tomorrow morning. § Кузьмин: Тогда нам поможет камера. Покажите мне видео до завтрашнего утра.
 T: The hotel is right [by|at by|near by] the river. § Отель прямо у реки.
 T: Sales fell [by|on|with] 5% last year. § В прошлом году продажи упали на 5%.
+
+[129]
+@ A city council meeting about a new park. The mayor answers questions. | Заседание городского совета о новом парке. Мэр отвечает на вопросы.
+why: a reason for, a need for, a demand for; a cause of.
+A: What's the reason [for|of|to] the delay? § В чём причина задержки?
+A: There's no need [for|of|to] panic. § Нет нужды паниковать.
+B: The cause [of|for|to] the fire is still unknown. § Причина пожара до сих пор неизвестна.
+B: There's a big demand [for|of|to] cheap flats. § На дешёвые квартиры большой спрос.
+W: Is there any reason [for|of|to] this decision? § Есть ли причина для такого решения?
+W: Stress is a common cause [of|for|to] headaches. § Стресс — частая причина головной боли.
+S: Resident: What's the reason [for|of|to] building a park, not a car park? § Житель: Почему строят парк, а не парковку?
+E: There's a need [for|of|to] more doctors here. § Здесь нужно больше врачей.
+E: Bad weather was the main cause [of|for|to] the accident. § Плохая погода стала главной причиной аварии.
+why: an answer / solution / key / reaction / invitation / attitude to.
+A: Did you get an invitation [to|for|of] the wedding? § Ты получил приглашение на свадьбу?
+A: I can't find the answer [to|for|of] this question. § Не могу найти ответ на этот вопрос.
+B: There's no quick solution [to|for|of] the parking problem. § У проблемы с парковкой нет быстрого решения.
+B: What was his reaction [to|for|of] the news? § Как он отреагировал на новость?
+W: Where's the key [to|for|of] the back door? § Где ключ от задней двери?
+W: Her attitude [to|for|of] work has changed. § Её отношение к работе изменилось.
+S: Mayor: Good question. A park is the best answer [to|for|of] the noise problem. § Мэр: Хороший вопрос. Парк — лучшее решение проблемы шума.
+E: The key [to|for|of] success is hard work. § Ключ к успеху — упорный труд.
+E: People's reaction [to|for|of] the plan was positive. § Реакция людей на план была положительной.
+why: an increase / rise / fall / decrease / change in (чём-то).
+A: There's been a rise [in|of|for] prices. § Цены выросли.
+A: We've seen a big increase [in|of|for] tourists. § Мы видим сильный рост числа туристов.
+B: There was a fall [in|of|for] the number of accidents. § Число аварий снизилось.
+B: Has there been any change [in|of|for] the plan? § В плане что-то изменилось?
+W: A decrease [in|of|for] sales worries the boss. § Снижение продаж беспокоит начальника.
+W: There was a sudden drop [in|of|for] temperature. § Температура резко упала.
+S: Mayor: And we expect a big drop [in|of|for] pollution. § Мэр: И мы ожидаем сильного снижения загрязнения.
+E: There's been an increase [in|of|for] crime. § Преступность выросла.
+E: We noticed a change [in|of|for] his behaviour. § Мы заметили перемену в его поведении.
+T: There's been a rise [in|of|for] the cost of living. § Стоимость жизни выросла.
+T: The doctor saw a small improvement [in|of|for] her health. § Врач заметил небольшое улучшение её здоровья.
+why: damage to, a relationship / contact with, a difference between, a photo / picture of.
+A: The storm caused damage [to|of|for] many houses. § Буря повредила много домов.
+A: Her relationship [with|to|for] her boss is great. § У неё отличные отношения с начальником.
+B: What's the difference [between|among|of] these two phones? § В чём разница между этими двумя телефонами?
+B: Have you got a photo [of|from|with] your kids? § У тебя есть фото твоих детей?
+W: There was no damage [to|of|for] the car. § Машина не пострадала.
+W: I lost contact [with|to|for] her years ago. § Я потерял с ней связь много лет назад.
+S: Resident: Will there be any damage [to|of|for] the old trees? § Житель: Старые деревья не пострадают?
+T: What's the difference [between|among|of] a lake and a pond? § В чём разница между озером и прудом?
+T: We have a good relationship [with|to|for] our neighbours. § У нас хорошие отношения с соседями.
+
+[130]
+@ A birthday dinner. Guests react to gifts and surprises. | Ужин в честь дня рождения. Гости реагируют на подарки и сюрпризы.
+why: nice / kind / stupid of somebody to do (оценка поступка); nice / kind / rude to somebody (отношение).
+A: It was very kind [of|to|for] you to come. § Очень мило, что ты пришёл.
+A: The nurses were very nice [to|of|with] my grandma. § Медсёстры были очень добры к моей бабушке.
+B: It was stupid [of|to|for] me to forget your birthday. § Было глупо с моей стороны забыть про твой день рождения.
+B: Why are you so rude [to|of|with] your sister? § Почему ты так груб с сестрой?
+W: That's generous [of|to|for] you! § Как щедро с твоей стороны!
+W: The staff were very friendly [to|of|with] us. § Персонал был очень дружелюбен к нам.
+S: Lida: It's so kind [of|to|for] you to cook all this! § Лида: Как мило, что ты всё это приготовил!
+E: It was careless [of|to|for] him to leave the door open. § С его стороны было беспечно оставить дверь открытой.
+E: The waiter was polite [to|of|with] everyone. § Официант был вежлив со всеми.
+why: angry / annoyed / furious with somebody, about / for something.
+A: Are you angry [with|on|to] me? § Ты на меня злишься?
+A: She was annoyed [about|on|to] the noise. § Её раздражал шум.
+B: Dad was furious [with|on|to] my brother. § Папа был в ярости на моего брата.
+B: I'm angry [about|on|to] what happened. § Я злюсь из-за того, что случилось.
+W: Don't be cross [with|on|to] him — it wasn't his fault. § Не сердись на него — он не виноват.
+W: They were upset [about|on|to] the price. § Их расстроила цена.
+S: Max: Don't thank me. Thank Katya — and don't be angry [with|on|to] her for the mess in the kitchen! § Макс: Не меня благодари. Благодари Катю — и не злись на неё за бардак на кухне!
+E: I'm annoyed [with|on|to] myself. § Я злюсь на себя.
+E: He was angry [about|on|to] the delay. § Он злился из-за задержки.
+why: excited / worried / nervous / upset about; surprised / shocked / amazed at / by.
+A: I'm so excited [about|for|on] the holiday! § Я так жду отпуска!
+A: We were shocked [by|about|on] the size of the bill. § Мы были шокированы размером счёта.
+B: She's worried [about|for|on] her exam. § Она переживает из-за экзамена.
+B: I was surprised [at|on|for] how big it was. § Я удивился, какой он большой.
+W: Are you nervous [about|for|on] the interview? § Ты нервничаешь перед собеседованием?
+W: Everyone was amazed [by|about|on] her voice. § Все были поражены её голосом.
+S: Lida: Ha! I'm just so surprised [by|about|on] all this. § Лида: Ха! Я просто так удивлена всем этим.
+E: The kids are excited [about|for|on] Christmas. § Дети ждут Рождества.
+E: I was shocked [at|about|on] the price. § Я был шокирован ценой.
+T: I'm worried [about|for|on] my grandma. § Я беспокоюсь за бабушку.
+T: We were surprised [by|about|on] his answer. § Мы были удивлены его ответом.
+why: impressed by / with; tired / bored / fed up with; pleased / happy / satisfied with.
+A: I'm fed up [with|of being|by] this rainy weather. § Мне надоела эта дождливая погода.
+A: We were impressed [by|for|about] the hotel. § Отель нас впечатлил.
+B: Are you happy [with|about to|for] your new car? § Ты доволен новой машиной?
+B: I'm bored [with|from|by being] this game. § Мне надоела эта игра.
+W: She was pleased [with|from|for] her results. § Она была довольна своими результатами.
+W: The boss was impressed [with|for|about] her work. § Начальника впечатлила её работа.
+S: Max: Well, we're all impressed [with|for|about] how you look at 30! § Макс: Ну, мы все впечатлены, как ты выглядишь в свои 30!
+T: I'm tired [with|from|by being] my job. § Я устал от своей работы.
+T: Are you satisfied [with|from|for] the service? § Вы довольны обслуживанием?
+
+[131]
+@ A parents' evening at school. Teacher Inna Petrovna talks to Mrs Volkova. | Родительское собрание в школе. Учительница Инна Петровна говорит с госпожой Волковой.
+why: afraid / scared / frightened of; proud / ashamed of; jealous of; fond of.
+A: My son is scared [of|from|about] the dark. § Мой сын боится темноты.
+A: We're very proud [of|for|about] you. § Мы очень тобой гордимся.
+B: She was ashamed [of|for|from] her mistake. § Ей было стыдно за свою ошибку.
+B: Is he jealous [of|to|from] his little sister? § Он ревнует к младшей сестре?
+W: I've always been afraid [of|from|about] spiders. § Я всегда боялся пауков.
+W: My grandma is very fond [of|to|from] cats. § Бабушка очень любит кошек.
+S: Inna Petrovna: Mrs Volkova, you should be very proud [of|for|about] Dima. § Инна Петровна: Госпожа Волкова, вы можете очень гордиться Димой.
+E: He's frightened [of|from|about] dogs. § Он боится собак.
+E: Don't be jealous [of|to|from] her success. § Не завидуй её успеху.
+why: good / bad / brilliant / hopeless at (чём-то).
+A: He's very good [at|in|on] maths. § Он очень хорошо разбирается в математике.
+A: I'm hopeless [at|in|on] remembering names. § Я совершенно не запоминаю имена.
+B: She's brilliant [at|in|on] languages. § У неё блестящие способности к языкам.
+B: I'm bad [at|in|on] cooking. § Я плохо готовлю.
+W: Are you good [at|in|on] sport? § Ты хорош в спорте?
+W: My dad is terrible [at|in|on] singing. § Мой папа ужасно поёт.
+S: Inna Petrovna: He's excellent [at|in|on] science. § Инна Петровна: Он отлично успевает по естественным наукам.
+E: She's good [at|in|on] drawing. § Она хорошо рисует.
+E: I was never good [at|in|on] physics. § Я никогда не был силён в физике.
+why: interested in; keen on; capable of; aware of; full of; short of.
+A: Is your daughter interested [in|on|for] music? § Ваша дочь интересуется музыкой?
+A: He's keen [on|in|at] football. § Он увлекается футболом.
+B: She's capable [of|to|for] much better work. § Она способна работать гораздо лучше.
+B: Are you aware [of|about to|for] the problem? § Вы знаете о проблеме?
+W: The room was full [of|with|from] children. § Комната была полна детей.
+W: We're a bit short [of|in|with] time. § У нас немного не хватает времени.
+S: Mrs Volkova: Really? He's always been interested [in|on|for] how things work. § Госпожа Волкова: Правда? Его всегда интересовало, как всё устроено.
+E: She isn't keen [on|in|at] swimming. § Она не очень любит плавать.
+E: He's full [of|with|from] ideas. § У него полно идей.
+T: I'm not interested [in|on|for] politics. § Меня не интересует политика.
+T: The kids are aware [of|about to|for] the rules. § Дети знают правила.
+why: married / engaged to; similar to; different from; sorry about / for; responsible for.
+A: She's married [to|with|for] a pilot. § Она замужем за пилотом.
+A: Your bag is similar [to|with|as] mine. § Твоя сумка похожа на мою.
+B: He's engaged [to|with|for] my cousin. § Он помолвлен с моей двоюродной сестрой.
+B: This school is very different [from|of|with] my old one. § Эта школа сильно отличается от моей старой.
+W: Who's responsible [for|of|to] the kids on the trip? § Кто отвечает за детей в поездке?
+W: I'm sorry [about|of|with] the noise. § Извините за шум.
+S: Inna Petrovna: Yes, and he's responsible [for|of|to] the class plants this year! § Инна Петровна: Да, и в этом году он отвечает за растения в классе!
+T: My brother is married [to|with|for] a doctor. § Мой брат женат на враче.
+T: This city is different [from|of|with] what I expected. § Этот город отличается от того, что я ожидал.
+
+[132]
+@ At an airport. A family tries to get through security. | В аэропорту. Семья проходит досмотр.
+why: talk / speak / write / explain something to somebody.
+A: Can I speak [to|with at|at] the manager? § Можно поговорить с менеджером?
+A: Please explain the rules [to|for|at] the children. § Пожалуйста, объясните правила детям.
+B: She wrote a letter [to|for|at] the airline. § Она написала письмо в авиакомпанию.
+B: I need to talk [to|at|for] you. § Мне нужно с тобой поговорить.
+W: He apologised [to|for|at] the passengers. § Он извинился перед пассажирами.
+W: Did you describe the bag [to|for|at] the police? § Ты описал сумку полиции?
+S: Dad: Excuse me, can you explain the liquids rule [to|for|at] me? § Папа: Извините, объясните мне правило про жидкости?
+E: Listen [to|at|for] me carefully. § Послушай меня внимательно.
+E: I'll introduce you [to|for|at] my parents. § Я познакомлю тебя с родителями.
+why: look / stare / smile / laugh / point at.
+A: Why is that man looking [at|to|on] us? § Почему тот мужчина на нас смотрит?
+A: She smiled [at|to|on] the baby. § Она улыбнулась малышу.
+B: Don't laugh [at|to|on] my accent! § Не смейся над моим акцентом!
+B: The officer pointed [at|to on|on] my suitcase. § Сотрудник указал на мой чемодан.
+W: Everyone stared [at|to|on] the screen. § Все уставились на экран.
+W: The kids waved [at|to on|on] the pilot. § Дети помахали пилоту.
+S: Officer: Of course. Look [at|to|on] this sign, please. § Сотрудник: Конечно. Посмотрите, пожалуйста, на этот знак.
+E: He glanced [at|to|on] his watch. § Он взглянул на часы.
+E: Stop staring [at|to|on] me! § Перестань на меня пялиться!
+why: shout at (сердито) / shout to (чтобы услышали); throw at (попасть) / throw to (поймать).
+A: Don't shout [at|to|on] me — I'm not deaf! § Не кричи на меня — я не глухой!
+A: She shouted [to|at|on] us from the other side of the street. § Она крикнула нам с другой стороны улицы.
+B: The boy threw a stone [at|to|on] the window. § Мальчик бросил камень в окно.
+B: Throw the ball [to|at|on] me! § Брось мне мяч!
+W: The angry man shouted [at|to|on] the taxi driver. § Злой мужчина наорал на таксиста.
+W: I threw the keys [to|at|on] her and she caught them. § Я бросил ей ключи, и она их поймала.
+S: Mum: Misha, don't throw your toy [at|to|on] your sister! § Мама: Миша, не бросай игрушкой в сестру!
+E: The coach shouted [at|to|on] the players angrily. § Тренер сердито кричал на игроков.
+E: Can you throw the towel [to|at|on] me? § Бросишь мне полотенце?
+T: Please don't shout [at|to|on] the kids. § Пожалуйста, не кричи на детей.
+T: He threw a snowball [at|to|on] me. § Он бросил в меня снежком.
+why: happen to (случиться с); invite to; belong to; aim at.
+A: What happened [to|with|for] your phone? § Что случилось с твоим телефоном?
+A: Who does this bag belong [to|for|with]? § Чья это сумка?
+B: We were invited [to|for at|on] their wedding. § Нас пригласили на их свадьбу.
+B: The advert is aimed [at|to|for] teenagers. § Реклама рассчитана на подростков.
+W: I hope nothing bad happened [to|with|for] her. § Надеюсь, с ней ничего плохого не случилось.
+W: This land belongs [to|for|with] the state. § Эта земля принадлежит государству.
+S: Officer: Thank you. Now, does this bag belong [to|for|with] you? § Сотрудник: Спасибо. А эта сумка ваша?
+T: What happened [to|with|for] the old cinema? § Что случилось со старым кинотеатром?
+T: Are you invited [to|for at|on] the party? § Тебя пригласили на вечеринку?
+
+[133]
+@ Flatmates Sonya and Lera plan a trip and look after a neighbour's cat. | Соседки Соня и Лера планируют поездку и присматривают за соседской кошкой.
+why: ask (somebody) for, apply for, wait for, pay for, search for, leave (a place) for.
+A: I'm waiting [for|-|to] a taxi. § Я жду такси.
+A: Did you ask [for|-|about] a discount? § Ты попросила скидку?
+B: She applied [for|to|on] a job in Prague. § Она подала заявку на работу в Праге.
+B: Who paid [for|-|to] the tickets? § Кто заплатил за билеты?
+W: We left Moscow [for|to|at] Kazan at six. § Мы выехали из Москвы в Казань в шесть.
+W: He's searching [for|-|after] his passport. § Он ищет паспорт.
+S: Sonya: I've paid [for|-|to] the hotel. Now we just need train tickets. § Соня: Я оплатила отель. Теперь нужны только билеты на поезд.
+E: Don't wait [for|-|to] me. § Не жди меня.
+E: I asked the waiter [for|-|about] the bill. § Я попросила у официанта счёт.
+why: pay a bill / pay for something; ask somebody (без for) / ask for something.
+A: I'll pay [the bill|for the bill|to the bill]. § Я оплачу счёт.
+A: Can I ask [you|for you|to you] a question? § Можно задать тебе вопрос?
+B: Did you pay [the rent|for the rent|to the rent]? § Ты заплатила за аренду?
+B: Ask [your teacher|for your teacher|to your teacher] — she'll know. § Спроси учительницу — она знает.
+W: We paid [for our meal|our meal|to our meal] and left. § Мы заплатили за еду и ушли.
+W: I asked [for help|help|to help] at the station. § Я попросила помощи на вокзале.
+S: Lera: Great. And did you ask [Mrs Klein|for Mrs Klein|to Mrs Klein] about the cat? § Лера: Отлично. А ты спросила миссис Кляйн насчёт кошки?
+E: I paid [the taxi driver|for the taxi driver|to the taxi driver]. § Я расплатилась с таксистом.
+E: She asked [for a glass of water|a glass of water|to a glass of water]. § Она попросила стакан воды.
+why: take care of = look after (заботиться, присматривать); look for = искать.
+A: Can you look [after|for|at] my plants? § Можешь присмотреть за моими цветами?
+A: I'm looking [for|after|at] my glasses. § Я ищу очки.
+B: Who will take care [of|for|after] the dog? § Кто будет заботиться о собаке?
+B: She looks [after|for|at] her little brother. § Она присматривает за младшим братом.
+W: I'm looking [for|after|at] a cheap flat. § Я ищу дешёвую квартиру.
+W: Take care [of|for|after] yourself. § Береги себя.
+S: Sonya: Yes, her son will look [after|for|at] it while we're away. § Соня: Да, её сын присмотрит за ней, пока нас не будет.
+E: Who takes care [of|for|after] your kids when you work? § Кто сидит с детьми, когда ты работаешь?
+E: We spent an hour looking [for|after|at] a parking space. § Мы час искали место для парковки.
+T: Can you look [after|for|at] my bag for a minute? § Присмотришь за моей сумкой минутку?
+T: I'm looking [for|after|at] a present for my mum. § Я ищу подарок маме.
+why: talk / read / know / think about; care about (важно) / care for (ухаживать).
+A: What are you thinking [about|of to|on]? § О чём ты думаешь?
+A: I read [about|of to|on] it in the news. § Я прочитала об этом в новостях.
+B: Do you know anything [about|of to|on] Prague? § Ты что-нибудь знаешь о Праге?
+B: She only cares [about|for to|on] money. § Ей важны только деньги.
+W: Let's talk [about|of to|on] the trip. § Давай поговорим о поездке.
+W: He doesn't care [about|for to|on] what people think. § Ему всё равно, что думают люди.
+S: Lera: Perfect. Then let's not worry [about|of to|on] anything. § Лера: Отлично. Тогда давай ни о чём не беспокоиться.
+T: We talked [about|of to|on] our plans. § Мы поговорили о наших планах.
+T: I don't know much [about|of to|on] art. § Я мало знаю об искусстве.
+
+[134]
+@ Old friends, Nikita and Yana, chat after a long time. | Старые друзья Никита и Яна болтают после долгого перерыва.
+why: hear about (узнать о событии); hear of (знать о существовании); hear from (получить весточку).
+A: Have you heard [about|of|from] the accident? § Ты слышал об аварии?
+A: I've never heard [of|about|from] this band. § Никогда не слышал об этой группе.
+B: Have you heard [from|of|about] Oleg recently? § Есть новости от Олега?
+B: Did you hear [about|of|from] Lena's new job? § Ты слышал про новую работу Лены?
+W: I've never heard [of|about|from] that town. § Я никогда не слышал об этом городе.
+W: I haven't heard [from|of|about] my cousin for months. § От двоюродного брата уже несколько месяцев ничего нет.
+S: Yana: Nikita! I haven't heard [from|of|about] you for ages! § Яна: Никита! Сто лет от тебя ничего не слышала!
+E: Have you heard [about|of|from] the new rules? § Ты слышал о новых правилах?
+E: Who? I've never heard [of|about|from] him. § Кто? Никогда о нём не слышал.
+why: think about (обдумывать); think of (мнение; придумать, вспомнить).
+A: What do you think [of|about to|for] my new glasses? § Как тебе мои новые очки?
+A: I'm thinking [about|of to|for] changing jobs. § Я подумываю сменить работу.
+B: I can't think [of|about to|for] her name. § Не могу вспомнить её имя.
+B: Think [about|of to|for] it and tell me tomorrow. § Подумай и скажи мне завтра.
+W: Who thought [of|about to|for] this idea? § Кто придумал эту идею?
+W: I've been thinking [about|of to|for] what you said. § Я думал о том, что ты сказал.
+S: Nikita: I know, sorry. I often think [of|about to|for] our old school days. § Никита: Знаю, прости. Я часто вспоминаю наши школьные годы.
+E: What did you think [of|about to|for] the film? § Как тебе фильм?
+E: I need to think [about|of to|for] your offer. § Мне нужно обдумать твоё предложение.
+why: dream about (во сне; мечтать) / dream of (мечтать — также would never dream of).
+A: I dreamt [about|for|on] my old dog last night. § Ночью мне приснилась моя старая собака.
+A: She dreams [of|for|on] becoming a pilot. § Она мечтает стать пилотом.
+B: I'd never dream [of|for|on] lying to you. § Мне бы и в голову не пришло тебе врать.
+B: What did you dream [about|for|on]? § Что тебе снилось?
+W: He dreams [of|for|on] living by the sea. § Он мечтает жить у моря.
+W: I often dream [about|for|on] flying. § Мне часто снится, что я летаю.
+S: Yana: Me too. Do you still dream [of|for|on] opening your own café? § Яна: Я тоже. Ты всё ещё мечтаешь открыть своё кафе?
+E: I dreamt [about|for|on] my old school. § Мне приснилась моя старая школа.
+E: As a child, I dreamt [of|for|on] being famous. § В детстве я мечтал стать знаменитым.
+T: Last night I dreamt [about|for|on] a big dog. § Ночью мне приснилась большая собака.
+T: They dream [of|for|on] travelling round the world. § Они мечтают объехать весь мир.
+why: remind somebody about (напомнить сделать) / remind somebody of (напоминает кого-то); complain about; warn about.
+A: You remind me [of|about|for] my brother. § Ты напоминаешь мне моего брата.
+A: Can you remind me [about|of|for] the meeting? § Напомнишь мне о совещании?
+B: This song reminds me [of|about|for] summer. § Эта песня напоминает мне о лете.
+B: Remind her [about|of|for] the tickets. § Напомни ей про билеты.
+W: We complained [about|of|for] the noise. § Мы пожаловались на шум.
+W: They warned us [about|of for|on] the snakes. § Нас предупредили о змеях.
+S: Nikita: Yes! And this place reminds me [of|about|for] how it should look. § Никита: Да! И это место напоминает мне, каким оно должно быть.
+T: She reminds me [of|about|for] my grandmother. § Она напоминает мне бабушку.
+T: Remind me [about|of|for] the dentist tomorrow. § Напомни мне завтра про стоматолога.
+
+[135]
+@ A court case. A lawyer questions a witness about a car accident. | Судебное дело. Адвокат допрашивает свидетеля об автомобильной аварии.
+why: accuse of, suspect of, approve of, consist of, die of / from.
+A: They accused him [of|for|in] stealing the car. § Его обвинили в угоне машины.
+A: The police suspect her [of|for|in] lying. § Полиция подозревает её во лжи.
+B: My parents don't approve [of|for|on] my boyfriend. § Родители не одобряют моего парня.
+B: The team consists [of|from|with] eight people. § Команда состоит из восьми человек.
+W: He was suspected [of|for|in] driving too fast. § Его подозревали в превышении скорости.
+W: The meal consisted [of|from|with] soup and bread. § Еда состояла из супа и хлеба.
+S: Lawyer: Mr Ivanov, you are accused [of|for|in] causing the accident. § Адвокат: Господин Иванов, вас обвиняют в том, что вы стали причиной аварии.
+E: She was accused [of|for|in] breaking the window. § Её обвинили в том, что она разбила окно.
+E: I don't approve [of|for|on] smoking. § Я не одобряю курение.
+why: blame somebody for, thank for, forgive for, criticise for, apologise for.
+A: Don't blame me [for|of|in] the mistake. § Не вини меня в ошибке.
+A: Thank you [for|of|about] your help. § Спасибо за помощь.
+B: She never forgave him [for|of|in] lying. § Она так и не простила ему ложь.
+B: He was criticised [for|of|on] being late. § Его критиковали за опоздание.
+W: I apologised [for|of|about of] the delay. § Я извинился за задержку.
+W: They blamed the weather [for|of|in] the accident. § Они винили погоду в аварии.
+S: Ivanov: That's not fair. You can't blame me [for|of|in] the ice on the road. § Иванов: Это несправедливо. Нельзя винить меня в гололёде на дороге.
+E: Thank you [for|of|about] coming. § Спасибо, что пришли.
+E: I'll never forgive myself [for|of|in] this. § Я никогда себе этого не прощу.
+why: protect / prevent / stop from, suffer from, borrow from, recover from.
+A: Sun cream protects you [from|of|against of] the sun. § Солнцезащитный крем защищает тебя от солнца.
+A: The rain prevented us [from|of|to] going out. § Дождь помешал нам выйти.
+B: He suffers [from|of|with] back pain. § Он страдает от боли в спине.
+B: Can I borrow some money [from|of|by] you? § Можно занять у тебя денег?
+W: She's recovering [from|of|after of] a cold. § Она поправляется после простуды.
+W: Nothing will stop me [from|of|to] going. § Ничто не помешает мне поехать.
+S: Lawyer: But the ice didn't stop you [from|of|to] driving at 90 km an hour. § Адвокат: Но гололёд не помешал вам ехать 90 км в час.
+E: I borrowed this book [from|of|by] the library. § Я взял эту книгу в библиотеке.
+E: Millions of people suffer [from|of|with] allergies. § Миллионы людей страдают от аллергии.
+T: Wear a hat to protect your head [from|of|against of] the sun. § Надень шляпу, чтобы защитить голову от солнца.
+T: The noise stopped me [from|of|to] sleeping. § Шум мешал мне спать.
+why: depend on, rely on, live on, concentrate on, insist on, congratulate on.
+A: The price depends [on|of|from] the season. § Цена зависит от сезона.
+A: You can rely [on|to|in] me. § Можешь на меня положиться.
+B: I can't concentrate [on|to|at] my work. § Я не могу сосредоточиться на работе.
+B: They congratulated me [on|for|with] my new job. § Они поздравили меня с новой работой.
+W: She insisted [on|to|in] paying. § Она настояла на том, чтобы заплатить.
+W: Students often live [on|with|from] pasta. § Студенты часто живут на одной пасте.
+S: Ivanov: Well, that depends [on|of|from] who you ask. § Иванов: Ну, это смотря у кого спрашивать.
+T: Our plans depend [on|of|from] the weather. § Наши планы зависят от погоды.
+T: He insisted [on|to|in] driving me home. § Он настоял на том, чтобы отвезти меня домой.
+
+[136]
+@ A small business. Founder Artur tells a journalist how he started. | Маленький бизнес. Основатель Артур рассказывает журналисту, как он начинал.
+why: believe in, specialise in, succeed in, invest in, take part in.
+A: Do you believe [in|to|on] luck? § Ты веришь в удачу?
+A: Our company specialises [in|on|at] coffee machines. § Наша компания специализируется на кофемашинах.
+B: She succeeded [in|on|at] finding a sponsor. § Ей удалось найти спонсора.
+B: We took part [in|on|at] a big fair. § Мы участвовали в большой ярмарке.
+W: He invested all his money [in|on|to] the project. § Он вложил все деньги в проект.
+W: I don't believe [in|to|on] ghosts. § Я не верю в привидения.
+S: Artur: I always believed [in|to|on] this idea, even when nobody else did. § Артур: Я всегда верил в эту идею, даже когда никто не верил.
+E: The shop specialises [in|on|at] old books. § Магазин специализируется на старых книгах.
+E: Did you succeed [in|on|at] fixing the car? § Тебе удалось починить машину?
+why: break / crash / drive / bump into; translate into; divide / cut into.
+A: Someone broke [into|in to|in] our office. § Кто-то вломился в наш офис.
+A: The bus crashed [into|onto|in to] a tree. § Автобус врезался в дерево.
+B: I bumped [into|onto|to] an old friend at the station. § Я случайно встретил старого друга на вокзале.
+B: Can you translate this [into|to|in to] English? § Можешь перевести это на английский?
+W: Cut the cake [into|in to|on] eight pieces. § Разрежь торт на восемь кусков.
+W: He drove [into|onto|to] the back of my car. § Он въехал мне в зад.
+S: Artur: In the first year, thieves broke [into|in to|in] my garage and took everything. § Артур: В первый год воры вломились в мой гараж и всё унесли.
+E: She walked [into|onto|to] a glass door. § Она врезалась в стеклянную дверь.
+E: The book was translated [into|to|in to] ten languages. § Книгу перевели на десять языков.
+why: fill with, provide / supply with, share with, compare with / to.
+A: Fill the jug [with|of|by] lemonade. § Наполни кувшин лимонадом.
+A: The hotel provided us [with|for|by] towels. § Отель обеспечил нас полотенцами.
+B: I share a flat [with|to|for] two students. § Я снимаю квартиру с двумя студентами.
+B: Don't compare yourself [with|for|at] others. § Не сравнивай себя с другими.
+W: They supply the shops [with|for|by] fresh bread. § Они поставляют в магазины свежий хлеб.
+W: The box was filled [with|of|by] old letters. § Коробка была полна старых писем.
+S: Artur: But my friends provided me [with|for|by] money and tools. § Артур: Но друзья помогли мне деньгами и инструментами.
+E: Fill the bottle [with|of|by] cold water. § Наполни бутылку холодной водой.
+E: I don't want to share my room [with|to|for] my brother. § Я не хочу делить комнату с братом.
+T: The school provides the kids [with|for|by] lunch. § Школа обеспечивает детей обедом.
+T: Compare your answers [with|for|at] your partner's. § Сравни свои ответы с ответами партнёра.
+why: spend money / time on; prefer A to B; happen to.
+A: I spend too much money [on|for|to] coffee. § Я трачу слишком много денег на кофе.
+A: I prefer trains [to|than|from] planes. § Я предпочитаю поезда самолётам.
+B: How much time do you spend [on|for|to] social media? § Сколько времени ты проводишь в соцсетях?
+B: She prefers the sea [to|than|from] the mountains. § Ей море нравится больше, чем горы.
+W: We spent a fortune [on|for|to] the wedding. § Мы потратили на свадьбу целое состояние.
+W: Most kids prefer pizza [to|than|from] soup. § Большинство детей предпочитают пиццу супу.
+S: Artur: Now I spend most of my time [on|for|to] new ideas — and I like that more than paperwork! § Артур: Теперь я трачу большую часть времени на новые идеи — и мне это нравится больше бумажной работы!
+T: Don't spend all your money [on|for|to] clothes. § Не трать все деньги на одежду.
+T: I prefer walking [to|than|from] driving. § Я предпочитаю ходить пешком, а не ездить на машине.
