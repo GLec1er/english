@@ -1,0 +1,406 @@
+# Units 53–68. Format: see 04-modals.txt.
+
+[53]
+@ Two friends, Yana and Leo, talk about how they spend their free time. | Двое друзей, Яна и Лео, говорят о том, как проводят свободное время.
+why: enjoy / mind / finish / avoid / keep + -ing — после этих глаголов только -ing, не to.
+A: I really enjoy [cooking|to cook|cook](cook) for friends. § Мне очень нравится готовить для друзей.
+A: Do you mind [working|to work|work](work) at weekends? § Ты не против работать по выходным?
+B: Have you finished [reading|to read|read](read) that book yet? § Ты уже дочитал ту книгу?
+B: Try to avoid [driving|to drive|drive](drive) in the rush hour. § Старайся не ездить в час пик.
+W: He kept [checking|to check|check](check) his phone during dinner. § Он весь ужин то и дело проверял телефон.
+W: I don't mind [waiting|to wait|wait](wait) a few minutes. § Я не против подождать несколько минут.
+S: Yana: On Sundays I just enjoy [doing|to do|do](do) nothing at all. § Яна: По воскресеньям я просто наслаждаюсь ничегонеделанием.
+E: She avoids [talking|to talk|talk](talk) about her ex. § Она избегает разговоров о бывшем.
+E: We finished [painting|to paint|paint](paint) the bedroom at midnight. § Мы закончили красить спальню в полночь.
+why: suggest / consider / imagine / practise + -ing — тоже только -ing.
+A: Lena suggested [going|to go|we go to](go) to the cinema. § Лена предложила сходить в кино.
+A: We're considering [moving|to move|move](move) to the countryside. § Мы подумываем о переезде за город.
+B: Can you imagine [living|to live|live](live) without the internet? § Можешь представить жизнь без интернета?
+B: I need to practise [speaking|to speak|speak](speak) more. § Мне нужно больше практиковаться в разговорной речи.
+W: He suggested [meeting|to meet|we meet to](meet) after work. § Он предложил встретиться после работы.
+W: Have you considered [changing|to change|change](change) jobs? § Ты не думал сменить работу?
+S: Leo: Have you ever considered [joining|to join|join](join) a running club? § Лео: Ты не думала вступить в беговой клуб?
+E: I can't imagine [getting|to get|get](get) up at five every day. § Не представляю, как можно каждый день вставать в пять.
+E: My teacher suggested [watching|to watch|watch](watch) films with subtitles. § Учитель посоветовал смотреть фильмы с субтитрами.
+why: give up / put off / carry on / keep on + -ing — фразовые глаголы тоже требуют -ing.
+A: My dad gave up [smoking|to smoke|smoke](smoke) ten years ago. § Мой папа бросил курить десять лет назад.
+A: I keep putting off [calling|to call|call](call) the dentist. § Я всё откладываю звонок стоматологу.
+B: Don't stop — carry on [playing|to play|play](play)! § Не останавливайся — продолжай играть!
+B: She gave up [eating|to eat|eat](eat) sugar for a month. § Она на месяц отказалась от сахара.
+W: We put off [buying|to buy|buy](buy) a car until next year. § Мы отложили покупку машины до следующего года.
+W: He kept on [asking|to ask|ask](ask) the same question. § Он всё задавал один и тот же вопрос.
+S: Yana: I tried, but I gave up [going|to go|go](go) after two weeks. § Яна: Я пробовала, но бросила ходить через две недели.
+E: They carried on [talking|to talk|talk](talk) during the film. § Они продолжали разговаривать во время фильма.
+E: I've given up [trying|to try|try](try) to understand him. § Я перестал пытаться его понять.
+T: Stop putting off [doing|to do|do](do) your homework. § Хватит откладывать домашку.
+T: Why did you give up [learning|to learn|learn](learn) the piano? § Почему ты бросил учиться играть на пианино?
+why: Отрицание -ing формы: not + -ing — Imagine not having a phone.
+A: I enjoy [not having|having not|not to have](not / have) any plans on Sunday. § Мне нравится, что в воскресенье у меня нет планов.
+A: Imagine [not seeing|seeing not|not to see](not / see) your family for a year. § Представь, что год не видишь семью.
+B: She regrets [not going|going not|not to go](not / go) to university. § Она жалеет, что не пошла в университет.
+B: He admitted [not knowing|knowing not|not to know](not / know) the answer. § Он признал, что не знает ответа.
+W: I'm thinking of [not going|going not|not to go](not / go) to the party. § Я подумываю не ходить на вечеринку.
+W: Try [not thinking|thinking not|not to thinking](not / think) about it tonight. § Постарайся не думать об этом сегодня вечером.
+S: Leo: Fair enough. I enjoy [not having|having not|not to have](not / have) a schedule too. § Лео: Справедливо. Мне тоже нравится жить без расписания.
+T: I hate [not knowing|knowing not|not to know](not / know) what's going on. § Ненавижу не знать, что происходит.
+T: Imagine [not having|having not|not to have](not / have) to work on Mondays. § Представь, что не нужно работать по понедельникам.
+
+[54]
+@ New Year's resolutions. Sveta and her husband Andrei compare plans. | Новогодние обещания. Света и её муж Андрей сравнивают планы.
+why: decide / plan / hope / promise / agree + to + глагол — решение или намерение на будущее.
+A: We've decided [to sell|selling|sell](sell) the car. § Мы решили продать машину.
+A: I promise [to call|calling|call](call) you every week. § Обещаю звонить тебе каждую неделю.
+B: They're planning [to open|opening|open](open) a café next year. § Они планируют открыть кафе в следующем году.
+B: She agreed [to help|helping|help](help) me with the move. § Она согласилась помочь мне с переездом.
+W: I hope [to see|seeing|see](see) you again soon. § Надеюсь скоро снова тебя увидеть.
+W: He decided [to stay|staying|stay](stay) one more night. § Он решил остаться ещё на одну ночь.
+S: Sveta: This year I've decided [to learn|learning|learn](learn) to swim properly. § Света: В этом году я решила наконец нормально научиться плавать.
+E: They agreed [to meet|meeting|meet](meet) halfway. § Они договорились встретиться на полпути.
+E: We plan [to leave|leaving|leave](leave) early in the morning. § Мы планируем выехать рано утром.
+why: manage / afford / refuse / offer / threaten + to — получилось, по карману, отказался, предложил.
+A: I finally managed [to fix|fixing|fix](fix) the tap. § Я наконец смог починить кран.
+A: We can't afford [to go|going|go](go) on holiday this year. § В этом году мы не можем позволить себе отпуск.
+B: He refused [to pay|paying|pay](pay) for the broken glass. § Он отказался платить за разбитый стакан.
+B: My neighbour offered [to water|watering|water](water) the plants. § Сосед предложил полить цветы.
+W: Did you manage [to get|getting|get](get) tickets? § Тебе удалось достать билеты?
+W: She refused [to answer|answering|answer](answer) my questions. § Она отказалась отвечать на мои вопросы.
+S: Andrei: Good luck. Last year you didn't manage [to go|going|go](go) even once. § Андрей: Удачи. В прошлом году ты так ни разу и не сходила.
+E: I can't afford [to buy|buying|buy](buy) a new laptop right now. § Сейчас я не могу позволить себе новый ноутбук.
+E: Max offered [to drive|driving|drive](drive) us to the station. § Макс предложил отвезти нас на вокзал.
+why: seem / appear / pretend + to — кажется, делает вид: He seems to be tired.
+A: The new manager seems [to be|being|be](be) quite friendly. § Новый руководитель вроде бы довольно дружелюбный.
+A: She pretended [to be|being|be](be) asleep. § Она притворилась спящей.
+B: You seem [to know|knowing|know](know) a lot about wine. § Ты, похоже, хорошо разбираешься в вине.
+B: The shop appears [to be|being|be](be) closed. § Магазин, похоже, закрыт.
+W: He pretended [to understand|understanding|understand](understand) the joke. § Он сделал вид, что понял шутку.
+W: The printer seems [to work|working|work](work) again. § Принтер, кажется, снова работает.
+S: Sveta: Well, you seem [to forget|forgetting|forget](forget) your own promise about the gym. § Света: Ну, ты, похоже, забыл о своём обещании насчёт спортзала.
+E: They seem [to like|liking|like](like) their new school. § Им, похоже, нравится новая школа.
+E: He pretended [to read|reading|read](read) the newspaper. § Он делал вид, что читает газету.
+T: The weather seems [to be|being|be](be) getting better. § Погода, кажется, налаживается.
+T: She pretended [not to see|to not see|not seeing](not / see) me. § Она сделала вид, что не заметила меня.
+why: Отрицание: decide not to / promise not to — not ставим перед to.
+A: We decided [not to go|to not go|not going](not / go) out tonight. § Мы решили сегодня вечером никуда не ходить.
+A: I promise [not to be|to not be|not being](not / be) late again. § Обещаю больше не опаздывать.
+B: He agreed [not to tell|to not tell|not telling](not / tell) anyone. § Он согласился никому не рассказывать.
+B: Try [not to wake|to not wake|not waking](not / wake) the baby. § Постарайся не разбудить малыша.
+W: She decided [not to buy|to not buy|not buying](not / buy) the dress. § Она решила не покупать платье.
+W: They promised [not to make|to not make|not making](not / make) noise. § Они пообещали не шуметь.
+S: Andrei: Fine. I've decided [not to argue|to not argue|not arguing](not / argue) on New Year's Eve. § Андрей: Ладно. Я решил не спорить в новогоднюю ночь.
+T: I've decided [not to drink|to not drink|not drinking](not / drink) coffee after six. § Я решил не пить кофе после шести.
+T: We agreed [not to spend|to not spend|not spending](not / spend) too much on presents. § Мы договорились не тратить слишком много на подарки.
+
+[55]
+@ A parents' evening at school. Mrs Kim talks to Denis's father. | Родительское собрание в школе. Миссис Ким говорит с отцом Дениса.
+why: want / would like + кто-то + to do — хочу, чтобы кто-то сделал (не «want that…»).
+A: I want [you to call|that you call|you call](you / call) me when you arrive. § Я хочу, чтобы ты позвонил мне, когда приедешь.
+A: Would you like [me to help|that I help|me help](me / help) you? § Хочешь, я тебе помогу?
+B: My parents want [me to study|that I study|me study](me / study) law. § Родители хотят, чтобы я изучал право.
+B: Do you want [us to wait|that we wait|us wait](us / wait) for you? § Хочешь, чтобы мы тебя подождали?
+W: She wants [her son to learn|that her son learns|her son learn](her son / learn) Chinese. § Она хочет, чтобы сын учил китайский.
+W: I'd like [you to meet|that you meet|you meet](you / meet) my brother. § Я хотел бы познакомить тебя с братом.
+S: Mrs Kim: I'd like [Denis to read|that Denis reads|Denis read](Denis / read) a bit more at home. § Миссис Ким: Я бы хотела, чтобы Денис побольше читал дома.
+E: I don't want [you to worry|that you worry|you worry](you / worry). § Я не хочу, чтобы ты волновался.
+E: The boss wants [everyone to come|that everyone comes|everyone come](everyone / come) on time. § Начальник хочет, чтобы все приходили вовремя.
+why: ask / tell / remind / advise / persuade + кто-то + to do — просить, велеть, напоминать кого-то сделать.
+A: Can you remind [me to buy|me buying|me buy](me / buy) bread? § Напомнишь мне купить хлеб?
+A: The doctor advised [him to rest|him resting|him rest](him / rest) for a week. § Врач посоветовал ему неделю отдохнуть.
+B: We persuaded [her to stay|her staying|her stay](her / stay) for dinner. § Мы уговорили её остаться на ужин.
+B: Ask [the waiter to bring|the waiter bringing|the waiter bring](the waiter / bring) the bill. § Попроси официанта принести счёт.
+W: She told [the kids to tidy|the kids tidying|the kids tidy](the kids / tidy) their room. § Она велела детям убрать в комнате.
+W: I warned [them not to swim|them not swimming|them don't swim](them / not / swim) there. § Я предупредил их не плавать там.
+S: Father: OK. I'll remind [him to take|him taking|him take](him / take) a book on the bus. § Отец: Хорошо. Буду напоминать ему брать книгу в автобус.
+E: My friend encouraged [me to apply|me applying|me apply](me / apply) for the job. § Друг убедил меня подать заявку на эту работу.
+E: Could you ask [her to call|her calling|her call](her / call) me back? § Попросите её, пожалуйста, перезвонить мне.
+why: make + кто-то + глагол без to — заставить; let + кто-то + глагол без to — позволить.
+A: My mum made [me eat|me to eat|me eating](me / eat) my vegetables. § Мама заставляла меня есть овощи.
+A: Let [me know|me to know|me knowing](me / know) if you need anything. § Дай мне знать, если что-нибудь понадобится.
+B: The film made [her cry|her to cry|her crying](her / cry). § Фильм довёл её до слёз.
+B: My boss let [me leave|me to leave|me leaving](me / leave) early. § Начальник отпустил меня пораньше.
+W: Don't make [me wait|me to wait|me waiting](me / wait) again! § Не заставляй меня снова ждать!
+W: They let [us use|us to use|us using](us / use) their kitchen. § Они разрешили нам пользоваться их кухней.
+S: Mrs Kim: And please don't let [him play|him to play|him playing](him / play) games after ten. § Миссис Ким: И, пожалуйста, не разрешайте ему играть в игры после десяти.
+E: That joke always makes [me laugh|me to laugh|me laughing](me / laugh). § Эта шутка всегда меня смешит.
+E: Will your parents let [you go|you to go|you going](you / go) to the concert? § Родители отпустят тебя на концерт?
+T: The teacher made [us rewrite|us to rewrite|us rewriting](us / rewrite) the essay. § Учитель заставил нас переписать сочинение.
+T: Let [me pay|me to pay|me paying](me / pay) this time. § Давай в этот раз заплачу я.
+why: allow / expect / teach + кто-то + to do; в пассиве: be allowed to, be made to.
+A: Dogs [aren't allowed to enter|don't allow to enter|aren't allowed enter](not / allow / enter) the shop. § С собаками в магазин нельзя.
+A: My grandfather taught [me to fish|me fishing|me fish](me / fish). § Дедушка научил меня рыбачить.
+B: We didn't expect [them to arrive|them arriving|them arrive](them / arrive) so early. § Мы не ожидали, что они приедут так рано.
+B: Are you [allowed to work|allowed working|allow to work](allow / work) from home? § Тебе разрешают работать из дома?
+W: The school doesn't allow [students to use|students using|students use](students / use) phones. § Школа не разрешает ученикам пользоваться телефонами.
+W: I [was made to wait|made to wait|was made wait](make / wait) for an hour. § Меня заставили ждать час.
+S: Father: Of course. And at school, [are they allowed to use|do they allow to use|are they allowed use](they / allow / use) tablets? § Отец: Конечно. А в школе им разрешают пользоваться планшетами?
+T: Visitors [are not allowed to touch|do not allow to touch|are not allowed touch](not / allow / touch) the paintings. § Посетителям нельзя трогать картины.
+T: Nobody expected [her to win|her winning|her win](her / win). § Никто не ожидал, что она победит.
+
+[56]
+@ Clearing out the flat before moving. Inna and her old friend Sergei find old things. | Разбор квартиры перед переездом. Инна и её старый друг Сергей находят старые вещи.
+why: remember / forget + -ing — помнить (забыть), что уже делал в прошлом.
+A: I remember [meeting|to meet|meet](meet) him at a wedding years ago. § Помню, как познакомился с ним на свадьбе много лет назад.
+A: I'll never forget [seeing|to see|see](see) the ocean for the first time. § Никогда не забуду, как впервые увидел океан.
+B: Do you remember [living|to live|live](live) in this street as kids? § Помнишь, как мы в детстве жили на этой улице?
+B: She doesn't remember [saying|to say|say](say) that. § Она не помнит, чтобы такое говорила.
+W: I remember [locking|to lock|lock](lock) the door — I'm sure. § Я помню, что запер дверь — точно.
+W: He'll never forget [winning|to win|win](win) his first race. § Он никогда не забудет свою первую победу в гонке.
+S: Inna: Look! I remember [buying|to buy|buy](buy) this lamp in Riga. § Инна: Смотри! Я помню, как покупала эту лампу в Риге.
+E: I don't remember [ordering|to order|order](order) this. § Не помню, чтобы я это заказывал.
+E: Do you remember [losing|to lose|lose](lose) your passport in Rome? § Помнишь, как ты потерял паспорт в Риме?
+why: remember / forget + to do — не забыть (забыть) сделать то, что нужно сделать.
+A: Remember [to take|taking|take](take) your keys. § Не забудь взять ключи.
+A: I forgot [to send|sending|send](send) the email. § Я забыл отправить письмо.
+B: Did you remember [to feed|feeding|feed](feed) the cat? § Ты не забыл покормить кошку?
+B: Don't forget [to turn|turning|turn](turn) off the oven. § Не забудь выключить духовку.
+W: Please remember [to sign|signing|sign](sign) the form. § Пожалуйста, не забудьте подписать форму.
+W: He forgot [to buy|buying|buy](buy) milk again. § Он опять забыл купить молоко.
+S: Sergei: Nice. Did you remember [to book|booking|book](book) the moving van? § Сергей: Мило. Ты не забыла заказать грузовик для переезда?
+E: I must remember [to call|calling|call](call) my mum tonight. § Мне нужно не забыть позвонить маме вечером.
+E: She forgot [to pay|paying|pay](pay) the electricity bill. § Она забыла оплатить счёт за свет.
+why: regret + -ing — жалею о том, что сделал; regret to + say/tell/inform — с сожалением сообщаю.
+A: I regret [selling|to sell|sell](sell) my old guitar. § Жалею, что продал свою старую гитару.
+A: We regret [to inform|informing|inform](inform) you that the flight is cancelled. § С сожалением сообщаем, что рейс отменён.
+B: Do you regret [moving|to move|move](move) to the city? § Ты жалеешь, что переехал в город?
+B: I regret [to say|saying|say](say) that we cannot accept your offer. § К сожалению, мы не можем принять ваше предложение.
+W: He regrets [quitting|to quit|quit](quit) university. § Он жалеет, что бросил университет.
+W: We regret [to tell|telling|tell](tell) you that the course is full. § К сожалению, вынуждены сообщить, что мест на курсе нет.
+S: Inna: Yes. Honestly, I don't regret [leaving|to leave|leave](leave) this place at all. § Инна: Да. Честно говоря, я совсем не жалею, что уезжаю отсюда.
+E: She regrets [not saying|not to say|not say](not / say) goodbye. § Она жалеет, что не попрощалась.
+E: I regret [lending|to lend|lend](lend) him money. § Жалею, что одолжил ему денег.
+T: I regret [not taking|not to take|not take](not / take) that job. § Жалею, что не согласился на ту работу.
+T: The company regrets [to announce|announcing|announce](announce) that the shop will close. § Компания с сожалением сообщает, что магазин закроется.
+why: go on + -ing — продолжать то же; go on + to do — затем перейти к чему-то новому.
+A: She went on [talking|to talk|talk](talk) even after the film started. § Она продолжала болтать даже когда начался фильм.
+A: After school he went on [to study|studying|study](study) medicine. § После школы он затем поступил на медицинский.
+B: We can't go on [living|to live|live](live) like this. § Мы не можем продолжать так жить.
+B: The speaker introduced herself and went on [to explain|explaining|explain](explain) the plan. § Докладчица представилась и затем перешла к объяснению плана.
+W: Don't stop. Go on [reading|to read|read](read). § Не останавливайся. Читай дальше.
+W: He started as a waiter and went on [to become|becoming|become](become) a famous chef. § Он начинал официантом, а потом стал известным поваром.
+S: Sergei: Well, go on [packing|to pack|pack](pack) — I'll get some boxes. § Сергей: Ну, продолжай собираться — я принесу коробки.
+T: The rain went on [falling|to fall|fall](fall) all night. § Дождь шёл всю ночь.
+T: She won the local race and went on [to win|winning|win](win) the national title. § Она выиграла местный забег, а потом и национальный титул.
+
+[57]
+@ A tired Monday. Vlad has a headache and his colleague Maya gives advice. | Тяжёлый понедельник. У Влада болит голова, коллега Майя даёт советы.
+why: try to do — стараться, прилагать усилие (может не получиться).
+A: I tried [to open|opening|open](open) the jar, but it was too tight. § Я пытался открыть банку, но крышка слишком тугая.
+A: Please try [to be|being|be](be) on time tomorrow. § Пожалуйста, постарайся завтра прийти вовремя.
+B: She tried [to call|calling|call](call) you, but your phone was off. § Она пыталась тебе дозвониться, но телефон был выключен.
+B: I'm trying [to concentrate|concentrating|concentrate](concentrate). § Я пытаюсь сосредоточиться.
+W: We tried [to find|finding|find](find) a parking space for an hour. § Мы час пытались найти место для парковки.
+W: Try [to relax|relaxing|relax](relax) before the exam. § Постарайся расслабиться перед экзаменом.
+S: Vlad: I tried [to sleep|sleeping|sleep](sleep) on the train, but it was too noisy. § Влад: Я пытался поспать в поезде, но было слишком шумно.
+E: He tried [to lift|lifting|lift](lift) the box, but it was too heavy. § Он попытался поднять коробку, но она была слишком тяжёлой.
+E: I'll try [to finish|finishing|finish](finish) it by Friday. § Постараюсь закончить к пятнице.
+why: try + -ing — попробовать сделать что-то как эксперимент: вдруг поможет.
+A: If you can't sleep, try [reading|to read|read](read) a boring book. § Если не можешь уснуть, попробуй почитать скучную книгу.
+A: The TV doesn't work. — Try [unplugging|to unplug|unplug](unplug) it. § Телевизор не работает. — Попробуй выдернуть его из розетки.
+B: Have you tried [adding|to add|add](add) more salt? § Ты не пробовал добавить больше соли?
+B: Try [using|to use|use](use) a different browser. § Попробуй другой браузер.
+W: If the door sticks, try [pushing|to push|push](push) harder. § Если дверь заедает, попробуй толкнуть сильнее.
+W: Try [turning|to turn|turn](turn) it off and on again. § Попробуй выключить и снова включить.
+S: Maya: Have you tried [drinking|to drink|drink](drink) some water? It usually helps me. § Майя: А ты пробовал выпить воды? Мне обычно помогает.
+E: Try [taking|to take|take](take) a short walk at lunch. § Попробуй немного прогуляться в обед.
+E: I tried [changing|to change|change](change) the battery, but it still doesn't work. § Я попробовал поменять батарейку, но всё равно не работает.
+why: need + -ing = это нужно сделать (пассивный смысл): The car needs washing.
+A: The car needs [washing|to wash|wash](wash). § Машину нужно помыть.
+A: The grass in the garden needs [cutting|to cut|cut](cut). § Траву в саду пора подстричь.
+B: The plants need [watering|to water|water](water) every day. § Цветы нужно поливать каждый день.
+B: This shirt needs [ironing|to iron|iron](iron). § Эту рубашку надо погладить.
+W: The windows need [cleaning|to clean|clean](clean). § Окна нужно помыть.
+W: The tyres need [checking|to check|check](check) before the trip. § Перед поездкой нужно проверить шины.
+S: Vlad: Thanks. And my chair needs [fixing|to fix|fix](fix) — maybe that's the problem. § Влад: Спасибо. И мой стул надо починить — может, в нём проблема.
+E: The fridge needs [defrosting|to defrost|defrost](defrost). § Холодильник нужно разморозить.
+E: That door needs [painting|to paint|paint](paint). § Эту дверь нужно покрасить.
+T: The kitchen needs [tidying|to tidy|tidy](tidy) before the guests come. § Кухню нужно прибрать до прихода гостей.
+T: The report needs [rewriting|to rewrite|rewrite](rewrite). § Отчёт нужно переписать.
+why: can't help + -ing — не могу удержаться; help (to) + глагол — помогать сделать.
+A: I couldn't help [laughing|to laugh|laugh](laugh) when he fell over. § Я не мог не рассмеяться, когда он упал.
+A: Can you help me [carry/to carry|carrying|carried](carry) these bags? § Поможешь мне донести эти сумки?
+B: She can't help [worrying|to worry|worry](worry) about her son. § Она не может не волноваться за сына.
+B: This app helps you [save/to save|saving|saved](save) money. § Это приложение помогает экономить деньги.
+W: I can't help [thinking|to think|think](think) about what she said. § Я не могу не думать о том, что она сказала.
+W: He helped me [move/to move|moving|moved](move) the sofa. § Он помог мне передвинуть диван.
+S: Maya: Maybe. I can't help [noticing|to notice|notice](notice) you're on your fourth coffee, though. § Майя: Может быть. Но я не могу не заметить, что у тебя уже четвёртый кофе.
+T: We couldn't help [smiling|to smile|smile](smile) at the kids. § Мы не могли не улыбнуться детям.
+T: Exercise helps you [sleep/to sleep|sleeping|slept](sleep) better. § Спорт помогает лучше спать.
+
+[58]
+@ Planning a weekend away. Katya and Misha discuss what they like. | Планы на выходные за городом. Катя и Миша обсуждают, что им нравится.
+why: like / love / hate / enjoy + -ing — то, что нравится вообще; с like/love/hate можно и to.
+A: I love [swimming/to swim|swim|swam](swim) in the sea. § Я обожаю плавать в море.
+A: He hates [getting/to get|get|got](get) up early. § Он терпеть не может рано вставать.
+B: Do you like [cooking/to cook|cook|cooked](cook)? § Ты любишь готовить?
+B: She can't stand [waiting|to wait|wait](wait) in queues. § Она терпеть не может стоять в очередях.
+W: My kids love [playing/to play|play|played](play) in the snow. § Мои дети обожают играть в снегу.
+W: I don't like [driving/to drive|drive|drove](drive) at night. § Я не люблю водить ночью.
+S: Katya: I love [walking/to walk|walk|walked](walk) in the forest in autumn. § Катя: Обожаю гулять в лесу осенью.
+E: I hate [being/to be|be|was](be) late. § Терпеть не могу опаздывать.
+E: Do you enjoy [travelling|to travel|travel](travel) alone? § Тебе нравится путешествовать одному?
+why: would like / would love / would hate + to — желание в конкретной ситуации, только to.
+A: I'd like [to book|booking|book](book) a table for two. § Я бы хотел забронировать столик на двоих.
+A: Would you like [to dance|dancing|dance](dance)? § Хочешь потанцевать?
+B: I'd love [to live|living|live](live) in Italy one day. § Я бы с удовольствием когда-нибудь пожил в Италии.
+B: I'd hate [to lose|losing|lose](lose) my job right now. § Мне бы очень не хотелось сейчас потерять работу.
+W: We'd like [to order|ordering|order](order) now, please. § Мы хотели бы сделать заказ.
+W: I'd love [to come|coming|come](come), but I'm busy. § Я бы с радостью пришёл, но я занят.
+S: Misha: I'd love [to stay|staying|stay](stay) in a little wooden house. § Миша: Я бы с удовольствием пожил в маленьком деревянном домике.
+E: I'd like [to speak|speaking|speak](speak) to the manager. § Я бы хотел поговорить с менеджером.
+E: Would you like [to see|seeing|see](see) the menu? § Хотите посмотреть меню?
+why: prefer + -ing (вообще) / would prefer + to (сейчас, в этой ситуации).
+A: I prefer [working|work|worked](work) in the morning. § Я предпочитаю работать по утрам.
+A: I'd prefer [to stay|staying|stay](stay) in tonight. § Сегодня я бы предпочёл остаться дома.
+B: She prefers [taking|take|took](take) the train. § Она предпочитает ездить на поезде.
+B: Would you prefer [to eat|eating|eat](eat) inside or outside? § Ты бы предпочёл поесть внутри или на улице?
+W: Most people prefer [shopping|shop|shopped](shop) online now. § Сейчас большинство предпочитает покупать онлайн.
+W: I'd prefer [to pay|paying|pay](pay) by card. § Я бы предпочёл заплатить картой.
+S: Katya: Me too. But I'd prefer [to go|going|go](go) somewhere without Wi-Fi. § Катя: Я тоже. Но я бы предпочла поехать туда, где нет вайфая.
+E: He prefers [cycling|cycle|cycled](cycle) to work. § Он предпочитает ездить на работу на велосипеде.
+E: I'd prefer [to sit|sitting|sit](sit) by the window. § Я бы предпочёл сесть у окна.
+T: I prefer [reading|read|readed](read) paper books. § Я предпочитаю бумажные книги.
+T: We'd prefer [to leave|leaving|leave](leave) early. § Мы бы предпочли выехать пораньше.
+why: would like to have + V3 — жаль, что не удалось: хотелось бы, но не получилось.
+A: I'd like [to have seen|to see|having seen](see) the fireworks, but I fell asleep. § Я бы хотел посмотреть салют, но уснул.
+A: We'd love [to have stayed|to stay|having stayed](stay) longer, but we had to work. § Мы бы с радостью остались подольше, но нам надо было работать.
+B: She would like [to have met|to meet|having met](meet) your parents. § Она бы хотела познакомиться с твоими родителями (но не получилось).
+B: I'd hate [to have missed|to miss|having missed](miss) that game. § Мне было бы очень обидно пропустить ту игру.
+W: I'd like [to have known|to know|having known](know) about it earlier. § Хотелось бы знать об этом раньше.
+W: They'd love [to have come|to come|having come](come) to your wedding. § Они очень хотели прийти на твою свадьбу.
+S: Misha: Good idea. I'd like [to have done|to do|having done](do) that last year too. § Миша: Хорошая мысль. Хотел бы я так сделать и в прошлом году.
+T: I'd like [to have said|to say|having said](say) goodbye to her. § Мне бы хотелось попрощаться с ней.
+T: He'd love [to have played|to play|having played](play) in the final. § Он бы очень хотел сыграть в финале.
+
+[59]
+@ Friday evening. Roma and Alina can't agree on what to do. | Вечер пятницы. Рома и Алина не могут решить, чем заняться.
+why: prefer A to B / prefer doing to doing — что нравится больше вообще; после prefer … to снова -ing.
+A: I prefer green tea [to|than|that] black tea. § Я предпочитаю зелёный чай чёрному.
+A: She prefers walking [to driving|than driving|to drive](drive). § Она предпочитает ходить пешком, а не ездить на машине.
+B: Most kids prefer summer [to|than|that] winter. § Большинство детей больше любят лето, чем зиму.
+B: I prefer working alone [to working|than working|to work](work) in a team. § Я предпочитаю работать один, а не в команде.
+W: He prefers football [to|than|that] tennis. § Он предпочитает футбол теннису.
+W: We prefer cooking at home [to eating|than eating|to eat](eat) out. § Мы предпочитаем готовить дома, а не есть в кафе.
+S: Alina: You know I prefer quiet evenings [to|than|that] loud parties. § Алина: Ты же знаешь, я предпочитаю тихие вечера шумным вечеринкам.
+E: I prefer the mountains [to|than|that] the beach. § Я предпочитаю горы пляжу.
+E: She prefers reading [to watching|than watching|to watch](watch) TV. § Она предпочитает чтение телевизору.
+why: would rather + глагол без to (than …) — «я бы лучше»: I'd rather stay at home.
+A: I'd rather [order|to order|ordering](order) a pizza tonight. § Я бы лучше заказал сегодня пиццу.
+A: I'd rather walk [than take|than to take|to take](take) the bus. § Я бы лучше пошёл пешком, чем на автобусе.
+B: Would you rather [have|to have|having](have) fish or chicken? § Ты бы что предпочёл: рыбу или курицу?
+B: We'd rather [not go|not to go|don't go](not / go) out in this rain. § Мы бы лучше не выходили в такой дождь.
+W: I'd rather [pay|to pay|paying](pay) now. § Я бы лучше заплатил сейчас.
+W: She'd rather work late [than come|than to come|to come](come) in on Saturday. § Она лучше задержится, чем выйдет в субботу.
+S: Roma: OK, but I'd rather [go|to go|going](go) out than sit at home again. § Рома: Ладно, но я бы лучше куда-нибудь сходил, чем опять сидеть дома.
+E: I'd rather [not talk|not to talk|don't talk](not / talk) about it. § Я бы лучше не говорил об этом.
+E: He'd rather [die|to die|dying](die) than say sorry. § Он скорее умрёт, чем извинится.
+why: would rather + кто-то + Past Simple — хочу, чтобы другой сделал (о настоящем/будущем).
+A: I'd rather you [didn't smoke|don't smoke|not smoke](not / smoke) in here. § Я бы предпочёл, чтобы ты здесь не курил.
+A: I'd rather you [came|come|will come](come) tomorrow. § Я бы предпочёл, чтобы ты пришёл завтра.
+B: She'd rather we [stayed|stay|will stay](stay) with her. § Она бы хотела, чтобы мы остановились у неё.
+B: Would you rather I [called|call|will call](call) you later? § Мне лучше перезвонить тебе позже?
+W: I'd rather he [told|tells|will tell](tell) me the truth. § Я бы предпочёл, чтобы он сказал мне правду.
+W: My mum would rather I [lived|live|will live](live) closer to her. § Мама хотела бы, чтобы я жил поближе к ней.
+S: Alina: Fine. But I'd rather we [went|go|will go](go) somewhere small. § Алина: Хорошо. Но я бы предпочла, чтобы мы пошли куда-нибудь в небольшое место.
+E: I'd rather you [didn't tell|don't tell|not tell](not / tell) anyone yet. § Я бы предпочёл, чтобы ты пока никому не говорил.
+E: He'd rather we [paid|pay|will pay](pay) in cash. § Он бы предпочёл, чтобы мы заплатили наличными.
+T: I'd rather you [didn't use|don't use|not use](not / use) my laptop. § Я бы предпочёл, чтобы ты не брал мой ноутбук.
+T: We'd rather you [arrived|arrive|will arrive](arrive) before seven. § Мы бы хотели, чтобы ты приехал до семи.
+why: prefer to do … rather than do — то же значение, что would rather, но с to.
+A: I'd prefer to cook [rather than order|rather than ordering|than order](order) pizza. § Я бы лучше приготовил сам, чем заказывать пиццу.
+A: She prefers to text [rather than call|rather than calling|than call](call). § Она предпочитает писать, а не звонить.
+B: We'd prefer to rent [rather than buy|rather than buying|than buy](buy) a flat right now. § Сейчас мы бы предпочли снимать квартиру, а не покупать.
+B: I prefer to fly [rather than drive|rather than driving|than drive](drive) long distances. § На дальние расстояния я предпочитаю летать, а не ехать на машине.
+W: He'd prefer to wait [rather than go|rather than going|than go](go) without you. § Он бы лучше подождал, чем ушёл без тебя.
+W: I prefer to read the news [rather than watch|rather than watching|than watch](watch) it. § Я предпочитаю читать новости, а не смотреть их.
+S: Roma: Deal. I'd prefer to try a new place [rather than go|rather than going|than go](go) to the same bar. § Рома: Договорились. Я бы лучше попробовал новое место, чем снова идти в тот же бар.
+T: I'd prefer to walk [rather than wait|rather than waiting|than wait](wait) for a taxi. § Я бы лучше прошёлся, чем ждать такси.
+T: They prefer to save [rather than spend|rather than spending|than spend](spend). § Они предпочитают копить, а не тратить.
+
+[60]
+@ Before a big presentation, Dina is nervous and her friend Boris supports her. | Перед важной презентацией Дина нервничает, а её друг Борис её поддерживает.
+why: После предлога — всегда -ing: interested in learning, good at drawing, tired of waiting.
+A: Are you interested in [joining|join|to join](join) our book club? § Тебе интересно вступить в наш книжный клуб?
+A: She's very good at [explaining|explain|to explain](explain) things. § Она очень хорошо умеет объяснять.
+B: I'm tired of [waiting|wait|to wait](wait) for him. § Я устал его ждать.
+B: He's worried about [losing|lose|to lose](lose) his job. § Он боится потерять работу.
+W: I'm bad at [remembering|remember|to remember](remember) names. § Я плохо запоминаю имена.
+W: Thanks for [inviting|invite|to invite](invite) us. § Спасибо, что пригласили нас.
+S: Dina: I'm terrible at [speaking|speak|to speak](speak) in front of people. § Дина: Я ужасно выступаю перед людьми.
+E: We're thinking about [buying|buy|to buy](buy) a bigger flat. § Мы думаем о покупке квартиры побольше.
+E: She's proud of [finishing|finish|to finish](finish) the marathon. § Она гордится, что пробежала марафон.
+why: before / after / since + -ing: «перед тем как / после того как».
+A: Charge your phone before [going|go|to go](go) out. § Заряди телефон перед выходом.
+A: After [finishing|finish|to finish](finish) school, he travelled for a year. § После школы он год путешествовал.
+B: Check the address before [leaving|leave|to leave](leave). § Проверь адрес перед выходом.
+B: After [living|live|to live](live) in Spain, she speaks Spanish well. § Пожив в Испании, она хорошо говорит по-испански.
+W: Think carefully before [making|make|to make](make) a decision. § Подумай хорошенько, прежде чем принять решение.
+W: After [watching|watch|to watch](watch) the news, I felt worse. § После новостей мне стало хуже.
+S: Boris: Just breathe slowly before [starting|start|to start](start). § Борис: Просто медленно подыши перед началом.
+E: I always read for a while before [going|go|to go](go) to sleep. § Я всегда немного читаю перед сном.
+E: After [paying|pay|to pay](pay), keep your receipt. § После оплаты сохраните чек.
+why: without + -ing — «не сделав»; instead of + -ing — «вместо того чтобы».
+A: He left without [saying|say|to say](say) goodbye. § Он ушёл не попрощавшись.
+A: Why don't you walk instead of [taking|take|to take](take) the car? § Почему бы тебе не пройтись пешком вместо того, чтобы брать машину?
+B: She signed the contract without [reading|read|to read](read) it. § Она подписала договор, не прочитав его.
+B: Let's cook at home instead of [going|go|to go](go) out. § Давай приготовим дома вместо того, чтобы идти куда-то.
+W: You can't learn a language without [making|make|to make](make) mistakes. § Нельзя выучить язык, не делая ошибок.
+W: I had tea instead of [having|have|to have](have) coffee. § Я выпил чай вместо кофе.
+S: Dina: I'm afraid I'll freeze without [looking|look|to look](look) at my notes. § Дина: Боюсь, что застыну, если не буду смотреть в заметки.
+E: He crossed the road without [looking|look|to look](look). § Он перешёл дорогу, не посмотрев по сторонам.
+E: Instead of [complaining|complain|to complain](complain), do something about it. § Вместо того чтобы жаловаться, сделай что-нибудь.
+T: She passed the test without [studying|study|to study](study). § Она сдала тест, не готовясь.
+T: Instead of [watching|watch|to watch](watch) TV, let's play a game. § Вместо телевизора давай поиграем.
+why: look forward to + -ing — to здесь предлог, поэтому дальше -ing: I look forward to seeing you.
+A: I'm looking forward to [seeing|see|to see](see) you on Saturday. § Жду не дождусь встречи с тобой в субботу.
+A: We look forward to [hearing|hear|to hear](hear) from you. § Ждём вашего ответа.
+B: The kids are looking forward to [going|go|to go](go) to the zoo. § Дети с нетерпением ждут похода в зоопарк.
+B: I'm not looking forward to [working|work|to work](work) on Saturday. § Мне совсем не хочется работать в субботу.
+W: She's looking forward to [starting|start|to start](start) her new job. § Она с нетерпением ждёт начала новой работы.
+W: I look forward to [meeting|meet|to meet](meet) you in person. § С нетерпением жду личной встречи.
+S: Boris: You'll be fine. And I'm looking forward to [celebrating|celebrate|to celebrate](celebrate) with you afterwards. § Борис: Всё будет хорошо. А я жду не дождусь, когда мы потом отметим.
+T: I'm really looking forward to [having|have|to have](have) a holiday. § Я очень жду отпуска.
+T: They're looking forward to [moving|move|to move](move) into their new home. § Они с нетерпением ждут переезда в новый дом.
+
+[61]
+@ Six months after moving from Novosibirsk to Lisbon, Gleb talks to his mother on video. | Через полгода после переезда из Новосибирска в Лиссабон Глеб говорит с мамой по видео.
+why: be used to + -ing / существительное — «привык, для меня это нормально».
+A: I'm used to [working|work|worked](work) with people from other countries. § Я привык работать с людьми из других стран.
+A: She's used to [living|live|lived](live) alone. § Она привыкла жить одна.
+B: We're [used to|use to|used] the noise from the street now. § Мы уже привыкли к шуму с улицы.
+B: He isn't used to [driving|drive|drove](drive) on the left. § Он не привык водить по левой стороне.
+W: I'm used to [getting|get|got](get) up at six. § Я привык вставать в шесть.
+W: Are you used to [eating|eat|ate](eat) so late? § Ты привык есть так поздно?
+S: Gleb: I'm used to [having|have|had](have) dinner at ten now, like the locals. § Глеб: Я уже привык ужинать в десять, как местные.
+E: My cat is used to [travelling|travel|travelled](travel) in a car. § Моя кошка привыкла ездить в машине.
+E: They aren't used to [speaking|speak|spoke](speak) English at work. § Они не привыкли говорить по-английски на работе.
+why: get used to + -ing — «привыкать» (процесс): It took me a month to get used to it.
+A: It took me weeks to get used to [wearing|wear|wore](wear) glasses. § Мне понадобились недели, чтобы привыкнуть к очкам.
+A: You'll soon get used to [working|work|worked](work) from home. § Ты скоро привыкнешь работать из дома.
+B: I can't get used to [sleeping|sleep|slept](sleep) in a new bed. § Не могу привыкнуть спать на новой кровати.
+B: She's getting used to [living|live|lived](live) in a big city. § Она привыкает к жизни в большом городе.
+W: Did you get used to [cycling|cycle|cycled](cycle) in traffic? § Ты привык ездить на велосипеде в потоке машин?
+W: We never got used to [having|have|had](have) a dog. § Мы так и не привыкли к собаке.
+S: Mum: And have you got used to [speaking|speak|spoke](speak) Portuguese all day? § Мама: А ты привык весь день говорить по-португальски?
+E: It's hard to get used to [losing|lose|lost](lose) an hour in spring. § Трудно привыкнуть к переводу часов весной.
+E: I'm slowly getting used to [cooking|cook|cooked](cook) for myself. § Я понемногу привыкаю готовить для себя.
+why: used to + глагол (без be) — «раньше делал, теперь нет»; не путать с be used to + -ing.
+A: I [used to play|was used to play|used to playing](play) the violin as a child. § В детстве я играл на скрипке.
+A: There [used to be|was used to be|used to being](be) a cinema here. § Раньше здесь был кинотеатр.
+B: We [used to live|were used to live|used to living](live) in a tiny flat. § Раньше мы жили в крошечной квартире.
+B: He [used to smoke|was used to smoke|used to smoking](smoke), but he stopped. § Раньше он курил, но бросил.
+W: She [used to work|was used to work|used to working](work) in a bank. § Раньше она работала в банке.
+W: I [used to hate|was used to hate|used to hating](hate) olives. § Раньше я терпеть не мог оливки.
+S: Gleb: Not yet. I [used to think|was used to think|used to thinking](think) it was easy. § Глеб: Пока нет. Раньше я думал, что это легко.
+E: My grandma [used to knit|was used to knit|used to knitting](knit) all our scarves. § Бабушка раньше вязала нам все шарфы.
+E: They [used to go|were used to go|used to going](go) camping every summer. § Раньше они каждое лето ходили в походы.
+T: I [used to drink|was used to drink|used to drinking](drink) a lot of coffee. § Раньше я пил много кофе.
+T: This building [used to be|was used to be|used to being](be) a factory. § Раньше в этом здании был завод.
+why: be used to (существительное) в прошедшем и отрицании: wasn't used to the heat.
+A: At first I [wasn't used to|didn't use to|wasn't use to] the heat. § Сначала я не привык к жаре.
+A: The children [were used to|used to|were use to] the long journey. § Дети привыкли к долгой дороге.
+B: I [wasn't used to|didn't use to|wasn't use to] such small portions. § Я не привык к таким маленьким порциям.
+B: She [was used to|used to|was use to] the cold after a few winters. § Через несколько зим она привыкла к холоду.
+W: We [weren't used to|didn't use to|weren't use to] the time difference. § Мы не привыкли к разнице во времени.
+W: He [was used to|used to|was use to] criticism. § Он привык к критике.
+S: Mum: Well, you [weren't used to|didn't use to|weren't use to] the sun either, and look at you now. § Мама: Ну, к солнцу ты тоже не привык, а посмотри на себя сейчас.
+T: I [wasn't used to|didn't use to|wasn't use to] the food at first. § Сначала я не привык к еде.
+T: They [were used to|used to|were use to] hard work. § Они привыкли к тяжёлой работе.

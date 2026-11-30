@@ -269,3 +269,228 @@ W: Nobody [said|told|told to] anything about a fee. § Никто ничего �
 S: Husband: Well, nobody [told|said|said to] me anything. § Муж: Ну, мне никто ничего не сказал.
 T: Did she [say|tell|tell to] why she was late? § Она сказала, почему опоздала?
 T: He [told|said|said to] us a funny story about his dog. § Он рассказал нам смешную историю про свою собаку.
+
+[48]
+@ At a family dinner, Olga passes on messages from relatives. | За семейным ужином Ольга передаёт новости от родственников.
+why: Если сказанное всё ещё правда, время можно не сдвигать: He said he likes jazz (и сейчас любит).
+A: Ben said he [works/worked|is work|working](work) in a bank — he still does. § Бен сказал, что работает в банке — и до сих пор там.
+A: She told me she [lives/lived|is live|living](live) near the park. § Она сказала мне, что живёт рядом с парком.
+B: He said the shop [opens/opened|is open at|opening](open) at nine every day. § Он сказал, что магазин открывается в девять каждый день.
+B: My doctor said coffee [is/was|be|being](be) fine in small amounts. § Мой врач сказал, что кофе в небольших количествах — это нормально.
+W: Lucy said she [has/had|have|having](have) two cats. § Люси сказала, что у неё две кошки.
+W: The guide said the castle [is/was|be|being](be) 800 years old. § Гид сказал, что замку 800 лет.
+S: Olga: Aunt Rita said she [is/was|be|being](be) still looking for a flat. § Ольга: Тётя Рита сказала, что всё ещё ищет квартиру.
+E: Tom said he [likes/liked|like|liking](like) spicy food. § Том сказал, что любит острую еду.
+E: She said the museum [is/was|be|being](be) free on Sundays. § Она сказала, что по воскресеньям музей бесплатный.
+why: tell / ask somebody to do — передаём просьбу или указание: told me to wait.
+A: The nurse told me [to wait|wait|that wait](wait) in the corridor. § Медсестра сказала мне подождать в коридоре.
+A: I asked him [to help|help|helping](help) me with my CV. § Я попросил его помочь мне с резюме.
+B: My boss asked me [to send|send|sending](send) the report by Friday. § Начальник попросил меня отправить отчёт к пятнице.
+B: She told the kids [to put|put|putting](put) their shoes on. § Она велела детям надеть обувь.
+W: The teacher told us [to read|read|reading](read) chapter five. § Учитель сказал нам прочитать пятую главу.
+W: Mum asked me [to buy|buy|buying](buy) some milk on the way home. § Мама попросила меня купить молока по дороге домой.
+S: Olga: And Grandpa asked me [to bring|bring|bringing](bring) him some books next time. § Ольга: А дедушка попросил в следующий раз привезти ему книги.
+E: He asked me [to call|call|calling](call) him back. § Он попросил меня перезвонить ему.
+E: The driver told everyone [to sit|sit|sitting](sit) down. § Водитель велел всем сесть.
+why: tell / ask somebody not to do — отрицательная просьба: not ставим перед to.
+A: She told me [not to worry|to not worry|don't worry](not / worry) about the money. § Она сказала мне не переживать из-за денег.
+A: The guard asked us [not to take|to not take|don't take](not / take) photos. § Охранник попросил нас не фотографировать.
+B: I told him [not to be|to not be|don't be](not / be) late. § Я сказал ему не опаздывать.
+B: They asked us [not to make|to not make|don't make](not / make) noise after ten. § Нас попросили не шуметь после десяти.
+W: The doctor told me [not to eat|to not eat|don't eat](not / eat) before the test. § Врач сказал мне не есть перед анализом.
+W: My sister asked me [not to tell|to not tell|don't tell](not / tell) anyone. § Сестра попросила меня никому не рассказывать.
+S: Dad: Did your cousin ask you [not to mention|to not mention|don't mention](not / mention) the wedding? § Папа: Твой двоюродный брат просил не упоминать свадьбу?
+E: Mum told us [not to open|to not open|don't open](not / open) the door to strangers. § Мама велела нам не открывать дверь незнакомцам.
+E: He asked me [not to park|to not park|don't park](not / park) in front of his garage. § Он попросил меня не парковаться перед его гаражом.
+T: The coach told the players [not to give|to not give|don't give](not / give) up. § Тренер сказал игрокам не сдаваться.
+T: I asked her [not to call|to not call|don't call](not / call) me at work. § Я попросил её не звонить мне на работу.
+why: said — без «кому»; told — с «кому»: said (that) …, told me (that) …
+A: He [said|told|told to] he'd be home late. § Он сказал, что придёт домой поздно.
+A: She [told|said|said to] her parents the news. § Она рассказала родителям новость.
+B: What did you [say|tell|tell to] to him? § Что ты ему сказал?
+B: I [told|said|said to] you so! § Я же тебе говорил!
+W: They [said|told|told to] the hotel was full. § Они сказали, что отель занят.
+W: Can you [tell|say|say to] me what happened? § Можешь рассказать мне, что случилось?
+S: Olga: No, he only [said|told|told to] it was a small party. § Ольга: Нет, он только сказал, что праздник будет небольшой.
+T: She [told|said|said to] us she was pregnant. § Она сказала нам, что беременна.
+T: Nobody [said|told|told to] a word. § Никто не сказал ни слова.
+
+[49]
+@ A job interview. Elena asks a candidate, Ivan, some questions. | Собеседование. Елена задаёт кандидату Ивану вопросы.
+why: Вопрос в Present Simple: (вопр. слово) + do/does + подлежащее + глагол без окончания.
+A: Where [do you live|you live|do you lives](you / live) now? § Где ты сейчас живёшь?
+A: What time [does the shop open|the shop opens|does the shop opens](the shop / open)? § Во сколько открывается магазин?
+B: How often [do you go|you go|do you goes](you / go) to the gym? § Как часто ты ходишь в спортзал?
+B: What [does your sister do|your sister does|does your sister does](your sister / do)? § Чем занимается твоя сестра?
+W: How much [does this jacket cost|this jacket costs|does this jacket costs](this jacket / cost)? § Сколько стоит эта куртка?
+W: Why [do you need|you need|do you needs](you / need) a new phone? § Зачем тебе новый телефон?
+S: Elena: So, why [do you want|you want|do you wants](you / want) to work with us? § Елена: Итак, почему вы хотите работать у нас?
+E: Where [does he work|he works|does he works](he / work)? § Где он работает?
+E: How [do you get|you get|do you gets](you / get) to work? § Как ты добираешься до работы?
+why: Вопрос в Past Simple: did + подлежащее + глагол в начальной форме.
+A: When [did you start|you started|did you started](you / start) learning English? § Когда ты начал учить английский?
+A: Where [did they go|they went|did they went](they / go) on holiday? § Куда они ездили в отпуск?
+B: Why [did she leave|she left|did she left](she / leave) her last job? § Почему она ушла с прошлой работы?
+B: What [did you have|you had|did you had](you / have) for lunch? § Что ты ел на обед?
+W: How long [did the flight take|the flight took|did the flight took](the flight / take)? § Сколько длился перелёт?
+W: Who [did you meet|you met|did you met](you / meet) at the party? § Кого ты встретил на вечеринке?
+S: Elena: And why [did you leave|you left|did you left](you / leave) your last company? § Елена: А почему вы ушли из прошлой компании?
+E: What [did he say|he said|did he said](he / say)? § Что он сказал?
+E: When [did you move|you moved|did you moved](you / move) here? § Когда ты сюда переехал?
+why: Если who / what — подлежащее, do/did не нужны: Who called you? What happened?
+A: Who [told|did tell|told to] you about this job? § Кто рассказал тебе об этой работе?
+A: What [happened|did happen|happens to] at the meeting? § Что случилось на совещании?
+B: Who [lives|does live|live] in the flat upstairs? § Кто живёт в квартире наверху?
+B: Which bus [goes|does go|go] to the airport? § Какой автобус идёт в аэропорт?
+W: Who [broke|did break|broken] the window? § Кто разбил окно?
+W: What [makes|does make|make] you happy? § Что делает тебя счастливым?
+S: Ivan: Well, the project ended. Then a friend [told|did tell|told to] me about your team. § Иван: Ну, проект закончился. Потом друг рассказал мне о вашей команде.
+E: Who [cooked|did cook|cook] this soup? It's delicious. § Кто сварил этот суп? Очень вкусно.
+E: What [caused|did cause|cause] the delay? § Что вызвало задержку?
+T: Who [won|did win|win] the match last night? § Кто вчера выиграл матч?
+T: How many people [came|did come|come] to the meeting? § Сколько человек пришло на встречу?
+why: Предлог в вопросе обычно стоит в конце: Who are you talking to? What is it about?
+A: Who [are you waiting for|are you waiting|for are you waiting](you / wait / for)? § Кого ты ждёшь?
+A: What [are you looking at|are you looking|at are you looking](you / look / at)? § На что ты смотришь?
+B: Where [are you from|are you|from are you](you / be / from)? § Откуда ты?
+B: What [is the book about|is the book|about is the book](the book / be / about)? § О чём эта книга?
+W: Who [did you go with|did you go|with did you go](you / go / with)? § С кем ты ходил?
+W: What [are you thinking about|are you thinking|about are you thinking](you / think / about)? § О чём ты думаешь?
+S: Elena: Great. And who [did you work with|did you work|with did you work](you / work / with) there? § Елена: Отлично. А с кем вы там работали?
+T: Who [does this bag belong to|does this bag belong|to does this bag belong](this bag / belong / to)? § Чья это сумка?
+T: Which hotel [are you staying at|are you staying|at are you staying](you / stay / at)? § В каком отеле ты остановился?
+
+[50]
+@ A tourist, Clara, is lost in Prague and asks people for help. | Туристка Клара заблудилась в Праге и спрашивает у прохожих дорогу.
+why: Do you know / Can you tell me + где/что… — дальше прямой порядок слов, без do/does.
+A: Do you know where [the station is|is the station|does the station is](the station / be)? § Вы не знаете, где вокзал?
+A: Can you tell me what time [the museum opens|does the museum open|the museum does open](the museum / open)? § Не подскажете, во сколько открывается музей?
+B: Do you know how much [this ticket costs|does this ticket cost|this ticket does cost](this ticket / cost)? § Вы не знаете, сколько стоит этот билет?
+B: I don't know where [he lives|does he live|he does live](he / live). § Я не знаю, где он живёт.
+W: Could you tell me where [the toilets are|are the toilets|do the toilets are](the toilets / be)? § Не подскажете, где туалет?
+W: Do you know what [she wants|does she want|she does want](she / want) for her birthday? § Ты не знаешь, что она хочет на день рождения?
+S: Clara: Excuse me, do you know where [the old town is|is the old town|does the old town is](the old town / be)? § Клара: Извините, вы не знаете, где старый город?
+E: Can you tell me how [this machine works|does this machine work|this machine does work](this machine / work)? § Не подскажете, как работает этот автомат?
+E: I wonder why [the bus is|is the bus|does the bus is](the bus / be) so late. § Интересно, почему автобус так опаздывает.
+why: Косвенный вопрос в прошлом: He asked me where I lived — прямой порядок и сдвиг времени.
+A: She asked me where [I worked|did I work|I did work](I / work). § Она спросила меня, где я работаю.
+A: He asked us how long [we had been|had we been|we were being](we / be) in the city. § Он спросил нас, сколько мы уже в городе.
+B: They asked me what [I wanted|did I want|I did want](I / want) to drink. § Они спросили меня, что я хочу выпить.
+B: The officer asked where [we were going|were we going|we did go](we / go). § Полицейский спросил, куда мы едем.
+W: My friend asked me why [I was|was I|I did be](I / be) so quiet. § Друг спросил меня, почему я такой тихий.
+W: She asked how much [the room cost|did the room cost|the room did cost](the room / cost). § Она спросила, сколько стоит номер.
+S: Man: Sorry, a woman just asked me where [the bridge was|was the bridge|the bridge did be](the bridge / be) — I'm new here too. § Мужчина: Простите, меня только что спрашивали, где мост — я тоже здесь недавно.
+E: He asked me what time [it was|was it|it did be](it / be). § Он спросил меня, который час.
+E: They asked where [we had parked|had we parked|we did park](we / park). § Они спросили, где мы припарковались.
+why: Если вопросительного слова нет, в косвенном вопросе нужен if или whether.
+A: Do you know [if/whether|that|does] the shop is open today? § Вы не знаете, открыт ли сегодня магазин?
+A: She asked me [if/whether|that|did] I had a pen. § Она спросила меня, есть ли у меня ручка.
+B: I'm not sure [if/whether|that|is] he's coming. § Я не уверен, придёт ли он.
+B: Can you check [if/whether|that|does] the train is on time? § Можешь проверить, вовремя ли поезд?
+W: He asked [if/whether|that|did] we needed any help. § Он спросил, не нужна ли нам помощь.
+W: I don't know [if/whether|that|does] they take cards. § Не знаю, принимают ли они карты.
+S: Clara: Could you tell me [if/whether|that|is] it's far from here? § Клара: Не подскажете, это далеко отсюда?
+E: Ask the waiter [if/whether|that|does] the fish is fresh. § Спроси официанта, свежая ли рыба.
+E: I wonder [if/whether|that|is] she remembers me. § Интересно, помнит ли она меня.
+T: Do you know [if/whether|that|does] there's a pharmacy nearby? § Вы не знаете, есть ли поблизости аптека?
+T: He asked me [if/whether|that|did] I could drive. § Он спросил меня, умею ли я водить.
+why: Can you tell me / I'd like to know + вопросительное слово + прямой порядок — вежливый вопрос.
+A: Could you tell me how [I can get|can I get|I can to get](I / can / get) to the airport? § Не подскажете, как добраться до аэропорта?
+A: I'd like to know when [the course starts|does the course start|the course does start](the course / start). § Я хотел бы узнать, когда начинается курс.
+B: Can you tell me which platform [the train leaves|does the train leave|the train does leave](the train / leave) from? § Не подскажете, с какой платформы уходит поезд?
+B: Have you any idea how long [it takes|does it take|it does take](it / take) by bus? § Не знаете, сколько это занимает на автобусе?
+W: Do you remember what [her name is|is her name|does her name is](her name / be)? § Ты помнишь, как её зовут?
+W: I'd like to know why [the price has changed|has the price changed|the price has change](the price / change). § Я бы хотел знать, почему изменилась цена.
+S: Woman: Yes. Do you know which tram [goes|does go|go] there? Number 22. § Женщина: Да. Знаете, какой трамвай туда идёт? Двадцать второй.
+T: Could you tell me where [I can buy|can I buy|I can to buy](I / can / buy) a SIM card? § Не подскажете, где можно купить сим-карту?
+T: Do you know how far [the beach is|is the beach|does the beach is](the beach / be)? § Вы не знаете, далеко ли пляж?
+
+[51]
+@ Two new colleagues, Ali and Dasha, get to know each other at lunch. | Двое новых коллег, Али и Даша, знакомятся за обедом.
+why: So + вспомогательный глагол + I — «я тоже» после утвердительного предложения.
+A: I love Thai food. — [So do I|So I do|So am I]. § Обожаю тайскую еду. — Я тоже.
+A: I'm a bit tired today. — [So am I|So I am|So do I]. § Я сегодня немного устал. — Я тоже.
+B: We went to Turkey last summer. — [So did we|So we did|So were we]. § Прошлым летом мы ездили в Турцию. — Мы тоже.
+B: I've been here for a year. — [So have I|So I have|So did I]. § Я здесь уже год. — Я тоже.
+W: I can play the guitar. — [So can I|So I can|So do I]. § Я умею играть на гитаре. — Я тоже.
+W: My son was born in May. — [So was mine|So mine was|So did mine]. § Мой сын родился в мае. — Мой тоже.
+S: Dasha: I started here in March. — Ali: Really? [So did I|So I did|So was I]! § Даша: Я начала работать здесь в марте. — Али: Правда? Я тоже!
+E: I'd love a coffee. — [So would I|So I would|So do I]. § Я бы с удовольствием выпил кофе. — Я тоже.
+E: She's from Kazan. — [So is he|So he is|So does he]. § Она из Казани. — Он тоже.
+why: Neither / Nor + вспомогательный глагол + I — «я тоже не» после отрицания.
+A: I don't like crowded beaches. — [Neither do I|Neither I do|Neither am I]. § Не люблю пляжи, где много народу. — Я тоже.
+A: I can't swim very well. — [Neither can I|Neither I can|Neither do I]. § Я не очень хорошо плаваю. — Я тоже.
+B: I haven't seen the new Bond film. — [Neither have I|Neither I have|Neither did I]. § Я не видел новый фильм про Бонда. — Я тоже.
+B: I wasn't at the meeting. — [Nor was I|Nor I was|Nor did I]. § Я не был на совещании. — Я тоже.
+W: I didn't sleep well. — [Neither did I|Neither I did|Neither was I]. § Я плохо спал. — Я тоже.
+W: I'm not hungry. — [Neither am I|Neither I am|Neither do I]. § Я не голоден. — Я тоже.
+S: Dasha: I don't really like the canteen. — Ali: [Neither do I|Neither I do|Neither am I]. § Даша: Мне не очень нравится столовая. — Али: Мне тоже.
+E: I won't be at the party. — [Neither will I|Neither I will|Neither do I]. § Меня не будет на вечеринке. — Меня тоже.
+E: We don't have a car. — [Nor do we|Nor we do|Nor are we]. § У нас нет машины. — У нас тоже.
+why: Короткие ответные вопросы (Do you? Have you?) показывают интерес: «Правда?»
+A: I've just got engaged! — [Have you|Did you|Are you]? Congratulations! § Я только что обручился! — Правда? Поздравляю!
+A: I live next to the stadium. — [Do you|Are you|Did you]? Isn't it noisy? § Я живу рядом со стадионом. — Да? Там не шумно?
+B: She speaks five languages. — [Does she|Is she|Did she]? That's amazing. § Она говорит на пяти языках. — Правда? Потрясающе.
+B: We were in Lisbon last week. — [Were you|Did you|Was you]? So were we! § Мы на прошлой неделе были в Лиссабоне. — Правда? Мы тоже!
+W: I can't drive. — [Can't you|Don't you|Can you]? I'll give you a lift. § Я не вожу машину. — Да? Я тебя подвезу.
+W: Tom has moved to Canada. — [Has he|Did he|Is he]? When? § Том переехал в Канаду. — Да? Когда?
+S: Ali: I've got three brothers. — Dasha: [Have you|Did you|Are you]? I'm an only child. § Али: У меня три брата. — Даша: Правда? А я единственный ребёнок.
+E: I didn't get the email. — [Didn't you|Don't you|Did you]? I'll send it again. § Я не получил письмо. — Да? Я отправлю ещё раз.
+E: It's my birthday today. — [Is it|Does it|Was it]? Happy birthday! § У меня сегодня день рождения. — Правда? С днём рождения!
+T: I've never been abroad. — [Haven't you|Didn't you|Have you]? We should change that. § Я ни разу не был за границей. — Правда? Это надо исправить.
+T: He works at night. — [Does he|Is he|Did he]? That must be hard. § Он работает по ночам. — Да? Наверное, тяжело.
+why: I think so / I hope so / I'm afraid not / I don't think so — короткий ответ без повторения всей фразы.
+A: Is the meeting going to run late? — I [hope not|don't hope so|hope no]. § Совещание затянется? — Надеюсь, нет.
+A: Will the shop be open? — I [think so|think it|think yes]. § Магазин будет открыт? — Думаю, да.
+B: Is there any cake left? — I'm [afraid not|afraid no|afraid don't]. § Торт ещё остался? — Боюсь, что нет.
+B: Will Masha come? — I [don't think so|think not so|don't think it](not / think). § Маша придёт? — Думаю, нет.
+W: Did we win? — I [suppose so|suppose it|suppose yes]. § Мы выиграли? — Похоже на то.
+W: Is the train on time? — I [hope so|hope it|hope yes]. § Поезд придёт вовремя? — Надеюсь.
+S: Ali: Is the boss coming to lunch with us? — Dasha: I [don't think so|think not so|don't think it](not / think). § Али: Начальник пойдёт с нами обедать? — Даша: Думаю, нет.
+T: Is she still angry? — I [expect so|expect it|expect yes]. § Она всё ещё злится? — Наверное, да.
+T: Can you come tomorrow? — I'm [afraid not|afraid no|afraid don't]. § Сможешь прийти завтра? — Боюсь, что нет.
+
+[52]
+@ Neighbours Pete and Nadia chat on the stairs. | Соседи Пит и Надя болтают на лестнице.
+why: Утверждение → отрицательный хвостик: It's cold, isn't it? — вспомогательный глагол из предложения.
+A: It's freezing today, [isn't it|is it|doesn't it]? § Сегодня морозно, правда?
+A: You've met my sister, [haven't you|have you|didn't you]? § Ты ведь знаком с моей сестрой?
+B: She works with your brother, [doesn't she|isn't she|does she]? § Она ведь работает с твоим братом?
+B: They were at the party, [weren't they|wasn't they|didn't they]? § Они ведь были на вечеринке?
+W: You'll be back by six, [won't you|will you|don't you]? § Ты ведь вернёшься к шести?
+W: The film was good, [wasn't it|was it|didn't it]? § Фильм был хороший, правда?
+S: Nadia: The new lift is great, [isn't it|is it|doesn't it]? § Надя: Новый лифт классный, правда?
+E: You can swim, [can't you|can you|don't you]? § Ты ведь умеешь плавать?
+E: He lives on the fifth floor, [doesn't he|isn't he|does he]? § Он ведь живёт на пятом этаже?
+why: Отрицание → положительный хвостик: You don't smoke, do you?
+A: You don't eat fish, [do you|don't you|are you]? § Ты ведь не ешь рыбу?
+A: It isn't far, [is it|isn't it|does it]? § Это ведь недалеко?
+B: You haven't seen my keys, [have you|haven't you|did you]? § Ты не видел мои ключи?
+B: She didn't call, [did she|didn't she|was she]? § Она ведь не звонила?
+W: They can't come, [can they|can't they|do they]? § Они ведь не смогут прийти?
+W: You won't tell anyone, [will you|won't you|do you]? § Ты ведь никому не скажешь?
+S: Pete: It wasn't working last week, [was it|wasn't it|did it]? § Пит: На прошлой неделе он же не работал?
+E: We aren't late, [are we|aren't we|do we]? § Мы ведь не опоздали?
+E: He doesn't know, [does he|doesn't he|is he]? § Он ведь не знает?
+why: Особые хвостики: I'm …, aren't I? / Let's …, shall we? / просьба …, will you?
+A: I'm on the list, [aren't I|am I not|isn't it]? § Я ведь есть в списке?
+A: Let's order pizza, [shall we|will we|don't we]? § Давай закажем пиццу?
+B: Close the window, [will you|do you|don't you]? § Закрой окно, ладно?
+B: I'm next, [aren't I|am I not|isn't it]? § Я следующий, да?
+W: Let's take a break, [shall we|will we|don't we]? § Давай сделаем перерыв?
+W: Pass me that box, [will you|do you|don't you]? § Передай мне ту коробку, ладно?
+S: Nadia: Yes. Let's ask the manager to keep it that way, [shall we|will we|don't we]? § Надя: Ага. Давай попросим управляющего, чтобы так и осталось?
+E: I'm right about this, [aren't I|am I not|isn't it]? § Я ведь прав?
+E: Let's go for a walk by the river, [shall we|will we|don't we]? § Давай прогуляемся вдоль реки?
+T: Don't be late, [will you|do you|don't you]? § Не опаздывай, ладно?
+T: Let's meet at seven, [shall we|will we|don't we]? § Давай встретимся в семь?
+why: Хвостик с there и с never / nobody: There's …, isn't there? Nobody …, did they?
+A: There's a bank near here, [isn't there|isn't it|is there]? § Здесь ведь где-то рядом банк?
+A: Nobody called, [did they|didn't they|did he]? § Никто ведь не звонил?
+B: You never listen, [do you|don't you|did you]? § Ты никогда не слушаешь, да?
+B: There weren't many people, [were there|weren't there|were they]? § Людей было немного, да?
+W: Nothing happened, [did it|didn't it|was it]? § Ничего ведь не случилось?
+W: There's no milk left, [is there|isn't there|is it]? § Молока ведь не осталось?
+S: Pete: Sure. There's a meeting next week, [isn't there|isn't it|is there]? § Пит: Конечно. Ведь на следующей неделе собрание?
+T: Everybody was there, [weren't they|wasn't he|were they]? § Все ведь там были?
+T: She never complains, [does she|doesn't she|did she]? § Она никогда не жалуется, да?

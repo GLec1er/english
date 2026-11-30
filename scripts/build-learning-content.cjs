@@ -64,7 +64,7 @@ const hint=s=>{const answer=s.match(/\[([^\]]+)\]/)[1].split('|')[0].split('/')[
  const words=answer.split(' ').filter(w=>!['to','been','being','would','will','can','could','must','may','might','should','the','a','an','more','most'].includes(w)).map(w=>baseWords[w]||w).sort((a,b)=>a.localeCompare(b));
  return words.join(' ');
 };
-const hintOf=x=>x.hint!=null?x.hint:hint(x.raw);
+const hintOf=x=>x.hint!=null?x.hint:'';
 const substitute=(row,idx)=>({raw:row.raw.replaceAll('@',domains[row.domain][0][idx]),ru:row.ru.replaceAll('@',(row.ru.includes(': @')&&nominative[row.domain]?nominative[row.domain]:domains[row.domain][1])[idx])});
 function authoredPack(n,a,u){
  const banks={};
