@@ -186,3 +186,21 @@ test('since the speaking plan Murphy lessons open on Mon/Wed/Fri only, older wee
  assert.equal(C.planAfter(c,'2026-11-30').kind,'speak');
  assert.equal(C.planAfter(c,'2026-12-01').kind,'unit');
 });
+test('a postponed Murphy day keeps the same unit for the next lesson day',()=>{
+ let c=C.normalize({since:'2026-10-12',startUnit:40,closed:{'2026-11-27':40}});
+ assert.equal(C.canPostpone(c,'2026-11-30','2026-11-30'),true);
+ assert.equal(C.canPostpone(c,'2026-11-27','2026-11-30'),false,'a past or closed day cannot be postponed');
+ assert.equal(C.canPostpone(c,'2026-12-01','2026-11-30'),false,'Tuesday has no Murphy lesson');
+ c=C.postpone(c,'2026-11-30',true,'2026-11-30');
+ assert.equal(c.postponed['2026-11-30'],41);
+ assert.equal(C.access(c,'2026-11-30',41).reason,'postponed');
+ assert.deepEqual(C.close(c,'2026-11-30',41,true,41),c,'a postponed day cannot close a unit');
+ assert.equal(C.next(c,'2026-12-02'),41,'Wednesday gets the same unit');
+ assert.equal(C.access(c,'2026-12-02',41).allowed,true);
+ assert.equal(C.nextLessonDay(c,'2026-11-30'),'2026-12-02');
+ assert.equal(C.normalize(JSON.parse(JSON.stringify(c))).postponed['2026-11-30'],41,'survives storage');
+ assert.equal(C.postpone(c,'2026-11-30',false,'2026-12-01'),c,'yesterday cannot be un-postponed');
+ const back=C.postpone(c,'2026-11-30',false,'2026-11-30');
+ assert.equal(C.access(back,'2026-11-30',41).allowed,true);
+ assert.deepEqual(C.normalize({closed:{'2026-11-30':41},postponed:{'2026-11-30':41,'2026-12-01':1}}).postponed,{},'closed and speaking days drop the mark');
+});

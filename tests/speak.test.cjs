@@ -97,3 +97,16 @@ test('texts know their passes and the plan clock is bounded', () => {
   assert.equal(S.nextTalk('2026-11-30').days, 6);
   assert.equal(S.nextTalk('2026-12-28'), null);
 });
+
+test('a postponed Murphy task leaves the day tally instead of staying undone', () => {
+  let s = S.normalize(null);
+  const day = '2026-11-30', ctx = { grammarPostponed: (d) => d === day };
+  S.tasksFor(day).filter((t) => t.type !== 'murphy').forEach((t) => { s = S.setDone(s, t.id, true); });
+  const murphy = S.tasksFor(day).find((t) => t.type === 'murphy');
+  assert.ok(murphy);
+  assert.equal(S.isMoved(s, murphy, ctx), true);
+  const dp = S.dayProgress(s, day, ctx);
+  assert.equal(dp.moved, 1); assert.equal(dp.complete, true);
+  assert.equal(S.dayProgress(s, day, {}).complete, false);
+  assert.equal(S.isMoved(s, murphy, { ...ctx, grammarClosed: (d) => d === day }), false);
+});

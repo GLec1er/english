@@ -55,6 +55,8 @@
     while (cursor >= club.since) {
       if (Study.isWeekend(cursor) && !Study.weekUnits(past, cursor).length) { cursor = Study.shift(cursor, -1); continue; }
       if (Study.isSpeakingDay(cursor) && !dayStatus(past, cursor, club, course).done) { cursor = Study.shift(cursor, -1); continue; }
+      // A Murphy day the learner postponed moves the unit forward; it neither counts nor breaks the streak.
+      if (course && course.postponed && course.postponed[cursor] && !dayStatus(past, cursor, club, course).done) { cursor = Study.shift(cursor, -1); continue; }
       if (!dayStatus(past, cursor, club, course).done) break;
       streak++;
       cursor = Study.shift(cursor, -1);

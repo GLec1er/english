@@ -486,3 +486,16 @@ details > summary { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   .sp-ring .fg, .sp-timer-bar i { transition: none; }
 }
+
+/* Postponed Murphy lesson: the same unit waits for the next Mon/Wed/Fri. */
+.sp-task.is-moved { opacity: .78; }
+.sp-task.is-moved h3 a { text-decoration: line-through dashed; text-decoration-color: var(--muted); }
+.sp-task.is-moved .sp-tick { visibility: hidden; }
+.sp-unit.is-moved { border: 1px dashed var(--line); background: transparent; }
+.sp-unit.is-moved .sp-unit-state { color: var(--k-grammar); font-weight: 600; }
+.sp-chip.is-moved { background: transparent; border: 1px dashed var(--c); opacity: .7; text-decoration: line-through; }
+.sp-postpone { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 8px; font-size: .86rem; color: var(--muted); }
+.postpone-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line); font-size: .9rem; color: var(--muted); }
+.week-day.is-moved { background: transparent; border: 1px dashed var(--k-grammar); }
+.week-day.is-moved .day-mark { color: var(--k-grammar); font-weight: 700; }
+.postponed-today h3 { color: var(--k-grammar); }

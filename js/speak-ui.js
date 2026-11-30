@@ -6,7 +6,7 @@
     let state = S.normalize(h.load());
     const save = () => h.save(state);
     const set = (fn) => { state = fn(state); save(); };
-    const ctx = { grammarClosed: (d) => !!h.grammar.closed(d) };
+    const ctx = { grammarClosed: (d) => !!h.grammar.closed(d), grammarPostponed: (d) => !!h.grammar.postponed(d) };
     let cleanups = [];
     const cleanup = () => { cleanups.splice(0).forEach((fn) => { try { fn(); } catch (e) { /* ignore */ } }); };
     const reduce = root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -335,14 +335,18 @@
       const closed = h.grammar.closed(t.date);
       if (closed) return `<a class="sp-unit" href="#/u/${closed}"><span>Unit <b>${String(closed).padStart(2, '0')}</b></span><em lang="en">${esc(h.grammar.title(closed))}</em><span class="sp-unit-state">${icon('check')} закрыт</span></a>`;
       const n = h.grammar.planned(t.date);
+      if (h.grammar.postponed(t.date)) {
+        const to = h.grammar.movedTo(t.date);
+        return `<div class="sp-unit is-moved"><span>Unit <b>${n ? String(n).padStart(2, '0') : '—'}</b></span><em lang="en">${n ? esc(h.grammar.title(n)) : ''}</em><span class="sp-unit-state">→ перенесён${to ? ' на ' + esc(dateLabel(to, { weekday: 'short', day: 'numeric', month: 'short' })) : ''}</span></div>${t.date >= today() ? `<div class="sp-postpone">${h.grammar.postponeButton(t.date, false)}</div>` : ''}`;
+      }
       if (!n) return '';
       const st = t.date === today() ? h.grammar.status(n) : null;
-      return `<a class="sp-unit" href="#/u/${n}"><span>Unit <b>${String(n).padStart(2, '0')}</b></span><em lang="en">${esc(h.grammar.title(n))}</em>${st ? `<span class="sp-unit-state">${esc(st)}</span>` : t.date > today() ? '<span class="sp-unit-state">по плану</span>' : ''}</a>`;
+      return `<a class="sp-unit" href="#/u/${n}"><span>Unit <b>${String(n).padStart(2, '0')}</b></span><em lang="en">${esc(h.grammar.title(n))}</em>${st ? `<span class="sp-unit-state">${esc(st)}</span>` : t.date > today() ? '<span class="sp-unit-state">по плану</span>' : ''}</a>${h.grammar.canPostpone(t.date) ? `<div class="sp-postpone"><span>Не успеваешь${t.date === today() ? ' сегодня' : ''}? Тот же юнит уйдёт на следующий день Мёрфи.</span>${h.grammar.postponeButton(t.date, true)}</div>` : ''}`;
     }
     function taskCard(t, { compact = false } = {}) {
-      const done = S.isDone(state, t, ctx);
+      const done = S.isDone(state, t, ctx), moved = S.isMoved(state, t, ctx);
       const how = t.how || '';
-      return `<article class="sp-task ${k(t)}${done ? ' is-done' : ''}${compact ? ' is-compact' : ''}">
+      return `<article class="sp-task ${k(t)}${done ? ' is-done' : ''}${moved ? ' is-moved' : ''}${compact ? ' is-compact' : ''}">
         <button class="sp-tick" type="button" data-task-toggle="${t.id}" aria-pressed="${done}" aria-label="${done ? 'Снять отметку' : 'Отметить выполненным'}: ${esc(t.name)}">${icon('check')}</button>
         <div class="sp-task-main"><span class="sp-kind">${esc(P.KINDS[t.kind].label)} · ${t.min} мин</span><h3><a href="#/do/${t.id}">${esc(t.name)}</a></h3>
           ${t.type === 'murphy' ? murphyLine(t) : ''}
@@ -413,7 +417,7 @@
         return `<div class="sp-wlabel"><b>${w.n === 6 ? 'Итоги' : 'Неделя ' + w.n}</b><small>${short(days[0])}–${short(days[6])}</small>${w.url ? `<span lang="en">${esc(w.title)}</span>` : '<span>повтор и итоговая запись</span>'}<em>${done} из ${tasks.length}</em></div>` + days.map((d) => {
           const ts = S.tasksFor(d), dp = S.dayProgress(state, d, ctx);
           if (!ts.length) return `<span class="sp-cell is-empty" aria-hidden="true"><b>${Study.date(d).getDate()}</b></span>`;
-          return `<a class="sp-cell${dp.complete ? ' is-complete' : ''}${d === day ? ' is-today' : ''}${d < day && !dp.complete ? ' is-missed' : ''}" href="#/plan/${d}" data-date="${d}" aria-pressed="${d === sel}" aria-label="${esc(long(d))}: ${dp.done} из ${dp.total}"><span class="sp-cell-top"><b>${Study.date(d).getDate()}</b><small>${dp.minutes}′</small></span>${ts.map((t) => `<span class="sp-chip ${k(t)}${S.isDone(state, t, ctx) ? ' is-done' : ''}"><span>${esc(P.SHORT[t.type])}</span><i>${t.min}</i></span>`).join('')}</a>`;
+          return `<a class="sp-cell${dp.complete ? ' is-complete' : ''}${d === day ? ' is-today' : ''}${d < day && !dp.complete ? ' is-missed' : ''}" href="#/plan/${d}" data-date="${d}" aria-pressed="${d === sel}" aria-label="${esc(long(d))}: ${dp.done} из ${dp.total}"><span class="sp-cell-top"><b>${Study.date(d).getDate()}</b><small>${dp.minutes}′</small></span>${ts.map((t) => `<span class="sp-chip ${k(t)}${S.isDone(state, t, ctx) ? ' is-done' : ''}${S.isMoved(state, t, ctx) ? ' is-moved' : ''}"><span>${esc(P.SHORT[t.type])}</span><i>${t.min}</i></span>`).join('')}</a>`;
         }).join('');
       }).join('');
       return `<div class="sp-legend">${legend}</div><div class="sp-cal-layout"><div class="sp-cal"><span></span>${names.map((n) => `<span class="sp-dname">${n}</span>`).join('')}${rows}</div>${dayDetail(sel)}</div>

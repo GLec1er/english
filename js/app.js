@@ -846,11 +846,11 @@
       const past = day < today;
       const label = state.done ? 'Выполнено' : state.active ? 'Была практика' : past ? 'Без занятия' : 'По плану';
       const className = state.done ? 'is-done' : state.active ? 'is-active' : past ? 'is-missed' : '';
-      const speakDay = Study.isSpeakingDay(day) && !state.done;
-      const task = i >= 5 ? 'Повтор' : speakDay ? 'Речь' : 'Юнит';
-      return `<a class="week-day ${className}${speakDay ? ' is-speaking' : ''}${day === today ? ' is-today' : ''}${day === selected ? ' is-selected' : ''}" href="#/calendar/${day}" aria-label="${esc(dateLabel(day, { weekday: 'long', day: 'numeric', month: 'long' }))}. ${i >= 5 ? 'Повторение недели' : speakDay ? 'День речи, без нового юнита' : 'Один юнит'}. ${speakDay ? 'План речи' : label}"${day === today ? ' aria-current="date"' : ''}>
+      const speakDay = Study.isSpeakingDay(day) && !state.done, moved = !state.done && Course.isPostponed(course, day);
+      const task = i >= 5 ? 'Повтор' : speakDay ? 'Речь' : moved ? 'Перенос' : 'Юнит';
+      return `<a class="week-day ${className}${speakDay ? ' is-speaking' : ''}${moved ? ' is-moved' : ''}${day === today ? ' is-today' : ''}${day === selected ? ' is-selected' : ''}" href="#/calendar/${day}" aria-label="${esc(dateLabel(day, { weekday: 'long', day: 'numeric', month: 'long' }))}. ${i >= 5 ? 'Повторение недели' : speakDay ? 'День речи, без нового юнита' : moved ? 'Урок перенесён на следующий день Мёрфи' : 'Один юнит'}. ${speakDay ? 'План речи' : label}"${day === today ? ' aria-current="date"' : ''}>
         <span class="day-name">${dayNames[i]}</span><b>${Study.date(day).getDate()}</b><span class="day-task">${task}</span>
-        <span class="day-mark" aria-hidden="true">${state.done ? icon('check') : speakDay ? icon('speak') : state.active ? '·' : '—'}</span></a>`;
+        <span class="day-mark" aria-hidden="true">${state.done ? icon('check') : speakDay ? icon('speak') : moved ? '→' : state.active ? '·' : '—'}</span></a>`;
     }).join('')}</div>`;
   }
   function plannedUnit(day) {
@@ -925,6 +925,10 @@
       const next = Course.next(course, day), nextDay = [1, 2, 3].map((n) => Study.shift(day, n)).find(Study.isLessonDay);
       return `<div class="today-plan speaking-today"><span class="eyebrow">${dateLabel(day, { weekday: 'long', day: 'numeric', month: 'long' })}</span><h3>День речи</h3><p>Мёрфи — по понедельникам, средам и пятницам. Сегодня нового юнита нет: время уходит на перевод, shadowing и живую речь.</p>${next ? `<p class="plan-help">Следующий юнит — Unit ${next}${nextDay ? `, ${dateLabel(nextDay, { weekday: 'long' })}` : ''}.</p>` : ''}<a class="btn primary" href="#/today">План на сегодня ${icon('arrow')}</a><a class="btn ghost small" href="#/mistakes">Разобрать ошибки грамматики</a></div>`;
     }
+    if (Course.isPostponed(course, day)) {
+      const n = plannedSpeakUnit(day), to = Course.nextLessonDay(course, Study.shift(day, 1));
+      return `<div class="today-plan postponed-today"><span class="eyebrow">${dateLabel(day, { weekday: 'long', day: 'numeric', month: 'long' })}</span><h3>Урок перенесён</h3><p>Unit ${n}${D.units[n] ? ` · <span lang="en">${esc(D.units[n].title)}</span>` : ''} никуда не пропадает: он ждёт тебя ${to ? (Study.date(to).getDay() === 2 ? 'во ' : 'в ') + dayAcc(to) : 'в следующий день Мёрфи'}. Остальные юниты сдвигаются на один урок.</p><p class="plan-help">Серия не прерывается, но и не растёт. Если время всё-таки нашлось — верни урок на сегодня.</p>${postponeButton(day, false, 'btn primary')}<a class="btn ghost small" href="#/mistakes">Пока разобрать ошибки грамматики</a></div>`;
+    }
     const goal = ensureGoal();
     const state = dayState(day);
     const weekend = Study.isWeekend(day);
@@ -945,6 +949,7 @@
         <div class="goal-heading"><b>${state.completed.filter((t) => goal.required.includes(t)).length} / ${goal.required.length} упражнений</b><span>+20 XP за день</span></div>
         ${goalList(goal, state)}
         <p class="plan-help">Все упражнения → зачтённый экзамен → закрытый день. Юниты идут по порядку: понедельник, среда, пятница.</p>
+        ${!state.done && Course.canPostpone(course, day, day) ? `<div class="postpone-row"><span>Не получается сегодня?</span>${postponeButton(day, true)}</div>` : ''}
         ${!bookReady(u.n) ? `<a class="btn primary" href="#/u/${u.n}">Сначала — отметить книгу ${icon('book')}</a>` : allComplete && !exam.passed && !state.done ? `<a class="btn primary" href="#/u/${u.n}/exam">${exam.draft ? 'Продолжить экзамен' : 'Сдать экзамен'} ${icon('arrow')}</a>` : canClaim ? '<button class="btn primary claim-unit" type="button">Закрыть юнит сегодня</button>' : `<a class="btn primary today-start" href="#/u/${u.n}${next && !state.done ? '/' + next : ''}">${state.done ? 'Продолжить практику' : next ? 'Следующее занятие' : 'Открыть юнит'} ${icon('arrow')}</a>`}`}
     </div>`+(state.done?afterDayPlan(day):'');
   }
@@ -1043,14 +1048,14 @@
     if(access.allowed)return true;
     keyHandler=null;
     const current=D.units[access.required],sameSection=current&&current.section===u.section;
-    const heading=access.reason==='day-complete'?'Сегодняшний юнит уже закрыт':access.reason==='weekend'?'Выходные — для закрепления':access.reason==='speaking'?'Сегодня день речи':access.reason==='not-started'?'Курс начнётся по плану':sameSection?'Сначала закончи предыдущий юнит':'Этот раздел откроется позже';
-    const message=access.reason==='day-complete'?`Сегодня закрыт Unit ${course.closed[todayKey()]}. Новый юнит начнём в следующий будний день. Сейчас можно повторить пройденное.`:access.reason==='weekend'?'В субботу и воскресенье разбираем ошибки и повторяем неделю. Новый юнит будет доступен в будний день.':access.reason==='speaking'?'Новые юниты Мёрфи — по понедельникам, средам и пятницам. Во вторник и четверг — перевод, shadowing и разговорная практика из плана на сегодня.':access.reason==='not-started'?`Первый учебный день — ${dateLabel(course.since)}.`:current?`Сейчас очередь Unit ${current.n}. Выполни все его упражнения и сдай экзамен. Следующий юнит и новый раздел открываются по порядку.`:'Все юниты уже закрыты.';
+    const heading=access.reason==='day-complete'?'Сегодняшний юнит уже закрыт':access.reason==='weekend'?'Выходные — для закрепления':access.reason==='speaking'?'Сегодня день речи':access.reason==='postponed'?'Урок перенесён':access.reason==='not-started'?'Курс начнётся по плану':sameSection?'Сначала закончи предыдущий юнит':'Этот раздел откроется позже';
+    const message=access.reason==='day-complete'?`Сегодня закрыт Unit ${course.closed[todayKey()]}. Новый юнит начнём в следующий будний день. Сейчас можно повторить пройденное.`:access.reason==='weekend'?'В субботу и воскресенье разбираем ошибки и повторяем неделю. Новый юнит будет доступен в будний день.':access.reason==='speaking'?'Новые юниты Мёрфи — по понедельникам, средам и пятницам. Во вторник и четверг — перевод, shadowing и разговорная практика из плана на сегодня.':access.reason==='postponed'?'Ты перенёс сегодняшний урок — этот юнит ждёт следующий день Мёрфи. Если время нашлось, верни урок на сегодня в «Календаре» или на странице «Сегодня».':access.reason==='not-started'?`Первый учебный день — ${dateLabel(course.since)}.`:current?`Сейчас очередь Unit ${current.n}. Выполни все его упражнения и сдай экзамен. Следующий юнит и новый раздел открываются по порядку.`:'Все юниты уже закрыты.';
     app.innerHTML=`<div class="page-narrow sequence-page"><div class="crumbs"><a href="#/">Оглавление</a> / Unit ${u.n}</div><section class="sequence-gate" aria-label="Урок пока недоступен"><span class="sequence-seal" aria-hidden="true">${icon('lock')}</span><span class="eyebrow" lang="en">The Study Club / One step at a time</span><h1>${heading}</h1><p class="page-intro">${message}</p>${current?`<div class="sequence-current"><span>Следующий в курсе · Unit ${current.n}</span><b lang="en">${esc(current.title)}</b><small>${esc(current.section.ru)}</small></div>`:''}<p class="muted small">Сохранённые ответы и закрытые юниты остаются на месте. Работа над ошибками доступна отдельно.</p><div class="actions">${current&&Course.access(course,todayKey(),current.n).allowed?`<a class="btn primary" href="#/u/${current.n}">Продолжить Unit ${current.n} ${icon('arrow')}</a>`:'<a class="btn primary" href="#/calendar">Открыть календарь →</a>'}<a class="btn ghost" href="#/mistakes">Разобрать ошибки</a><a class="btn ghost" href="#/">К оглавлению</a></div></section></div>`;
     return false;
   }
   function unitRow(u) {
     const state=unitCompletion(u),access=Course.access(course,todayKey(),u.n),closed=access.reason==='review',background=access.reason==='background',ready=bookReady(u.n),locked=!access.allowed;
-    const status=closed?'Юнит закрыт':locked?access.reason==='day-complete'?'Следующий будний день':access.reason==='weekend'?'После выходных':access.reason==='speaking'?'В день Мёрфи':`Сначала Unit ${access.required}`:background?'Дополнительная практика':!ready?'Сначала книга':state.complete?(Exam.status(exams,u.n).passed?'Готов к зачёту':'Нужен экзамен'):state.done?'В процессе':'Текущий юнит';
+    const status=closed?'Юнит закрыт':locked?access.reason==='day-complete'?'Следующий будний день':access.reason==='weekend'?'После выходных':access.reason==='speaking'?'В день Мёрфи':access.reason==='postponed'?'Перенесён':`Сначала Unit ${access.required}`:background?'Дополнительная практика':!ready?'Сначала книга':state.complete?(Exam.status(exams,u.n).passed?'Готов к зачёту':'Нужен экзамен'):state.done?'В процессе':'Текущий юнит';
     return `<a class="urow${closed?' is-closed':locked?' is-locked':background?'':' is-current'}${!closed&&state.done?' is-started':''}" href="#/u/${u.n}">
       <span class="unum">${String(u.n).padStart(2,'0')}</span><span class="urow-copy"><span class="utitle" lang="en">${esc(u.title)}</span><span class="urow-detail">${closed?'Зачтён в курсе':locked?`${state.done?`Сохранено ${state.done} / ${state.total} заданий · `:''}Открывается по порядку`:state.done?`${state.done} / ${state.total} заданий выполнено`:background?'Пропущен при старте · практика доступна после книги':ready?'Книга пройдена · упражнения открыты':'Практика откроется после книги'}</span></span>
       <span class="unit-state${closed?' is-closed':''}">${icon(closed?'check':locked?'lock':ready?'book':'arrow')}<span>${status}${!closed&&state.done?` · ${state.pct}%`:''}</span></span>${!closed&&state.done?bar(state.pct):''}</a>`;
@@ -1709,18 +1714,39 @@
     saveReview:(n,k,r)=>{const all=Store.get(speakAIKey,{});all[k]=r;Store.set(speakAIKey,all);if(aiTalkWaiter)setTimeout(()=>aiTalkWaiter&&aiTalkWaiter(r.review.corrections),0);}});
   function plannedSpeakUnit(day) {
     if (course.closed[day]) return course.closed[day];
-    const t = todayKey();
-    if (day === t) return Study.isLessonDay(day) ? plannedUnit(day).n : null;
-    if (day < t) return dailyPlan[day] || (club.goals[day] && club.goals[day].unit) || null;
+    const t = todayKey(), moved = course.postponed[day];
+    if (day < t) return Number.isInteger(moved) ? moved : dailyPlan[day] || (club.goals[day] && club.goals[day].unit) || null;
+    if (day === t && !moved) return Study.isLessonDay(day) ? plannedUnit(day).n : null;
+    // Future: every lesson day that is neither closed nor postponed takes the next unit; a postponed day keeps it for later.
     let n = Course.next(course, t); if (!n) return null;
-    for (let d = t; d < day; d = Study.shift(d, 1)) if (Study.isLessonDay(d) && !course.closed[d]) n++;
+    for (let d = t; d < day; d = Study.shift(d, 1)) if (Study.isLessonDay(d) && !course.closed[d] && !course.postponed[d]) n++;
     return Math.min(145, n);
   }
+  // "среду, 2 декабря" — the accusative form after «на» / «в».
+  const dayAcc = (d) => ['воскресенье', 'понедельник', 'вторник', 'среду', 'четверг', 'пятницу', 'субботу'][Study.date(d).getDay()] + ', ' + dateLabel(d, { day: 'numeric', month: 'long' });
+  function postponeDay(day, on) {
+    const before = course;
+    course = Course.postpone(course, day, on, todayKey());
+    if (course === before) return false;
+    saveCourse();
+    if (on) { delete club.goals[day]; delete dailyPlan[day]; saveClub(); Store.set('dailyPlan', dailyPlan); }
+    const to = Course.nextLessonDay(course, Study.shift(day, 1)), n = plannedSpeakUnit(day);
+    toast(on ? `Unit ${n} переносится на ${to ? dayAcc(to) : 'следующий день Мёрфи'}` : `Unit ${n} снова в плане на ${day === todayKey() ? 'сегодня' : dayAcc(day)}`);
+    return true;
+  }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-postpone]');
+    if (!b) return;
+    e.preventDefault();
+    if (postponeDay(b.dataset.postpone, b.dataset.on === '1')) { const y = window.scrollY; route(); window.scrollTo(0, y); }
+  });
+  const postponeButton = (day, on, cls = 'btn ghost small') => `<button class="${cls}" type="button" data-postpone="${day}" data-on="${on ? 1 : 0}">${on ? 'Не успею — перенести урок' : day === todayKey() ? 'Вернуть урок на сегодня' : 'Вернуть урок на этот день'}</button>`;
   const speakUI = window.EGIUSpeakUI({app,$,$$,esc,icon,plural,S:window.EGIUSpeak,P:window.EGIUSpeakData,Study,today:todayKey,dateLabel,toast,go,
     load:()=>Store.get('speak',{}),save:s=>Store.set('speak',s),
     rerender:()=>{const y=window.scrollY;route();window.scrollTo(0,y);},
     speak,listen:(a,b)=>listen(a,b),SR:!!SR,wordDiff,same,wireRecorder,
-    grammar:{closed:d=>course.closed[d]||null,title:n=>D.units[n]?D.units[n].title:'',planned:plannedSpeakUnit,
+    grammar:{closed:d=>course.closed[d]||null,postponed:d=>Course.isPostponed(course,d),canPostpone:d=>Course.canPostpone(course,d,todayKey()),
+      movedTo:d=>Course.nextLessonDay(course,Study.shift(d,1)),postponeButton,title:n=>D.units[n]?D.units[n].title:'',planned:plannedSpeakUnit,
       status:n=>{if(!bookReady(n))return 'сначала книга';const c=unitCompletion(D.units[n]);return Exam.status(exams,n).passed?'экзамен сдан':c.complete?'ждёт экзамена':`${c.done} / ${c.total} упражнений`;},
       todayPlan,weekUnits:d=>Study.weekUnits(activity,d),
       extras:()=>{const t=todayKey(),out=[],m=mistakeAttentionCount(),topics=Learning.dueTopics(learning,t).length,ph=Learning.duePhrases(learning,t).length;

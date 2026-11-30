@@ -132,3 +132,11 @@ test('speaking days neither break the streak nor block the weekly seal',()=>{
  const tue=Club.dayStatus([],'2026-12-01',club,course);
  assert.equal(tue.done,false);assert.equal(tue.unit,null);assert.equal(tue.kind,'speak');
 });
+test('a postponed Murphy day neither counts nor breaks the streak',()=>{
+ const Club=require('../js/club.js'),C=require('../js/course.js');
+ const course=C.normalize({since:'2026-10-12',closed:{'2026-11-27':50,'2026-12-02':51},postponed:{'2026-11-30':51}});
+ const club=Club.normalize({since:'2026-10-12'},'2026-12-02');
+ assert.equal(Club.ledger([],club,'2026-12-02',course).streak,2);
+ const plain=C.normalize({since:'2026-10-12',closed:{'2026-11-27':50,'2026-12-02':51}});
+ assert.equal(Club.ledger([],club,'2026-12-02',plain).streak,1,'an unmarked missed Monday still breaks it');
+});

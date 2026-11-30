@@ -44,6 +44,9 @@
   // ---------- marks and progress ----------
   // ctx.grammarClosed(day): Murphy tasks count as done when the grammar course closed a unit that day.
   const isDone = (s, t, ctx = {}) => !!(t && (s.done[t.id] || (t.type === 'murphy' && ctx.grammarClosed && ctx.grammarClosed(t.date))));
+  // ctx.grammarPostponed(day): a Murphy lesson moved to the next lesson day leaves this day's tally.
+  const isMoved = (s, t, ctx = {}) => !!(t && t.type === 'murphy' && !isDone(s, t, ctx) && ctx.grammarPostponed && ctx.grammarPostponed(t.date));
+  const counted = (s, tasks, ctx) => tasks.filter((t) => !isMoved(s, t, ctx));
   const setDone = (s, id, value) => {
     if (!TASKS.has(id)) return s;
     const done = { ...s.done };
@@ -51,12 +54,12 @@
     return { ...s, done };
   };
   function dayProgress(s, day, ctx) {
-    const tasks = tasksFor(day), done = tasks.filter((t) => isDone(s, t, ctx));
+    const all = tasksFor(day), tasks = counted(s, all, ctx), done = tasks.filter((t) => isDone(s, t, ctx));
     const minutes = tasks.reduce((n, t) => n + t.min, 0), doneMin = done.reduce((n, t) => n + t.min, 0);
-    return { tasks, done: done.length, total: tasks.length, minutes, doneMin, complete: tasks.length > 0 && done.length === tasks.length };
+    return { tasks, moved: all.length - tasks.length, done: done.length, total: tasks.length, minutes, doneMin, complete: tasks.length > 0 && done.length === tasks.length };
   }
   function progress(s, ctx) {
-    const tasks = allTasks(), done = tasks.filter((t) => isDone(s, t, ctx)).length;
+    const tasks = counted(s, allTasks(), ctx), done = tasks.filter((t) => isDone(s, t, ctx)).length;
     return { done, total: tasks.length, pct: tasks.length ? Math.round(done / tasks.length * 100) : 0 };
   }
   function streak(s, today, ctx) {
@@ -205,7 +208,7 @@
     return n % P.PHRASES.length;
   };
 
-  const api = { task, tasksFor, allTasks, inPlan, weekOf, normalize, isDone, setDone, dayProgress, progress, streak, weekMinutes, nextTalk, planDay, textFor, textPasses,
+  const api = { task, tasksFor, allTasks, inPlan, weekOf, normalize, isDone, isMoved, setDone, dayProgress, progress, streak, weekMinutes, nextTalk, planDay, textFor, textPasses,
     setNote, toggleCheck, talk, setTalk, addError, removeError, lastTalkBefore, deck, drill, errorStats, norm, matches, analyze, parseCsv, importCsv, importLegacy, buildCsv, phraseOfDay };
   if (node) module.exports = api; else root.EGIUSpeak = api;
 })(typeof window === 'undefined' ? globalThis : window);
