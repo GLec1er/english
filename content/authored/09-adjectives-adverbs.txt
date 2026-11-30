@@ -314,3 +314,363 @@ W: It's [not quite|not fairly|not pretty] ready yet. § Это ещё не со�
 S: Gleb: You're [quite|fairly|pretty] right. Next time let's try the place across the street. § Глеб: Ты совершенно прав. В следующий раз давай попробуем место через дорогу.
 T: I'm [not quite|not fairly|not pretty] sure what you mean. § Я не совсем понимаю, что ты имеешь в виду.
 T: The two cities are [quite|fairly|pretty] different. § Эти два города совершенно разные.
+
+[105]
+@ Choosing a phone in a shop. Vlad compares two models with the shop assistant. | Выбор телефона в магазине. Влад сравнивает две модели с консультантом.
+why: Короткие прилагательные + -er: cheap → cheaper, big → bigger, easy → easier.
+A: This model is [cheaper|more cheap|cheapper] than that one. § Эта модель дешевле той.
+A: The new screen is [bigger|biger|more big]. § Новый экран больше.
+B: Is it [easier|easyer|more easy] to use? § Им проще пользоваться?
+B: My old phone was [heavier|heavyer|more heavy]. § Мой старый телефон был тяжелее.
+W: The battery lasts [longer|more long|longger]. § Батарея держит дольше.
+W: This one is [thinner|thiner|more thin]. § Этот тоньше.
+S: Vlad: Which one is [faster|more fast|fastter]? § Влад: Какой из них быстрее?
+E: The black case looks [nicer|more nice|nicier]. § Чёрный чехол смотрится лучше.
+E: It's [hotter|hoter|more hot] today than yesterday. § Сегодня жарче, чем вчера.
+why: Длинные прилагательные (2+ слога, кроме -y) — more: more expensive, more modern.
+A: The Pro is [more expensive|expensiver|most expensive]. § «Про» дороже.
+A: This camera is [more modern|moderner|most modern]. § Эта камера современнее.
+B: Your plan sounds [more interesting|interestinger|most interesting]. § Твой план звучит интереснее.
+B: The second hotel was [more comfortable|comfortabler|most comfortable]. § Второй отель был удобнее.
+W: Trains are [more relaxing|relaxinger|most relaxing] than planes. § Поезда расслабляют больше, чем самолёты.
+W: She's [more careful|carefuller|most careful] than her brother. § Она осторожнее брата.
+S: Assistant: The Pro is faster, but it's also [more expensive|expensiver|most expensive]. § Консультант: «Про» быстрее, но и дороже.
+E: Online shopping is [more convenient|convenienter|most convenient]. § Покупать онлайн удобнее.
+E: This exercise is [more difficult|difficulter|most difficult]. § Это упражнение сложнее.
+why: Исключения: good → better, bad → worse, far → further / farther.
+A: The camera on this one is [better|gooder|more good]. § Камера на этом лучше.
+A: The weather is [worse|badder|more bad] than yesterday. § Погода хуже, чем вчера.
+B: The station is [further|farer|more far] than I thought. § Вокзал дальше, чем я думал.
+B: I feel [better|gooder|more good] today. § Сегодня мне лучше.
+W: His English is [worse|badder|more bad] than mine. § Его английский хуже моего.
+W: Is the airport [further|farer|more far] than the station? § Аэропорт дальше, чем вокзал?
+S: Vlad: But is the camera really [better|gooder|more good]? § Влад: А камера правда лучше?
+E: Your idea is [better|gooder|more good] than mine. § Твоя идея лучше моей.
+E: The traffic is [worse|badder|more bad] on Fridays. § По пятницам пробки хуже.
+T: This café is [better|gooder|more good] than the last one. § Это кафе лучше предыдущего.
+T: My cold is getting [worse|badder|more bad]. § Простуда у меня усиливается.
+why: Наречия: more slowly, more carefully; но faster, harder, earlier.
+A: Can you speak [more slowly|slowlier|more slowlier]? § Можешь говорить помедленнее?
+A: I got up [earlier|more early|earlyer] than usual. § Я встал раньше обычного.
+B: Drive [more carefully|carefullier|carefuler], please. § Веди машину осторожнее, пожалуйста.
+B: She works [harder|more hard|more hardly] than anyone. § Она работает усерднее всех.
+W: Could you explain it [more clearly|clearlier|clearer more]? § Можешь объяснить понятнее?
+W: He ran [faster|more fast|more fastly] than me. § Он бежал быстрее меня.
+S: Assistant: Much better. It also charges [more quickly|quicklier|quickerly]. § Консультант: Намного лучше. И заряжается быстрее.
+T: Please answer [more quietly|quietlier|quieterly]. § Пожалуйста, отвечай тише.
+T: We arrived [later|more late|lately] than planned. § Мы приехали позже, чем планировали.
+
+[106]
+@ Six months after moving to a new city. Masha talks to her mum on the phone. | Полгода после переезда в новый город. Маша говорит с мамой по телефону.
+why: much / a lot / far + сравнительная степень = намного; a bit / slightly / a little = немного.
+A: My new flat is [much bigger|very bigger|more bigger]. § Моя новая квартира намного больше.
+A: The weather here is [a bit warmer|a bit more warm|bit warmer]. § Погода здесь немного теплее.
+B: Life is [a lot more expensive|a lot expensiver|lot more expensive] here. § Жизнь здесь намного дороже.
+B: The trains are [slightly faster|slightly more faster|slightly fast] than at home. § Поезда немного быстрее, чем дома.
+W: The job is [far more interesting|far interestinger|very more interesting]. § Работа гораздо интереснее.
+W: I feel [a little better|a little more better|little better] now. § Сейчас мне немного лучше.
+S: Masha: Honestly, Mum, it's [much better|very better|more better] than I expected. § Маша: Честно, мам, всё намного лучше, чем я ожидала.
+E: The rent is [much higher|very higher|more higher]. § Аренда намного выше.
+E: The new office is [a bit closer|a bit more close|bit closer]. § Новый офис немного ближе.
+why: any / no + сравнительная: Is it any better? It's no worse.
+A: Is your English [any better|some better|more better] now? § Твой английский хоть немного лучше?
+A: The new office is [no bigger|not bigger|no more big] than the old one. § Новый офис ничуть не больше старого.
+B: I can't walk [any faster|no faster|some faster]. § Я не могу идти быстрее.
+B: The food here is [no worse|not worse|no more bad] than at home. § Еда здесь ничуть не хуже, чем дома.
+W: Do you feel [any better|some better|more better] today? § Тебе сегодня хоть немного лучше?
+W: The second test was [no easier|not easier|no more easy]. § Второй тест был ничуть не легче.
+S: Mum: And is the weather [any better|some better|more better] than here? § Мама: А погода хоть немного лучше, чем у нас?
+E: It isn't [any cheaper|no cheaper|some cheaper] online. § Онлайн ничуть не дешевле.
+E: The bus is [no quicker|not quicker|no more quick] than walking. § Автобус ничуть не быстрее пешей прогулки.
+why: … and … = всё больше: harder and harder, more and more expensive.
+A: The water is getting [colder and colder|more and more cold|cold and colder] every day. § Вода с каждым днём всё холоднее.
+A: Flats are becoming [more and more expensive|expensiver and expensiver|more expensive and expensive]. § Квартиры становятся всё дороже.
+B: My Spanish is getting [better and better|more and more good|good and better]. § Мой испанский становится всё лучше.
+B: The days are getting [shorter and shorter|more and more short|short and shorter]. § Дни становятся всё короче.
+W: The traffic is getting [worse and worse|badder and badder|more and more bad]. § Пробки становятся всё хуже.
+W: The film got [more and more boring|boringer and boringer|more boring and boring]. § Фильм становился всё скучнее.
+S: Masha: Not really. It's getting [darker and darker|more and more dark|dark and darker] in the evenings. § Маша: Не особо. По вечерам темнеет всё раньше.
+E: She's speaking [faster and faster|more and more fast|fast and faster]. § Она говорит всё быстрее.
+E: Life is getting [more and more stressful|stressfuller and stressfuller|more stressful and stressful]. § Жизнь становится всё напряжённее.
+T: The noise got [louder and louder|more and more loud|loud and louder]. § Шум становился всё громче.
+T: Phones are getting [smarter and smarter|more and more smart|smart and smarter]. § Телефоны становятся всё умнее.
+why: the + сравнительная…, the + сравнительная: The sooner, the better.
+A: The sooner we leave, [the better|better|the best]. § Чем раньше выйдем, тем лучше.
+A: [The more|More|The most] I practise, the easier it gets. § Чем больше я практикуюсь, тем легче.
+B: The older he gets, [the calmer|calmer|the calmest] he becomes. § Чем старше он становится, тем спокойнее.
+B: [The longer|Longer|The longest] you wait, the harder it is. § Чем дольше ждёшь, тем труднее.
+W: The bigger the flat, [the higher|higher|the highest] the rent. § Чем больше квартира, тем выше аренда.
+W: [The more|More|The most] you read, the more you learn. § Чем больше читаешь, тем больше узнаёшь.
+S: Masha: But [the more|more|the most] I explore the city, the more I like it. § Маша: Но чем больше я узнаю город, тем больше он мне нравится.
+T: The earlier you book, [the cheaper|cheaper|the cheapest] the tickets. § Чем раньше бронируешь, тем дешевле билеты.
+T: [The more|More|The most] I think about it, the less I like it. § Чем больше я об этом думаю, тем меньше мне это нравится.
+
+[107]
+@ Twins Kolya and Tolya at their 30th birthday. Friends compare them. | Близнецы Коля и Толя на своём тридцатилетии. Друзья их сравнивают.
+why: as + прилагательное + as = такой же, как: He's as tall as his brother.
+A: Kolya is [as tall as|as tall than|so tall as] Tolya. § Коля такого же роста, как Толя.
+A: The cake is [as sweet as|as sweet than|so sweet like] last year. § Торт такой же сладкий, как в прошлом году.
+B: Is the new flat [as big as|as big than|so big like] the old one? § Новая квартира такая же большая, как старая?
+B: She runs [as fast as|as fast than|so fast like] her coach. § Она бегает так же быстро, как её тренер.
+W: My bag is [as heavy as|as heavy than|so heavy like] yours. § Моя сумка такая же тяжёлая, как твоя.
+W: This tea is [as good as|as good than|so good like] the one in London. § Этот чай такой же хороший, как в Лондоне.
+S: Olya: You two are still [as funny as|as funny than|so funny like] at school! § Оля: Вы двое всё такие же смешные, как в школе!
+E: The exam was [as easy as|as easy than|so easy like] I hoped. § Экзамен был таким лёгким, как я и надеялась.
+E: He's [as stubborn as|as stubborn than|so stubborn like] his dad. § Он такой же упрямый, как его отец.
+why: not as / not so … as = не такой … как.
+A: Tolya isn't [as sporty as|as sporty than|sporty as] Kolya. § Толя не такой спортивный, как Коля.
+A: The city isn't [as crowded as|as crowded than|crowded as] in summer. § В городе не так людно, как летом.
+B: It's not [so cold as|so cold than|cold so] yesterday. § Сегодня не так холодно, как вчера.
+B: The film wasn't [as good as|as good than|good as] the book. § Фильм был не таким хорошим, как книга.
+W: I'm not [as busy as|as busy than|busy as] last week. § Я не так занят, как на прошлой неделе.
+W: This chair isn't [as comfortable as|as comfortable than|comfortable as] the old one. § Этот стул не такой удобный, как старый.
+S: Ivan: True, but Tolya isn't [as loud as|as loud than|loud as] he used to be. § Иван: Правда, но Толя уже не такой шумный, как раньше.
+E: The hotel wasn't [as clean as|as clean than|clean as] in the photos. § Отель был не таким чистым, как на фото.
+E: I don't earn [as much as|as much than|much as] my wife. § Я зарабатываю не столько, сколько жена.
+why: the same as — тот же, что; than me / than I am (в разговоре — me).
+A: My phone is [the same as|the same like|same as] yours. § У меня такой же телефон, как у тебя.
+A: He's older [than me|than I|as me]. § Он старше меня.
+B: Your shoes are [the same as|the same like|same as] mine. § У тебя такие же туфли, как у меня.
+B: She's taller [than I am|than me am|as I am]. § Она выше меня.
+W: We went to [the same|same|a same] school. § Мы ходили в одну и ту же школу.
+W: You're faster [than him|than he|as him]. § Ты быстрее его.
+S: Kolya: Ha! I'm ten minutes older [than him|than he|as him], so I'm the boss. § Коля: Ха! Я старше его на десять минут, так что я главный.
+E: My birthday is on [the same|same|a same] day as yours. § Мой день рождения в тот же день, что и твой.
+E: She knows more [than me|than I|as me]. § Она знает больше меня.
+T: Your dress is [the same as|the same like|same as] hers. § Твоё платье такое же, как у неё.
+T: He's two years younger [than me|than I|as me]. § Он на два года младше меня.
+why: twice as … as, three times as … as — во сколько раз: twice as expensive as.
+A: The new flat is [twice as big as|twice bigger as|two times as big than] the old one. § Новая квартира вдвое больше старой.
+A: Tickets are [three times as expensive as|three times expensive as|three times as expensive than] last year. § Билеты втрое дороже, чем в прошлом году.
+B: The train is [twice as fast as|twice faster as|two times as fast than] the bus. § Поезд вдвое быстрее автобуса.
+B: He earns [twice as much as|twice more as|two times as much than] me. § Он зарабатывает вдвое больше меня.
+W: This bag is [half as heavy as|half heavier as|half as heavy than] that one. § Эта сумка вдвое легче той.
+W: It took [twice as long as|twice longer as|two times as long than] we planned. § Это заняло вдвое больше времени, чем мы планировали.
+S: Tolya: And I eat [twice as much as|twice more as|two times as much than] him, so I'm the strong one! § Толя: А я ем вдвое больше его, так что я сильнее!
+T: Our garden is [twice as big as|twice bigger as|two times as big than] theirs. § Наш сад вдвое больше их сада.
+T: Petrol is [twice as expensive as|twice expensiver as|two times as expensive than] it was. § Бензин вдвое дороже, чем был.
+
+[108]
+@ A group of friends share travel stories at a party. | Компания друзей делится историями о путешествиях на вечеринке.
+why: the + -est (короткие) / the most + длинные: the longest, the most beautiful.
+A: It was [the longest|the most long|the longer] flight of my life. § Это был самый долгий перелёт в моей жизни.
+A: Venice is [the most romantic|the romanticest|the more romantic] city I know. § Венеция — самый романтичный город из тех, что я знаю.
+B: That's [the cheapest|the most cheap|the cheaper] hotel in town. § Это самый дешёвый отель в городе.
+B: It was [the most exciting|the excitingest|the more exciting] day of the trip. § Это был самый захватывающий день поездки.
+W: August is [the hottest|the most hot|the hoter] month there. § Август там самый жаркий месяц.
+W: The museum was [the most boring|the boringest|the more boring] part. § Музей был самой скучной частью.
+S: Gosha: Iceland was [the coldest|the most cold|the colder] place I've been to. § Гоша: Исландия — самое холодное место, где я был.
+E: This is [the busiest|the most busy|the busyest] street in Rome. § Это самая оживлённая улица Рима.
+E: It's [the most popular|the popularest|the more popular] beach on the island. § Это самый популярный пляж на острове.
+why: Исключения: good → the best, bad → the worst, far → the furthest.
+A: It was [the best|the goodest|the most good] holiday ever. § Это был лучший отпуск в жизни.
+A: That was [the worst|the baddest|the most bad] meal of the trip. § Это была худшая еда за поездку.
+B: Which is [the furthest|the farest|the most far] place you've travelled to? § Какое самое далёкое место, куда ты ездил?
+B: She's [the best|the goodest|the most good] guide in the city. § Она лучший гид в городе.
+W: The traffic is [the worst|the baddest|the most bad] on Monday mornings. § Хуже всего пробки по утрам в понедельник.
+W: What's [the best|the goodest|the most good] way to get there? § Как лучше всего туда добраться?
+S: Lena: Really? For me [the worst|the baddest|the most bad] was Venice in August — so many people! § Лена: Правда? А для меня хуже всего была Венеция в августе — столько народу!
+E: This is [the best|the goodest|the most good] pizza I've ever eaten. § Это лучшая пицца, что я ел.
+E: That was [the worst|the baddest|the most bad] film of the year. § Это был худший фильм года.
+why: in + место / группа (in the world, in my family); of + период / число (of the year, of all).
+A: It's the biggest city [in|of|from] the country. § Это самый большой город в стране.
+A: It was the best day [of|in|from] the year. § Это был лучший день в году.
+B: She's the youngest [in|of|from] our team. § Она самая младшая в нашей команде.
+B: He's the tallest [of|in|from] the three brothers. § Он самый высокий из трёх братьев.
+W: Who's the oldest person [in|of|from] your family? § Кто самый старший в твоей семье?
+W: That was the hottest summer [of|in|from] my life. § Это было самое жаркое лето в моей жизни.
+S: Gosha: Ha! Venice is the most crowded city [in|of|from] Europe in summer. § Гоша: Ха! Летом Венеция — самый многолюдный город Европы.
+E: It's the highest mountain [in|of|from] Africa. § Это самая высокая гора в Африке.
+E: He's the best player [of|in|from] all. § Он лучший игрок из всех.
+T: This is the oldest building [in|of|from] the town. § Это самое старое здание в городе.
+T: It was the coldest night [of|in|from] the winter. § Это была самая холодная ночь зимы.
+why: the + превосходная + I've ever …: the best film I've ever seen.
+A: It's the most beautiful place [I've ever seen|I ever saw it|I've never seen]. § Это самое красивое место, что я видел.
+A: She's the funniest person [I've ever met|I ever met her|I've never met]. § Она самый смешной человек, кого я встречал.
+B: That was the hardest climb [I've ever done|I ever did it|I've never done]. § Это был самый тяжёлый подъём в моей жизни.
+B: It's the strangest food [I've ever tried|I ever tried it|I've never tried]. § Это самая странная еда, что я пробовал.
+W: It's the best book [I've ever read|I ever read it|I've never read]. § Это лучшая книга, что я читал.
+W: That's the longest queue [I've ever seen|I ever saw it|I've never seen]. § Это самая длинная очередь, что я видел.
+S: Ira: For me, Japan was the most amazing trip [I've ever had|I ever had it|I've never had]. § Ира: Для меня Япония — самая потрясающая поездка в моей жизни.
+T: It's the worst coffee [I've ever had|I ever had it|I've never had]. § Это худший кофе, что я пил.
+T: He's the kindest man [I've ever known|I ever knew him|I've never known]. § Он самый добрый человек из всех, кого я знал.
+
+[109]
+@ Lev, a new employee, writes his first weekly report in English. | Лев, новый сотрудник, пишет свой первый еженедельный отчёт на английском.
+why: Глагол и дополнение не разделяются: I like music very much (не like very much music).
+A: I [like my new job very much|like very much my new job]. § Мне очень нравится моя новая работа.
+A: She [speaks English very well|speaks very well English]. § Она очень хорошо говорит по-английски.
+B: We [ate our lunch quickly|ate quickly our lunch]. § Мы быстро съели обед.
+B: He [read the report carefully|read carefully the report]. § Он внимательно прочитал отчёт.
+W: I [checked all the numbers again|checked again all the numbers]. § Я ещё раз проверил все цифры.
+W: She [plays the piano beautifully|plays beautifully the piano]. § Она красиво играет на пианино.
+S: Lev: This week I [learned the system quickly|learned quickly the system]. § Лев: На этой неделе я быстро освоил систему.
+E: I [drink coffee every morning|drink every morning coffee]. § Я пью кофе каждое утро.
+E: They [answered our emails immediately|answered immediately our emails]. § Они сразу ответили на наши письма.
+why: Порядок: место → время: I went to the bank yesterday (не yesterday to the bank).
+A: I went [to the office early|early to the office]. § Я рано пришёл в офис.
+A: We arrived [in Paris on Monday|on Monday in Paris]. § Мы прибыли в Париж в понедельник.
+B: She's been [at home all day|all day at home]. § Она весь день дома.
+B: I'll meet you [at the station at six|at six at the station]. § Встречу тебя на вокзале в шесть.
+W: He goes [to the gym every evening|every evening to the gym]. § Он каждый вечер ходит в спортзал.
+W: They lived [in Spain for five years|for five years in Spain]. § Они пять лет жили в Испании.
+S: Lev: On Tuesday I went [to the warehouse with Pavel|with Pavel to the warehouse]. § Лев: Во вторник я ездил на склад с Павлом.
+E: I'll be [at work until seven|until seven at work]. § Я буду на работе до семи.
+E: We had dinner [in a small café last night|last night in a small café]. § Вчера вечером мы поужинали в маленьком кафе.
+why: Время можно поставить в начало: On Monday I started… (но не между глаголом и дополнением).
+A: [Last year we moved|We moved last year] to Kazan. § В прошлом году мы переехали в Казань.
+A: [Every morning she runs|She runs every morning] in the park. § Каждое утро она бегает в парке.
+B: [On Friday I finished|I on Friday finished] the report early. § В пятницу я рано закончил отчёт.
+B: [After lunch we had|We had after lunch] a meeting. § После обеда у нас было совещание.
+W: [In the evening I called|I in the evening called] my parents. § Вечером я позвонил родителям.
+W: [At the weekend they visited|They at the weekend visited] friends. § На выходных они навестили друзей.
+S: Lev: [On Thursday I met|I on Thursday met] the whole sales team. § Лев: В четверг я познакомился со всем отделом продаж.
+E: [Yesterday I saw|I yesterday saw] your sister. § Вчера я видел твою сестру.
+E: [Next week we start|We next week start] a new project. § На следующей неделе мы начинаем новый проект.
+T: [Tomorrow I'll send|I tomorrow will send] you the file. § Завтра я пришлю тебе файл.
+T: [In May she visited|She in May visited] her grandparents. § В мае она навестила бабушку с дедушкой.
+why: Как? → Где? → Когда?: She sang beautifully at the concert last night.
+A: She sang [beautifully at the concert last night|last night at the concert beautifully]. § Вчера вечером она прекрасно пела на концерте.
+A: He worked [hard in the garden all day|all day in the garden hard]. § Он весь день усердно работал в саду.
+B: We waited [patiently at the gate for an hour|for an hour at the gate patiently]. § Мы час терпеливо ждали у выхода.
+B: They slept [well in the hotel last night|last night in the hotel well]. § Прошлой ночью они хорошо выспались в отеле.
+W: I walked [slowly home after the party|after the party home slowly]. § После вечеринки я медленно шёл домой.
+W: She spoke [calmly at the meeting yesterday|yesterday at the meeting calmly]. § Вчера на совещании она говорила спокойно.
+S: Lev: Overall, I worked [hard at the office all week|all week at the office hard]. § Лев: В общем, всю неделю я усердно работал в офисе.
+T: He drove [carefully through the town at night|at night through the town carefully]. § Ночью он аккуратно ехал через город.
+T: We danced [happily at the wedding on Saturday|on Saturday at the wedding happily]. § В субботу мы весело танцевали на свадьбе.
+
+[110]
+@ A dating app profile. Zhenya describes her habits. | Профиль в приложении знакомств. Женя описывает свои привычки.
+why: always / usually / often / never — перед основным глаголом: I always cook.
+A: I [usually get up|get usually up|get up usually] at seven. § Я обычно встаю в семь.
+A: She [never eats|eats never|never does eat] meat. § Она никогда не ест мясо.
+B: We [often go|go often|often do go] to the mountains. § Мы часто ездим в горы.
+B: He [always forgets|forgets always|always does forget] my birthday. § Он всегда забывает про мой день рождения.
+W: They [sometimes play|play sometimes|sometimes do play] chess. § Иногда они играют в шахматы.
+W: I [rarely watch|watch rarely|rarely do watch] TV. § Я редко смотрю телевизор.
+S: Zhenya: I [always run|run always|always do run] before work. § Женя: Я всегда бегаю перед работой.
+E: My dad [often cooks|cooks often|often does cook] on Sundays. § Папа часто готовит по воскресеньям.
+E: I [never drink|drink never|never do drink] coffee at night. § Я никогда не пью кофе вечером.
+why: После am / is / are / was / were: I'm always late, She was never rude.
+A: I'm [always|never always|always am] hungry after running. § После бега я всегда голодная.
+A: She [is never late|never is late|never late is]. § Она никогда не опаздывает.
+B: They [were often tired|often were tired|often tired were] after work. § После работы они часто были уставшими.
+B: He [is usually busy|usually is busy|usually busy is] on Mondays. § По понедельникам он обычно занят.
+W: We [are sometimes bored|sometimes are bored|sometimes bored are]. § Нам иногда скучно.
+W: The shop [is always closed|always is closed|always closed is] on Sundays. § По воскресеньям магазин всегда закрыт.
+S: Zhenya: I'm [usually|usually am|am usually am] the first one in the office. § Женя: Обычно я прихожу в офис первой.
+E: You [are always right|always are right|always right are]. § Ты всегда прав.
+E: It [is often windy|often is windy|often windy is] here. § Здесь часто ветрено.
+why: С вспомогательным глаголом — после первого: I have never been, She can always…
+A: I have [never been|been never|never have been] to a football match. § Я никогда не была на футбольном матче.
+A: You can [always call|call always|always can call] me. § Ты всегда можешь мне позвонить.
+B: We will [probably stay|stay probably|probably will stay] at home. § Мы, наверное, останемся дома.
+B: She has [already finished|finished already has|already has finished] her work. § Она уже закончила работу.
+W: I don't [usually drink|drink usually|usually don't drink] wine. § Я обычно не пью вино.
+W: They have [just arrived|arrived just|just have arrived]. § Они только что приехали.
+S: Zhenya: I have [never tried|tried never|never have tried] skydiving, but I'd love to! § Женя: Я никогда не прыгала с парашютом, но очень хочу!
+E: He doesn't [often call|call often|often doesn't call] his parents. § Он нечасто звонит родителям.
+E: I will [never forget|forget never|never will forget] that day. § Я никогда не забуду тот день.
+T: I can [never remember|remember never|never can remember] his name. § Я никак не могу запомнить его имя.
+T: She has [always wanted|wanted always|always has wanted] a dog. § Она всегда хотела собаку.
+why: also / both / all — тоже по этим правилам: We also went…, They are both…, We have all seen…
+A: I [also like|like also|like too also] jazz. § Мне также нравится джаз.
+A: My parents [are both|both are|are both are] teachers. § Мои родители оба учителя.
+B: We [have all seen|all have seen|have seen all] the film. § Мы все видели этот фильм.
+B: She [also speaks|speaks also|also does speak] Turkish. § Она также говорит по-турецки.
+W: They [both work|work both|both are work] in IT. § Они оба работают в IT.
+W: The kids [were all asleep|all were asleep|were asleep all] by nine. § К девяти дети уже все спали.
+S: Zhenya: I [also love|love also|also do love] dogs — I have two! § Женя: Ещё я люблю собак — у меня их две!
+T: We [all agreed|agreed all|all did agree] with the plan. § Мы все согласились с планом.
+T: My sisters [are both|both are|are both are] married. § Обе мои сестры замужем.
+
+[111]
+@ Old friends meet after ten years. Sasha and Marina catch up in a café. | Старые друзья встречаются через десять лет. Саша и Марина болтают в кафе.
+why: still — всё ещё, до сих пор (продолжается дольше, чем ожидали).
+A: Do you [still live|live still|yet live] in the same flat? § Ты всё ещё живёшь в той же квартире?
+A: It's [still raining|raining still|yet raining]. § Всё ещё идёт дождь.
+B: She's [still waiting|waiting still|yet waiting] for an answer. § Она всё ещё ждёт ответа.
+B: I [still remember|remember still|yet remember] your old phone number. § Я до сих пор помню твой старый номер.
+W: Are you [still working|working still|yet working] at the bank? § Ты всё ещё работаешь в банке?
+W: He [still hasn't paid|hasn't still paid|hasn't paid still] me back. § Он до сих пор не вернул мне долг.
+S: Marina: Sasha! You [still look|look still|yet look] the same! § Марина: Саша! Ты всё такой же!
+E: My grandma [still drives|drives still|yet drives]. § Моя бабушка всё ещё водит машину.
+E: I [still don't understand|don't still understand|don't understand still] the rules. § Я до сих пор не понимаю правил.
+why: yet — уже (в вопросах) / ещё (в отрицаниях), обычно в конце: Have you finished yet? Not yet.
+A: Have you had lunch [yet|still|already yet]? § Ты уже обедал?
+A: The results haven't come [yet|still|already]. § Результатов ещё нет.
+B: Is the pizza ready [yet|still|already yet]? § Пицца уже готова?
+B: I haven't decided what to wear [yet|still|already]. § Я ещё не решила, что надеть.
+W: Has the bus come [yet|still|already yet]? § Автобус уже пришёл?
+W: We haven't met the new boss [yet|still|already]. § Мы ещё не знакомы с новым начальником.
+S: Sasha: Thanks! So, are you married [yet|still|already yet]? § Саша: Спасибо! Ну что, ты уже замужем?
+E: Have you seen his new film [yet|still|already yet]? § Ты уже видел его новый фильм?
+E: The guests haven't arrived [yet|still|already]. § Гости ещё не пришли.
+why: already — уже (раньше, чем ожидали), обычно перед основным глаголом.
+A: I've [already|yet|still] booked the tickets. § Я уже забронировал билеты.
+A: Is it [already|yet|still yet] ten o'clock? § Уже десять?
+B: She has [already|yet|still] left. § Она уже ушла.
+B: We've [already|yet|still] seen this episode. § Мы уже смотрели эту серию.
+W: They've [already|yet|still] sold the house. § Они уже продали дом.
+W: I've [already|yet|still] told you twice! § Я тебе уже дважды говорил!
+S: Marina: I [already|yet|still] have two kids! § Марина: У меня уже двое детей!
+E: The train has [already|yet|still] gone. § Поезд уже ушёл.
+E: He's [already|yet|still] eaten all the cake. § Он уже съел весь торт.
+T: I've [already|yet|still] paid the bill. § Я уже оплатил счёт.
+T: Have you [already|yet|still] finished? That was quick! § Ты уже закончил? Быстро!
+why: not … any more / any longer, no longer — больше не (раньше было, теперь нет).
+A: I don't work there [any more|no longer|still]. § Я там больше не работаю.
+A: She [no longer|any longer|not longer] lives here. § Она здесь больше не живёт.
+B: We don't speak [any longer|no longer|still]. § Мы больше не общаемся.
+B: He's [no longer|any longer|not longer] my boss. § Он больше не мой начальник.
+W: They don't sell this model [any more|no longer|still]. § Эту модель больше не продают.
+W: I [no longer|any longer|not longer] eat sugar. § Я больше не ем сахар.
+S: Sasha: Wow. And me? I don't play in the band [any more|no longer|still] — now I teach music. § Саша: Ого. А я? Я больше не играю в группе — теперь преподаю музыку.
+T: My parents don't live in Moscow [any more|no longer|still]. § Мои родители больше не живут в Москве.
+T: The shop is [no longer|any longer|not longer] open on Sundays. § Магазин больше не работает по воскресеньям.
+
+[112]
+@ A surprise party for Grandpa's 70th. His daughter Alla tells a friend. | Вечеринка-сюрприз на 70-летие дедушки. Его дочь Алла рассказывает подруге.
+why: even = даже (неожиданное): Even my grandma uses Instagram.
+A: [Even|Ever|Also] my little brother helped. § Даже мой младший брат помог.
+A: She works every day, [even|ever|also] on Sundays. § Она работает каждый день, даже по воскресеньям.
+B: Everyone laughed, [even|ever|also] the teacher. § Все смеялись, даже учитель.
+B: He [even|ever|also even] remembered my dog's name. § Он даже запомнил кличку моей собаки.
+W: [Even|Ever|Also] the cat was wearing a hat. § Даже кот был в шляпе.
+W: She speaks five languages — [even|ever|also] Chinese. § Она говорит на пяти языках — даже на китайском.
+S: Alla: Everybody came — [even|ever|also] his old army friends from Omsk! § Алла: Пришли все — даже его старые армейские друзья из Омска!
+E: The kids [even|ever|also even] cleaned their room. § Дети даже убрали свою комнату.
+E: I can't [even|ever|also] boil an egg. § Я даже яйцо сварить не могу.
+why: not even — даже не: He didn't even say goodbye.
+A: He didn't [even|ever|also] say thank you. § Он даже спасибо не сказал.
+A: I can't [even|ever|also] remember his face. § Я даже его лица не помню.
+B: She didn't [even|ever|also] call me. § Она мне даже не позвонила.
+B: We don't [even|ever|also] have a TV. § У нас даже телевизора нет.
+W: They didn't [even|ever|also] open the present. § Они даже не открыли подарок.
+W: I haven't [even|ever|also] started yet. § Я ещё даже не начал.
+S: Friend: Did he know? — Alla: No, he didn't [even|ever|also] suspect anything. § Подруга: Он знал? — Алла: Нет, он даже ничего не подозревал.
+E: He didn't [even|ever|also] look at me. § Он даже на меня не посмотрел.
+E: I didn't [even|ever|also] know you were in town. § Я даже не знал, что ты в городе.
+why: even if = даже если; even though = хотя (на самом деле так и есть).
+A: I'll go jogging, [even if|even though|even when if] it snows. § Я пойду на пробежку, даже если пойдёт снег.
+A: [Even though|Even if|Even so] he was tired, he kept working. § Хотя он устал, он продолжал работать.
+B: [Even though|Even if|Even so] it was cold, we swam. § Хотя было холодно, мы купались.
+B: Call me, [even if|even though|even when if] it's late. § Звони мне, даже если будет поздно.
+W: [Even though|Even if|Even so] I left early, I was late. § Хотя я вышел рано, я опоздал.
+W: I won't tell him, [even if|even though|even when if] he asks. § Я не скажу ему, даже если он спросит.
+S: Alla: And [even though|even if|even so] he hates surprises, he loved it. § Алла: И хотя он ненавидит сюрпризы, ему очень понравилось.
+E: [Even though|Even if|Even so] she's rich, she lives simply. § Хотя она богата, живёт она скромно.
+E: I'll fix the bike, [even if|even though|even when if] it takes all weekend. § Я починю велосипед, даже если на это уйдут все выходные.
+T: [Even though|Even if|Even so] the film was long, I enjoyed it. § Хотя фильм был длинный, мне понравилось.
+T: We'll go to the beach, [even if|even though|even when if] it's cloudy. § Мы поедем на пляж, даже если будет облачно.
+why: even + сравнительная: even better, even more expensive — ещё (больше).
+A: The second day was [even better|even good|even best]. § Второй день был ещё лучше.
+A: This shop is [even more expensive|even expensiver|even most expensive]. § Этот магазин ещё дороже.
+B: Today is [even colder|even cold|even coldest] than yesterday. § Сегодня ещё холоднее, чем вчера.
+B: The sequel was [even worse|even bad|even worst]. § Продолжение было ещё хуже.
+W: My new job is [even busier|even busy|even busiest]. § На новой работе я ещё более загружен.
+W: It got [even more crowded|even crowdeder|even most crowded] after six. § После шести стало ещё больше народу.
+S: Alla: And next year we'll make it [even bigger|even big|even biggest]! § Алла: А в следующем году сделаем ещё масштабнее!
+T: The view from the top was [even more beautiful|even beautifuller|even most beautiful]. § Вид сверху был ещё красивее.
+T: She sings [even better|even good|even best] than her mother. § Она поёт даже лучше своей мамы.
