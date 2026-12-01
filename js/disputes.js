@@ -8,7 +8,7 @@
   if(!it||!it.ref||!it.data||!['mc','fill','order','err','tr','lgap','dict','speak'].includes(it.t))return null;
   const d=it.data,mode=it.t,listening=['lgap','dict','speak'].includes(mode),whole=['order','dict','speak'].includes(mode);
   const expected=mode==='lgap'?[d.correct]:mode==='dict'||mode==='speak'?[d.full]:mode==='order'?(d.orderAnswers||[d.full]):(d.expectedAnswers||d.answers||d.a);
-  const prompt=whole?mode==='order'?'Собери предложение из выданных слов.':'Запиши услышанное предложение целиком.':it.ref.k==='gap'?d.before+'___'+d.after:d.q;
+  const prompt=whole?mode==='order'?'Build the sentence from the given words.':'Write the whole sentence you heard.':it.ref.k==='gap'?d.before+'___'+d.after:d.q;
   return A.exerciseContext({mode,prompt,expected,rule:rule||'',hint:!whole&&!listening?d.hint||'':'',meaning:d.meaning||'',words:mode==='order'?d.full.replace(/[.!?]$/,'').split(' '):[],heard:listening?d.full:''});
  }
  const identity=(exercise,source,model)=>JSON.stringify({exercise:A.exerciseContext(exercise),source,model});

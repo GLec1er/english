@@ -117,14 +117,14 @@
   function textFor(day) {
     for (const w of P.WEEKS) {
       if (!w.url) continue;
-      if (w.tue === day) return { week: w, pass: 'first', label: 'Первый проход' };
-      if (w.thu === day) return { week: w, pass: 'video', label: 'Видео недели' };
-      if (w.sat === day) return { week: w, pass: 'memory', label: 'По памяти' };
-      if (w.fri === day) return { week: w, pass: 'repeat', label: 'Повтор через неделю' };
+      if (w.tue === day) return { week: w, pass: 'first', label: 'First pass' };
+      if (w.thu === day) return { week: w, pass: 'video', label: 'Video of the week' };
+      if (w.sat === day) return { week: w, pass: 'memory', label: 'From memory' };
+      if (w.fri === day) return { week: w, pass: 'repeat', label: 'Repeat a week later' };
     }
     return null;
   }
-  const textPasses = (w) => [['first', w.tue, 'Вт · первый проход'], ['video', w.thu, 'Чт · видео недели'], ['memory', w.sat, 'Сб · по памяти'], ['repeat', w.fri, 'Пт · повтор'], ['final', w.final, 'Итоговый повтор']].filter((p) => p[1]);
+  const textPasses = (w) => [['first', w.tue, 'Tue · first pass'], ['video', w.thu, 'Thu · video of the week'], ['memory', w.sat, 'Sat · from memory'], ['repeat', w.fri, 'Fri · repeat'], ['final', w.final, 'Final repeat']].filter((p) => p[1]);
 
   // ---------- notes and checklists ----------
   const setNote = (s, key, text) => {
@@ -224,14 +224,14 @@
   // Returns marks merged into state (a mark is never removed by an import) and phrases to add.
   function importCsv(s, text) {
     const rows = parseCsv(text), head = rows.shift() || [], ix = (n) => head.indexOf(n);
-    if (ix('type') < 0 || ix('id') < 0 || ix('done') < 0) return { error: 'Это не файл прогресса из трекера: нет колонок type, id, done.' };
+    if (ix('type') < 0 || ix('id') < 0 || ix('done') < 0) return { error: 'This isn’t a tracker progress file: no type, id, done columns.' };
     let out = s, tasks = 0, missing = 0;
     rows.filter((r) => r[ix('type')] === 'task').forEach((r) => {
       if (!TASKS.has(r[ix('id')])) { missing++; return; }
       if (r[ix('done')] === '1') { out = setDone(out, r[ix('id')], true); tasks++; }
     });
     const phrases = rows.filter((r) => r[ix('type')] === 'phrase' && (r[ix('en')] || '').trim()).map((r) => ({
-      en: r[ix('en')].trim().slice(0, 300), ru: (r[ix('ru')] || '').trim().slice(0, 500), src: (r[ix('source')] || 'из трекера').slice(0, 40), used: r[ix('used')] === '1', created: Number(r[ix('created')]) || null }));
+      en: r[ix('en')].trim().slice(0, 300), ru: (r[ix('ru')] || '').trim().slice(0, 500), src: (r[ix('source')] || 'from tracker').slice(0, 40), used: r[ix('used')] === '1', created: Number(r[ix('created')]) || null }));
     return { state: { ...out, imported: true }, tasks, missing, phrases };
   }
   function importLegacy(s, weeks) {

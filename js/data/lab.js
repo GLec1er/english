@@ -1,12 +1,12 @@
-/* Лаборатория произношения: kind snd — классификация звуков, pair — что прозвучало, speak — повтори вслух */
+/* Pronunciation lab: kind snd — sort sounds, pair — what did you hear, speak — repeat aloud */
 
 EGIU.lab.ed = {
   icon: '🔚',
-  title: 'Окончание -ed',
-  short: 'как читается: /t/, /d/ или /ɪd/',
-  tip: 'После глухих звуков (p, k, f, s, ʃ, tʃ) -ed звучит как /t/: worked, stopped. После звонких и гласных — /d/: played, lived. После t и d — /ɪd/ (лишний слог): wanted, needed.',
+  title: 'The -ed ending',
+  short: 'how it sounds: /t/, /d/ or /ɪd/',
+  tip: 'After voiceless sounds (p, k, f, s, ʃ, tʃ) -ed sounds like /t/: worked, stopped. After voiced sounds and vowels — /d/: played, lived. After t and d — /ɪd/ (an extra syllable): wanted, needed.',
   kind: 'snd',
-  task: 'Как звучит окончание -ed?',
+  task: 'How does the -ed ending sound?',
   cats: [['t', '/t/'], ['d', '/d/'], ['id', '/ɪd/']],
   items: [
     ['worked', 't'], ['stopped', 't'], ['watched', 't'], ['washed', 't'], ['laughed', 't'], ['finished', 't'], ['kissed', 't'], ['looked', 't'], ['helped', 't'], ['danced', 't'], ['asked', 't'], ['cooked', 't'], ['missed', 't'], ['hoped', 't'],
@@ -17,11 +17,11 @@ EGIU.lab.ed = {
 
 EGIU.lab.s = {
   icon: '🐍',
-  title: 'Окончание -s / -es',
-  short: 'как читается: /s/, /z/ или /ɪz/',
-  tip: 'После глухих (p, t, k, f) -s звучит /s/: works, cats. После звонких и гласных — /z/: plays, dogs. После s, z, ʃ, tʃ, dʒ — /ɪz/ (лишний слог): watches, buses, pages. Правило одинаково для глаголов (he works), множественного числа и \'s.',
+  title: 'The -s / -es ending',
+  short: 'how it sounds: /s/, /z/ or /ɪz/',
+  tip: 'After voiceless sounds (p, t, k, f) -s sounds /s/: works, cats. After voiced sounds and vowels — /z/: plays, dogs. After s, z, ʃ, tʃ, dʒ — /ɪz/ (an extra syllable): watches, buses, pages. The rule is the same for verbs (he works), plurals and \'s.',
   kind: 'snd',
-  task: 'Как звучит окончание -s?',
+  task: 'How does the -s ending sound?',
   cats: [['s', '/s/'], ['z', '/z/'], ['iz', '/ɪz/']],
   items: [
     ['works', 's'], ['cats', 's'], ['stops', 's'], ['books', 's'], ['laughs', 's'], ['shops', 's'], ['writes', 's'], ['likes', 's'], ['helps', 's'], ['students', 's'], ['walks', 's'], ['maps', 's'],
@@ -32,9 +32,9 @@ EGIU.lab.s = {
 
 EGIU.lab.contr = {
   icon: '👂',
-  title: 'Сокращения и слабые формы',
-  short: 'различите на слух похожие фразы',
-  tip: 'В живой речи вспомогательные глаголы сокращаются и звучат слабо: I\'ll, I\'d, he\'s, we\'ve. Различать их помогает контекст и следующий глагол: I\'d gone (had) / I\'d go (would). can звучит /kən/, can\'t — /kɑːnt/ (брит.) с долгим звуком.',
+  title: 'Contractions and weak forms',
+  short: 'tell similar phrases apart by ear',
+  tip: 'In real speech, auxiliary verbs are contracted and sound weak: I\'ll, I\'d, he\'s, we\'ve. The context and the next verb help you tell them apart: I\'d gone (had) / I\'d go (would). can sounds /kən/, can\'t — /kɑːnt/ (British) with a long vowel.',
   kind: 'pair',
   items: [
     ["I'll go to work.", 'I go to work.'],
@@ -58,9 +58,9 @@ EGIU.lab.contr = {
 
 EGIU.lab.words = {
   icon: '🗣️',
-  title: 'Трудные слова',
-  short: 'слова, которые часто произносят неправильно',
-  tip: 'В этих словах некоторые буквы не читаются: Wednesday /ˈwenzdeɪ/, comfortable /ˈkʌmftəbl/, vegetable /ˈvedʒtəbl/, clothes /kləʊðz/, island /ˈaɪlənd/, receipt /rɪˈsiːt/. Нажмите 🎤 и проверьте себя.',
+  title: 'Tricky words',
+  short: 'words that are often mispronounced',
+  tip: 'Some letters in these words are silent: Wednesday /ˈwenzdeɪ/, comfortable /ˈkʌmftəbl/, vegetable /ˈvedʒtəbl/, clothes /kləʊðz/, island /ˈaɪlənd/, receipt /rɪˈsiːt/. Press 🎤 and check yourself.',
   kind: 'speak',
   items: [
     'Wednesday', 'comfortable', 'vegetable', 'clothes', 'island', 'receipt', 'chocolate', 'interesting', 'temperature', 'different',
@@ -71,9 +71,9 @@ EGIU.lab.words = {
 
 EGIU.lab.grammar = {
   icon: '🎙️',
-  title: 'Грамматика вслух',
-  short: 'скороговорки на сложные формы',
-  tip: 'Тренируйте связную речь: сокращения, слабые формы и связывание слов (linking). Сначала прослушайте медленно, затем повторите в нормальном темпе.',
+  title: 'Grammar aloud',
+  short: 'tongue twisters for tricky forms',
+  tip: 'Practise connected speech: contractions, weak forms and linking. Listen slowly first, then repeat at normal speed.',
   kind: 'speak',
   items: [
     "I've been waiting for ages.",

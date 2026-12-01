@@ -49,7 +49,7 @@
   const escape=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function render(note){
     if(!note)return '';
-    return `<section class="answer-notes" aria-label="Перевод и объяснение"><div class="note-translation"><h3>Перевод</h3><p>${escape(note.translation)}</p></div><div class="note-reason"><h3>Почему так</h3><p>${escape(note.explanation)}</p></div>${note.alternatives?`<ul class="note-alternatives">${note.alternatives.map(a=>`<li><span lang="en">${escape(a.en)}</span><span>${escape(a.translation)}</span></li>`).join('')}</ul>`:''}</section>`;
+    return `<section class="answer-notes" aria-label="Translation and explanation"><div class="note-translation"><h3>Translation</h3><p>${escape(note.translation)}</p></div><div class="note-reason"><h3>Why</h3><p>${escape(note.explanation)}</p></div>${note.alternatives?`<ul class="note-alternatives">${note.alternatives.map(a=>`<li><span lang="en">${escape(a.en)}</span><span>${escape(a.translation)}</span></li>`).join('')}</ul>`:''}</section>`;
   }
   const api={forResult,render,accepted,answers,orderAnswers,spellingKey,spellingOnlyMatch};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.EGIUNotes=api;

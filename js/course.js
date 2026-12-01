@@ -3,11 +3,11 @@
   'use strict';
   const Study=typeof module!=='undefined'&&module.exports?require('./study.js'):root.EGIUStudy;
   const RANKS=[
-    {en:'Commoner',ru:'Простолюдин',at:0},{en:'Yeoman',ru:'Йомен',at:1},
-    {en:'Esquire',ru:'Эсквайр',at:10},{en:'Knight',ru:'Рыцарь',at:25},
-    {en:'Baron',ru:'Барон',at:45},{en:'Viscount',ru:'Виконт',at:65},
-    {en:'Earl',ru:'Граф',at:85},{en:'Marquess',ru:'Маркиз',at:105},
-    {en:'Duke',ru:'Герцог',at:125},{en:'King',ru:'Король',at:145}
+    {en:'Commoner',ru:'no title yet',at:0},{en:'Yeoman',ru:'free landholder',at:1},
+    {en:'Esquire',ru:'squire',at:10},{en:'Knight',ru:'Sir',at:25},
+    {en:'Baron',ru:'lord of the manor',at:45},{en:'Viscount',ru:'deputy to a count',at:65},
+    {en:'Earl',ru:'peer of the realm',at:85},{en:'Marquess',ru:'lord of the borderlands',at:105},
+    {en:'Duke',ru:'highest peer',at:125},{en:'King',ru:'the crown',at:145}
   ];
   function normalize(raw){
     raw=raw&&typeof raw==='object'?raw:{};
