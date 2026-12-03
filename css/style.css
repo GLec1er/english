@@ -2346,3 +2346,21 @@ audio {
 .ph-side { position: sticky; top: 100px; display: grid; gap: 20px; }
 .ph-side .card { margin: 0; }
 @media (max-width: 1000px) { .mix-grid, .ph-grid { grid-template-columns: minmax(0, 1fr); } .ph-side { position: static; } }
+
+/* AI usage: header pill and the Settings table. */
+.ai-meter { display: inline-flex !important; align-items: center; gap: 6px; padding: 3px 10px !important; border: 1px solid var(--line); border-radius: 99px; font-size: 12px !important; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--muted) !important; }
+.ai-meter[hidden] { display: none !important; }
+.ai-meter:hover { border-color: var(--accent); color: var(--text) !important; }
+.ai-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--good, #3d7a52); }
+.ai-dot.is-off { background: var(--line); }
+.ai-usage { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+.ai-usage h3 { margin: 0 0 10px; }
+.ai-usage-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 12px; }
+.ai-usage-stats div { display: flex; flex-direction: column; padding: 10px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius, 4px); }
+.ai-usage-stats b { font: 400 22px/1.2 var(--serif); }
+.ai-usage-stats span { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.ai-days { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.ai-days th, .ai-days td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.ai-days th { font-size: 11px; color: var(--muted); font-weight: 600; }
+nav a.ai-meter { align-self: center; height: auto !important; min-height: 0 !important; line-height: 1.3; padding: 4px 10px !important; margin: 0 4px; }
+nav a.ai-meter::after { display: none !important; }

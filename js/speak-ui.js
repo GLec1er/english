@@ -846,7 +846,8 @@
             <section class="sp-card" data-step="rounds"><span class="eyebrow">Three rounds, the same content</span><h2>4 → 3 → 2 minutes</h2>${h.SR ? '<p class="muted small">Press Start and talk. The text writes itself, and words per minute are counted at the end of the round. Speak at full voice, don’t stop.</p>' : '<p class="muted small">This browser can’t recognise speech — the timer and recording work, but words per minute won’t be counted. Chrome has recognition.</p>'}
               <div class="sp-rounds">${S.MONO_ROUNDS.map((sec, i) => { const r = mo.rounds[i], v = S.wpm(r); return `<div class="sp-round${r && r.sec ? ' is-done' : ''}" data-round="${i}"><header><b>Round ${i + 1}</b><span>${sec / 60} min</span></header><div class="sp-round-clock">${r && r.sec ? (v ? `<b>${v}</b><small>wpm</small>` : `<b>${Math.round(r.sec / 60 * 10) / 10}</b><small>min</small>`) : `<b>${sec / 60}:00</b><small>not started</small>`}</div><button class="btn small ${r && r.sec ? 'ghost' : 'primary'} sp-round-go" type="button">${r && r.sec ? 'Restart' : 'Start'}</button><p class="sp-round-text" lang="en">${r && r.text ? esc(r.text.slice(0, 400)) + (r.text.length > 400 ? '…' : '') : ''}</p></div>`; }).join('')}</div>
               ${recorderBlock('Record audio (optional)')}</section>
-            <section class="sp-card" data-step="extra"><span class="eyebrow">Last round review</span><div class="sp-mono-out" aria-live="polite"></div>
+            <section class="sp-card" data-step="rounds"><span class="eyebrow">Last round review</span><div class="sp-mono-out" aria-live="polite"></div>
+              <div class="sp-ai-host"><h4>AI review of the last round</h4><p class="muted small">Sends only the recognised text of your last round. Usually well under 1 ₽.</p></div>
               <ul class="sp-errs">${mo.errors.map((e) => `<li class="c-${e.cat}"><span class="sp-dot c-${e.cat}"></span><div><s lang="en">${esc(e.said)}</s> → <b lang="en">${esc(e.fix)}</b></div><small>${esc(P.ERROR_CATS[e.cat])}</small></li>`).join('')}</ul>
               <form class="sp-err-form sp-mono-err"><input name="said" lang="en" placeholder="What you said" aria-label="What you said"><input name="fix" lang="en" required placeholder="Correct version" aria-label="Correct version"><input name="ru" placeholder="In Russian" aria-label="In Russian"><select name="cat" aria-label="Type">${Object.entries(P.ERROR_CATS).map(([kk, v]) => `<option value="${kk}">${esc(v)}</option>`).join('')}</select><button class="btn small primary" type="submit">To the deck</button></form><p class="small muted">Noticed a mistake yourself? Write it down. It comes back as a card on Monday along with conversation mistakes.</p></section>
             ${hist.length ? `<section class="sp-card" data-step="extra"><span class="eyebrow">Fluency by day</span><h2>Words per minute, last round</h2><div class="sp-wpm">${hist.map((r) => `<div><i style="height:${Math.min(100, r.wpm / 1.6)}%"></i><b>${r.wpm}</b><small>${esc(short(r.day))}</small></div>`).join('')}</div><p class="small muted">Guide: 80–100 — slow but connected; 110–130 — a confident conversational pace.</p></section>` : ''}
@@ -868,6 +869,17 @@
             $$('[data-flag]', out).forEach((b) => { b.onclick = () => { const fl = a.flags[+b.dataset.flag]; addErr({ said: fl.sentence, fix: fl.right, ru: P.COMMON_ERRORS[fl.i].ru, cat: fl.cat, note: fl.why }); }; });
           };
           showAnalysis();
+          const lastText = () => ((mo().rounds.filter((r) => r.text).pop() || {}).text || '').slice(0, 4000);
+          if (h.aiAttach) h.aiAttach($('.sp-ai-host', body), 'mono:' + t.date, lastText, (corrections) => {
+            const host = $('.sp-ai-host', body); if (!host) return;
+            const errs = corrections.filter((c) => c.kind === 'error');
+            const old = $('.sp-ai-import', host); if (old) old.hidden = true;
+            if (!errs.length) return;
+            const box = document.createElement('div'); box.className = 'sp-ai-import';
+            box.innerHTML = `<h4>Move the AI corrections to Monday’s deck</h4>${errs.map((c, i) => `<button class="btn small" type="button" data-ai="${i}" lang="en">+ ${esc(c.suggestion)}</button>`).join(' ')}`;
+            host.appendChild(box);
+            $$('[data-ai]', box).forEach((b) => { b.onclick = () => { const c = errs[+b.dataset.ai]; addErr({ said: c.original, fix: c.suggestion, note: c.reason, cat: 'other' }); }; });
+          }, 'Speech-to-text of my own 2-4 minute monologue on the topic "' + P.MONO_TOPICS[S.monoTopic(state, t.date)].en + '" (no punctuation, ignore fillers and recognition glitches). Find the 3-5 most important grammar and word-choice mistakes typical for a Russian speaker at B1, quote the original fragment and give a natural spoken correction. In "revised", give my monologue rewritten as natural B1 spoken English, keeping my content.');
           const f = $('.sp-mono-err', body);
           f.onsubmit = (e) => { e.preventDefault(); addErr({ said: f.elements.said.value, fix: f.elements.fix.value, ru: f.elements.ru.value, cat: f.elements.cat.value }); };
           // One active round at a time: countdown + continuous recognition, restarted if the browser ends it on a pause.

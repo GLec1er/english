@@ -1637,7 +1637,14 @@
   }
 
   // ---------- routing ----------
+  function updateAIMeter() {
+    const el = $('#ai-meter');
+    if (!el || typeof aiUI === 'undefined') return;
+    let m; try { m = aiUI.meter(); } catch (e) { return; }
+    el.innerHTML = m.html; el.title = m.title; el.hidden = false;
+  }
   function updateNav() {
+    updateAIMeter();
     const c = $('#mcount');
     const count=mistakeAttentionCount();
     c.textContent = count || '';
@@ -1694,8 +1701,9 @@
   }
 
   const Tutor=window.EGIUAITutor;
-  const apiOptions=()=>{const o=Store.get('apiSettings',{});return {model:Tutor.models[o.model]?o.model:Tutor.DEFAULT_MODEL,limit:Number.isFinite(o.limit)&&o.limit>=.1&&o.limit<=50?o.limit:5};};
-  const aiUI=window.EGIUAITutorUI({A:Tutor,Disputes,esc,$,getOptions:apiOptions,setOptions:o=>Store.set('apiSettings',o),getRows:()=>Tutor.normalizeUsage(Store.get('aiUsage',[])),setRows:r=>Store.set('aiUsage',r),today:todayKey,getDisputes:()=>Disputes.normalize(Store.get('aiDisputes',[])),setDisputes:r=>Store.set('aiDisputes',r),getReview:(n,k)=>learning.reviews[n]&&learning.reviews[n][k],saveReview:(n,k,r)=>{learning=Learning.saveReview(learning,n,k,r,todayKey());saveLearning();}});
+  const apiOptions=()=>{const o=Store.get('apiSettings',{});return {model:Tutor.models[o.model]?o.model:Tutor.DEFAULT_MODEL,limit:Number.isFinite(o.limit)&&o.limit>=.1&&o.limit<=200?o.limit:15};};
+  const aiUI=window.EGIUAITutorUI({onUsage:()=>updateAIMeter(),A:Tutor,Disputes,esc,$,getOptions:apiOptions,setOptions:o=>Store.set('apiSettings',o),getRows:()=>Tutor.normalizeUsage(Store.get('aiUsage',[])),setRows:r=>Store.set('aiUsage',r),today:todayKey,getDisputes:()=>Disputes.normalize(Store.get('aiDisputes',[])),setDisputes:r=>Store.set('aiDisputes',r),getReview:(n,k)=>learning.reviews[n]&&learning.reviews[n][k],saveReview:(n,k,r)=>{learning=Learning.saveReview(learning,n,k,r,todayKey());saveLearning();}});
+  aiUI.refreshBalance(false);
   const learnUI = window.EGIULearningUI({app,$,$$,esc,L:Learning,getState:()=>learning,setState:s=>{learning=s;saveLearning();},today:todayKey,dateLabel,units:D.units,speak,toast,go,runTopics,wireRecorder,aiUI});
   const weeklyUI=window.EGIUWeeklyUI({W:Weekly,P:window.EGIUWeeklyPractice,app,$,esc,getState:()=>weekly,setState:s=>{weekly=s;saveWeekly();updateNav();},today:todayKey,dateLabel,weekLabel,shift:Study.shift,units:D.units,R,Notes,go,speak,answerNote,
     nextReview:rows=>{const keys=new Set(rows.map(r=>mkey(r.ref)));return mistakes.filter(r=>keys.has(mkey(r))&&Review.state(r).stage<3).map(r=>Review.state(r).due).sort()[0]||null;},
@@ -1708,7 +1716,7 @@
   // ---------- speaking plan ----------
   const speakAIKey = 'speakAI';
   let aiTalkWaiter = null;
-  const aiTalk = window.EGIUAITutorUI({A:Tutor,Disputes,esc,$,getOptions:apiOptions,setOptions:o=>Store.set('apiSettings',o),getRows:()=>Tutor.normalizeUsage(Store.get('aiUsage',[])),setRows:r=>Store.set('aiUsage',r),today:todayKey,getDisputes:()=>Disputes.normalize(Store.get('aiDisputes',[])),setDisputes:r=>Store.set('aiDisputes',r),
+  const aiTalk = window.EGIUAITutorUI({onUsage:()=>updateAIMeter(),A:Tutor,Disputes,esc,$,getOptions:apiOptions,setOptions:o=>Store.set('apiSettings',o),getRows:()=>Tutor.normalizeUsage(Store.get('aiUsage',[])),setRows:r=>Store.set('aiUsage',r),today:todayKey,getDisputes:()=>Disputes.normalize(Store.get('aiDisputes',[])),setDisputes:r=>Store.set('aiDisputes',r),
     getReview:(n,k)=>{const r=Store.get(speakAIKey,{})[k];if(r&&aiTalkWaiter)setTimeout(()=>aiTalkWaiter&&aiTalkWaiter(r.review.corrections),0);return r||null;},
     saveReview:(n,k,r)=>{const all=Store.get(speakAIKey,{});all[k]=r;Store.set(speakAIKey,all);if(aiTalkWaiter)setTimeout(()=>aiTalkWaiter&&aiTalkWaiter(r.review.corrections),0);}});
   function plannedSpeakUnit(day) {
@@ -1756,7 +1764,7 @@
     phrases:{list:()=>Object.values(learning.phrases),
       add:({en,ru,src,used,created})=>{learning=Learning.addPhrase(learning,{id:'bank-'+Date.now()+'-'+Math.random().toString(36).slice(2,7),phrase:String(en).slice(0,300),meaning:String(ru||'').trim().slice(0,500)||'—',example:'',src:String(src||'').slice(0,40),...(used?{used:true}:{}),created:Number(created)||Date.now()},todayKey());saveLearning();},
       setUsed:(id,v)=>{const ph=learning.phrases[id];if(!ph)return;const next={...ph};if(v)next.used=true;else delete next.used;learning={...learning,phrases:{...learning.phrases,[id]:next}};saveLearning();}},
-    aiAttach:(container,day,readText,onCorrections)=>{aiTalkWaiter=onCorrections;aiTalk.attach({container,n:0,kind:day,readText,task:'Transcript of my own turns in a one-hour spoken conversation (automatic speech-to-text, so ignore punctuation and filler words). Find the 3-5 most repeated or important grammar and word-choice mistakes, typical for a Russian speaker at B1. Quote the original fragment and give a natural correction.',rule:''});}});
+    aiAttach:(container,day,readText,onCorrections,task)=>{aiTalkWaiter=onCorrections;aiTalk.attach({container,n:0,kind:day,readText,task:task||'Transcript of my own turns in a one-hour spoken conversation (automatic speech-to-text, so ignore punctuation and filler words). Find the 3-5 most repeated or important grammar and word-choice mistakes, typical for a Russian speaker at B1. Quote the original fragment and give a natural correction.',rule:''});}});
   window.addEventListener('hashchange', route);
   route();
   if(examDayRepair.changes.length){const change=examDayRepair.changes[0];toast(`Unit ${change.unit} credited to ${dateLabel(change.to)}. The next unit is available today.`);}
