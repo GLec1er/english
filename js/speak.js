@@ -25,7 +25,13 @@
   }
   function normalize(raw) {
     raw = object(raw);
-    const s = { version: 1, done: {}, notes: {}, checks: {}, talks: {}, drill: {}, mono: {}, imported: raw.imported === true };
+    const s = { version: 1, done: {}, notes: {}, checks: {}, talks: {}, drill: {}, mono: {}, steps: {}, topup: {}, imported: raw.imported === true };
+    Object.entries(object(raw.steps)).forEach(([id, v]) => {
+      const t = TASKS.get(id); if (!t || !Array.isArray(v)) return;
+      const ids = flowOf(t).map((x) => x.id), ok = [...new Set(v.filter((x) => ids.includes(x)))];
+      if (ok.length) s.steps[id] = ok;
+    });
+    Object.entries(object(raw.topup)).forEach(([day, v]) => { if (Study.date(day) && v === 1) s.topup[day] = 1; });
     Object.entries(object(raw.done)).forEach(([id, v]) => { if (TASKS.has(id) && (v === 1 || v === true)) s.done[id] = 1; });
     Object.entries(object(raw.notes)).forEach(([k, v]) => { if (/^[\w:.-]{1,80}$/.test(k) && typeof v === 'string' && v.trim()) s.notes[k] = v.slice(0, 8000); });
     Object.entries(object(raw.checks)).forEach(([k, v]) => { if (/^[\w:.-]{1,80}$/.test(k) && Array.isArray(v)) s.checks[k] = [...new Set(v.filter((x) => Number.isInteger(x) && x >= 0 && x < 50))].sort((a, b) => a - b); });
@@ -52,8 +58,9 @@
     return s;
   }
 
+  const flowOf = (t) => (t && P.FLOWS && P.FLOWS[t.type]) || [];
   // ---------- daily 4-3-2 monologue ----------
-  const MONO_ROUNDS = [240, 180, 120];
+  const MONO_ROUNDS = [240, 180, 120], S_ROUNDS = 3;
   const mono = (s, day) => s.mono[day] || { topic: null, rounds: [], errors: [] };
   const setMono = (s, day, patch) => normalize({ ...s, mono: { ...s.mono, [day]: { ...mono(s, day), ...patch } } });
   // A day's topic: the saved choice, otherwise a stable pick by date so the whole day talks about one thing.
@@ -77,7 +84,32 @@
 
   // ---------- marks and progress ----------
   // ctx.grammarClosed(day): Murphy tasks count as done when the grammar course closed a unit that day.
-  const isDone = (s, t, ctx = {}) => !!(t && (s.done[t.id] || (t.type === 'murphy' && ctx.grammarClosed && ctx.grammarClosed(t.date))));
+  // ---------- steps inside a task ----------
+  // A step is done when ticked, or automatically: Murphy's unit step when the grammar course closed it, the monologue rounds after round three.
+  function autoStep(s, t, id, ctx) {
+    if (id === 'unit' && t.type === 'murphy') return !!(ctx.grammarClosed && ctx.grammarClosed(t.date));
+    if (id === 'rounds' && t.type === 'monologue') return mono(s, t.date).rounds.filter((r) => r && r.sec).length === S_ROUNDS;
+    return false;
+  }
+  const stepDone = (s, t, id, ctx = {}) => !!(t && (s.done[t.id] || (s.steps && (s.steps[t.id] || []).includes(id)) || autoStep(s, t, id, ctx)));
+  const isDone = (s, t, ctx = {}) => !!(t && (s.done[t.id] || (t.type === 'murphy' && ctx.grammarClosed && ctx.grammarClosed(t.date)) || (flowOf(t).length > 0 && flowOf(t).every((x) => stepDone(s, t, x.id, ctx)))));
+  function setStep(s, id, step, value) {
+    const t = TASKS.get(id); if (!t || !flowOf(t).some((x) => x.id === step)) return s;
+    const cur = (s.steps && s.steps[id]) || [], next = value ? [...new Set(cur.concat(step))] : cur.filter((x) => x !== step);
+    const steps = { ...(s.steps || {}) }; if (next.length) steps[id] = next; else delete steps[id];
+    return { ...s, steps };
+  }
+  // Reopen a task: clears the legacy whole-task mark and its ticked steps.
+  const reopen = (s, id) => { const done = { ...s.done }, steps = { ...(s.steps || {}) }; delete done[id]; delete steps[id]; return { ...s, done, steps }; };
+  // Where the task stands: index of the first open step (or -1 when all done), minutes done/left.
+  function taskState(s, t, ctx = {}) {
+    const f = flowOf(t), done = f.map((x) => stepDone(s, t, x.id, ctx)), all = isDone(s, t, ctx);
+    const doneMin = all ? t.min : f.reduce((n, x, i) => n + (done[i] ? x.min : 0), 0);
+    const aloud = f.reduce((n, x, i) => n + (x.aloud && (all || done[i]) ? x.min : 0), 0);
+    const core = f.find((x) => x.core), coreDone = all || !core || stepDone(s, t, core.id, ctx);
+    return { steps: f, done, next: all ? -1 : done.indexOf(false), count: all ? f.length : done.filter(Boolean).length, all, doneMin, left: t.min - doneMin, aloud, core, coreDone, started: done.some(Boolean) };
+  }
+
   // ctx.grammarPostponed(day): a Murphy lesson moved to the next lesson day leaves this day's tally.
   const isMoved = (s, t, ctx = {}) => !!(t && t.type === 'murphy' && !isDone(s, t, ctx) && ctx.grammarPostponed && ctx.grammarPostponed(t.date));
   const counted = (s, tasks, ctx) => tasks.filter((t) => !isMoved(s, t, ctx));
@@ -88,22 +120,30 @@
     return { ...s, done };
   };
   function dayProgress(s, day, ctx) {
-    const all = tasksFor(day), tasks = counted(s, all, ctx), done = tasks.filter((t) => isDone(s, t, ctx));
-    const minutes = tasks.reduce((n, t) => n + t.min, 0), doneMin = done.reduce((n, t) => n + t.min, 0);
-    return { tasks, moved: all.length - tasks.length, done: done.length, total: tasks.length, minutes, doneMin, complete: tasks.length > 0 && done.length === tasks.length };
+    const all = tasksFor(day), tasks = counted(s, all, ctx), states = tasks.map((t) => taskState(s, t, ctx)), done = tasks.filter((t, i) => states[i].all);
+    const minutes = tasks.reduce((n, t) => n + t.min, 0), doneMin = states.reduce((n, x) => n + x.doneMin, 0);
+    const coreMin = states.reduce((n, x) => n + (x.core ? x.core.min : 0), 0), kept = tasks.length > 0 && states.every((x) => x.coreDone);
+    const nextIdx = states.findIndex((x) => !x.all), next = nextIdx < 0 ? null : { task: tasks[nextIdx], step: states[nextIdx].steps[states[nextIdx].next], state: states[nextIdx] };
+    const coreLeft = states.reduce((n, x) => n + (x.coreDone || !x.core ? 0 : x.core.min), 0);
+    return { tasks, states, moved: all.length - tasks.length, done: done.length, total: tasks.length, minutes, doneMin, aloud: states.reduce((n, x) => n + x.aloud, 0), coreMin, coreLeft, kept, next, started: states.some((x) => x.started), complete: tasks.length > 0 && done.length === tasks.length };
   }
   function progress(s, ctx) {
     const tasks = counted(s, allTasks(), ctx), done = tasks.filter((t) => isDone(s, t, ctx)).length;
     return { done, total: tasks.length, pct: tasks.length ? Math.round(done / tasks.length * 100) : 0 };
   }
   function streak(s, today, ctx) {
-    let day = dayProgress(s, today, ctx).complete ? today : Study.shift(today, -1), n = 0;
-    while (DAY_BY.has(day) && dayProgress(s, day, ctx).complete) { n++; day = Study.shift(day, -1); }
+    // A day counts once its minimum (the key step of every task) is done; a full day is a bonus, not a condition.
+    let day = dayProgress(s, today, ctx).kept ? today : Study.shift(today, -1), n = 0;
+    while (DAY_BY.has(day) && dayProgress(s, day, ctx).kept) { n++; day = Study.shift(day, -1); }
     return n;
   }
   function weekMinutes(s, today, ctx) {
     return Study.weekDays(today).reduce((n, d) => n + dayProgress(s, d, ctx).doneMin, 0);
   }
+  // Minutes spoken aloud per day of the current week (Mon…Sun).
+  const weekAloud = (s, today, ctx) => Study.weekDays(today).map((d) => ({ day: d, min: dayProgress(s, d, ctx).aloud }));
+  const fullDays = (s, today, ctx) => [...DAY_BY.keys()].filter((d) => d <= today && dayProgress(s, d, ctx).complete).length;
+  const setTopup = (s, day, on) => { const topup = { ...(s.topup || {}) }; if (on) topup[day] = 1; else delete topup[day]; return { ...s, topup }; };
   function nextTalk(today) {
     const day = TALK_DAYS.find((d) => d >= today);
     return day ? { day, days: Math.round((Study.date(day) - Study.date(today)) / 864e5) } : null;
@@ -251,7 +291,7 @@
     return n % P.PHRASES.length;
   };
 
-  const api = { task, tasksFor, allTasks, inPlan, weekOf, normalize, isDone, isMoved, setDone, MONO_ROUNDS, mono, setMono, monoTopic, setRound, wpm, monoHistory, addMonoError, dayProgress, progress, streak, weekMinutes, nextTalk, planDay, textFor, textPasses,
+  const api = { flowOf, stepDone, setStep, reopen, taskState, weekAloud, fullDays, setTopup, task, tasksFor, allTasks, inPlan, weekOf, normalize, isDone, isMoved, setDone, MONO_ROUNDS, mono, setMono, monoTopic, setRound, wpm, monoHistory, addMonoError, dayProgress, progress, streak, weekMinutes, nextTalk, planDay, textFor, textPasses,
     setNote, toggleCheck, talk, setTalk, addError, removeError, lastTalkBefore, deck, drill, errorStats, norm, matches, analyze, parseCsv, importCsv, importLegacy, buildCsv, phraseOfDay };
   if (node) module.exports = api; else root.EGIUSpeak = api;
 })(typeof window === 'undefined' ? globalThis : window);

@@ -366,7 +366,56 @@ const JANUARY=[
  {g:'Shadowing videos, B1',items:[['Borough Market','https://test-english.com/listening/b1/borough-market-b1-english-listening-test/']]},
  {g:'A bit harder, B1+',items:[['Fears and Phobias','https://test-english.com/listening/b1-b2/fears-and-phobias-b1-english-listening-test/'],['Air travel experiences','https://test-english.com/listening/b1-b2/air-travel-experiences-b1-english-listening-test/'],['Surviving in the jungle','https://test-english.com/listening/b1-b2/surviving-in-the-jungle/'],['The Ecocapsule','https://test-english.com/listening/b1-b2/the-ecocapsule/']]}
 ];
+/* One task = a few steps whose minutes add up to the task's planned time.
+   core: the one step that keeps the habit on a minimum day. aloud: counts as speaking time.
+   timer:false — the step has its own clock (monologue rounds) or lives in another page (Murphy). */
+const st=(id,min,title,how,o={})=>Object.assign({id,min,title,do:how},o);
+const translateFlow=(a,b,c,d,video)=>[
+ st('read',a,video?'Do the test, open the transcript':'Read and pick out phrases',video?'Answer the test on the page; the transcript opens after it. Choose one speaker, 3–4 minutes, and note 5 phrases with their neighbouring words.':'Read the whole text once. Note 5–7 unknown words together with their neighbours: not “hire” but “hire a new manager”.'),
+ st('retell',b,'Retell it in Russian','6–8 short sentences in your own words'+(video?', in the first person':'')+'. Not a translation — this is the prompt you will speak from.'),
+ st('say',c,'Say it in English aloud','Close the original. Look only at your Russian retelling and talk without stopping. Don’t know a word? Describe it. Recording is optional.',{core:true,aloud:true}),
+ st('compare',d,'Compare and steal 3 phrases','Paste one paragraph of the original, press Compare, and write down 3 places where the author said it better.')];
+const shadowFlow=(listen)=>[
+ st('listen',3,'Listen once',listen),
+ st('echo',4,'Echo','Pause after every phrase and repeat it, copying the melody — exaggerate if you like.',{aloud:true}),
+ st('overlap',4,'Overlap with the text','Subtitles or transcript on. Speak at the same time as the speaker, at full voice.',{core:true,aloud:true}),
+ st('shadow',4,'Shadow and record','No text, half a word behind the speaker. Record this pass and write where the rhythm broke.',{aloud:true})];
+const FLOWS={
+ translate:translateFlow(7,8,10,5),
+ translateScript:translateFlow(5,7,8,5,true),
+ shadow:shadowFlow('Play a 3–4 minute chunk without speaking. Notice where the speaker speeds up and where they pause.'),
+ shadowScript:shadowFlow('Do the test on the video page, then open the transcript and listen to your 3–4 minutes once.'),
+ shadowRepeat:shadowFlow('Open the dialogue and listen to both roles once without speaking.'),
+ watch:[st('watch',6,'Watch','English subtitles on. Don’t stop for single words — follow the meaning.'),
+  st('catch',4,'Catch 2 phrases','Two whole phrases you could say tomorrow. Say each one 3 times aloud and save it to the bank.',{core:true,aloud:true})],
+ murphy:[st('unit',30,'Book, exercises and exam','The unit in Murphy, then its exercises and exam in Grammar in Use. This step ticks itself when the unit closes.',{core:true,timer:false}),
+  st('own',10,'Your own sentences','3–4 sentences about your life with the unit’s grammar. Say them aloud first, then type them.',{aloud:true})],
+ prep:[st('memory',4,'Text of the week from memory','Retell it aloud without opening anything. Stuck — peek at your Russian retelling.',{core:true,aloud:true}),
+  st('story',5,'A 2-minute story','Fill the five parts with a few words each, then run the 2-minute rehearsal aloud.',{aloud:true}),
+  st('questions',3,'Questions for your partner','Tick 5–7 questions you really want to ask.'),
+  st('phrases',3,'Phrases into the bank','Add phrases of the week from the text, the videos and the last review.')],
+ talk:[st('before',5,'Get ready','Recording on, cheat sheet open, water nearby.'),
+  st('call',50,'The conversation','Talk. Don’t stop at mistakes. Glance at the cheat sheet when you get stuck.',{core:true,aloud:true}),
+  st('after',5,'Right after','Tick the bank phrases you actually used.')],
+ debrief:[st('transcript',7,'Paste the transcript','Your own lines only. Press Check locally and look at fillers and typical mistakes.',{core:true}),
+  st('stumbles',3,'Where you stumbled','Three phrases where you got stuck.'),
+  st('list',5,'Mistakes into the deck','3–5 recurring mistakes with the correct version and the Russian meaning.')],
+ errors:[st('deck',10,'Translate your mistakes aloud','Say each card in English aloud first, then type it.',{core:true,aloud:true}),
+  st('bank',5,'Read unused phrases aloud','Say each one in a sentence about your life.',{aloud:true})],
+ monologue:[st('topic',1,'Pick the topic','Read the questions and think for 20 seconds. Three key words at most — no text.'),
+  st('rounds',9,'Three rounds: 4 → 3 → 2','The same story three times, shorter each round. Press Start on each round; it ticks itself after the third.',{core:true,aloud:true,timer:false})],
+ midTalk:[st('setup',2,'Partner and topic','Check the time is agreed and glance at the topic.'),
+  st('call',25,'The conversation','5 minutes small talk, 20 on one topic, the last minutes — ask for corrections.',{core:true,aloud:true}),
+  st('after',3,'Right after','Write what your partner corrected or what you couldn’t say.')],
+ repeatWeek:[st('memory',6,'From memory','Say last week’s text in English without opening anything. Record it if you like.',{core:true,aloud:true}),
+  st('check',4,'Check what slipped','Open your Russian retelling, then the original. Write the weak spots.'),
+  st('video',5,'Speak along with the video','Last week’s video or any engVid video — speak along with it.',{aloud:true})],
+ repeatAll:[st('texts',15,'Every text from memory','For each text: say it from memory, check the original, say the forgotten parts again.',{core:true,aloud:true})],
+ final:[st('record',10,'Final recording','2–3 minutes about yourself or the month, no preparation.',{core:true,aloud:true}),
+  st('compare',10,'Compare with 29 November','Tick what got better and write where you still stumble.')],
+ january:[st('pick',10,'Choose January materials','Tick the texts and videos you’re taking into January.',{core:true})]
+};
 const PARTNERS=[['Tandem','https://www.tandem.net/'],['HelloTalk','https://www.hellotalk.com/'],['italki','https://www.italki.com/']];
-const api={START,END,KINDS,SHORT,TYPES,MONO_TOPICS,MID_PHASES,DAYS,WEEKS,TALKS,PHRASES,METHODS,SHADOW_LINES,STRESS_WORDS,STRESS_PAIRS,TRANSLATE,COMMON_ERRORS,ERROR_CATS,FILLERS,STORY,QUESTIONS,SURVIVAL,TALK_PHASES,WATCH_TIPS,RESULTS,JANUARY,PARTNERS};
+const api={FLOWS,START,END,KINDS,SHORT,TYPES,MONO_TOPICS,MID_PHASES,DAYS,WEEKS,TALKS,PHRASES,METHODS,SHADOW_LINES,STRESS_WORDS,STRESS_PAIRS,TRANSLATE,COMMON_ERRORS,ERROR_CATS,FILLERS,STORY,QUESTIONS,SURVIVAL,TALK_PHASES,WATCH_TIPS,RESULTS,JANUARY,PARTNERS};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.EGIUSpeakData=api;
 })(typeof window==='undefined'?globalThis:window);

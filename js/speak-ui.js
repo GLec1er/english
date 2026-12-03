@@ -61,8 +61,8 @@
     }
 
     // Timer for a task: counts down its planned minutes; one per page.
-    function timer(el, minutes, phases) {
-      if (!el) return;
+    function timer(el, minutes, phases, doneHint) {
+      if (!el) return () => {};
       const total = minutes * 60;
       let left = total, run = null;
       el.innerHTML = `<div class="sp-timer"><div class="sp-timer-face"><b class="sp-time">${fmt(left)}</b><span>${minutes} min planned</span></div><div class="sp-timer-bar"><i></i></div>${phases ? `<ol class="sp-phases">${phases.map((p) => `<li style="flex:${p.min}"><b>${esc(p.title)}</b><span>${esc(p.t)} min</span></li>`).join('')}</ol>` : ''}<div class="sp-timer-ctrl"><button class="btn small primary sp-go" type="button">${icon('play')} Start</button><button class="btn small ghost sp-reset" type="button">Reset</button></div></div>`;
@@ -75,12 +75,13 @@
       function stop() { clearInterval(run); run = null; btn.innerHTML = `${icon('play')} ${left < total ? 'Next' : 'Start'}`; draw(); }
       btn.onclick = () => {
         if (run) return stop();
-        run = setInterval(() => { left = Math.max(0, left - 1); draw(); if (!left) { stop(); toast('Time’s up — you can mark the task done'); } }, 1000);
+        run = setInterval(() => { left = Math.max(0, left - 1); draw(); if (!left) { stop(); toast(doneHint || 'Time’s up — tap Done when you’re ready'); } }, 1000);
         btn.innerHTML = 'Pause'; draw();
       };
       $('.sp-reset', el).onclick = () => { clearInterval(run); run = null; left = total; stop(); };
       cleanups.push(() => clearInterval(run));
       draw();
+      return () => clearInterval(run);
     }
 
     function checklist(key, items, cls = '') {
@@ -345,33 +346,41 @@
       return `<a class="sp-unit" href="#/u/${n}"><span>Unit <b>${String(n).padStart(2, '0')}</b></span><em lang="en">${esc(h.grammar.title(n))}</em>${st ? `<span class="sp-unit-state">${esc(st)}</span>` : t.date > today() ? '<span class="sp-unit-state">planned</span>' : ''}</a>${h.grammar.canPostpone(t.date) ? `<div class="sp-postpone"><span>Can’t make it${t.date === today() ? ' today' : ''}? The same unit moves to the next Murphy day.</span>${h.grammar.postponeButton(t.date, true)}</div>` : ''}`;
     }
     function taskCard(t, { compact = false } = {}) {
-      const done = S.isDone(state, t, ctx), moved = S.isMoved(state, t, ctx);
+      const done = S.isDone(state, t, ctx), moved = S.isMoved(state, t, ctx), ts = S.taskState(state, t, ctx);
       const how = t.how || '';
+      const label = done ? 'Open' : ts.started ? `Continue · ${ts.left} min` : 'Start';
       return `<article class="sp-task ${k(t)}${done ? ' is-done' : ''}${moved ? ' is-moved' : ''}${compact ? ' is-compact' : ''}">
-        <button class="sp-tick" type="button" data-task-toggle="${t.id}" aria-pressed="${done}" aria-label="${done ? 'Unmark' : 'Mark as done'}: ${esc(t.name)}">${icon('check')}</button>
+        <span class="sp-tick sp-tick-steps${done ? ' is-on' : ''}" role="img" aria-label="${ts.count} of ${ts.steps.length} steps done">${done ? icon('check') : `<b>${ts.count}/${ts.steps.length}</b>`}</span>
         <div class="sp-task-main"><span class="sp-kind">${esc(P.KINDS[t.kind].label)} · ${t.min} min</span><h3><a href="#/do/${t.id}">${esc(t.name)}</a></h3>
           ${t.type === 'murphy' ? murphyLine(t) : ''}
-          ${compact ? '' : `<p>${esc(how)}</p>`}
+          ${ts.steps.length ? `<ol class="sp-mini-steps" aria-hidden="true">${ts.steps.map((x, j) => `<li class="${ts.done[j] ? 'is-done' : ''}${x.core ? ' is-core' : ''}" style="flex:${Math.max(2, x.min)}" title="${esc(x.title)} · ${x.min} min"></li>`).join('')}</ol>` : ''}
+          ${compact ? '' : `<p class="sp-step-line">${ts.steps.map((x, j) => `<span class="${ts.done[j] ? 'is-done' : ''}">${esc(x.title)} <small>${x.min}′</small></span>`).join(' → ')}</p>`}
           ${t.links ? `<div class="sp-links">${t.links.map(([u, n, l]) => `${ext(u, n)}${l ? `<small>${esc(l)}</small>` : ''}`).join('')}</div>` : ''}
           ${compact ? '' : `<p class="sp-gain"><b>Trains:</b> ${esc(t.gain)}</p>`}</div>
-        <a class="btn small${done ? ' ghost' : ' primary'} sp-open" href="#/do/${t.id}">${done ? 'Open' : 'Start'} ${icon('arrow')}</a></article>`;
+        <a class="btn small${done ? ' ghost' : ' primary'} sp-open" href="#/do/${t.id}">${label} ${icon('arrow')}</a></article>`;
     }
 
     // ---------- today: one entry point ----------
     function todayPage() {
       cleanup();
       const day = today(), dp = S.dayProgress(state, day, ctx), pd = S.planDay(day), talkNext = S.nextTalk(day), w = S.weekOf(day), tx = S.textFor(day);
-      const pct = dp.total ? Math.round(dp.done / dp.total * 100) : 0;
+      const pct = dp.minutes ? Math.round(dp.doneMin / dp.minutes * 100) : 0;
+      const streakN = S.streak(state, day, ctx), aloudWeek = S.weekAloud(state, day, ctx), aloudSum = aloudWeek.reduce((n, x) => n + x.min, 0), maxA = Math.max(10, ...aloudWeek.map((x) => x.min));
+      const hist = S.monoHistory(state), lastW = hist.length ? hist[hist.length - 1].wpm : null, firstW = hist.length > 1 ? hist[0].wpm : null;
       const ex = h.grammar.extras(), pod = phraseOfDay();
       const grammarCard = Study.isLessonDay(day) || Study.isWeekend(day) ? h.grammar.todayPlan() : '';
       const nextDay = pd.after ? null : [1, 2, 3, 4, 5, 6, 7].map((n) => Study.shift(day, n)).find((d) => S.tasksFor(d).length);
       app.innerHTML = `<div class="sp-page sp-today">
         <header class="sp-hero"><div class="sp-hero-text"><span class="eyebrow">${esc(long(day))}${w ? ' · ' + weekLabelOf(day) : ''}</span>
-          <h1>${dp.total ? (dp.complete ? 'All <em>done today.</em>' : `Today — <em>${dp.minutes} minutes</em> of English`) : pd.after ? 'The speaking plan <em>is complete.</em>' : 'Today — <em>grammar</em>'}</h1>
+          <h1>${dp.total ? (dp.complete ? 'All <em>done today.</em>' : dp.kept ? 'Minimum done — <em>habit kept.</em>' : dp.started ? `Good start — <em>${dp.minutes - dp.doneMin} minutes</em> to go` : `Today — <em>${dp.minutes} minutes</em> of English`) : pd.after ? 'The speaking plan <em>is complete.</em>' : 'Today — <em>grammar</em>'}</h1>
           <p class="sp-lead">${dp.total ? `${dp.total} ${plural(dp.total, 'task', 'tasks', 'tasks')}: ${dp.tasks.map((t) => P.SHORT[t.type]).join(' · ')}.` : pd.after ? 'Five weeks behind you. Choose your January materials and keep going with Murphy.' : 'No speaking plan tasks today.'} ${Study.isLessonDay(day) ? 'Murphy on schedule: Mon, Wed, Fri.' : Study.isSpeakingDay(day) ? 'No Murphy today — it’s a speaking day.' : ''}</p>
           ${tx ? `<p class="sp-text-of-week">${icon('book')} Text of the week · <b>${esc(tx.label)}</b>: ${ext(tx.week.url, tx.week.title)}</p>` : ''}</div>
-          ${dp.total ? ring(pct, `${dp.done}/${dp.total}`, dp.complete ? 'day closed' : `${dp.doneMin} of ${dp.minutes} min`) : ''}</header>
-        <div class="sp-stats"><div><b>${S.streak(state, day, ctx)}</b><span>${plural(S.streak(state, day, ctx), 'day', 'days', 'days')} in a row, all done</span></div><div><b>${S.weekMinutes(state, day, ctx)}</b><span>minutes this week</span></div><div><b>${talkNext ? (talkNext.days === 0 ? 'today' : talkNext.days) : '—'}</b><span>${talkNext ? (talkNext.days === 0 ? 'conversation day' : plural(talkNext.days, 'day', 'days', 'days') + ' until the conversation') : 'no more conversations'}</span></div><div><b>${S.progress(state, ctx).pct}%</b><span>of the plan done</span></div></div>
+          ${dp.total ? ring(pct, `${dp.doneMin}′`, dp.complete ? 'day closed' : `of ${dp.minutes} min`) : ''}</header>
+        ${dp.total ? dayCoach(dp, day) : ''}
+        <div class="sp-stats sp-growth"><div><b>${streakN}</b><span>${plural(streakN, 'day', 'days', 'days')} in a row · ${S.fullDays(state, day, ctx)} full</span></div>
+          <div><b>${aloudSum}<small> min</small></b><span>spoken aloud this week</span><span class="sp-spark" aria-hidden="true">${aloudWeek.map((x) => `<i class="${x.day === day ? 'is-today' : ''}" style="height:${Math.max(2, Math.round(x.min / maxA * 26))}px" title="${esc(short(x.day))}: ${x.min} min"></i>`).join('')}</span></div>
+          <div><b>${weekPhrases()}<small> / 10</small></b><span>new phrases this week</span></div>
+          <div><b>${lastW || '—'}${lastW ? '<small> wpm</small>' : ''}</b><span>${lastW ? (firstW ? `monologue pace · ${lastW - firstW >= 0 ? '+' : ''}${lastW - firstW} since the start` : 'monologue pace, last round') : 'monologue pace appears after a 4-3-2'}</span></div></div>
         ${tube(day)}
         <div class="sp-today-grid"><section class="sp-tasks" aria-label="Today’s tasks">
           ${dp.complete ? `<div class="sp-done-banner">${icon('check')}<div><b>Today’s speaking plan is closed</b><p>${nextDay ? `Next — ${long(nextDay)}: ${S.tasksFor(nextDay).map((t) => P.SHORT[t.type]).join(', ')}.` : 'That was the last day of the plan.'}</p></div></div>` : ''}
@@ -379,11 +388,33 @@
           <p class="sp-more"><a href="#/plan/${day}">The whole plan by day →</a> · <a href="#/plan/methods">How to do each block →</a></p></section>
           <aside class="sp-side">${grammarCard}
             ${ex.length ? `<section class="sp-card sp-extras"><span class="eyebrow">Grammar · reinforce</span>${ex.map((x) => `<a href="${x.href}"><b>${x.n}</b><span>${esc(x.label)}</span>${icon('arrow')}</a>`).join('')}</section>` : ''}
+            ${dp.total && (dp.started || dp.complete) ? topupCard(day) : ''}
             ${pod.html}
             <section class="sp-card sp-quick"><span class="eyebrow">Trainers</span><a href="#/drill/shadow">${icon('speak')}<span>Phrase shadowing</span></a><a href="#/drill/stress">${icon('volume')}<span>Word stress</span></a><a href="#/drill/translate">${icon('tr')}<span>Translation from Russian</span></a><a href="#/drill/errors">${icon('err')}<span>My mistakes from conversations</span></a><a href="#/phrases">${icon('book')}<span>Phrase bank · ${phrases().length}</span></a></section>
           </aside></div></div>`;
       pod.wire($('.sp-pod', app));
       wireAll();
+      const tu = $('.sp-topup-done', app);
+      if (tu) tu.onclick = () => { const on = !(state.topup || {})[day]; set((s) => S.setTopup(s, day, on)); if (on) toast('Top-up done. See you tomorrow.'); h.rerender(); };
+    }
+    // What to do next, and how far the minimum and the full day are.
+    function dayCoach(dp, day) {
+      const nx = dp.next, talkNext = S.nextTalk(day);
+      const talkLine = talkNext && talkNext.days > 0 && talkNext.days <= 3 ? `<p class="small muted">${talkNext.days} ${plural(talkNext.days, 'day', 'days', 'days')} until the conversation — every step you say aloud now is rehearsal for it.</p>` : '';
+      const coreTitle = dp.kept ? `${icon('check')} Minimum done — the streak is safe` : `Minimum: ${dp.coreLeft} min left`;
+      return `<section class="sp-coach">
+        ${nx ? `<a class="sp-next-up ${k(nx.task)}" href="#/do/${nx.task.id}"><span class="eyebrow">${nx.state.started ? 'Pick up where you stopped' : dp.started ? 'Up next' : 'Start with'} · ${esc(P.SHORT[nx.task.type] || nx.task.name)}</span><b>${esc(nx.step.title)}</b><small>Step ${nx.state.next + 1} of ${nx.state.steps.length} · ${nx.step.min} min${nx.step.core ? ' · key step' : ''}</small><span class="btn primary">${nx.state.started ? 'Continue' : 'Start'} · ${nx.step.min} min ${icon('arrow')}</span></a>` : `<div class="sp-next-up is-done"><span class="eyebrow">${icon('check')} Day closed</span><b>Everything for today is done.</b><small>Come back tonight for the 5-minute top-up.</small></div>`}
+        <div class="sp-bars2"><div class="${dp.kept ? 'is-ok' : ''}"><span>${coreTitle}</span><i class="sp-meter"><i style="width:${dp.coreMin ? Math.round((dp.coreMin - dp.coreLeft) / dp.coreMin * 100) : 100}%"></i></i><small>${dp.kept ? 'Anything more is a bonus.' : `The key step of each task (${dp.coreMin} min) keeps your streak on a heavy day.`}</small></div>
+          <div class="${dp.complete ? 'is-ok' : ''}"><span>${dp.complete ? icon('check') + ' Full day' : `Full day: ${dp.doneMin} of ${dp.minutes} min`}</span><i class="sp-meter"><i style="width:${dp.minutes ? Math.round(dp.doneMin / dp.minutes * 100) : 0}%"></i></i><small>${dp.complete ? 'Every step done.' : `${dp.minutes - dp.doneMin} min left · steps are 1–10 min, any of them is worth doing.`}</small></div></div>
+        ${talkLine}</section>`;
+    }
+    // A short second visit in the evening: say the newest phrases aloud once more.
+    function topupCard(day) {
+      const done = !!(state.topup || {})[day], list = phrases().slice(0, 5);
+      return `<section class="sp-card sp-topup${done ? ' is-done' : ''}"><span class="eyebrow">${done ? icon('check') + ' Top-up done' : 'Come back tonight · 5 minutes'}</span><h3>${done ? 'Phrases refreshed today' : 'Evening top-up'}</h3>
+        <p class="small muted">${done ? 'Sleep does the rest. See you tomorrow.' : 'Say each phrase aloud in a sentence about your day. A second short visit is what turns phrases into habits.'}</p>
+        ${list.length ? `<ul class="sp-topup-list">${list.map((p) => `<li><b lang="en">${esc(p.phrase)}</b>${sayBtns(p.phrase, '')}</li>`).join('')}</ul>` : '<p class="small">Your bank is empty yet — catch two phrases in today’s video first.</p>'}
+        <button class="btn small ${done ? 'ghost' : 'primary'} sp-topup-done" type="button">${done ? 'Undo' : 'Done — I said them aloud'}</button></section>`;
     }
 
     // ---------- plan with tabs ----------
@@ -393,7 +424,7 @@
       const day = today(), pr = S.progress(state, ctx), talkNext = S.nextTalk(day), pd = S.planDay(day);
       const active = Study.date(tab) ? '' : tab || '';
       app.innerHTML = `<div class="sp-page sp-plan"><header class="sp-hero"><div class="sp-hero-text"><span class="eyebrow">Speak English · B1 · 24 November — 31 December</span><h1>Speaking <em>plan</em></h1><p class="sp-lead">Every day you say something aloud; on Sundays, an hour of real conversation with a recording and a mistake review. ~7 hours a week: Murphy 3 × 40 min, shadowing, a simple video every day, a conversation on Sundays.</p></div>${ring(pr.pct, pr.pct + '%', `${pr.done} of ${pr.total} tasks`)}</header>
-        <div class="sp-stats"><div><b>${S.streak(state, day, ctx)}</b><span>days in a row, all done</span></div><div><b>${S.weekMinutes(state, day, ctx)}</b><span>minutes this week</span></div><div><b>${talkNext ? (talkNext.days === 0 ? 'today' : talkNext.days) : '—'}</b><span>${talkNext ? 'until the conversation' : 'no more conversations'}</span></div><div><b>${pd.left}</b><span>${plural(pd.left, 'day', 'days', 'days')} until 31 December</span></div></div>
+        <div class="sp-stats"><div><b>${S.streak(state, day, ctx)}</b><span>days in a row (minimum kept)</span></div><div><b>${S.weekMinutes(state, day, ctx)}</b><span>minutes this week</span></div><div><b>${talkNext ? (talkNext.days === 0 ? 'today' : talkNext.days) : '—'}</b><span>${talkNext ? 'until the conversation' : 'no more conversations'}</span></div><div><b>${pd.left}</b><span>${plural(pd.left, 'day', 'days', 'days')} until 31 December</span></div></div>
         ${tube(day)}
         <nav class="sp-tabs" aria-label="Plan sections">${TABS.map(([id, l]) => `<a href="#/plan${id ? '/' + id : ''}"${id === active ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
         <div class="sp-tab"></div></div>`;
@@ -502,37 +533,100 @@
     app.addEventListener('change', (e) => { const i = e.target.dataset && e.target.dataset.jan; if (i != null) set((s) => S.toggleCheck(s, 'jan', +i)); });
 
     // ---------- workout page for one task ----------
+    // One task = a short walk through its steps: only the current step is on screen, each with its own clock.
+    const stepView = {};
     function doPage(id) {
       cleanup();
       const t = S.task(id);
       if (!t) return go('#/today');
-      const day = t.date, done = S.isDone(state, t, ctx), w = S.weekOf(day), list = S.tasksFor(day), next = list[t.index + 1];
+      const day = t.date, w = S.weekOf(day), list = S.tasksFor(day);
       const m = P.METHODS[t.type] || P.METHODS[t.kind];
+      const f = S.flowOf(t);
       app.innerHTML = `<div class="sp-page sp-do ${k(t)}"><div class="crumbs"><a href="#/today">Today</a> / <a href="#/plan/${day}">${esc(short(day))}</a> / ${esc(t.name)}</div>
-        <header class="sp-do-head"><div><span class="sp-kind">${esc(P.KINDS[t.kind].label)} · ${t.min} min · ${esc(long(day))}${w ? ' · ' + weekLabelOf(day) : ''}</span><h1>${esc(t.name)}</h1><p class="sp-lead">${esc(t.how)}</p><p class="sp-gain"><b>Trains:</b> ${esc(t.gain)}</p>${t.links ? `<div class="sp-links">${t.links.map(([u, n, l]) => `${ext(u, n)}${l ? `<small>${esc(l)}</small>` : ''}`).join('')}</div>` : ''}</div><div class="sp-do-timer"></div></header>
+        <header class="sp-do-head"><div><span class="sp-kind">${esc(P.KINDS[t.kind].label)} · ${t.min} min · ${esc(long(day))}${w ? ' · ' + weekLabelOf(day) : ''}</span><h1>${esc(t.name)}</h1><p class="sp-gain"><b>Trains:</b> ${esc(t.gain)}</p>${t.links ? `<div class="sp-links">${t.links.map(([u, n, l]) => `${ext(u, n)}${l ? `<small>${esc(l)}</small>` : ''}`).join('')}</div>` : ''}</div></header>
+        <ol class="sp-stepper" aria-label="Steps"></ol>
+        <section class="sp-step-now" aria-live="polite"></section>
         <div class="sp-do-body"></div>
-        <footer class="sp-do-foot"><button class="btn ${done ? '' : 'primary'} sp-big" type="button" data-task-toggle="${t.id}">${done ? icon('check') + ' Done · unmark' : 'Mark as done'}</button>${next ? `<a class="btn ghost" href="#/do/${next.id}">Next: ${esc(next.name)} ${icon('arrow')}</a>` : `<a class="btn ghost" href="#/today">To today’s plan</a>`}</footer></div>`;
-      if (t.type !== 'monologue') timer($('.sp-do-timer', app), t.min, t.type === 'talk' ? P.TALK_PHASES : t.type === 'midTalk' ? P.MID_PHASES : null);
+        <details class="sp-step-extra"><summary></summary><div class="sp-extra-body"></div></details>
+        <details class="sp-about"><summary>Why this works</summary><div class="sp-about-body"></div></details></div>`;
       const body = $('.sp-do-body', app);
       const W = WORKOUTS[t.type];
       body.innerHTML = W ? W.html(t, w, m) : '';
       wireAll();
       if (W && W.wire) W.wire(t, w, body);
+      // Sort the rendered cards: step cards stay in place, extras and the method note move below.
+      const work = $('.sp-work', body) || body;
+      const extras = $$('[data-step="extra"]', body), untagged = [...work.children].filter((el) => !el.dataset.step);
+      extras.forEach((el) => $('.sp-extra-body', app).appendChild(el));
+      untagged.forEach((el) => $('.sp-about-body', app).appendChild(el));
+      if (!extras.length) $('.sp-step-extra', app).hidden = true;
+      if (!untagged.length) $('.sp-about', app).hidden = true;
+      let stopTimer = () => {};
+      const firstOpenAfter = (i) => f.findIndex((y, j) => j > i && !S.stepDone(state, t, y.id, ctx));
+      function show(view) {
+        stopTimer(); stopTimer = () => {};
+        const ts = S.taskState(state, t, ctx);
+        const i = view === 'done' || (ts.all && view == null) ? -1 : view == null ? ts.next : view;
+        stepView[t.id] = i < 0 ? 'done' : i;
+        $('.sp-stepper', app).innerHTML = f.map((x, j) => `<li class="${ts.done[j] ? 'is-done' : ''}${j === i ? ' is-now' : ''}${x.core ? ' is-core' : ''}" style="flex:${Math.max(2, x.min)}"><button type="button" data-step-go="${j}"><i>${ts.done[j] ? icon('check') : j + 1}</i><span><b>${esc(x.title)}</b><small>${x.min} min${x.core ? ' · key' : ''}</small></span></button></li>`).join('');
+        $$('[data-step-go]', app).forEach((b) => { b.onclick = () => show(+b.dataset.stepGo); });
+        $$('[data-step]', body).forEach((el) => { el.hidden = i < 0 || !el.dataset.step.split(' ').includes(f[i].id); });
+        const ex = $('.sp-step-extra', app);
+        if (!ex.hidden) { ex.open = i < 0; $('summary', ex).textContent = i < 0 ? 'Got 5 more minutes? Optional extras' : 'Optional extras · not part of the plan’s time'; }
+        const now = $('.sp-step-now', app);
+        if (i < 0) { now.className = 'sp-step-now is-finished'; now.innerHTML = finishedHtml(ts); wireFinished(now); return; }
+        const x = f[i], done = ts.done[i], auto = x.timer === false, left = f.reduce((n, y, j) => n + (ts.done[j] ? 0 : y.min), 0);
+        now.className = 'sp-step-now' + (done ? ' is-done' : '');
+        const okLabel = done ? `${icon('check')} Done — ${i + 1 < f.length ? 'next step' : 'finish'}` : i + 1 < f.length ? `Done → next step (${f[i + 1].min} min)` : 'Done → finish the task';
+        now.innerHTML = `<div class="sp-step-text"><span class="eyebrow">Step ${i + 1} of ${f.length} · ${x.min} min${x.aloud ? ' · aloud' : ''}${x.core ? ' · key step: keeps your streak' : ''}</span><h2>${esc(x.title)}</h2><p>${esc(x.do)}</p>
+          <div class="actions">${auto ? `<span class="sp-auto${done ? '' : ' muted'}">${done ? icon('check') + ' Done' : 'Ticks itself ' + (x.id === 'unit' ? 'when the unit closes' : 'after round 3')}</span>${done && i + 1 < f.length ? `<button class="btn primary sp-step-ok" type="button">Next step (${f[i + 1].min} min)</button>` : ''}` : `<button class="btn primary sp-step-ok" type="button">${okLabel}</button>`}
+          ${done && !auto ? '<button class="btn ghost small sp-step-undo" type="button">Not done yet</button>' : ''}${left ? `<button class="btn ghost sp-step-later" type="button">Stop here · ${left} min left for later</button>` : ''}</div></div>
+          ${auto ? '' : '<div class="sp-step-timer"></div>'}`;
+        if (!auto) stopTimer = timer($('.sp-step-timer', now), x.min, x.id === 'call' ? (t.type === 'talk' ? P.TALK_PHASES : P.MID_PHASES) : null, 'Time’s up — tap Done when you’re ready');
+        const ok = $('.sp-step-ok', now);
+        if (ok) ok.onclick = () => {
+          const before = S.dayProgress(state, day, ctx);
+          if (!done && !auto) set((s) => S.setStep(s, t.id, x.id, true));
+          const after = S.dayProgress(state, day, ctx), n = S.taskState(state, t, ctx).next, later = firstOpenAfter(i);
+          if (!before.complete && after.complete) { confetti(); toast('Whole day done. That’s the habit growing.'); }
+          else if (!before.kept && after.kept) toast('Minimum done — today counts for your streak ✓');
+          else if (!done && n >= 0) toast(`Step ${i + 1} done · the next one is ${f[later >= 0 ? later : n].min} min`);
+          show(n < 0 ? 'done' : later >= 0 ? later : n);
+          window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        };
+        const undo = $('.sp-step-undo', now);
+        if (undo) undo.onclick = () => { if (state.done[t.id]) set((s) => S.reopen(s, t.id)); set((s) => S.setStep(s, t.id, x.id, false)); show(i); };
+        const later = $('.sp-step-later', now);
+        if (later) later.onclick = () => { toast(`Saved at step ${i + 1}. ${left} min left — pick it up any time today.`); go('#/today'); };
+      }
+      function finishedHtml(ts) {
+        const dp = S.dayProgress(state, day, ctx), nx = list.find((x) => x !== t && !S.isMoved(state, x, ctx) && !S.isDone(state, x, ctx));
+        const nst = nx ? S.taskState(state, nx, ctx) : null;
+        return `<div class="sp-step-text"><span class="eyebrow">${icon('check')} Task done · ${t.min} min${ts.aloud ? ` · ${ts.aloud} min aloud` : ''}</span><h2>${nx ? 'Nice. Keep going while you’re warm?' : dp.complete ? 'That’s the whole day.' : 'Done.'}</h2>
+          <p>${nx ? `Next: <b>${esc(nx.name)}</b> — ${nst.started ? `${nst.left} min left, you’ve already started` : `its first step is only ${nst.steps[0].min} min`}.` : dp.complete ? 'Every task is closed. Come back tonight for the 5-minute top-up on the Today page — that’s what makes phrases stick.' : 'Back to today’s plan for the rest.'}</p>
+          <div class="actions">${nx ? `<a class="btn primary" href="#/do/${nx.id}">${nst.started ? 'Continue' : 'Start'}: ${esc(P.SHORT[nx.type] || nx.name)} ${icon('arrow')}</a>` : ''}<a class="btn ${nx ? 'ghost' : 'primary'}" href="#/today">To today</a>${state.done[t.id] && !(state.steps[t.id] || []).length ? '<button class="btn ghost small sp-reopen" type="button">Reopen the steps</button>' : ''}</div></div>`;
+      }
+      function wireFinished(now) {
+        const r = $('.sp-reopen', now);
+        if (r) r.onclick = () => { set((s) => S.reopen(s, t.id)); show(0); };
+      }
+      const saved = stepView[t.id];
+      const autoClosed = Number.isInteger(saved) && f[saved] && f[saved].timer === false && S.isDone(state, t, ctx);
+      show(saved === 'done' || autoClosed ? (S.isDone(state, t, ctx) ? 'done' : null) : Number.isInteger(saved) ? saved : null);
     }
     const methodAside = (m) => m ? `<section class="sp-card sp-why"><span class="eyebrow">Why</span><p>${esc(m.why)}</p>${DIAGRAMS[m.diagram]()}<details><summary>Traps and variations</summary><ul>${m.traps.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p><b>Harder:</b> ${esc(m.harder)}</p><p><b>Easier:</b> ${esc(m.lighter)}</p></details></section>` : '';
     const weekOfFri = (d) => P.WEEKS.find((w) => w.fri === d) || null;
-    const stepsBlock = (t, m) => `<section class="sp-card"><h2>Steps</h2>${checklist('steps:' + t.id, m.steps)}</section>`;
 
     const translateWork = (video) => ({
       html: (t, w, m) => {
         const key = (video ? 'retellv:w' : 'retell:w') + w.n;
-        return `<div class="sp-work">${stepsBlock(t, m)}
-          <section class="sp-card"><span class="eyebrow">Step 1 · material</span><h2>${video ? 'Video of the week' : 'Text of the week'}</h2><p>${video ? ext(w.video.url, w.video.title) + ' — do the test first; the transcript opens after your answers. Take one speaker’s lines, 3–4 minutes.' : ext(w.url, w.title) + ' · ' + esc(w.lvl)}</p>${noteBox('words:w' + w.n + (video ? 'v' : ''), 'Unknown words — together with the words around them', { rows: 3, lang: 'en', placeholder: 'hire a new manager, take part in…' })}</section>
-          <section class="sp-card"><span class="eyebrow">Step 2 · Russian retelling</span><h2>Speaking prompt</h2><p class="muted small">6–8 sentences in your own words${video ? ', in the first person' : ''}. It’s saved: you’ll need this retelling on Saturday and on next week’s Friday.</p>${noteBox(key, 'My retelling', { rows: 7, placeholder: 'The text is about…' })}</section>
-          <section class="sp-card"><span class="eyebrow">Step 3 · aloud</span><h2>Say it in English without looking at the original</h2><p class="muted small">Look only at the Russian retelling. Don’t know a word? Describe it.</p>${recorderBlock('Record the retelling')}${h.SR ? `<button class="btn small sp-dictate" type="button">${icon('speak')} Dictate as text</button>` : ''}${noteBox('attempt:' + t.id, 'What you said (dictate or type)', { rows: 5, lang: 'en' })}</section>
-          <section class="sp-card"><span class="eyebrow">Step 4 · comparison</span><h2>Find the difference</h2><p class="muted small">Paste a paragraph of the original — words missing from your version get highlighted. Those are the ready-made phrases you lacked.</p>${noteBox('orig:' + t.id, 'Original paragraph', { rows: 4, lang: 'en' })}<button class="btn small sp-compare" type="button">Compare</button><div class="sp-compare-out" aria-live="polite"></div>${noteBox('diff:' + t.id, '3 places where the native speaker said it differently', { rows: 3, lang: 'en', placeholder: 'I said … → they say …' })}</section>
-          ${exampleBlock(P.METHODS.translate.example)}
-          <section class="sp-card"><span class="eyebrow">Warm-up · 5 minutes</span><div class="sp-drill-host"></div></section>
+        return `<div class="sp-work">
+          <section class="sp-card" data-step="read"><span class="eyebrow">Material</span><h2>${video ? 'Video of the week' : 'Text of the week'}</h2><p>${video ? ext(w.video.url, w.video.title) + ' — do the test first; the transcript opens after your answers. Take one speaker’s lines, 3–4 minutes.' : ext(w.url, w.title) + ' · ' + esc(w.lvl)}</p>${noteBox('words:w' + w.n + (video ? 'v' : ''), 'Unknown words — together with the words around them', { rows: 3, lang: 'en', placeholder: 'hire a new manager, take part in…' })}</section>
+          <section class="sp-card" data-step="retell say"><span class="eyebrow">Russian retelling</span><h2>Speaking prompt</h2><p class="muted small">6–8 sentences in your own words${video ? ', in the first person' : ''}. It’s saved: you’ll need this retelling on Saturday and on next week’s Friday.</p>${noteBox(key, 'My retelling', { rows: 7, placeholder: 'The text is about…' })}</section>
+          <section class="sp-card" data-step="say"><span class="eyebrow">Aloud</span><h2>Say it in English without looking at the original</h2><p class="muted small">Look only at the Russian retelling. Don’t know a word? Describe it.</p>${recorderBlock('Record the retelling')}${h.SR ? `<button class="btn small sp-dictate" type="button">${icon('speak')} Dictate as text</button>` : ''}${noteBox('attempt:' + t.id, 'What you said (dictate or type)', { rows: 5, lang: 'en' })}</section>
+          <section class="sp-card" data-step="compare"><span class="eyebrow">Comparison</span><h2>Find the difference</h2><p class="muted small">Paste a paragraph of the original — words missing from your version get highlighted. Those are the ready-made phrases you lacked.</p>${noteBox('orig:' + t.id, 'Original paragraph', { rows: 4, lang: 'en' })}<button class="btn small sp-compare" type="button">Compare</button><div class="sp-compare-out" aria-live="polite"></div>${noteBox('diff:' + t.id, '3 places where the native speaker said it differently', { rows: 3, lang: 'en', placeholder: 'I said … → they say …' })}</section>
+          <div data-step="extra">${exampleBlock(P.METHODS.translate.example)}</div>
+          <section class="sp-card" data-step="extra"><span class="eyebrow">Warm-up · translation from Russian</span><div class="sp-drill-host"></div></section>
           ${methodAside(m)}</div>`;
       },
       wire: (t, w, body) => {
@@ -553,11 +647,11 @@
     const shadowWork = {
       html: (t, w, m) => {
         const stressDay = /ударени|stress/i.test(t.gain + ' ' + (t.links || []).map((l) => l[1]).join(' '));
-        return `<div class="sp-work">${stepsBlock(t, m)}
-          ${t.type === 'shadowScript' ? `<section class="sp-card"><span class="eyebrow">Video of the week</span><p>${ext(w.video.url, w.video.title)}: do the test first; the transcript opens after your answers — speak along with it.</p></section>` : ''}
-          <section class="sp-card"><span class="eyebrow">In-app warm-up · 5 minutes</span><p class="muted small">A big circle is a stressed syllable, ‿ means the words link. Echo first, then Overlap.</p><div class="sp-drill-host sp-shadow-host"></div></section>
-          <section class="sp-card"><details${stressDay ? ' open' : ''}><summary><b>Word stress</b>${stressDay ? ' — today’s video topic' : ' — a short game'}</summary><div class="sp-drill-host sp-stress-host"></div></details></section>
-          <section class="sp-card"><span class="eyebrow">Check</span><h2>Record the third pass</h2><p class="muted small">Play the video and record yourself shadowing. Listen back: where did you fall behind, where did you swallow the stress?</p>${recorderBlock()}${noteBox('shadow:' + t.id, 'What you noticed: where the rhythm broke, which words you missed', { rows: 3 })}</section>
+        return `<div class="sp-work">
+          ${t.type === 'shadowScript' ? `<section class="sp-card" data-step="listen echo overlap"><span class="eyebrow">Video of the week</span><p>${ext(w.video.url, w.video.title)}: do the test first; the transcript opens after your answers — speak along with it.</p></section>` : ''}
+          <section class="sp-card" data-step="extra"><span class="eyebrow">In-app warm-up</span><p class="muted small">A big circle is a stressed syllable, ‿ means the words link. Echo first, then Overlap.</p><div class="sp-drill-host sp-shadow-host"></div></section>
+          <section class="sp-card" data-step="extra"><details${stressDay ? ' open' : ''}><summary><b>Word stress</b>${stressDay ? ' — today’s video topic' : ' — a short game'}</summary><div class="sp-drill-host sp-stress-host"></div></details></section>
+          <section class="sp-card" data-step="shadow"><span class="eyebrow">Check</span><h2>Record the third pass</h2><p class="muted small">Play the video and record yourself shadowing. Listen back: where did you fall behind, where did you swallow the stress?</p>${recorderBlock()}${noteBox('shadow:' + t.id, 'What you noticed: where the rhythm broke, which words you missed', { rows: 3 })}</section>
           ${methodAside(m)}</div>`;
       },
       wire: (t, w, body) => { drillShadow($('.sp-shadow-host', body)); drillStress($('.sp-stress-host', body)); }
@@ -566,19 +660,19 @@
       translate: translateWork(false), translateScript: translateWork(true),
       shadow: shadowWork, shadowScript: shadowWork, shadowRepeat: shadowWork,
       watch: {
-        html: (t, w, m) => `<div class="sp-work">${stepsBlock(t, m)}
-          <section class="sp-card"><span class="eyebrow">Which phrases to take</span><div class="sp-chunk-grid"><div><h4>Yes</h4>${P.WATCH_TIPS.good.map(([p, why]) => `<p><b lang="en">${esc(p)}</b><small>${esc(why)}</small></p>`).join('')}</div><div><h4>No</h4>${P.WATCH_TIPS.bad.map(([p, why]) => `<p><s lang="en">${esc(p)}</s><small>${esc(why)}</small></p>`).join('')}</div></div></section>
-          <section class="sp-card"><span class="eyebrow">Your 2 phrases</span><h2>Catch it — say it 3 times — into the bank</h2>${[1, 2].map((n) => `<div class="sp-catch"><div class="sp-reps" aria-label="Aloud repetitions"><span>Aloud:</span>${[1, 2, 3].map((r) => `<button type="button" class="sp-rep" aria-pressed="false">${r}</button>`).join('')}</div>${bankForm('from a video').replace('sp-bank-form', 'sp-bank-form sp-catch-form').replace('The whole phrase, as people say it', 'Phrase ' + n)}</div>`).join('')}<p class="small muted">In the bank this week: <b>${weekPhrases()}</b> of 10 new phrases. <a href="#/phrases">Whole bank →</a></p></section>
+        html: (t, w, m) => `<div class="sp-work">
+          <section class="sp-card" data-step="watch catch"><span class="eyebrow">Which phrases to take</span><div class="sp-chunk-grid"><div><h4>Yes</h4>${P.WATCH_TIPS.good.map(([p, why]) => `<p><b lang="en">${esc(p)}</b><small>${esc(why)}</small></p>`).join('')}</div><div><h4>No</h4>${P.WATCH_TIPS.bad.map(([p, why]) => `<p><s lang="en">${esc(p)}</s><small>${esc(why)}</small></p>`).join('')}</div></div></section>
+          <section class="sp-card" data-step="catch"><span class="eyebrow">Your 2 phrases</span><h2>Catch it — say it 3 times — into the bank</h2>${[1, 2].map((n) => `<div class="sp-catch"><div class="sp-reps" aria-label="Aloud repetitions"><span>Aloud:</span>${[1, 2, 3].map((r) => `<button type="button" class="sp-rep" aria-pressed="false">${r}</button>`).join('')}</div>${bankForm('from a video').replace('sp-bank-form', 'sp-bank-form sp-catch-form').replace('The whole phrase, as people say it', 'Phrase ' + n)}</div>`).join('')}<p class="small muted">In the bank this week: <b>${weekPhrases()}</b> of 10 new phrases. <a href="#/phrases">Whole bank →</a></p></section>
           ${methodAside(m)}</div>`,
         wire: (t, w, body) => { $$('.sp-rep', body).forEach((b) => { b.onclick = () => { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); }; }); wireBankForms(); }
       },
       murphy: {
         html: (t, w, m) => {
           const fri = Study.date(t.date).getDay() === 5, units = h.grammar.weekUnits(t.date), closed = h.grammar.closed(t.date), n = closed || h.grammar.planned(t.date);
-          return `<div class="sp-work"><div class="sp-two">${t.date === today() && !closed ? h.grammar.todayPlan() : `<section class="sp-card">${murphyLine(t)}${closed ? '<p class="small">Unit closed in Grammar in Use — the plan task is counted automatically.</p>' : '<p class="small muted">The unit is chosen in Grammar in Use on the day itself.</p>'}</section>`}
+          return `<div class="sp-work"><div class="sp-two" data-step="unit">${t.date === today() && !closed ? h.grammar.todayPlan() : `<section class="sp-card">${murphyLine(t)}${closed ? '<p class="small">Unit closed in Grammar in Use — the plan task is counted automatically.</p>' : '<p class="small muted">The unit is chosen in Grammar in Use on the day itself.</p>'}</section>`}
             <section class="sp-card"><span class="eyebrow">How it connects</span>${DIAGRAMS.murphy()}<p class="small">The plan task ticks itself when that day’s unit is closed in Grammar in Use (exercises + exam).</p></section></div>
-            <section class="sp-card"><span class="eyebrow">Your own words${n ? ' · Unit ' + n : ''}</span><h2>3–4 sentences about yourself</h2><p class="muted small">Using the unit’s grammar${n ? ` «<span lang="en">${esc(h.grammar.title(n))}</span>»` : ''}: about yourself, work, yesterday, plans. Aloud first, then type it.</p>${noteBox('own:' + t.date, 'My sentences', { rows: 5, lang: 'en', placeholder: 'I have been working on… / Yesterday I…' })}${recorderBlock()}${n ? `<p><a href="#/u/${n}/context">Practice in context, Unit ${n} →</a></p>` : ''}</section>
-            ${fri ? `<section class="sp-card"><span class="eyebrow">Friday</span><h2>Retell aloud what you covered this week</h2>${units.length ? `<ul class="sp-units">${units.map((u) => `<li><a href="#/u/${u}">Unit ${u}</a> <span lang="en">${esc(h.grammar.title(u))}</span></li>`).join('')}</ul>` : '<p class="muted small">The week’s units will appear after practice.</p>'}<p class="muted small">One example sentence per unit: “This week I learned … For example, …”</p>${noteBox('recap:' + t.date, 'My week retelling', { rows: 4, lang: 'en' })}</section>` : ''}
+            <section class="sp-card" data-step="own"><span class="eyebrow">Your own words${n ? ' · Unit ' + n : ''}</span><h2>3–4 sentences about yourself</h2><p class="muted small">Using the unit’s grammar${n ? ` «<span lang="en">${esc(h.grammar.title(n))}</span>»` : ''}: about yourself, work, yesterday, plans. Aloud first, then type it.</p>${noteBox('own:' + t.date, 'My sentences', { rows: 5, lang: 'en', placeholder: 'I have been working on… / Yesterday I…' })}${recorderBlock()}${n ? `<p><a href="#/u/${n}/context">Practice in context, Unit ${n} →</a></p>` : ''}</section>
+            ${fri ? `<section class="sp-card" data-step="own"><span class="eyebrow">Friday</span><h2>Retell aloud what you covered this week</h2>${units.length ? `<ul class="sp-units">${units.map((u) => `<li><a href="#/u/${u}">Unit ${u}</a> <span lang="en">${esc(h.grammar.title(u))}</span></li>`).join('')}</ul>` : '<p class="muted small">The week’s units will appear after practice.</p>'}<p class="muted small">One example sentence per unit: “This week I learned … For example, …”</p>${noteBox('recap:' + t.date, 'My week retelling', { rows: 4, lang: 'en' })}</section>` : ''}
             ${methodAside(m)}</div>`;
         }
       },
@@ -586,14 +680,14 @@
         html: (t, w) => {
           const qi = []; let flat = 0;
           return `<div class="sp-work">
-            <section class="sp-card"><span class="eyebrow">1 · Text of the week from memory · third pass</span><h2>${ext(w.url, w.title)}</h2><p class="muted small">Retell it aloud without opening it. Stuck? Peek at your Tuesday Russian retelling.</p>${note('retell:w' + w.n) ? `<details><summary>Hint: my retelling</summary><p class="sp-retell">${esc(note('retell:w' + w.n))}</p></details>` : '<p class="small muted">No Tuesday retelling — retell from memory and compare with the original.</p>'}${recorderBlock()}${noteBox('weak:w' + w.n, 'What you forgot (weak spots)', { rows: 2, lang: 'en' })}</section>
-            <section class="sp-card"><span class="eyebrow">2 · A 2-minute story</span><h2>Build a story in five parts</h2><div class="sp-storybar">${P.STORY.parts.map((p) => `<span style="flex:${p.sec}"><b>${esc(p.title)}</b><small>${p.sec} s</small></span>`).join('')}</div>
+            <section class="sp-card" data-step="memory"><span class="eyebrow">Text of the week from memory · third pass</span><h2>${ext(w.url, w.title)}</h2><p class="muted small">Retell it aloud without opening it. Stuck? Peek at your Tuesday Russian retelling.</p>${note('retell:w' + w.n) ? `<details><summary>Hint: my retelling</summary><p class="sp-retell">${esc(note('retell:w' + w.n))}</p></details>` : '<p class="small muted">No Tuesday retelling — retell from memory and compare with the original.</p>'}${recorderBlock()}${noteBox('weak:w' + w.n, 'What you forgot (weak spots)', { rows: 2, lang: 'en' })}</section>
+            <section class="sp-card" data-step="story"><span class="eyebrow">A 2-minute story</span><h2>Build a story in five parts</h2><div class="sp-storybar">${P.STORY.parts.map((p) => `<span style="flex:${p.sec}"><b>${esc(p.title)}</b><small>${p.sec} s</small></span>`).join('')}</div>
               ${P.STORY.parts.map((p) => `<div class="sp-part"><h4>${esc(p.title)} <small>${esc(p.hint)}</small></h4><div class="sp-frames">${p.frames.map((f) => `<button type="button" class="sp-frame" data-part="${p.id}" lang="en">${esc(f)}</button>`).join('')}</div>${noteBox('story:' + t.date + ':' + p.id, '', { rows: 2, lang: 'en' })}</div>`).join('')}
               <p class="small"><b>Linkers:</b> ${P.STORY.linkers.map((l) => `<span class="sp-tag" lang="en">${esc(l)}</span>`).join(' ')}</p>
               <details class="sp-example"><summary>Example story (≈ 2 minutes)</summary><p lang="en" class="sp-sample">${esc(P.STORY.sample)}</p>${sayBtns(P.STORY.sample)}</details>
               <div class="sp-rehearse"><button class="btn primary sp-rehearse-go" type="button">${icon('play')} Rehearsal: 2 minutes</button><span class="sp-rehearse-now" aria-live="polite"></span></div>${recorderBlock('Record the rehearsal')}</section>
-            <section class="sp-card"><span class="eyebrow">3 · 5–7 questions for your partner</span>${P.QUESTIONS.map((g) => `<h4>${esc(g.g)}</h4><div class="sp-qs">${g.q.map((q) => { const i = flat++; qi.push(q); return `<label class="sp-q"><input type="checkbox" data-q="${i}"${checked('q:' + t.date, i) ? ' checked' : ''}><span lang="en">${esc(q)}</span></label>`; }).join('')}</div>`).join('')}<p class="small sp-qcount"></p>${noteBox('myq:' + t.date, 'Your own questions', { rows: 2, lang: 'en' })}</section>
-            <section class="sp-card"><span class="eyebrow">4 · 10 phrases of the week into the bank</span><p>In the bank this week: <b>${weekPhrases()}</b> of 10. Take them from the text, videos and the last review.</p><i class="sp-meter"><i style="width:${Math.min(100, weekPhrases() * 10)}%"></i></i>${bankForm('from a text')}</section></div>`;
+            <section class="sp-card" data-step="questions"><span class="eyebrow">5–7 questions for your partner</span>${P.QUESTIONS.map((g) => `<h4>${esc(g.g)}</h4><div class="sp-qs">${g.q.map((q) => { const i = flat++; qi.push(q); return `<label class="sp-q"><input type="checkbox" data-q="${i}"${checked('q:' + t.date, i) ? ' checked' : ''}><span lang="en">${esc(q)}</span></label>`; }).join('')}</div>`).join('')}<p class="small sp-qcount"></p>${noteBox('myq:' + t.date, 'Your own questions', { rows: 2, lang: 'en' })}</section>
+            <section class="sp-card" data-step="phrases"><span class="eyebrow">10 phrases of the week into the bank</span><p>In the bank this week: <b>${weekPhrases()}</b> of 10. Take them from the text, videos and the last review.</p><i class="sp-meter"><i style="width:${Math.min(100, weekPhrases() * 10)}%"></i></i>${bankForm('from a text')}</section></div>`;
         },
         wire: (t, w, body) => {
           const key = 'q:' + t.date;
@@ -619,9 +713,9 @@
           const unused = phrases().filter((p) => !p.used);
           const seed = Study.date(t.date).getDate(), five = unused.slice().sort((a, b) => ((a.phrase.length * seed) % 7) - ((b.phrase.length * seed) % 7)).slice(0, 5);
           const tk = S.talk(state, t.date);
-          return `<div class="sp-work"><section class="sp-card"><span class="eyebrow">Before the call</span>${checklist('before:' + t.date, ['Recording on and partner told', 'The cheat sheet below is on a second screen or printed', 'Water nearby, 60 minutes with no rush', 'Rule: I don’t stop at a mistake — I keep talking'])}
+          return `<div class="sp-work"><section class="sp-card" data-step="before"><span class="eyebrow">Before the call</span>${checklist('before:' + t.date, ['Recording on and partner told', 'The cheat sheet below is on a second screen or printed', 'Water nearby, 60 minutes with no rush', 'Rule: I don’t stop at a mistake — I keep talking'])}
             <div class="sp-two"><label class="sp-note"><span>With whom / where</span><input class="sp-partner" value="${esc(tk.partner)}" placeholder="Tandem, club, tutor…"></label><p class="small">Find a partner: ${P.PARTNERS.map(([n, u]) => ext(u, n)).join(', ')}</p></div></section>
-            <section class="sp-card sp-cheat"><span class="eyebrow">Cheat sheet</span><div class="sp-two"><div><h3>My story</h3>${story.length ? story.map(([ti, v]) => `<p><small>${esc(ti)}</small><span lang="en">${esc(v)}</span></p>`).join('') : `<p class="muted small">The story is built in Saturday’s task. <a href="#/plan/${prep}">Open Saturday →</a></p>`}</div><div><h3>My questions</h3>${picked.length || note('myq:' + prep) ? `<ul lang="en">${picked.map((q) => `<li>${esc(q)}</li>`).join('')}${note('myq:' + prep) ? `<li>${esc(note('myq:' + prep))}</li>` : ''}</ul>` : '<ul lang="en">' + P.QUESTIONS[0].q.slice(0, 3).concat(P.QUESTIONS[1].q.slice(0, 3)).map((q) => `<li>${esc(q)}</li>`).join('') + '</ul>'}</div></div>
+            <section class="sp-card sp-cheat" data-step="call after"><span class="eyebrow">Cheat sheet</span><div class="sp-two"><div><h3>My story</h3>${story.length ? story.map(([ti, v]) => `<p><small>${esc(ti)}</small><span lang="en">${esc(v)}</span></p>`).join('') : `<p class="muted small">The story is built in Saturday’s task. <a href="#/plan/${prep}">Open Saturday →</a></p>`}</div><div><h3>My questions</h3>${picked.length || note('myq:' + prep) ? `<ul lang="en">${picked.map((q) => `<li>${esc(q)}</li>`).join('')}${note('myq:' + prep) ? `<li>${esc(note('myq:' + prep))}</li>` : ''}</ul>` : '<ul lang="en">' + P.QUESTIONS[0].q.slice(0, 3).concat(P.QUESTIONS[1].q.slice(0, 3)).map((q) => `<li>${esc(q)}</li>`).join('') + '</ul>'}</div></div>
               <h3>5 phrases from the bank — use them today</h3>${five.length ? `<ul class="sp-five">${five.map((p) => `<li><label><input type="checkbox" data-used="${esc(p.id)}"> <b lang="en">${esc(p.phrase)}</b></label><small>${esc(p.meaning === '—' ? '' : p.meaning)}</small></li>`).join('')}</ul><p class="muted small">Tick after the conversation — the phrase becomes “used” in the bank.</p>` : '<p class="muted small">The bank is empty — add phrases in the Watch task.</p>'}
               <h3>If you get stuck</h3><div class="sp-survival">${P.SURVIVAL.map(([en, ru]) => `<button type="button" data-say="${esc(en)}"><b lang="en">${esc(en)}</b><small>${esc(ru)}</small></button>`).join('')}</div></section>
             ${methodAside(P.METHODS.talk)}</div>`;
@@ -634,10 +728,10 @@
       debrief: {
         html: (t) => {
           const tk = S.talk(state, t.date), first = t.date === P.TALKS[0];
-          return `<div class="sp-work"><section class="sp-card"><span class="eyebrow">1 · Transcript</span><h2>Paste the transcript</h2><p class="muted small">Turn on automatic transcription in your call or recorder app. Keep only your own lines. Audio isn’t transcribed here — you need text.${first ? ' This is the first recording: we’ll compare your progress against it on 31 December.' : ''}</p>
+          return `<div class="sp-work"><section class="sp-card" data-step="transcript"><span class="eyebrow">Transcript</span><h2>Paste the transcript</h2><p class="muted small">Turn on automatic transcription in your call or recorder app. Keep only your own lines. Audio isn’t transcribed here — you need text.${first ? ' This is the first recording: we’ll compare your progress against it on 31 December.' : ''}</p>
               <textarea class="sp-transcript" rows="9" lang="en" placeholder="So, um, I work as a developer and I am agree that…">${esc(tk.transcript)}</textarea><div class="actions"><button class="btn primary sp-analyze" type="button">Check locally</button></div><div class="sp-analysis" aria-live="polite"></div><div class="sp-ai-host"></div></section>
-            <section class="sp-card"><span class="eyebrow">2 · Where you stumbled</span><h2>3 phrases you stumbled on</h2>${[0, 1, 2].map((i) => `<input class="sp-stumble" data-i="${i}" lang="en" value="${esc(tk.stumbles[i] || '')}" placeholder="Phrase ${i + 1}">`).join('')}</section>
-            <section class="sp-card"><span class="eyebrow">3 · My mistake list</span><h2>Mistakes → Monday’s exercises</h2><p class="muted small">Add from the local check, the AI review or by hand. The Russian meaning is needed so that on Monday you translate from Russian aloud.</p>
+            <section class="sp-card" data-step="stumbles"><span class="eyebrow">Where you stumbled</span><h2>3 phrases you stumbled on</h2>${[0, 1, 2].map((i) => `<input class="sp-stumble" data-i="${i}" lang="en" value="${esc(tk.stumbles[i] || '')}" placeholder="Phrase ${i + 1}">`).join('')}</section>
+            <section class="sp-card" data-step="list"><span class="eyebrow">My mistake list</span><h2>Mistakes → Monday’s exercises</h2><p class="muted small">Add from the local check, the AI review or by hand. The Russian meaning is needed so that on Monday you translate from Russian aloud.</p>
               <form class="sp-err-form"><input name="said" lang="en" placeholder="What you said" aria-label="What you said"><input name="fix" lang="en" required placeholder="Correct version" aria-label="Correct version"><input name="ru" placeholder="In Russian" aria-label="In Russian"><select name="cat" aria-label="Type">${Object.entries(P.ERROR_CATS).map(([kk, v]) => `<option value="${kk}">${esc(v)}</option>`).join('')}</select><button class="btn small primary" type="submit">Add</button></form>
               <ul class="sp-errs">${tk.errors.map((e) => `<li class="c-${e.cat}"><span class="sp-dot c-${e.cat}"></span><div><s lang="en">${esc(e.said)}</s> → <b lang="en">${esc(e.fix)}</b>${e.ru ? `<small>${esc(e.ru)}</small>` : ''}</div><small>${esc(P.ERROR_CATS[e.cat])}</small><button class="btn small ghost" type="button" data-del="${e.id}" aria-label="Remove">×</button></li>`).join('') || '<li class="muted">Empty for now.</li>'}</ul></section>
             ${methodAside(P.METHODS.talk)}</div>`;
@@ -678,15 +772,15 @@
           const topics = [...new Set(done.slice(-3).map((d) => S.monoTopic(state, d)))].map((i) => P.MONO_TOPICS[i]);
           const fallback = S.allTasks().filter((x) => x.type === 'monologue' && x.date < t.date).pop();
           const five = phrases().filter((p) => !p.used).slice(0, 5);
-          return `<div class="sp-work"><section class="sp-card"><span class="eyebrow">Partner</span><h2>Arrange it in advance — on Monday or Tuesday</h2><p class="small">Half an hour is easier to find than an hour: ${P.PARTNERS.map(([n, u]) => ext(u, n)).join(', ')}, a colleague, a speaking club. Easiest of all — a regular partner every Wednesday.</p>
+          return `<div class="sp-work"><section class="sp-card" data-step="setup"><span class="eyebrow">Partner</span><h2>Arrange it in advance — on Monday or Tuesday</h2><p class="small">Half an hour is easier to find than an hour: ${P.PARTNERS.map(([n, u]) => ext(u, n)).join(', ')}, a colleague, a speaking club. Easiest of all — a regular partner every Wednesday.</p>
               <div class="sp-two"><label class="sp-note"><span>With whom / where</span><input class="sp-partner" value="${esc(tk.partner)}" placeholder="Tandem, colleague, club…"></label>${checklist('midbefore:' + t.date, ['Time agreed', 'Recording on — optional', 'Rule: I don’t stop at a mistake'])}</div>
               <p class="muted small">No partner found? Don’t skip it: do two 4-3-2 monologues on different topics${fallback ? ` in the <a href="#/do/${fallback.id}">monologue trainer</a>` : ''} and find a partner for next Wednesday.</p></section>
-            <section class="sp-card sp-cheat"><span class="eyebrow">Topic — you’ve already talked it through</span>${topics.length ? topics.map((tp) => `<div class="sp-mid-topic"><h3 lang="en">${esc(tp.en)}</h3><ul lang="en">${tp.q.map((q) => `<li>${esc(q)}</li>`).join('')}</ul></div>`).join('') : `<p class="muted small">No monologues yet — take any topic from the question list.</p><ul lang="en">${P.QUESTIONS[0].q.slice(0, 4).map((q) => `<li>${esc(q)}</li>`).join('')}</ul>`}
+            <section class="sp-card sp-cheat" data-step="setup call"><span class="eyebrow">Topic — you’ve already talked it through</span>${topics.length ? topics.map((tp) => `<div class="sp-mid-topic"><h3 lang="en">${esc(tp.en)}</h3><ul lang="en">${tp.q.map((q) => `<li>${esc(q)}</li>`).join('')}</ul></div>`).join('') : `<p class="muted small">No monologues yet — take any topic from the question list.</p><ul lang="en">${P.QUESTIONS[0].q.slice(0, 4).map((q) => `<li>${esc(q)}</li>`).join('')}</ul>`}
               <h3>Questions for your partner</h3><ul lang="en"><li>What about you — how is it in your country?</li><li>Have you ever…?</li><li>What would you do if…?</li><li>What do you usually do on weekdays after work?</li></ul>
               ${five.length ? `<h3>Work in 2–3 phrases from the bank</h3><ul class="sp-five">${five.map((p) => `<li><label><input type="checkbox" data-used="${esc(p.id)}"> <b lang="en">${esc(p.phrase)}</b></label><small>${esc(p.meaning === '—' ? '' : p.meaning)}</small></li>`).join('')}</ul>` : ''}
               <h3>Last 5 minutes — ask for corrections</h3><div class="sp-survival">${[["Could you correct two or three mistakes I made today?", 'Could you correct 2–3 of my mistakes?'], ["Was there anything that sounded unnatural?", 'What sounded unnatural?'], ["How would you say what I tried to say about…?", 'How would you say what I was trying to say about…?']].map(([en, ru]) => `<button type="button" data-say="${esc(en)}"><b lang="en">${esc(en)}</b><small>${esc(ru)}</small></button>`).join('')}</div>
               <h3>If you get stuck</h3><div class="sp-survival">${P.SURVIVAL.slice(0, 6).map(([en, ru]) => `<button type="button" data-say="${esc(en)}"><b lang="en">${esc(en)}</b><small>${esc(ru)}</small></button>`).join('')}</div></section>
-            <section class="sp-card"><span class="eyebrow">Right after — 3 minutes</span><h2>What your partner corrected or what you couldn’t say</h2><p class="muted small">Each line becomes a card in Monday’s deck.</p>
+            <section class="sp-card" data-step="after"><span class="eyebrow">Right after</span><h2>What your partner corrected or what you couldn’t say</h2><p class="muted small">Each line becomes a card in Monday’s deck.</p>
               <form class="sp-err-form"><input name="said" lang="en" placeholder="What you said" aria-label="What you said"><input name="fix" lang="en" required placeholder="Correct version" aria-label="Correct version"><input name="ru" placeholder="In Russian" aria-label="In Russian"><select name="cat" aria-label="Type">${Object.entries(P.ERROR_CATS).map(([kk, v]) => `<option value="${kk}">${esc(v)}</option>`).join('')}</select><button class="btn small primary" type="submit">To the deck</button></form>
               <ul class="sp-errs">${tk.errors.map((e) => `<li class="c-${e.cat}"><span class="sp-dot c-${e.cat}"></span><div><s lang="en">${esc(e.said)}</s> → <b lang="en">${esc(e.fix)}</b>${e.ru ? `<small>${esc(e.ru)}</small>` : ''}</div><small>${esc(P.ERROR_CATS[e.cat])}</small><button class="btn small ghost" type="button" data-del="${e.id}" aria-label="Remove">×</button></li>`).join('')}</ul></section>
             ${methodAside(P.METHODS.talk)}</div>`;
@@ -703,16 +797,16 @@
         html: (t, w, m) => {
           const mo = S.mono(state, t.date), ti = S.monoTopic(state, t.date), tp = P.MONO_TOPICS[ti], hist = S.monoHistory(state).filter((r) => r.day !== t.date).slice(-10);
           const unit = h.grammar.closed(t.date) || h.grammar.planned(t.date), unitTitle = unit ? h.grammar.title(unit) : '';
-          return `<div class="sp-work"><section class="sp-card sp-mono-topic"><span class="eyebrow">Topic of the day</span><h2 lang="en">${esc(tp.en)}</h2><p class="muted">${esc(tp.ru)}</p><p><b>Grammar to help:</b> <span lang="en">${esc(tp.hook)}</span>${unit && Study.isLessonDay(t.date) ? ` · and the unit of the day: Unit ${unit} <span lang="en">${esc(unitTitle)}</span>` : ''}</p><ul class="sp-mono-q">${tp.q.map((q) => `<li lang="en">${esc(q)}</li>`).join('')}</ul>
+          return `<div class="sp-work"><section class="sp-card sp-mono-topic" data-step="topic rounds"><span class="eyebrow">Topic of the day</span><h2 lang="en">${esc(tp.en)}</h2><p class="muted">${esc(tp.ru)}</p><p><b>Grammar to help:</b> <span lang="en">${esc(tp.hook)}</span>${unit && Study.isLessonDay(t.date) ? ` · and the unit of the day: Unit ${unit} <span lang="en">${esc(unitTitle)}</span>` : ''}</p><ul class="sp-mono-q">${tp.q.map((q) => `<li lang="en">${esc(q)}</li>`).join('')}</ul>
               <div class="actions"><button class="btn small ghost sp-topic-next" type="button"${mo.rounds.length ? ' disabled title="The topic is locked after the first round"' : ''}>Another topic</button></div>
               ${t.optional ? `<details class="small"><summary>Video optional — not part of the 10 minutes</summary><div class="sp-links">${t.optional.map(([u, n, l]) => `${ext(u, n)}${l ? `<small>${esc(l)}</small>` : ''}`).join('')}</div><p class="muted">You can retell a video as your topic: who the people were, what they talked about, what stuck.</p></details>` : ''}</section>
-            <section class="sp-card"><span class="eyebrow">Three rounds, the same content</span><h2>4 → 3 → 2 minutes</h2>${h.SR ? '<p class="muted small">Press Start and talk. The text writes itself, and words per minute are counted at the end of the round. Speak at full voice, don’t stop.</p>' : '<p class="muted small">This browser can’t recognise speech — the timer and recording work, but words per minute won’t be counted. Chrome has recognition.</p>'}
+            <section class="sp-card" data-step="rounds"><span class="eyebrow">Three rounds, the same content</span><h2>4 → 3 → 2 minutes</h2>${h.SR ? '<p class="muted small">Press Start and talk. The text writes itself, and words per minute are counted at the end of the round. Speak at full voice, don’t stop.</p>' : '<p class="muted small">This browser can’t recognise speech — the timer and recording work, but words per minute won’t be counted. Chrome has recognition.</p>'}
               <div class="sp-rounds">${S.MONO_ROUNDS.map((sec, i) => { const r = mo.rounds[i], v = S.wpm(r); return `<div class="sp-round${r && r.sec ? ' is-done' : ''}" data-round="${i}"><header><b>Round ${i + 1}</b><span>${sec / 60} min</span></header><div class="sp-round-clock">${r && r.sec ? (v ? `<b>${v}</b><small>wpm</small>` : `<b>${Math.round(r.sec / 60 * 10) / 10}</b><small>min</small>`) : `<b>${sec / 60}:00</b><small>not started</small>`}</div><button class="btn small ${r && r.sec ? 'ghost' : 'primary'} sp-round-go" type="button">${r && r.sec ? 'Restart' : 'Start'}</button><p class="sp-round-text" lang="en">${r && r.text ? esc(r.text.slice(0, 400)) + (r.text.length > 400 ? '…' : '') : ''}</p></div>`; }).join('')}</div>
               ${recorderBlock('Record audio (optional)')}</section>
-            <section class="sp-card"><span class="eyebrow">Last round review</span><div class="sp-mono-out" aria-live="polite"></div>
+            <section class="sp-card" data-step="extra"><span class="eyebrow">Last round review</span><div class="sp-mono-out" aria-live="polite"></div>
               <ul class="sp-errs">${mo.errors.map((e) => `<li class="c-${e.cat}"><span class="sp-dot c-${e.cat}"></span><div><s lang="en">${esc(e.said)}</s> → <b lang="en">${esc(e.fix)}</b></div><small>${esc(P.ERROR_CATS[e.cat])}</small></li>`).join('')}</ul>
               <form class="sp-err-form sp-mono-err"><input name="said" lang="en" placeholder="What you said" aria-label="What you said"><input name="fix" lang="en" required placeholder="Correct version" aria-label="Correct version"><input name="ru" placeholder="In Russian" aria-label="In Russian"><select name="cat" aria-label="Type">${Object.entries(P.ERROR_CATS).map(([kk, v]) => `<option value="${kk}">${esc(v)}</option>`).join('')}</select><button class="btn small primary" type="submit">To the deck</button></form><p class="small muted">Noticed a mistake yourself? Write it down. It comes back as a card on Monday along with conversation mistakes.</p></section>
-            ${hist.length ? `<section class="sp-card"><span class="eyebrow">Fluency by day</span><h2>Words per minute, last round</h2><div class="sp-wpm">${hist.map((r) => `<div><i style="height:${Math.min(100, r.wpm / 1.6)}%"></i><b>${r.wpm}</b><small>${esc(short(r.day))}</small></div>`).join('')}</div><p class="small muted">Guide: 80–100 — slow but connected; 110–130 — a confident conversational pace.</p></section>` : ''}
+            ${hist.length ? `<section class="sp-card" data-step="extra"><span class="eyebrow">Fluency by day</span><h2>Words per minute, last round</h2><div class="sp-wpm">${hist.map((r) => `<div><i style="height:${Math.min(100, r.wpm / 1.6)}%"></i><b>${r.wpm}</b><small>${esc(short(r.day))}</small></div>`).join('')}</div><p class="small muted">Guide: 80–100 — slow but connected; 110–130 — a confident conversational pace.</p></section>` : ''}
             ${methodAside(m)}</div>`;
         },
         wire: (t, w, body) => {
@@ -772,8 +866,8 @@
       errors: {
         html: (t) => {
           const last = S.lastTalkBefore(state, t.date), unused = phrases().filter((p) => !p.used).slice(0, 10);
-          return `<div class="sp-work"><section class="sp-card"><span class="eyebrow">${last ? 'Review ' + short(last) : 'No mistakes of your own yet'}</span><h2>Translate from Russian aloud, then type it</h2><p class="muted small">${last ? 'Cards from your reviews and monologues. Wrong — it comes back tomorrow; right — after 3, 7, 14 days.' : 'No review entered yet — the deck uses typical Russian speakers’ mistakes. Enter your review in Sunday’s task and your own sentences will appear here.'}</p><div class="sp-drill-host"></div></section>
-            <section class="sp-card"><span class="eyebrow">Phrase bank</span><h2>Read aloud the ones you haven’t used in conversation yet</h2>${unused.length ? `<ul class="sp-bank-list">${unused.map((p) => `<li><div><b lang="en">${esc(p.phrase)}</b><span>${esc(p.meaning === '—' ? '' : p.meaning)}</span></div>${sayBtns(p.phrase, '')}</li>`).join('')}</ul>` : '<p class="muted">All phrases have been used — a great sign.</p>'}</section></div>`;
+          return `<div class="sp-work"><section class="sp-card" data-step="deck"><span class="eyebrow">${last ? 'Review ' + short(last) : 'No mistakes of your own yet'}</span><h2>Translate from Russian aloud, then type it</h2><p class="muted small">${last ? 'Cards from your reviews and monologues. Wrong — it comes back tomorrow; right — after 3, 7, 14 days.' : 'No review entered yet — the deck uses typical Russian speakers’ mistakes. Enter your review in Sunday’s task and your own sentences will appear here.'}</p><div class="sp-drill-host"></div></section>
+            <section class="sp-card" data-step="bank"><span class="eyebrow">Phrase bank</span><h2>Read aloud the ones you haven’t used in conversation yet</h2>${unused.length ? `<ul class="sp-bank-list">${unused.map((p) => `<li><div><b lang="en">${esc(p.phrase)}</b><span>${esc(p.meaning === '—' ? '' : p.meaning)}</span></div>${sayBtns(p.phrase, '')}</li>`).join('')}</ul>` : '<p class="muted">All phrases have been used — a great sign.</p>'}</section></div>`;
         },
         wire: (t, w, body) => drillErrors($('.sp-drill-host', body), today())
       },
@@ -781,26 +875,26 @@
         html: (t, w, m) => {
           const pw = weekOfFri(t.date);
           if (!pw) return '';
-          return `<div class="sp-work">${stepsBlock(t, m)}<section class="sp-card"><span class="eyebrow">Last week’s text</span><h2>${esc(pw.title)}</h2><p class="muted small">From memory first — no hints. Then open the Russian retelling, and the original last.</p>${recorderBlock('Record from memory')}
+          return `<div class="sp-work"><section class="sp-card" data-step="memory check"><span class="eyebrow">Last week’s text</span><h2>${esc(pw.title)}</h2><p class="muted small">From memory first — no hints. Then open the Russian retelling, and the original last.</p>${recorderBlock('Record from memory')}
             <details><summary>Step 2 · my Russian retelling</summary>${note('retell:w' + pw.n) ? `<p class="sp-retell">${esc(note('retell:w' + pw.n))}</p>` : '<p class="muted small">No retelling — reconstruct the text from the original.</p>'}</details>
             <details><summary>Step 3 · original</summary><p>${ext(pw.url, pw.title)}</p></details>${noteBox('weak:w' + pw.n, 'Weak spots: what you forgot', { rows: 3, lang: 'en' })}</section>
-            <section class="sp-card"><span class="eyebrow">Remaining time</span><h2>Speak along with last week’s video</h2><p>${ext(pw.video.url, pw.video.title)} — or any engVid video from past weeks.</p></section>${DIAGRAMS.curve()}</div>`;
+            <section class="sp-card" data-step="video"><span class="eyebrow">Speak along</span><h2>Speak along with last week’s video</h2><p>${ext(pw.video.url, pw.video.title)} — or any engVid video from past weeks.</p></section>${DIAGRAMS.curve()}</div>`;
         }
       },
       repeatAll: {
         html: (t) => {
           const ws = P.WEEKS.filter((w) => w.final === t.date);
-          return `<div class="sp-work">${DIAGRAMS.curve()}${ws.map((w) => `<section class="sp-card"><span class="eyebrow">Week ${w.n} · final review</span><h2>${ext(w.url, w.title)}</h2>${checklist('final:' + t.date + ':' + w.n, ['Said it from memory', 'Compared with the original', 'Said the forgotten parts again'], 'is-simple')}${note('weak:w' + w.n) ? `<p class="small"><b>Earlier weak spots:</b> ${esc(note('weak:w' + w.n))}</p>` : ''}${note('retell:w' + w.n) ? `<details><summary>My Russian retelling</summary><p class="sp-retell">${esc(note('retell:w' + w.n))}</p></details>` : ''}</section>`).join('')}${recorderBlock()}</div>`;
+          return `<div class="sp-work">${DIAGRAMS.curve()}${ws.map((w) => `<section class="sp-card" data-step="texts"><span class="eyebrow">Week ${w.n} · final review</span><h2>${ext(w.url, w.title)}</h2>${checklist('final:' + t.date + ':' + w.n, ['Said it from memory', 'Compared with the original', 'Said the forgotten parts again'], 'is-simple')}${note('weak:w' + w.n) ? `<p class="small"><b>Earlier weak spots:</b> ${esc(note('weak:w' + w.n))}</p>` : ''}${note('retell:w' + w.n) ? `<details><summary>My Russian retelling</summary><p class="sp-retell">${esc(note('retell:w' + w.n))}</p></details>` : ''}</section>`).join('')}<section class="sp-card" data-step="texts">${recorderBlock()}</section></div>`;
         }
       },
       final: {
         html: (t) => {
           const first = S.talk(state, P.TALKS[0]), stats = S.errorStats(state);
-          return `<div class="sp-work"><section class="sp-card"><span class="eyebrow">Final recording</span><h2>2–3 minutes about yourself or the month</h2><p class="muted small">No preparation. Lean on the five story parts: opening, main point, opinion, plans, question.</p><div class="sp-storybar">${P.STORY.parts.map((p) => `<span style="flex:${p.sec}"><b>${esc(p.title)}</b></span>`).join('')}</div>${recorderBlock('Record the final')}</section>
-            <section class="sp-card"><span class="eyebrow">Compare with 29 November</span>${first.stumbles.filter(Boolean).length ? `<p><b>Back then you stumbled on:</b> ${first.stumbles.filter(Boolean).map((s) => `<span lang="en">${esc(s)}</span>`).join(' · ')}</p>` : '<p class="muted small">The first recording wasn’t entered — compare from memory.</p>'}${stats.length > 1 ? `<p class="small">Mistakes in reviews: ${stats.map((r) => r.errors).join(' → ')}</p>` : ''}${checklist('compare', ['Pauses got shorter', 'I use linkers instead of “um”', 'I build questions correctly first time', 'Stress in long words is right', 'I talk longer without stopping'], 'is-simple')}${noteBox('final:reflection', 'What got better, where I still stumble', { rows: 4 })}</section></div>`;
+          return `<div class="sp-work"><section class="sp-card" data-step="record"><span class="eyebrow">Final recording</span><h2>2–3 minutes about yourself or the month</h2><p class="muted small">No preparation. Lean on the five story parts: opening, main point, opinion, plans, question.</p><div class="sp-storybar">${P.STORY.parts.map((p) => `<span style="flex:${p.sec}"><b>${esc(p.title)}</b></span>`).join('')}</div>${recorderBlock('Record the final')}</section>
+            <section class="sp-card" data-step="compare"><span class="eyebrow">Compare with 29 November</span>${first.stumbles.filter(Boolean).length ? `<p><b>Back then you stumbled on:</b> ${first.stumbles.filter(Boolean).map((s) => `<span lang="en">${esc(s)}</span>`).join(' · ')}</p>` : '<p class="muted small">The first recording wasn’t entered — compare from memory.</p>'}${stats.length > 1 ? `<p class="small">Mistakes in reviews: ${stats.map((r) => r.errors).join(' → ')}</p>` : ''}${checklist('compare', ['Pauses got shorter', 'I use linkers instead of “um”', 'I build questions correctly first time', 'Stress in long words is right', 'I talk longer without stopping'], 'is-simple')}${noteBox('final:reflection', 'What got better, where I still stumble', { rows: 4 })}</section></div>`;
         }
       },
-      january: { html: () => `<div class="sp-work">${januaryTab()}</div>` }
+      january: { html: () => `<div class="sp-work"><div data-step="pick">${januaryTab()}</div></div>` }
     };
 
     // ---------- standalone drills ----------

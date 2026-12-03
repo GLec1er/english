@@ -525,3 +525,74 @@ details > summary { cursor: pointer; }
 .sp-wpm b { font-size: 12px; order: -1; }
 .sp-wpm small { font-size: 11px; color: var(--muted); white-space: nowrap; }
 @media (max-width: 640px) { .sp-rounds { grid-template-columns: 1fr; } }
+
+/* Step-by-step task: a stepper, one step on screen, a clock per step. */
+.sp-stepper { list-style: none; display: flex; gap: 6px; padding: 0; margin: 18px 0 14px; }
+.sp-stepper li { min-width: 0; }
+.sp-stepper button { width: 100%; display: flex; gap: 8px; align-items: flex-start; text-align: left; background: none; border: 0; border-top: 4px solid var(--line); padding: 8px 2px 0; cursor: pointer; color: var(--muted); font: inherit; }
+.sp-stepper i { flex: none; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; font-style: normal; font-size: 11px; background: var(--card); }
+.sp-stepper i .icon { width: 12px; height: 12px; }
+.sp-stepper span { display: flex; flex-direction: column; min-width: 0; }
+.sp-stepper b { font-size: 13px; font-weight: 600; line-height: 1.25; }
+.sp-stepper small { font-size: 11px; }
+.sp-stepper .is-done button { border-top-color: var(--c, var(--accent)); color: var(--text); }
+.sp-stepper .is-done i { background: var(--c, var(--accent)); border-color: var(--c, var(--accent)); color: var(--bg); }
+.sp-stepper .is-now button { border-top-color: var(--c, var(--accent)); color: var(--text); }
+.sp-stepper .is-now i { border: 2px solid var(--c, var(--accent)); font-weight: 700; }
+.sp-stepper .is-now:not(.is-done) button { border-top-style: dashed; }
+.sp-step-now { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px 28px; align-items: start; background: var(--t, var(--accent-soft)); border-left: 4px solid var(--c, var(--accent)); border-radius: var(--radius); padding: 22px 24px; margin-bottom: 18px; }
+.sp-step-now h2 { margin: 4px 0 6px; font: 400 26px/1.2 var(--serif); }
+.sp-step-now p { margin: 0 0 14px; max-width: 62ch; }
+.sp-step-now .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.sp-step-now .sp-timer { min-width: 210px; }
+.sp-step-now.is-finished { grid-template-columns: 1fr; }
+.sp-auto { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; }
+.sp-do-body [hidden], .sp-step-extra[hidden], .sp-about[hidden] { display: none !important; }
+.sp-do-body .sp-work { display: grid; gap: 16px; }
+.sp-step-extra, .sp-about { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 12px; }
+.sp-step-extra > summary, .sp-about > summary { cursor: pointer; font-weight: 600; color: var(--muted); }
+.sp-step-extra[open] > summary { color: var(--text); font: 400 22px/1.3 var(--serif); margin-bottom: 12px; }
+.sp-extra-body, .sp-about-body { display: grid; gap: 16px; margin-top: 12px; }
+
+/* Task cards: step bars instead of a tick. */
+.sp-tick-steps { display: grid; place-items: center; font-size: 12px; cursor: default; }
+.sp-tick-steps.is-on { background: var(--c, var(--accent)); border-color: var(--c, var(--accent)); color: var(--bg); }
+.sp-mini-steps { list-style: none; display: flex; gap: 3px; padding: 0; margin: 8px 0 6px; max-width: 360px; }
+.sp-mini-steps li { height: 5px; border-radius: 3px; background: var(--line); }
+.sp-mini-steps li.is-done { background: var(--c, var(--accent)); }
+.sp-mini-steps li.is-core:not(.is-done) { background: repeating-linear-gradient(90deg, var(--line) 0 4px, transparent 4px 6px); outline: 1px solid var(--line); }
+.sp-step-line { font-size: 13px; color: var(--muted); }
+.sp-step-line .is-done { text-decoration: line-through; opacity: .7; }
+
+/* Today: what next, minimum vs full day. */
+.sp-coach { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 16px 28px; align-items: stretch; margin: 8px 0 22px; }
+.sp-next-up { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; border-radius: var(--radius); background: var(--t, var(--accent-soft)); border-left: 4px solid var(--c, var(--accent)); color: inherit; text-decoration: none; }
+.sp-next-up b { font: 400 24px/1.2 var(--serif); }
+.sp-next-up small { color: var(--muted); }
+.sp-next-up .btn { align-self: flex-start; margin-top: 10px; }
+.sp-next-up:hover .btn { filter: brightness(1.08); }
+.sp-next-up.is-done { background: var(--good-soft); border-left-color: var(--good); }
+.sp-bars2 { display: grid; gap: 14px; align-content: center; }
+.sp-bars2 > div > span { font-weight: 600; font-size: 14px; display: inline-flex; gap: 6px; align-items: center; }
+.sp-bars2 .sp-meter { margin: 6px 0 4px; height: 8px; }
+.sp-bars2 small { color: var(--muted); font-size: 12px; }
+.sp-bars2 .is-ok > span { color: var(--good); }
+.sp-bars2 .is-ok .sp-meter > i { background: var(--good); }
+.sp-coach > p { grid-column: 1 / -1; margin: 0; }
+.sp-growth .sp-spark { display: flex; gap: 3px; align-items: flex-end; height: 28px; margin-top: 6px; }
+.sp-spark i { width: 8px; background: var(--line); border-radius: 2px 2px 0 0; }
+.sp-spark i.is-today { background: var(--accent); }
+.sp-topup.is-done { border-top: 2px solid var(--good); }
+.sp-topup h3 { margin: 0 0 6px; }
+.sp-topup-list { list-style: none; padding: 0; margin: 10px 0 12px; display: grid; gap: 6px; }
+.sp-topup-list li { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+@media (max-width: 760px) {
+  .sp-step-now { grid-template-columns: 1fr; padding: 18px 16px; }
+  .sp-stepper { flex-wrap: wrap; }
+  .sp-stepper li { flex: 1 1 45% !important; }
+  .sp-coach { grid-template-columns: 1fr; }
+  .sp-growth { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.sp-tick.sp-tick-steps { color: var(--c); }
+.sp-tick.sp-tick-steps:hover { background: transparent; color: var(--c); }
+.sp-tick.sp-tick-steps.is-on { color: var(--card); }

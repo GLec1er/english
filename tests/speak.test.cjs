@@ -148,3 +148,33 @@ test('Wednesdays 2–23 December hold a 30-minute talk next to Murphy and count 
   assert.equal(S.nextTalk('2026-11-30').day, '2026-12-02');
   assert.equal(S.nextTalk('2026-12-03').day, '2026-12-06');
 });
+
+test('task steps add up to the planned minutes and each task has exactly one key step', () => {
+  for (const t of S.allTasks()) {
+    const f = S.flowOf(t);
+    assert.ok(f.length, 'steps for ' + t.type);
+    assert.equal(f.reduce((n, x) => n + x.min, 0), t.min, t.id);
+    assert.equal(f.filter((x) => x.core).length, 1, t.id);
+  }
+});
+
+test('steps drive progress: the key steps keep the streak, all steps close the day, the monologue ticks itself', () => {
+  const day = '2026-12-03', ts = S.tasksFor(day);
+  let s = S.normalize({});
+  assert.equal(S.dayProgress(s, day, {}).kept, false);
+  ts.forEach((t) => { const c = S.flowOf(t).find((x) => x.core); if (c.timer !== false) s = S.setStep(s, t.id, c.id, true); });
+  assert.equal(S.dayProgress(s, day, {}).kept, false, 'the monologue key step needs three rounds');
+  [0, 1, 2].forEach((i) => { s = S.setRound(s, day, i, [240, 180, 120][i], 'I usually go to work by bus'); });
+  const dp = S.dayProgress(s, day, {});
+  assert.equal(dp.kept, true);
+  assert.equal(dp.complete, false);
+  assert.equal(S.streak(s, day, {}), 1);
+  ts.forEach((t) => S.flowOf(t).forEach((x) => { s = S.setStep(s, t.id, x.id, true); }));
+  assert.equal(S.dayProgress(s, day, {}).complete, true);
+  assert.equal(S.dayProgress(s, day, {}).doneMin, 50);
+  const back = S.normalize(JSON.parse(JSON.stringify(s)));
+  assert.deepEqual(back.steps, s.steps);
+  assert.equal(S.normalize({ steps: { 'w2-1203-1': ['nope', 'echo'] } }).steps['w2-1203-1'].join(), 'echo');
+  const re = S.reopen(back, 'w2-1203-1');
+  assert.equal(S.isDone(re, S.task('w2-1203-1'), {}), false);
+});
