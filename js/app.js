@@ -1716,7 +1716,7 @@
   // ---------- speaking plan ----------
   const speakAIKey = 'speakAI';
   let aiTalkWaiter = null;
-  const aiTalk = window.EGIUAITutorUI({onUsage:()=>updateAIMeter(),A:Tutor,Disputes,esc,$,getOptions:apiOptions,setOptions:o=>Store.set('apiSettings',o),getRows:()=>Tutor.normalizeUsage(Store.get('aiUsage',[])),setRows:r=>Store.set('aiUsage',r),today:todayKey,getDisputes:()=>Disputes.normalize(Store.get('aiDisputes',[])),setDisputes:r=>Store.set('aiDisputes',r),
+  const aiTalk = window.EGIUAITutorUI({onUsage:()=>updateAIMeter(),getAsks:()=>{const v=Store.get('aiAsk',[]);return Array.isArray(v)?v:[];},saveAsk:a=>{const v=Store.get('aiAsk',[]);Store.set('aiAsk',(Array.isArray(v)?v:[]).concat(a).slice(-200));},A:Tutor,Disputes,esc,$,getOptions:apiOptions,setOptions:o=>Store.set('apiSettings',o),getRows:()=>Tutor.normalizeUsage(Store.get('aiUsage',[])),setRows:r=>Store.set('aiUsage',r),today:todayKey,getDisputes:()=>Disputes.normalize(Store.get('aiDisputes',[])),setDisputes:r=>Store.set('aiDisputes',r),
     getReview:(n,k)=>{const r=Store.get(speakAIKey,{})[k];if(r&&aiTalkWaiter)setTimeout(()=>aiTalkWaiter&&aiTalkWaiter(r.review.corrections),0);return r||null;},
     saveReview:(n,k,r)=>{const all=Store.get(speakAIKey,{});all[k]=r;Store.set(speakAIKey,all);if(aiTalkWaiter)setTimeout(()=>aiTalkWaiter&&aiTalkWaiter(r.review.corrections),0);}});
   function plannedSpeakUnit(day) {
@@ -1764,7 +1764,8 @@
     phrases:{list:()=>Object.values(learning.phrases),
       add:({en,ru,src,used,created})=>{learning=Learning.addPhrase(learning,{id:'bank-'+Date.now()+'-'+Math.random().toString(36).slice(2,7),phrase:String(en).slice(0,300),meaning:String(ru||'').trim().slice(0,500)||'—',example:'',src:String(src||'').slice(0,40),...(used?{used:true}:{}),created:Number(created)||Date.now()},todayKey());saveLearning();},
       setUsed:(id,v)=>{const ph=learning.phrases[id];if(!ph)return;const next={...ph};if(v)next.used=true;else delete next.used;learning={...learning,phrases:{...learning.phrases,[id]:next}};saveLearning();}},
-    aiAttach:(container,day,readText,onCorrections,task)=>{aiTalkWaiter=onCorrections;aiTalk.attach({container,n:0,kind:day,readText,task:task||'Transcript of my own turns in a one-hour spoken conversation (automatic speech-to-text, so ignore punctuation and filler words). Find the 3-5 most repeated or important grammar and word-choice mistakes, typical for a Russian speaker at B1. Quote the original fragment and give a natural correction.',rule:''});}});
+    aiAsk:(o)=>aiTalk.attachAsk(o),
+    aiAttach:(container,day,readText,onCorrections,task,onBusy)=>{aiTalkWaiter=onCorrections;aiTalk.attach({container,n:0,kind:day,readText,onBusy,task:task||'Transcript of my own turns in a one-hour spoken conversation (automatic speech-to-text, so ignore punctuation and filler words). Find the 3-5 most repeated or important grammar and word-choice mistakes, typical for a Russian speaker at B1. Quote the original fragment and give a natural correction.',rule:''});}});
   window.addEventListener('hashchange', route);
   route();
   if(examDayRepair.changes.length){const change=examDayRepair.changes[0];toast(`Unit ${change.unit} credited to ${dateLabel(change.to)}. The next unit is available today.`);}

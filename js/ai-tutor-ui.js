@@ -40,20 +40,41 @@
   }
   const kindLabels={error:'Form or meaning error',style:'Style · optional',alternative:'Acceptable variant',uncertain:'Needs context'};
   function render(r,source){return `<div class="ai-review"><h3>Review ${esc(A.models[r.model].name)}</h3><p class="muted small">${r.day} · ${money(r.cost)} at the saved price. ${r.source!==source?'This is a review of an earlier version of the text.':'Saved review of this text.'}</p><p>${esc(r.review.summary)}</p>${r.review.corrections.map(c=>`<article class="ai-correction"><b>${kindLabels[c.kind]}</b><p lang="en">${esc(c.original)} ${c.suggestion?'→ '+esc(c.suggestion):''}</p><p>${esc(c.reason)}</p></article>`).join('')}<details><summary>Version with minimal corrections</summary><p class="story" lang="en">${esc(r.review.revised)}</p></details><p><b>Reinforcement:</b> ${esc(r.review.followUp)}</p><p class="muted small">The model’s hints can be wrong. Check the meaning and the rule; they don’t change your exam score or rank.</p></div>`;}
-  function attach({container,n,kind,readText,task,rule,applyRevision}){
+  function attach({container,n,kind,readText,task,rule,applyRevision,onBusy}){
    container.insertAdjacentHTML('beforeend',`<div class="optional-tutor"><div class="actions"><button class="btn small api-check" type="button">Review via ProxyAPI · paid</button><a class="small" href="#/settings">Settings and limit</a></div><p class="muted small">This text and the unit’s rule will be sent. Up to 4000 characters; no study history or voice recording.</p><div class="api-output" aria-live="polite"></div></div>`);
    const box=$('.optional-tutor',container),output=$('.api-output',box),button=$('.api-check',box);
    function show(r){output.innerHTML=render(r,readText());if(applyRevision){output.insertAdjacentHTML('beforeend','<button class="btn small apply-revision" type="button">Insert into the corrected version</button>');$('.apply-revision',output).onclick=()=>applyRevision(r.review.revised);}}
    const previous=getReview(n,kind);if(previous&&readText().trim())show(previous);
    button.onclick=async()=>{
-    const options=getOptions(),text=readText();const old=getReview(n,kind);if(old&&old.source===text&&old.task===task&&old.model===options.model){show(old);return;}
-    let price;try{price=A.estimate(A.payload({...options,text,task,rule}));}catch(e){output.textContent=e.message;return;}
+    const options=getOptions(),text=readText(),tk=typeof task==='function'?task():task;const old=getReview(n,kind);if(old&&old.source===text&&old.task===tk&&old.model===options.model){show(old);return;}
+    let price;try{price=A.estimate(A.payload({...options,text,task:tk,rule}));}catch(e){output.textContent=e.message;return;}
     if(!keyVault.get()){output.textContent='Add an API key in Settings. The local check stays available.';return;}
-    button.disabled=true;output.textContent=`Reviewing. Upper estimate at the saved price: ${money(price)}.`;
-    try{const result=await client.check({...options,key:keyVault.get(),text,task,rule});const saved={...result,task};saveReview(n,kind,saved);show(saved);}
+    button.disabled=true;output.textContent=`Reviewing — the step timer is paused. Upper estimate at the saved price: ${money(price)}.`;if(onBusy)onBusy(true);
+    try{const result=await client.check({...options,key:keyVault.get(),text,task:tk,rule});const saved={...result,task:tk};saveReview(n,kind,saved);show(saved);}
     catch(e){output.textContent=e.message;}
-    finally{button.disabled=false;}
+    finally{button.disabled=false;if(onBusy)onBusy(false);}
    };
+  }
+  // A free question about the current step. Answers are short and saved per task, so they can be re-read later.
+  function attachAsk({container,key,context,presets=[],onBusy,onKeep}){
+   container.insertAdjacentHTML('beforeend',`<div class="ai-ask"><div class="ai-ask-head"><b>Ask the AI coach</b><span class="muted small">Short answers about this step · counted in the daily limit</span></div>${presets.length?`<div class="ai-ask-presets">${presets.map((p,i)=>`<button class="btn small ghost" type="button" data-preset="${i}">${esc(p[0])}</button>`).join('')}</div>`:''}<form class="ai-ask-form"><input name="q" maxlength="1000" autocomplete="off" placeholder="Как сказать по-английски «мне надоело»? · Why “have been” here?"><button class="btn small primary" type="submit">Ask</button></form><div class="ai-ask-out" aria-live="polite"></div><details class="ai-ask-old" hidden><summary></summary><div></div></details></div>`);
+   const box=$('.ai-ask',container),form=$('.ai-ask-form',box),out=$('.ai-ask-out',box),btn=$('button[type=submit]',form);
+   const one=a=>`<article class="ai-answer"><p class="ai-q">${esc(a.q)}</p><p>${esc(a.answer)}</p>${a.phrases.length?`<ul class="ai-phrases">${a.phrases.map(x=>`<li><button type="button" class="sp-line" data-say="${esc(x.en)}" lang="en">${esc(x.en)}</button><small>${esc(x.ru)}</small>${onKeep?`<button class="btn small ghost" type="button" data-keep="${esc(x.en)}" data-ru="${esc(x.ru)}" aria-label="Keep in the phrase bank">+ bank</button>`:''}</li>`).join('')}</ul>`:''}</article>`;
+   const wireKeep=el=>{if(onKeep)el.querySelectorAll('[data-keep]').forEach(b=>{b.onclick=()=>{onKeep(b.dataset.keep,b.dataset.ru);b.disabled=true;b.textContent='✓ kept';};});};
+   const drawOld=()=>{const all=(h.getAsks?h.getAsks():[]).filter(a=>a.key===key),d=$('.ai-ask-old',box);if(!all.length){d.hidden=true;return;}d.hidden=false;$('summary',d).textContent=`Earlier answers for this task · ${all.length}`;$('div',d).innerHTML=all.slice().reverse().map(one).join('');wireKeep(d);};
+   drawOld();
+   const send=async q=>{
+    q=String(q||'').trim();if(!q){form.elements.q.focus();return;}
+    const options=getOptions(),task=String(context()||'').slice(0,3000);
+    let price;try{price=A.estimate(A.payload({...options,type:'ask',text:q,task}));}catch(e){out.textContent=e.message;return;}
+    if(!keyVault.get()){out.innerHTML='Add a ProxyAPI key in <a href="#/settings">Settings</a> to ask the AI.';return;}
+    btn.disabled=true;out.textContent=`Thinking — the step timer is paused. Up to ${money(price)}.`;if(onBusy)onBusy(true);
+    try{const r=await client.check({...options,type:'ask',text:q,task,key:keyVault.get()});const a={key,q,answer:r.review.answer,phrases:r.review.phrases,day:r.day,cost:r.cost};if(h.saveAsk)h.saveAsk(a);if(!out.isConnected)return;out.innerHTML=one(a)+`<p class="muted small">${money(r.cost)} · saved on this task page, so you can re-read it tonight.</p>`;wireKeep(out);form.elements.q.value='';drawOld();}
+    catch(e){if(out.isConnected)out.textContent=e.message;}
+    finally{btn.disabled=false;if(onBusy)onBusy(false);}
+   };
+   form.onsubmit=e=>{e.preventDefault();send(form.elements.q.value);};
+   box.querySelectorAll('[data-preset]').forEach(b=>{b.onclick=()=>{const p=presets[+b.dataset.preset];if(p[2])send(p[1]);else{form.elements.q.value=p[1];form.elements.q.focus();}};});
   }
   function attachDispute({container,exercise,text,onAccept}){
    const D=h.Disputes;
@@ -74,6 +95,6 @@
     try{const result=await client.check({...options,type:'dispute',exercise,text,key:keyVault.get()});const saved={...result,exercise};h.setDisputes(D.remember(h.getDisputes(),saved));show(saved);}catch(e){if(output.isConnected)output.textContent=e.message;}finally{button.disabled=false;}
    };
   }
-  return {settings,attach,attachDispute,forget:keyVault.forget,meter,refreshBalance};
+  return {settings,attach,attachAsk,attachDispute,forget:keyVault.forget,meter,refreshBalance};
  };
 })(window);

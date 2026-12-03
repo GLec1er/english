@@ -97,7 +97,7 @@
     }
 
     // Timer for a task: counts down its planned minutes; one per page.
-    function timer(el, minutes, phases, doneHint) {
+    function timer(el, minutes, phases, doneHint, onEnd) {
       if (!el) return () => {};
       const total = minutes * 60;
       let left = total, run = null;
@@ -111,14 +111,24 @@
       function stop() { clearInterval(run); run = null; btn.innerHTML = `${icon('play')} ${left < total ? 'Next' : 'Start'}`; draw(); }
       btn.onclick = () => {
         if (run) return stop();
-        run = setInterval(() => { left = Math.max(0, left - 1); draw(); if (!left) { stop(); toast(doneHint || 'Time’s up — tap Done when you’re ready'); } }, 1000);
+        run = setInterval(() => { left = Math.max(0, left - 1); draw(); if (!left) { stop(); toast(doneHint || 'Time’s up — tap Done when you’re ready'); if (onEnd) onEnd(); } }, 1000);
         btn.innerHTML = 'Pause'; draw();
       };
       $('.sp-reset', el).onclick = () => { clearInterval(run); run = null; left = total; stop(); };
       cleanups.push(() => clearInterval(run));
       draw();
-      return () => clearInterval(run);
+      // Paused while an AI request runs, so waiting for the answer doesn't eat the step's minutes.
+      let held = false;
+      const ctl = () => clearInterval(run);
+      ctl.hold = (on) => {
+        if (on && run) { held = true; stop(); el.classList.add('is-held'); }
+        else if (!on && held) { held = false; el.classList.remove('is-held'); if (!run && left && el.isConnected) btn.onclick(); }
+      };
+      return ctl;
     }
+    // The step timer of the open task page; AI requests pause it.
+    let curHold = () => {};
+    const aiAttachHeld = (c, k, r, o, task) => h.aiAttach(c, k, r, o, task, (on) => curHold(on));
 
     function checklist(key, items, cls = '') {
       return `<ol class="sp-checklist ${cls}" data-check-key="${esc(key)}">${items.map((it, i) => {
@@ -596,6 +606,18 @@
       if (!extras.length) $('.sp-step-extra', app).hidden = true;
       if (!untagged.length) $('.sp-about', app).hidden = true;
       let stopTimer = () => {};
+      curHold = (on) => { if (stopTimer.hold) stopTimer.hold(on); };
+      const askCtx = (x, i) => [
+        `Task: ${t.name} (${t.min} min). Trains: ${t.gain}.`,
+        `Current step ${i + 1} of ${f.length}: ${x.title} (${x.min} min). ${x.do}`,
+        w ? `Week ${w.n}. Text of the week: "${w.title}".${w.video ? ` Video: "${w.video.title}".` : ''}${packOf(w) ? ` Topic: ${packOf(w).topic}.` : ''}` : '',
+        W && W.askCtx ? W.askCtx(t, w, body) : ''
+      ].filter(Boolean).join('\n');
+      const askPresets = (x) => [
+        ['How do I say…?', 'Как сказать по-английски: ', false],
+        ['Check my sentence', 'Is this correct and natural spoken English: ', false],
+        ['5 phrases for this step', 'Give me 5 short natural spoken phrases I can use right now in this step.', true]
+      ].concat(W && W.askPresets ? W.askPresets(t, x) : []);
       const firstOpenAfter = (i) => f.findIndex((y, j) => j > i && !S.stepDone(state, t, y.id, ctx));
       function show(view) {
         stopTimer(); stopTimer = () => {};
@@ -614,9 +636,13 @@
         const okLabel = done ? `${icon('check')} Done — ${i + 1 < f.length ? 'next step' : 'finish'}` : i + 1 < f.length ? `Done → next step (${f[i + 1].min} min)` : 'Done → finish the task';
         now.innerHTML = `<div class="sp-step-text"><span class="eyebrow">Step ${i + 1} of ${f.length} · ${x.min} min${x.aloud ? ' · aloud' : ''}${x.core ? ' · key step: keeps your streak' : ''}</span><h2>${esc(x.title)}</h2><p>${esc(x.do)}</p>${x.tip || x.avoid ? `<ul class="sp-coach-tips">${x.tip ? `<li class="is-do"><b>Do</b>${esc(x.tip)}</li>` : ''}${x.avoid ? `<li class="is-avoid"><b>Avoid</b>${esc(x.avoid)}</li>` : ''}</ul>` : ''}
           <div class="actions">${auto ? `<span class="sp-auto${done ? '' : ' muted'}">${done ? icon('check') + ' Done' : 'Ticks itself ' + (x.id === 'unit' ? 'when the unit closes' : 'after round 3')}</span>${done && i + 1 < f.length ? `<button class="btn primary sp-step-ok" type="button">Next step (${f[i + 1].min} min)</button>` : ''}` : `<button class="btn primary sp-step-ok" type="button">${okLabel}</button>`}
-          ${done && !auto ? '<button class="btn ghost small sp-step-undo" type="button">Not done yet</button>' : ''}${left ? `<button class="btn ghost sp-step-later" type="button">Stop here · ${left} min left for later</button>` : ''}</div></div>
-          ${auto ? '' : '<div class="sp-step-timer"></div>'}`;
-        if (!auto) stopTimer = timer($('.sp-step-timer', now), x.min, x.id === 'call' ? (t.type === 'talk' ? P.TALK_PHASES : P.MID_PHASES) : null, 'Time’s up — tap Done when you’re ready');
+          ${done && !auto ? '<button class="btn ghost small sp-step-undo" type="button">Not done yet</button>' : ''}${left ? `<button class="btn ghost sp-step-later" type="button">Stop here · ${left} min left for later</button>` : ''}</div>
+          <p class="sp-over-note" hidden>${icon('check')} The step’s ${x.min} min are up. Tap Done and move on — AI answers stay saved on this page, read them tonight.</p></div>
+          ${auto ? '' : '<div class="sp-step-timer"></div>'}
+          ${h.aiAsk ? '<div class="sp-ask-host"></div>' : ''}`;
+        const overtime = () => { now.classList.add('is-over'); const n2 = $('.sp-over-note', now); if (n2) n2.hidden = false; };
+        if (!auto) stopTimer = timer($('.sp-step-timer', now), x.min, x.id === 'call' ? (t.type === 'talk' ? P.TALK_PHASES : P.MID_PHASES) : null, 'Time’s up — tap Done when you’re ready', overtime);
+        if (h.aiAsk) h.aiAsk({ container: $('.sp-ask-host', now), key: t.id, context: () => askCtx(x, i), presets: askPresets(x), onBusy: (on) => curHold(on), onKeep: (en, ru) => { h.phrases.add({ en, ru, src: 'AI coach' }); toast('Added to the phrase bank'); } });
         const ok = $('.sp-step-ok', now);
         if (ok) ok.onclick = () => {
           const before = S.dayProgress(state, day, ctx);
@@ -659,7 +685,7 @@
           ${video && packOf(w) ? phraseCard(packOf(w), 'read say') + modelCard(packOf(w), 'read compare') : ''}
           <section class="sp-card" data-step="retell say"><span class="eyebrow">Russian retelling</span><h2>Speaking prompt</h2><p class="muted small">6–8 sentences in your own words${video ? ', in the first person' : ''}. It’s saved: you’ll need this retelling on Saturday and on next week’s Friday.</p>${noteBox(key, 'My retelling', { rows: 7, placeholder: 'The text is about…' })}${video && packOf(w) ? `<details class="sp-sample"><summary>Stuck? See a sample retelling</summary><p>${esc(packOf(w).retell)}</p></details>` : ''}</section>
           <section class="sp-card" data-step="say"><span class="eyebrow">Aloud</span><h2>Say it in English without looking at the original</h2><p class="muted small">Look only at the Russian retelling. Don’t know a word? Describe it.</p>${recorderBlock('Record the retelling')}${h.SR ? `<button class="btn small sp-dictate" type="button">${icon('speak')} Dictate as text</button>` : ''}${noteBox('attempt:' + t.id, 'What you said (dictate or type)', { rows: 5, lang: 'en' })}</section>
-          <section class="sp-card" data-step="compare"><span class="eyebrow">Comparison</span><h2>Find the difference</h2><p class="muted small">Paste a paragraph of the original — words missing from your version get highlighted. Those are the ready-made phrases you lacked.</p>${noteBox('orig:' + t.id, 'Original paragraph', { rows: 4, lang: 'en' })}${video && packOf(w) ? '<button class="btn small ghost sp-use-model" type="button">Use the model text</button> ' : ''}<button class="btn small sp-compare" type="button">Compare</button><div class="sp-compare-out" aria-live="polite"></div>${noteBox('diff:' + t.id, '3 places where the native speaker said it differently', { rows: 3, lang: 'en', placeholder: 'I said … → they say …' })}</section>
+          <section class="sp-card" data-step="compare"><span class="eyebrow">Comparison</span><h2>Find the difference</h2><p class="muted small">Paste a paragraph of the original — words missing from your version get highlighted. Those are the ready-made phrases you lacked.</p>${noteBox('orig:' + t.id, 'Original paragraph', { rows: 4, lang: 'en' })}${video && packOf(w) ? '<button class="btn small ghost sp-use-model" type="button">Use the model text</button> ' : ''}<button class="btn small sp-compare" type="button">Compare</button><div class="sp-compare-out" aria-live="polite"></div><div class="sp-ai-host"><h4>AI check of your English version</h4><p class="muted small">Compares what you said with the original: fixes for your mistakes and phrases worth borrowing. Takes about a minute of this step (the timer pauses while it thinks), usually well under 1 ₽.</p></div>${noteBox('diff:' + t.id, '3 places where the native speaker said it differently', { rows: 3, lang: 'en', placeholder: 'I said … → they say …' })}</section>
           <div data-step="extra">${exampleBlock(P.METHODS.translate.example)}</div>
           <section class="sp-card" data-step="extra"><span class="eyebrow">Warm-up · translation from Russian</span><div class="sp-drill-host"></div></section>
           ${methodAside(m)}</div>`;
@@ -669,6 +695,17 @@
         const pk = video ? packOf(w) : null; wirePack(pk, body);
         const um = $('.sp-use-model', body);
         if (um) um.onclick = () => { const ta = $('[data-note="orig:' + t.id + '"]', body); ta.value = pk.speakers.map((sp) => sp.lines.map((l) => l[0]).join(' ')).join('\n'); ta.dispatchEvent(new Event('input')); };
+        const ah = $('.sp-ai-host', body);
+        const refText = () => $('[data-note="orig:' + t.id + '"]', body).value.trim() || (pk ? pk.speakers.map((sp) => sp.lines.map((l) => l[0]).join(' ')).join('\n') : '');
+        if (ah && h.aiAttach) aiAttachHeld(ah, 'retell:' + t.id, () => $('[data-note="attempt:' + t.id + '"]', body).value.slice(0, 4000), (corrections) => {
+          const old = $('.sp-ai-import', ah); if (old) old.remove();
+          const good = corrections.filter((c) => c.suggestion && c.kind !== 'uncertain').slice(0, 6);
+          if (!good.length) return;
+          const box = document.createElement('div'); box.className = 'sp-ai-import';
+          box.innerHTML = `<h4>Keep the better versions in the phrase bank</h4>${good.map((c, i) => `<button class="btn small" type="button" data-ai="${i}" lang="en">+ ${esc(c.suggestion)}</button>`).join(' ')}`;
+          ah.appendChild(box);
+          $$('[data-ai]', box).forEach((b) => { b.onclick = () => { const c = good[+b.dataset.ai]; h.phrases.add({ en: c.suggestion, ru: c.reason.slice(0, 160), src: 'retelling' }); b.disabled = true; toast('Added to the phrase bank'); }; });
+        }, () => 'My spoken English retelling, from memory, of a text (speech-to-text or typed; ignore punctuation and fillers). ' + (refText() ? 'Reference text: «' + refText().slice(0, 2200) + '».' : 'No reference text was pasted, so judge my English on its own.') + ' Find the 3-5 places where my English is wrong or clearly less natural than the reference; quote my fragment and give the better version, preferably the wording from the reference. Do not punish me for skipping content. In "revised", give my retelling improved with phrases from the reference, still B1. In "followUp", list 3 phrases from the reference worth borrowing, each with a Russian translation.');
         $('.sp-compare', body).onclick = () => {
           const o = $('[data-note="orig:' + t.id + '"]', body).value, a = $('[data-note="attempt:' + t.id + '"]', body).value;
           if (!o.trim() || !a.trim()) { toast('Both texts are needed: the original and your version'); return; }
@@ -744,7 +781,13 @@
           };
           cleanups.push(() => clearInterval(tm));
           wireBankForms(); wirePack(packOf(w), body);
-        }
+        },
+        askCtx: (t, w) => {
+          const flat = P.QUESTIONS.flatMap((g) => g.q), picked = (state.checks['q:' + t.date] || []).map((i) => flat[i]).filter(Boolean);
+          const story = P.STORY.parts.map((p) => note('story:' + t.date + ':' + p.id) ? `${p.title}: ${note('story:' + t.date + ':' + p.id)}` : '').filter(Boolean);
+          return [`Tomorrow: a one-hour spoken conversation with a partner.`, story.length ? 'My 2-minute story notes:\n' + story.join('\n') : '', picked.length ? 'Questions I picked: ' + picked.join(' | ') : '', note('myq:' + t.date) ? 'My own questions: ' + note('myq:' + t.date) : '', note('retell:w' + w.n) ? 'My Russian retelling of the text of the week: ' + note('retell:w' + w.n).slice(0, 600) : ''].filter(Boolean).join('\n');
+        },
+        askPresets: (t, x) => x.id === 'questions' || x.id === 'story' ? [['Questions + my answers', 'From my notes, write 5 open questions I can ask my partner tomorrow, and for each a short B1 answer I could give about myself.', true], ['Polish my story', 'Rewrite my story notes as a natural 2-minute spoken story at B1, keeping my content. Put the best 5 lines in phrases.', true]] : []
       },
       talk: {
         html: (t) => {
@@ -764,7 +807,9 @@
         wire: (t, w, body) => {
           $$('[data-used]', body).forEach((c) => { c.onchange = () => h.phrases.setUsed(c.dataset.used, c.checked); });
           const pi = $('.sp-partner', body); pi.onchange = () => set((s) => S.setTalk(s, t.date, { partner: pi.value.slice(0, 80) }));
-        }
+        },
+        askCtx: (t) => { const prep = Study.shift(t.date, -1), story = P.STORY.parts.map((p) => note('story:' + prep + ':' + p.id)).filter(Boolean); return 'A one-hour spoken conversation with a partner today.' + (story.length ? '\nMy story notes: ' + story.join(' ') : '') + (note('myq:' + prep) ? '\nMy questions: ' + note('myq:' + prep) : ''); },
+        askPresets: (t, x) => x.id === 'before' ? [['Openers and follow-ups', 'Using my notes, give me 3 ways to start the conversation, 4 follow-up questions and 2 ways to share my opinion.', true]] : []
       },
       debrief: {
         html: (t) => {
@@ -794,7 +839,7 @@
           };
           $('.sp-analyze', body).onclick = () => { set((s) => S.setTalk(s, t.date, { transcript: ta.value })); analyze(); };
           if (ta.value.trim()) analyze();
-          if (h.aiAttach) h.aiAttach($('.sp-ai-host', body), t.date, () => ta.value.slice(0, 4000), (corrections) => {
+          if (h.aiAttach) aiAttachHeld($('.sp-ai-host', body), t.date, () => ta.value.slice(0, 4000), (corrections) => {
             const host = $('.sp-ai-host', body);
             const box = document.createElement('div'); box.className = 'sp-ai-import';
             box.innerHTML = `<h4>Move the AI corrections to the list</h4>${corrections.filter((c) => c.kind === 'error').map((c, i) => `<button class="btn small" type="button" data-ai="${i}" lang="en">+ ${esc(c.suggestion)}</button>`).join(' ') || '<p class="muted small">No mistakes to move.</p>'}`;
@@ -833,7 +878,9 @@
           const f = $('.sp-err-form', body);
           f.onsubmit = (e) => { e.preventDefault(); set((s) => S.addError(s, t.date, { said: f.elements.said.value, fix: f.elements.fix.value, ru: f.elements.ru.value, cat: f.elements.cat.value })); h.rerender(); toast('Mistake added to Monday’s deck'); };
           $$('[data-del]', body).forEach((b) => { b.onclick = () => { set((s) => S.removeError(s, t.date, b.dataset.del)); h.rerender(); }; });
-        }
+        },
+        askCtx: (t) => { const done = Object.keys(state.mono).filter((d) => d < t.date && S.mono(state, d).rounds.some((r) => r.sec)).sort(); const tp = [...new Set(done.slice(-3).map((d) => S.monoTopic(state, d)))].map((i) => P.MONO_TOPICS[i].en); return 'A 30-minute spoken conversation with a partner today.' + (tp.length ? ' Topics I already practised in monologues: ' + tp.join('; ') + '.' : '') + (S.talk(state, t.date).partner ? ' Partner: ' + S.talk(state, t.date).partner + '.' : ''); },
+        askPresets: (t, x) => x.id === 'setup' ? [['Openers for my topic', 'For the topics I already practised, give me 3 ways to start, 4 follow-up questions to ask my partner and 2 ways to share my opinion.', true]] : []
       },
       monologue: {
         html: (t, w, m) => {
@@ -870,7 +917,7 @@
           };
           showAnalysis();
           const lastText = () => ((mo().rounds.filter((r) => r.text).pop() || {}).text || '').slice(0, 4000);
-          if (h.aiAttach) h.aiAttach($('.sp-ai-host', body), 'mono:' + t.date, lastText, (corrections) => {
+          if (h.aiAttach) aiAttachHeld($('.sp-ai-host', body), 'mono:' + t.date, lastText, (corrections) => {
             const host = $('.sp-ai-host', body); if (!host) return;
             const errs = corrections.filter((c) => c.kind === 'error');
             const old = $('.sp-ai-import', host); if (old) old.hidden = true;
