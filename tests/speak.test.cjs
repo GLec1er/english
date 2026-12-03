@@ -178,3 +178,12 @@ test('steps drive progress: the key steps keep the streak, all steps close the d
   const re = S.reopen(back, 'w2-1203-1');
   assert.equal(S.isDone(re, S.task('w2-1203-1'), {}), false);
 });
+
+test('every monologue topic has a model answer and every line has a translation', () => {
+  const M = require('../js/speak-models.js');
+  assert.equal(M.MONO_MODELS.length, P.MONO_TOPICS.length);
+  for (const lines of [...M.MONO_MODELS, ...M.TALK_KIT.map((g) => g.lines)]) {
+    assert.ok(lines.length >= 5);
+    for (const [en, ru] of lines) { assert.ok(en && /[a-z]/i.test(en), en); assert.ok(ru && /[а-я]/i.test(ru), en); }
+  }
+});
