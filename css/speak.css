@@ -648,3 +648,17 @@ details > summary { cursor: pointer; }
 .sp-kit { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 12px; }
 .sp-kit-group { border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px 14px; background: var(--bg); }
 .sp-kit-group h4 { margin: 0 0 4px; color: var(--k-talk, var(--accent)); text-transform: uppercase; font-size: 11px; letter-spacing: .08em; }
+
+/* Today: plan line under the hero, a three-card dashboard, then tasks + a short sidebar, trainers as a strip. */
+.sp-dash { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: stretch; }
+.sp-dash > * { margin: 0; min-width: 0; }
+.sp-dash .sp-next-up { justify-content: center; padding: 22px 24px; }
+.sp-today .sp-plancard { padding: 16px 28px 8px; }
+.sp-today .sp-plancard .sp-tube { margin-top: 16px; }
+.sp-quick-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 16px; align-items: center; }
+.sp-quick-strip .eyebrow { grid-column: 1 / -1; }
+.sp-quick-strip a { border-bottom: 0 !important; border: 1px solid var(--line) !important; border-radius: var(--radius); padding: 12px 14px !important; background: var(--bg); }
+.sp-quick-strip a:hover { border-color: var(--accent) !important; }
+@media (max-width: 1200px) { .sp-dash { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .sp-dash .sp-next-up { grid-column: 1 / -1; } }
+@media (max-width: 1000px) { .sp-quick-strip { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; } }
+@media (max-width: 760px) { .sp-dash { grid-template-columns: minmax(0, 1fr); } }

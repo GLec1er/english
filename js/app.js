@@ -1000,7 +1000,6 @@
           </div>
         </aside>
       </div></div>`;
-    app.insertAdjacentHTML('beforeend',learnUI.deskCard());
     const weekUnits=Study.weekUnits(activity,day);if(Study.isWeekend(day)&&weekUnits.length)app.insertAdjacentHTML('beforeend',`<section class="card weekend-context"><h2>Sunday · your own words</h2><p>Take one topic from this week, listen to the lines and retell the situation in your own words.</p>${weekUnits.map(n=>`<a class="btn small" href="#/u/${n}/context">Unit ${n} →</a>`).join('')}</section>`);
   }
   function reviewPage(day) {
@@ -1425,15 +1424,16 @@
       <p class="page-intro">Random tasks from the topics you choose — a good way to review.</p>
       ${weeklyUI.banner()}
       ${Weekly.status(weekly,todayKey()).blocked?'<p class="muted small">Only closed units are in the mix until the mistake review is finished.</p>':''}
-      <div class="card form">
+      <div class="mix-grid"><div class="card form mix-secs">
         <p class="mix-book-note">${icon('book')} Available: <b>${bookUnits.length} ${plural(bookUnits.length,'unit','units','units')}</b>. The mix has closed and earlier units, plus the current lesson once the book is marked. <a href="#/">Contents →</a></p>
         <h2>Sections <button class="btn link small all" type="button">all</button> <button class="btn link small none" type="button">none</button></h2>
         <div class="checks secs">${D.sections.map((s, i) => `<label><input type="checkbox" value="${i}" checked> ${esc(s.en)}</label>`).join('')}</div>
+      </div><div class="card form mix-types">
         <h2>Task types</h2>
         <div class="checks types">${mixTypes.map((t) => `<label><input type="checkbox" value="${t}"${sel.includes(t) ? ' checked' : ''}> ${icon(TYPES[t].icon)} ${TYPES[t].name}</label>`).join('')}</div>
         <label class="row">Number of tasks: <input type="number" class="cnt" min="5" max="60" value="${settings.mixCount}"></label>
         <div class="actions"><button class="btn primary start" type="button">Start</button></div>
-      </div></div>`;
+      </div></div></div>`;
     $('.all').onclick = () => $$('.secs input').forEach((c) => (c.checked = true));
     $('.none').onclick = () => $$('.secs input').forEach((c) => (c.checked = false));
     $('.start').onclick = () => {
@@ -1494,7 +1494,6 @@
       <p class="page-intro">Go back to the rule, recall without a hint, check again after a while.</p>
       ${weeklyUI.banner()}
       <a class="btn small" href="#/weekly">Weekly mistake review →</a>
-      ${learnUI.deskCard()}
       <h2 class="review-schedule-title">Spaced reviews</h2>
       <div class="review-stats"><div><b>${dueGroups.length}</b><span>topics today</span></div><div><b>${scheduled.length}</b><span>topics later</span></div><div><b>${stats.mastered}</b><span>examples reinforced</span></div></div>
       <div class="card review-plan"><h2>${stats.due ? 'Time to recall' : stats.active ? 'Reviews scheduled' : stats.mastered ? 'Hard parts reinforced' : 'No mistakes yet'}</h2>
@@ -1563,7 +1562,7 @@
 
   function settingsPage() {
     loadVoices();
-    app.innerHTML = `<div class="page-narrow">
+    app.innerHTML = `<div class="page-narrow settings-page">
       <span class="eyebrow">Your workspace</span><h1>Settings</h1>
       <div class="card form"><h2>Appearance</h2>
         <label class="row">Theme:

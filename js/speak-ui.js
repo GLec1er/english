@@ -347,10 +347,8 @@
       const all = phrases(), used = all.filter((p) => p.used).length, wk = weekPhrases();
       const pod = phraseOfDay();
       const host = $('.phrases-page') || app;
-      const h1 = $('h1', host), intro = $('.page-intro', host);
-      if (h1) h1.textContent = 'Phrase bank';
-      if (intro) intro.textContent = 'One place for all your phrases: from videos, texts, conversation reviews and lessons. Every phrase comes up for spaced review. Tick “used in conversation” once it’s active.';
-      (intro || h1 || host.firstChild).insertAdjacentHTML('afterend', `<div class="sp-bank">
+      const slot = $('.ph-main', host) || host;
+      slot.insertAdjacentHTML('afterbegin', `<div class="sp-bank">
         <div class="sp-bank-stats"><div><b>${wk}<small> / 10</small></b><span>new this week</span><i class="sp-meter"><i style="width:${Math.min(100, wk * 10)}%"></i></i></div><div><b>${all.length}</b><span>in the bank</span></div><div><b>${used}</b><span>used in conversation</span></div></div>
         ${pod.html}
         <section class="sp-card"><h2>Quick add</h2>${bankForm()}</section>
@@ -411,25 +409,24 @@
         <header class="sp-hero"><div class="sp-hero-text"><span class="eyebrow">${esc(long(day))}${w ? ' · ' + weekLabelOf(day) : ''}</span>
           <h1>${dp.total ? (dp.complete ? 'All <em>done today.</em>' : dp.kept ? 'Minimum done — <em>habit kept.</em>' : dp.started ? `Good start — <em>${dp.minutes - dp.doneMin} minutes</em> to go` : `Today — <em>${dp.minutes} minutes</em> of English`) : pd.after ? 'The speaking plan <em>is complete.</em>' : 'Today — <em>grammar</em>'}</h1>
           <p class="sp-lead">${dp.total ? `${dp.total} ${plural(dp.total, 'task', 'tasks', 'tasks')}: ${dp.tasks.map((t) => P.SHORT[t.type]).join(' · ')}.` : pd.after ? 'Five weeks behind you. Choose your January materials and keep going with Murphy.' : 'No speaking plan tasks today.'} ${Study.isLessonDay(day) ? 'Murphy on schedule: Mon, Wed, Fri.' : Study.isSpeakingDay(day) ? 'No Murphy today — it’s a speaking day.' : ''}</p>
-          ${tx ? `<p class="sp-text-of-week">${icon('book')} Text of the week · <b>${esc(tx.label)}</b>: ${ext(tx.week.url, tx.week.title)}</p>` : ''}</div>
+          ${tx ? `<p class="sp-text-of-week">${icon('book')} <b>Text of the week:</b> ${ext(tx.week.url, tx.week.title)} <span class="muted">· ${esc(tx.label)}</span></p>` : ''}</div>
           ${dp.total ? ring(pct, `${dp.doneMin}′`, dp.complete ? 'day closed' : `of ${dp.minutes} min`) : ''}</header>
+        <section class="sp-card sp-plancard"><span class="eyebrow">The plan · 24 Nov – 31 Dec</span>${tube(day)}</section>
+        <div class="sp-dash">${coach ? coach.next : ''}${coach ? coach.bars : ''}
+          <section class="sp-card sp-weekcard"><span class="eyebrow">This week</span><div class="sp-stats sp-growth"><div><b>${streakN}</b><span>${plural(streakN, 'day', 'days', 'days')} in a row · ${S.fullDays(state, day, ctx)} full</span></div>
+          <div><b>${aloudSum}<small> min</small></b><span>spoken aloud this week</span><span class="sp-spark" aria-hidden="true">${aloudWeek.map((x) => `<i class="${x.day === day ? 'is-today' : ''}" style="height:${Math.max(2, Math.round(x.min / maxA * 26))}px" title="${esc(short(x.day))}: ${x.min} min"></i>`).join('')}</span></div>
+          <div><b>${weekPhrases()}<small> / 10</small></b><span>new phrases this week</span></div>
+          <div><b>${lastW || '—'}${lastW ? '<small> wpm</small>' : ''}</b><span>${lastW ? (firstW ? `monologue pace · ${lastW - firstW >= 0 ? '+' : ''}${lastW - firstW} since the start` : 'monologue pace, last round') : 'monologue pace appears after a 4-3-2'}</span></div></div></section></div>
         <div class="sp-today-grid"><section class="sp-tasks" aria-label="Today’s tasks">
-          ${coach ? coach.next : ''}
           ${dp.complete ? `<div class="sp-done-banner">${icon('check')}<div><b>Today’s speaking plan is closed</b><p>${nextDay ? `Next — ${long(nextDay)}: ${S.tasksFor(nextDay).map((t) => P.SHORT[t.type]).join(', ')}.` : 'That was the last day of the plan.'}</p></div></div>` : ''}
           ${dp.tasks.map((t) => taskCard(t)).join('') || (pd.after ? `<div class="sp-card"><h2>Next</h2><p>Mark what you’re taking into January and keep the rhythm: Murphy Mon/Wed/Fri, a video every day, a conversation on Sundays.</p><a class="btn primary" href="#/plan/january">January materials ${icon('arrow')}</a></div>` : '')}
           <p class="sp-more"><a href="#/plan/${day}">The whole plan by day →</a> · <a href="#/plan/methods">How to do each block →</a></p></section>
-          <aside class="sp-side">${coach ? coach.bars : ''}
-            <section class="sp-card sp-weekcard"><span class="eyebrow">This week</span><div class="sp-stats sp-growth"><div><b>${streakN}</b><span>${plural(streakN, 'day', 'days', 'days')} in a row · ${S.fullDays(state, day, ctx)} full</span></div>
-          <div><b>${aloudSum}<small> min</small></b><span>spoken aloud this week</span><span class="sp-spark" aria-hidden="true">${aloudWeek.map((x) => `<i class="${x.day === day ? 'is-today' : ''}" style="height:${Math.max(2, Math.round(x.min / maxA * 26))}px" title="${esc(short(x.day))}: ${x.min} min"></i>`).join('')}</span></div>
-          <div><b>${weekPhrases()}<small> / 10</small></b><span>new phrases this week</span></div>
-          <div><b>${lastW || '—'}${lastW ? '<small> wpm</small>' : ''}</b><span>${lastW ? (firstW ? `monologue pace · ${lastW - firstW >= 0 ? '+' : ''}${lastW - firstW} since the start` : 'monologue pace, last round') : 'monologue pace appears after a 4-3-2'}</span></div></div></section>
-            ${grammarCard}
+          <aside class="sp-side">            ${grammarCard}
             ${ex.length ? `<section class="sp-card sp-extras"><span class="eyebrow">Grammar · reinforce</span>${ex.map((x) => `<a href="${x.href}"><b>${x.n}</b><span>${esc(x.label)}</span>${icon('arrow')}</a>`).join('')}</section>` : ''}
             ${dp.total && (dp.started || dp.complete) ? topupCard(day) : ''}
             ${pod.html}
-            <section class="sp-card sp-quick"><span class="eyebrow">Trainers</span><a href="#/drill/shadow">${icon('speak')}<span>Phrase shadowing</span></a><a href="#/drill/stress">${icon('volume')}<span>Word stress</span></a><a href="#/drill/translate">${icon('tr')}<span>Translation from Russian</span></a><a href="#/drill/errors">${icon('err')}<span>My mistakes from conversations</span></a><a href="#/phrases">${icon('book')}<span>Phrase bank · ${phrases().length}</span></a></section>
           </aside></div>
-        <section class="sp-card sp-plancard"><span class="eyebrow">The plan · 24 Nov – 31 Dec</span>${tube(day)}</section></div>`;
+        <section class="sp-card sp-quick sp-quick-strip"><span class="eyebrow">Trainers</span><a href="#/drill/shadow">${icon('speak')}<span>Phrase shadowing</span></a><a href="#/drill/stress">${icon('volume')}<span>Word stress</span></a><a href="#/drill/translate">${icon('tr')}<span>Translation from Russian</span></a><a href="#/drill/errors">${icon('err')}<span>My mistakes from conversations</span></a><a href="#/phrases">${icon('book')}<span>Phrase bank · ${phrases().length}</span></a></section></div>`;
       pod.wire($('.sp-pod', app));
       wireAll();
       const tu = $('.sp-topup-done', app);
