@@ -596,3 +596,29 @@ details > summary { cursor: pointer; }
 .sp-tick.sp-tick-steps { color: var(--c); }
 .sp-tick.sp-tick-steps:hover { background: transparent; color: var(--c); }
 .sp-tick.sp-tick-steps.is-on { color: var(--card); }
+
+/* Coaching on each step and the study pack of the week. */
+.sp-coach-tips { list-style: none; padding: 0; margin: -4px 0 14px; display: grid; gap: 4px; font-size: 14px; max-width: 64ch; }
+.sp-coach-tips li { display: flex; gap: 8px; }
+.sp-coach-tips b { flex: none; min-width: 52px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; padding-top: 3px; }
+.sp-coach-tips .is-do b { color: var(--good); }
+.sp-coach-tips .is-avoid b { color: var(--bad); }
+.sp-model .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 14px; }
+.sp-speaker { margin-top: 14px; }
+.sp-speaker h4 { margin: 0 0 6px; }
+.sp-speaker h4 small { color: var(--muted); font-weight: 400; }
+.sp-speaker ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.sp-say-line { display: flex; gap: 6px; align-items: flex-start; }
+.sp-line { flex: 1; text-align: left; background: none; border: 0; border-bottom: 1px dashed var(--line); padding: 2px 0; font: inherit; color: var(--text); cursor: pointer; }
+.sp-line:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.sp-line-ru { display: block; color: var(--muted); margin-top: 2px; }
+.sp-pack-list { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 0; }
+.sp-pack-list li { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.sp-pack-list li > div { display: flex; flex-direction: column; min-width: 0; }
+.sp-pack-list span { color: var(--muted); font-size: 14px; }
+.sp-pack-list small { font-size: 12px; color: var(--muted); font-style: italic; }
+.sp-pack-act { display: flex; gap: 6px; align-items: center; flex: none; }
+.sp-you-q { margin: 6px 0 0; }
+.sp-sample { margin-top: 10px; }
+.sp-sample p { color: var(--muted); }
+@media (max-width: 760px) { .sp-pack-list li { flex-direction: column; align-items: flex-start; } }

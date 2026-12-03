@@ -1,0 +1,127 @@
+/* Study packs for the videos of the week: our own model text on the same topic (with audio via speech synthesis),
+   key phrases with translation and an example retelling. Written for this app, not copied from the video. */
+(function(root){
+const PACKS={
+ 2:{topic:'How do you travel to work?',
+  speakers:[
+   {name:'Anna',who:'cycles to work',lines:[
+    ['I cycle to work most days.','Я почти каждый день езжу на работу на велосипеде.'],
+    ['It takes me about twenty minutes, which is actually quicker than the bus.','У меня уходит минут двадцать — это даже быстрее, чем на автобусе.'],
+    ['I used to take the bus, but I was always stuck in traffic and I got fed up with it.','Раньше я ездила на автобусе, но вечно стояла в пробках, и мне это надоело.'],
+    ['The only problem is the weather.','Единственная проблема — погода.'],
+    ['When it’s pouring with rain, I leave the bike at home and take the tram instead.','Когда льёт дождь, я оставляю велосипед дома и еду на трамвае.']]},
+   {name:'Tom',who:'a long train commute',lines:[
+    ['I live outside the city, so I commute by train.','Я живу за городом, поэтому езжу на работу на поезде.'],
+    ['The journey takes about an hour each way.','Дорога занимает около часа в одну сторону.'],
+    ['It sounds like a lot, but I don’t mind it, because I can read or catch up on emails.','Звучит как много, но меня это не напрягает: я читаю или разбираю почту.'],
+    ['What I really hate is when the train is delayed or cancelled.','Что я правда ненавижу — когда поезд задерживают или отменяют.'],
+    ['Then I’m late for work and there’s nothing I can do about it.','Тогда я опаздываю на работу и ничего не могу с этим поделать.']]},
+   {name:'Priya',who:'drives, works from home twice a week',lines:[
+    ['To be honest, I drive to work.','Честно говоря, я езжу на работу на машине.'],
+    ['There’s no direct bus from my village, and the station is miles away.','Из моей деревни нет прямого автобуса, а станция очень далеко.'],
+    ['Parking in the centre is expensive, though, so I park on the edge of town and walk the last ten minutes.','Правда, парковка в центре дорогая, поэтому я оставляю машину на окраине и последние десять минут иду пешком.'],
+    ['These days I work from home twice a week, which saves me a lot of time and money.','Сейчас я два дня в неделю работаю из дома — это экономит мне кучу времени и денег.']]}],
+  phrases:[['it takes me about twenty minutes','у меня уходит около двадцати минут','It takes me about forty minutes to get to the office.'],
+   ['stuck in traffic','застрять в пробке','I was stuck in traffic for an hour.'],
+   ['I got fed up with it','мне это надоело','I got fed up with the noise and moved.'],
+   ['I used to …','раньше я (а теперь нет)','I used to drive, but now I take the metro.'],
+   ['commute by train','ездить на работу на поезде','A lot of people commute by train here.'],
+   ['each way','в одну сторону','It’s forty minutes each way.'],
+   ['I don’t mind it','меня это не напрягает','The journey is long, but I don’t mind it.'],
+   ['catch up on emails','разобрать накопившуюся почту','I catch up on emails on the way.'],
+   ['delayed or cancelled','задержан или отменён','My flight was delayed by two hours.'],
+   ['there’s nothing I can do about it','я ничего не могу с этим поделать','It’s annoying, but there’s nothing I can do about it.'],
+   ['it saves me a lot of time','это экономит мне много времени','Working from home saves me a lot of time.']],
+  retell:'Анна почти каждый день ездит на работу на велосипеде: это минут двадцать, быстрее автобуса. Раньше она ездила на автобусе, но ей надоели пробки. Когда льёт дождь, она едет на трамвае. Том живёт за городом и час едет на поезде в одну сторону. Его это не напрягает: в дороге он читает или разбирает почту. Бесит его только, когда поезд задерживают или отменяют. Прия ездит на машине, потому что из её деревни нет прямого автобуса. Она паркуется на окраине, последние десять минут идёт пешком, а два дня в неделю работает из дома.',
+  you:['How do you get to work?','How long does it take you each way?','What do you like or hate about your journey?','Have you ever worked from home? Which do you prefer?']},
+ 3:{topic:'Talking about money',
+  speakers:[
+   {name:'Jake',who:'careful, uses a budgeting app',lines:[
+    ['I’m quite careful with money.','Я довольно аккуратно обращаюсь с деньгами.'],
+    ['Every month I put a bit aside for a rainy day.','Каждый месяц я немного откладываю на чёрный день.'],
+    ['I use an app to keep track of what I spend.','Я пользуюсь приложением, чтобы следить за расходами.'],
+    ['It sounds boring, but it means I never run out of money before the end of the month.','Звучит скучно, зато у меня никогда не кончаются деньги до конца месяца.']]},
+   {name:'Maria',who:'spends on experiences',lines:[
+    ['I don’t spend much on clothes or gadgets.','Я мало трачу на одежду и гаджеты.'],
+    ['I’d rather spend my money on experiences — travelling, concerts, eating out with friends.','Я лучше потрачу деньги на впечатления — путешествия, концерты, ужины с друзьями.'],
+    ['My parents think I should be saving up for a flat.','Родители считают, что мне стоит копить на квартиру.'],
+    ['They’re probably right, but you only live once.','Наверное, они правы, но живём один раз.']]},
+   {name:'Sam',who:'got into debt, now pays in cash',lines:[
+    ['Honestly, I’m terrible with money.','Честно говоря, я совсем не умею обращаться с деньгами.'],
+    ['If I see something I like, I just buy it.','Если вижу что-то понравившееся, просто покупаю.'],
+    ['Last year I got into debt with my credit card, and it took me months to pay it all back.','В прошлом году я влез в долги по кредитке и несколько месяцев всё возвращал.'],
+    ['Now I try to pay in cash, because it’s harder to spend money you can actually see.','Теперь стараюсь платить наличными: тратить деньги, которые видишь, сложнее.']]}],
+  phrases:[['careful with money','аккуратен с деньгами','My dad is very careful with money.'],
+   ['put a bit aside','откладывать понемногу','I try to put a bit aside every month.'],
+   ['for a rainy day','на чёрный день','It’s good to have some money for a rainy day.'],
+   ['keep track of what I spend','следить за своими расходами','I keep track of what I spend in an app.'],
+   ['run out of money','остаться без денег','We ran out of money at the end of the trip.'],
+   ['I’d rather spend money on …','я лучше потрачу деньги на …','I’d rather spend money on trips than on clothes.'],
+   ['save up for','копить на','I’m saving up for a new laptop.'],
+   ['eat out','есть в кафе / ресторане','We eat out once a week.'],
+   ['terrible with money','совсем не умею обращаться с деньгами','I used to be terrible with money.'],
+   ['get into debt','влезть в долги','It’s easy to get into debt with a credit card.'],
+   ['pay it back','вернуть (долг)','I borrowed some money and paid it back in a week.'],
+   ['pay in cash','платить наличными','Can I pay in cash?']],
+  retell:'Джейк аккуратно обращается с деньгами: каждый месяц откладывает немного на чёрный день и следит за расходами в приложении, поэтому деньги у него не кончаются до конца месяца. Мария почти не тратит на одежду и гаджеты — она лучше потратит деньги на путешествия, концерты и ужины с друзьями. Родители говорят ей копить на квартиру, но она считает, что живём один раз. Сэм признаётся, что не умеет обращаться с деньгами: в прошлом году он влез в долги по кредитке и несколько месяцев их возвращал. Теперь он платит наличными.',
+  you:['Are you careful with money or not really?','What do you spend most of your money on?','Are you saving up for anything?','Cash or card — which do you prefer and why?']},
+ 4:{topic:'How do you keep fit?',
+  speakers:[
+   {name:'Liz',who:'runs before work',lines:[
+    ['I go running three times a week, usually first thing in the morning before work.','Я бегаю три раза в неделю, обычно с самого утра, до работы.'],
+    ['I’m not a morning person, but if I leave it until the evening, I always find an excuse not to go.','Я не жаворонок, но если откладываю на вечер, всегда нахожу отговорку.'],
+    ['I’ve just signed up for my first half marathon, so I’m trying to build up slowly.','Я только что записалась на свой первый полумарафон, так что стараюсь наращивать нагрузку постепенно.']]},
+   {name:'Dan',who:'gave up the gym, walks everywhere',lines:[
+    ['I joined a gym in January, like everybody else, and gave up by March.','Я записался в спортзал в январе, как и все, и бросил к марту.'],
+    ['It just wasn’t for me.','Это просто не моё.'],
+    ['Now I try to walk everywhere instead — I take the stairs and get off the bus one stop early.','Теперь стараюсь везде ходить пешком — по лестнице, выхожу из автобуса на остановку раньше.'],
+    ['It doesn’t sound like much, but I feel much better.','Звучит несерьёзно, но чувствую я себя гораздо лучше.']]},
+   {name:'Ken',who:'football on Sundays, yoga for his back',lines:[
+    ['I play football with some friends every Sunday.','Каждое воскресенье я играю в футбол с друзьями.'],
+    ['To be honest, it’s more about having fun than staying in shape.','Честно говоря, это больше ради удовольствия, чем ради формы.'],
+    ['I also started doing yoga last year because of my back, and it’s made a huge difference.','В прошлом году я ещё начал заниматься йогой из-за спины, и это очень помогло.']]}],
+  phrases:[['first thing in the morning','первым делом утром','I check my email first thing in the morning.'],
+   ['I’m not a morning person','я не жаворонок','I’m not a morning person, so I train in the evening.'],
+   ['find an excuse not to …','находить отговорку, чтобы не …','I always find an excuse not to go to the gym.'],
+   ['sign up for','записаться на','I’ve signed up for a Spanish course.'],
+   ['build up slowly','наращивать постепенно','Start with ten minutes and build up slowly.'],
+   ['give up','бросить','I gave up running after a month.'],
+   ['it wasn’t for me','это было не моё','I tried yoga, but it wasn’t for me.'],
+   ['take the stairs','ходить по лестнице','I always take the stairs at work.'],
+   ['get off one stop early','выходить на остановку раньше','I get off the bus one stop early and walk.'],
+   ['stay in shape','поддерживать форму','How do you stay in shape?'],
+   ['it’s made a huge difference','это очень многое изменило','Sleeping more has made a huge difference.']],
+  retell:'Лиз бегает три раза в неделю с самого утра: она не жаворонок, но если отложить на вечер, всегда находится отговорка. Она записалась на первый полумарафон и наращивает нагрузку постепенно. Дэн, как все, записался в спортзал в январе и бросил к марту — это не его. Теперь он везде ходит пешком, поднимается по лестнице и выходит из автобуса на остановку раньше, и чувствует себя гораздо лучше. Кен по воскресеньям играет с друзьями в футбол, больше ради удовольствия. А ещё он занимается йогой из-за спины, и это очень помогло.',
+  you:['How do you keep fit, if at all?','Have you ever joined a gym and given up?','Are you a morning person?','What small habit could you start this week?']},
+ 5:{topic:'Culture shock: living abroad',
+  speakers:[
+   {name:'Olga',who:'moved to London',lines:[
+    ['When I moved to London, the biggest shock was how polite everyone is.','Когда я переехала в Лондон, самым большим шоком было, насколько все вежливые.'],
+    ['People say sorry even when you bump into them!','Люди извиняются, даже когда ты сама их толкнёшь!'],
+    ['It took me a while to get used to small talk, too.','К светским разговорам ни о чём я тоже не сразу привыкла.'],
+    ['At home we don’t talk about the weather with strangers.','У нас дома не говорят о погоде с незнакомыми.']]},
+   {name:'Mark',who:'a Brit in Japan',lines:[
+    ['I’ve been living in Japan for three years.','Я живу в Японии три года.'],
+    ['At first I felt completely lost — I couldn’t read anything, and I kept making mistakes.','Сначала я чувствовал себя совсем потерянным: ничего не мог прочитать и постоянно ошибался.'],
+    ['People were very patient with me, though, and now I feel at home here.','Но люди были ко мне очень терпеливы, и теперь я здесь как дома.']]},
+   {name:'Lucia',who:'from Spain, living in Finland',lines:[
+    ['In Spain we eat dinner at ten, so in Finland I was always hungry at the wrong time!','В Испании ужинают в десять, так что в Финляндии я вечно была голодна не вовремя!'],
+    ['The winter was hard as well — it gets dark at three in the afternoon.','Зима тоже была тяжёлой: темнеет в три часа дня.'],
+    ['But I’ve learnt to enjoy it: saunas, long walks and candles everywhere.','Но я научилась ей радоваться: сауны, долгие прогулки и свечи повсюду.']]}],
+  phrases:[['the biggest shock was …','самым большим шоком было …','The biggest shock was the price of food.'],
+   ['bump into someone','случайно толкнуть кого-то; встретить случайно','I bumped into my old teacher yesterday.'],
+   ['it took me a while to get used to …','мне понадобилось время, чтобы привыкнуть к …','It took me a while to get used to the food.'],
+   ['make small talk','вести лёгкую беседу ни о чём','I’m not very good at small talk.'],
+   ['feel completely lost','чувствовать себя совсем потерянным','On my first day I felt completely lost.'],
+   ['keep making mistakes','постоянно ошибаться','I keep making the same mistake.'],
+   ['be patient with someone','быть терпеливым к кому-то','My colleagues are patient with my English.'],
+   ['feel at home','чувствовать себя как дома','After a year I finally felt at home.'],
+   ['at the wrong time','не вовремя','He always calls at the wrong time.'],
+   ['it gets dark at …','темнеет в …','In December it gets dark at four.'],
+   ['I’ve learnt to enjoy it','я научился получать от этого удовольствие','I hated running, but I’ve learnt to enjoy it.']],
+  retell:'Ольгу в Лондоне больше всего удивило, какие все вежливые: извиняются, даже если ты сама их толкнёшь. К разговорам о погоде с незнакомыми она тоже привыкла не сразу. Марк три года живёт в Японии. Сначала он чувствовал себя потерянным, ничего не мог прочитать и постоянно ошибался, но люди были терпеливы, и теперь он там как дома. Лусия из Испании живёт в Финляндии: там ужинают рано, и она вечно была голодна не вовремя. Зимой темнеет в три часа дня, но она научилась этому радоваться — сауны, прогулки и свечи.',
+  you:['Have you ever lived or travelled abroad? What surprised you?','What would surprise a foreigner in your country?','Are you good at small talk?','What helps you feel at home in a new place?']}
+};
+const api={PACKS};
+if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.EGIUSpeakPacks=api;
+})(typeof window==='undefined'?globalThis:window);

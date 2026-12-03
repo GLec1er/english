@@ -21,6 +21,27 @@
     const note = (key) => state.notes[key] || '';
     const checked = (key, i) => (state.checks[key] || []).includes(i);
     const phrases = () => h.phrases.list().slice().sort((a, b) => (b.created || 0) - (a.created || 0));
+    const PACKS = (root.EGIUSpeakPacks && root.EGIUSpeakPacks.PACKS) || {};
+    const packOf = (w) => (w && PACKS[w.n]) || null;
+    const inBank = (en) => phrases().some((x) => x.phrase.toLowerCase() === en.toLowerCase());
+    // Model text of the week's video topic: every line with audio and a hidden translation.
+    function modelCard(pk, steps, title = 'Model text · same topic, with audio') {
+      const all = pk.speakers.map((sp) => sp.lines.map((l) => l[0]).join(' ')).join(' ');
+      return `<section class="sp-card sp-model" data-step="${steps}"><span class="eyebrow">${esc(title)}</span><h2 lang="en">${esc(pk.topic)}</h2>
+        <p class="muted small">Written for this app on the video’s topic — reliable text and audio to practise with. Tap a line to hear it; ▸ slow for long lines.</p>
+        <div class="actions">${sayBtns(all, 'Play all')}<button class="btn small ghost sp-model-ru" type="button" aria-pressed="false">Show translation</button></div>
+        ${pk.speakers.map((sp) => `<div class="sp-speaker"><h4><span lang="en">${esc(sp.name)}</span> <small>${esc(sp.who)}</small></h4><ol>${sp.lines.map(([en, ru]) => `<li><span class="sp-say-line"><button type="button" class="sp-line" data-say="${esc(en)}" lang="en">${esc(en)}</button><button type="button" class="btn small ghost" data-say-slow="${esc(en)}" aria-label="Slowly">${icon('slow')}</button></span><small class="sp-line-ru" hidden>${esc(ru)}</small></li>`).join('')}</ol></div>`).join('')}</section>`;
+    }
+    function phraseCard(pk, steps, title = 'Key phrases · say each aloud, keep the best') {
+      return `<section class="sp-card sp-pack-phrases" data-step="${steps}"><span class="eyebrow">${esc(title)}</span>
+        <ul class="sp-pack-list">${pk.phrases.map(([en, ru, ex], i) => `<li><div><b lang="en">${esc(en)}</b><span>${esc(ru)}</span>${ex ? `<small lang="en">${esc(ex)}</small>` : ''}</div><span class="sp-pack-act">${sayBtns(ex || en, '')}<button type="button" class="btn small ${inBank(en) ? 'ghost' : ''}" data-pack-add="${i}"${inBank(en) ? ' disabled' : ''}>${inBank(en) ? '✓ in bank' : '+ bank'}</button></span></li>`).join('')}</ul>
+        ${pk.you ? `<h4>Now about you</h4><ul class="sp-you-q" lang="en">${pk.you.map((q) => `<li>${esc(q)}</li>`).join('')}</ul>` : ''}</section>`;
+    }
+    function wirePack(pk, body) {
+      if (!pk) return;
+      $$('[data-pack-add]', body).forEach((b) => { b.onclick = () => { const [en, ru] = pk.phrases[+b.dataset.packAdd]; if (!inBank(en)) h.phrases.add({ en, ru, src: 'week ' + pk.topic }); b.disabled = true; b.classList.add('ghost'); b.textContent = '✓ in bank'; toast('In the bank — it will come back for review'); }; });
+      $$('.sp-model-ru', body).forEach((b) => { b.onclick = () => { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Hide translation' : 'Show translation'; $$('.sp-line-ru', b.closest('.sp-model')).forEach((x) => { x.hidden = !on; }); }; });
+    }
     function ring(pct, label, sub, size = 132) {
       const r = 52, c = 2 * Math.PI * r;
       return `<div class="sp-ring" style="--size:${size}px" role="img" aria-label="${esc(label + ' ' + sub)}"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="${r}"/><circle class="fg" cx="60" cy="60" r="${r}" stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${(c * (1 - pct / 100)).toFixed(1)}"/></svg><div><b>${esc(label)}</b><span>${esc(sub)}</span></div></div>`;
@@ -578,7 +599,7 @@
         const x = f[i], done = ts.done[i], auto = x.timer === false, left = f.reduce((n, y, j) => n + (ts.done[j] ? 0 : y.min), 0);
         now.className = 'sp-step-now' + (done ? ' is-done' : '');
         const okLabel = done ? `${icon('check')} Done — ${i + 1 < f.length ? 'next step' : 'finish'}` : i + 1 < f.length ? `Done → next step (${f[i + 1].min} min)` : 'Done → finish the task';
-        now.innerHTML = `<div class="sp-step-text"><span class="eyebrow">Step ${i + 1} of ${f.length} · ${x.min} min${x.aloud ? ' · aloud' : ''}${x.core ? ' · key step: keeps your streak' : ''}</span><h2>${esc(x.title)}</h2><p>${esc(x.do)}</p>
+        now.innerHTML = `<div class="sp-step-text"><span class="eyebrow">Step ${i + 1} of ${f.length} · ${x.min} min${x.aloud ? ' · aloud' : ''}${x.core ? ' · key step: keeps your streak' : ''}</span><h2>${esc(x.title)}</h2><p>${esc(x.do)}</p>${x.tip || x.avoid ? `<ul class="sp-coach-tips">${x.tip ? `<li class="is-do"><b>Do</b>${esc(x.tip)}</li>` : ''}${x.avoid ? `<li class="is-avoid"><b>Avoid</b>${esc(x.avoid)}</li>` : ''}</ul>` : ''}
           <div class="actions">${auto ? `<span class="sp-auto${done ? '' : ' muted'}">${done ? icon('check') + ' Done' : 'Ticks itself ' + (x.id === 'unit' ? 'when the unit closes' : 'after round 3')}</span>${done && i + 1 < f.length ? `<button class="btn primary sp-step-ok" type="button">Next step (${f[i + 1].min} min)</button>` : ''}` : `<button class="btn primary sp-step-ok" type="button">${okLabel}</button>`}
           ${done && !auto ? '<button class="btn ghost small sp-step-undo" type="button">Not done yet</button>' : ''}${left ? `<button class="btn ghost sp-step-later" type="button">Stop here · ${left} min left for later</button>` : ''}</div></div>
           ${auto ? '' : '<div class="sp-step-timer"></div>'}`;
@@ -622,15 +643,19 @@
         const key = (video ? 'retellv:w' : 'retell:w') + w.n;
         return `<div class="sp-work">
           <section class="sp-card" data-step="read"><span class="eyebrow">Material</span><h2>${video ? 'Video of the week' : 'Text of the week'}</h2><p>${video ? ext(w.video.url, w.video.title) + ' — do the test first; the transcript opens after your answers. Take one speaker’s lines, 3–4 minutes.' : ext(w.url, w.title) + ' · ' + esc(w.lvl)}</p>${noteBox('words:w' + w.n + (video ? 'v' : ''), 'Unknown words — together with the words around them', { rows: 3, lang: 'en', placeholder: 'hire a new manager, take part in…' })}</section>
-          <section class="sp-card" data-step="retell say"><span class="eyebrow">Russian retelling</span><h2>Speaking prompt</h2><p class="muted small">6–8 sentences in your own words${video ? ', in the first person' : ''}. It’s saved: you’ll need this retelling on Saturday and on next week’s Friday.</p>${noteBox(key, 'My retelling', { rows: 7, placeholder: 'The text is about…' })}</section>
+          ${video && packOf(w) ? phraseCard(packOf(w), 'read say') + modelCard(packOf(w), 'read compare') : ''}
+          <section class="sp-card" data-step="retell say"><span class="eyebrow">Russian retelling</span><h2>Speaking prompt</h2><p class="muted small">6–8 sentences in your own words${video ? ', in the first person' : ''}. It’s saved: you’ll need this retelling on Saturday and on next week’s Friday.</p>${noteBox(key, 'My retelling', { rows: 7, placeholder: 'The text is about…' })}${video && packOf(w) ? `<details class="sp-sample"><summary>Stuck? See a sample retelling</summary><p>${esc(packOf(w).retell)}</p></details>` : ''}</section>
           <section class="sp-card" data-step="say"><span class="eyebrow">Aloud</span><h2>Say it in English without looking at the original</h2><p class="muted small">Look only at the Russian retelling. Don’t know a word? Describe it.</p>${recorderBlock('Record the retelling')}${h.SR ? `<button class="btn small sp-dictate" type="button">${icon('speak')} Dictate as text</button>` : ''}${noteBox('attempt:' + t.id, 'What you said (dictate or type)', { rows: 5, lang: 'en' })}</section>
-          <section class="sp-card" data-step="compare"><span class="eyebrow">Comparison</span><h2>Find the difference</h2><p class="muted small">Paste a paragraph of the original — words missing from your version get highlighted. Those are the ready-made phrases you lacked.</p>${noteBox('orig:' + t.id, 'Original paragraph', { rows: 4, lang: 'en' })}<button class="btn small sp-compare" type="button">Compare</button><div class="sp-compare-out" aria-live="polite"></div>${noteBox('diff:' + t.id, '3 places where the native speaker said it differently', { rows: 3, lang: 'en', placeholder: 'I said … → they say …' })}</section>
+          <section class="sp-card" data-step="compare"><span class="eyebrow">Comparison</span><h2>Find the difference</h2><p class="muted small">Paste a paragraph of the original — words missing from your version get highlighted. Those are the ready-made phrases you lacked.</p>${noteBox('orig:' + t.id, 'Original paragraph', { rows: 4, lang: 'en' })}${video && packOf(w) ? '<button class="btn small ghost sp-use-model" type="button">Use the model text</button> ' : ''}<button class="btn small sp-compare" type="button">Compare</button><div class="sp-compare-out" aria-live="polite"></div>${noteBox('diff:' + t.id, '3 places where the native speaker said it differently', { rows: 3, lang: 'en', placeholder: 'I said … → they say …' })}</section>
           <div data-step="extra">${exampleBlock(P.METHODS.translate.example)}</div>
           <section class="sp-card" data-step="extra"><span class="eyebrow">Warm-up · translation from Russian</span><div class="sp-drill-host"></div></section>
           ${methodAside(m)}</div>`;
       },
       wire: (t, w, body) => {
         drillTranslate($('.sp-drill-host', body), 5);
+        const pk = video ? packOf(w) : null; wirePack(pk, body);
+        const um = $('.sp-use-model', body);
+        if (um) um.onclick = () => { const ta = $('[data-note="orig:' + t.id + '"]', body); ta.value = pk.speakers.map((sp) => sp.lines.map((l) => l[0]).join(' ')).join('\n'); ta.dispatchEvent(new Event('input')); };
         $('.sp-compare', body).onclick = () => {
           const o = $('[data-note="orig:' + t.id + '"]', body).value, a = $('[data-note="attempt:' + t.id + '"]', body).value;
           if (!o.trim() || !a.trim()) { toast('Both texts are needed: the original and your version'); return; }
@@ -648,13 +673,14 @@
       html: (t, w, m) => {
         const stressDay = /ударени|stress/i.test(t.gain + ' ' + (t.links || []).map((l) => l[1]).join(' '));
         return `<div class="sp-work">
-          ${t.type === 'shadowScript' ? `<section class="sp-card" data-step="listen echo overlap"><span class="eyebrow">Video of the week</span><p>${ext(w.video.url, w.video.title)}: do the test first; the transcript opens after your answers — speak along with it.</p></section>` : ''}
+          ${t.type === 'shadowScript' ? `<section class="sp-card" data-step="listen echo overlap"><span class="eyebrow">Video of the week</span><p>${ext(w.video.url, w.video.title)} — watch it once for the gist. ${packOf(w) ? 'You practise with the model text below, so missing words in the video is fine.' : 'Do the test first; the transcript opens after your answers.'}</p></section>` : ''}
+          ${t.type === 'shadowScript' && packOf(w) ? modelCard(packOf(w), 'listen echo overlap shadow') + phraseCard(packOf(w), 'listen', 'Phrases to listen for · and keep') : ''}
           <section class="sp-card" data-step="extra"><span class="eyebrow">In-app warm-up</span><p class="muted small">A big circle is a stressed syllable, ‿ means the words link. Echo first, then Overlap.</p><div class="sp-drill-host sp-shadow-host"></div></section>
           <section class="sp-card" data-step="extra"><details${stressDay ? ' open' : ''}><summary><b>Word stress</b>${stressDay ? ' — today’s video topic' : ' — a short game'}</summary><div class="sp-drill-host sp-stress-host"></div></details></section>
           <section class="sp-card" data-step="shadow"><span class="eyebrow">Check</span><h2>Record the third pass</h2><p class="muted small">Play the video and record yourself shadowing. Listen back: where did you fall behind, where did you swallow the stress?</p>${recorderBlock()}${noteBox('shadow:' + t.id, 'What you noticed: where the rhythm broke, which words you missed', { rows: 3 })}</section>
           ${methodAside(m)}</div>`;
       },
-      wire: (t, w, body) => { drillShadow($('.sp-shadow-host', body)); drillStress($('.sp-stress-host', body)); }
+      wire: (t, w, body) => { drillShadow($('.sp-shadow-host', body)); drillStress($('.sp-stress-host', body)); if (t.type === 'shadowScript') wirePack(packOf(w), body); }
     };
     const WORKOUTS = {
       translate: translateWork(false), translateScript: translateWork(true),
@@ -687,7 +713,7 @@
               <details class="sp-example"><summary>Example story (≈ 2 minutes)</summary><p lang="en" class="sp-sample">${esc(P.STORY.sample)}</p>${sayBtns(P.STORY.sample)}</details>
               <div class="sp-rehearse"><button class="btn primary sp-rehearse-go" type="button">${icon('play')} Rehearsal: 2 minutes</button><span class="sp-rehearse-now" aria-live="polite"></span></div>${recorderBlock('Record the rehearsal')}</section>
             <section class="sp-card" data-step="questions"><span class="eyebrow">5–7 questions for your partner</span>${P.QUESTIONS.map((g) => `<h4>${esc(g.g)}</h4><div class="sp-qs">${g.q.map((q) => { const i = flat++; qi.push(q); return `<label class="sp-q"><input type="checkbox" data-q="${i}"${checked('q:' + t.date, i) ? ' checked' : ''}><span lang="en">${esc(q)}</span></label>`; }).join('')}</div>`).join('')}<p class="small sp-qcount"></p>${noteBox('myq:' + t.date, 'Your own questions', { rows: 2, lang: 'en' })}</section>
-            <section class="sp-card" data-step="phrases"><span class="eyebrow">10 phrases of the week into the bank</span><p>In the bank this week: <b>${weekPhrases()}</b> of 10. Take them from the text, videos and the last review.</p><i class="sp-meter"><i style="width:${Math.min(100, weekPhrases() * 10)}%"></i></i>${bankForm('from a text')}</section></div>`;
+            ${packOf(w) ? phraseCard(packOf(w), 'phrases', 'Suggested phrases of the week · tap + to keep') : ''}<section class="sp-card" data-step="phrases"><span class="eyebrow">10 phrases of the week into the bank</span><p>In the bank this week: <b>${weekPhrases()}</b> of 10. Take them from the text, videos and the last review.</p><i class="sp-meter"><i style="width:${Math.min(100, weekPhrases() * 10)}%"></i></i>${bankForm('from a text')}</section></div>`;
         },
         wire: (t, w, body) => {
           const key = 'q:' + t.date;
@@ -703,7 +729,7 @@
             step(); tm = setInterval(step, 1000);
           };
           cleanups.push(() => clearInterval(tm));
-          wireBankForms();
+          wireBankForms(); wirePack(packOf(w), body);
         }
       },
       talk: {
@@ -876,10 +902,11 @@
           const pw = weekOfFri(t.date);
           if (!pw) return '';
           return `<div class="sp-work"><section class="sp-card" data-step="memory check"><span class="eyebrow">Last week’s text</span><h2>${esc(pw.title)}</h2><p class="muted small">From memory first — no hints. Then open the Russian retelling, and the original last.</p>${recorderBlock('Record from memory')}
-            <details><summary>Step 2 · my Russian retelling</summary>${note('retell:w' + pw.n) ? `<p class="sp-retell">${esc(note('retell:w' + pw.n))}</p>` : '<p class="muted small">No retelling — reconstruct the text from the original.</p>'}</details>
-            <details><summary>Step 3 · original</summary><p>${ext(pw.url, pw.title)}</p></details>${noteBox('weak:w' + pw.n, 'Weak spots: what you forgot', { rows: 3, lang: 'en' })}</section>
-            <section class="sp-card" data-step="video"><span class="eyebrow">Speak along</span><h2>Speak along with last week’s video</h2><p>${ext(pw.video.url, pw.video.title)} — or any engVid video from past weeks.</p></section>${DIAGRAMS.curve()}</div>`;
-        }
+            <details><summary>My Russian retelling</summary>${note('retell:w' + pw.n) ? `<p class="sp-retell">${esc(note('retell:w' + pw.n))}</p>` : '<p class="muted small">No retelling — reconstruct the text from the original.</p>'}</details>
+            <details><summary>The original</summary><p>${ext(pw.url, pw.title)}</p></details>${noteBox('weak:w' + pw.n, 'Weak spots: what you forgot', { rows: 3, lang: 'en' })}</section>
+            ${packOf(pw) ? modelCard(packOf(pw), 'video', 'Last week’s model text · speak along') : `<section class="sp-card" data-step="video"><span class="eyebrow">Speak along</span><h2>Speak along with last week’s video</h2><p>${ext(pw.video.url, pw.video.title)} — or any engVid video from past weeks.</p></section>`}${DIAGRAMS.curve()}</div>`;
+        },
+        wire: (t, w, body) => wirePack(packOf(weekOfFri(t.date)), body)
       },
       repeatAll: {
         html: (t) => {

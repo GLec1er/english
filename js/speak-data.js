@@ -368,52 +368,53 @@ const JANUARY=[
 ];
 /* One task = a few steps whose minutes add up to the task's planned time.
    core: the one step that keeps the habit on a minimum day. aloud: counts as speaking time.
-   timer:false — the step has its own clock (monologue rounds) or lives in another page (Murphy). */
+   tip / avoid: the coaching line shown with the step. timer:false — the step has its own clock or lives in another page. */
 const st=(id,min,title,how,o={})=>Object.assign({id,min,title,do:how},o);
 const translateFlow=(a,b,c,d,video)=>[
- st('read',a,video?'Do the test, open the transcript':'Read and pick out phrases',video?'Answer the test on the page; the transcript opens after it. Choose one speaker, 3–4 minutes, and note 5 phrases with their neighbouring words.':'Read the whole text once. Note 5–7 unknown words together with their neighbours: not “hire” but “hire a new manager”.'),
- st('retell',b,'Retell it in Russian','6–8 short sentences in your own words'+(video?', in the first person':'')+'. Not a translation — this is the prompt you will speak from.'),
- st('say',c,'Say it in English aloud','Close the original. Look only at your Russian retelling and talk without stopping. Don’t know a word? Describe it. Recording is optional.',{core:true,aloud:true}),
- st('compare',d,'Compare and steal 3 phrases','Paste one paragraph of the original, press Compare, and write down 3 places where the author said it better.')];
-const shadowFlow=(listen)=>[
- st('listen',3,'Listen once',listen),
- st('echo',4,'Echo','Pause after every phrase and repeat it, copying the melody — exaggerate if you like.',{aloud:true}),
- st('overlap',4,'Overlap with the text','Subtitles or transcript on. Speak at the same time as the speaker, at full voice.',{core:true,aloud:true}),
- st('shadow',4,'Shadow and record','No text, half a word behind the speaker. Record this pass and write where the rhythm broke.',{aloud:true})];
+ video?st('read',a,'Watch, then read the model text','Watch the video once for the gist — no need to catch every word. Then read the model text below: same topic, with audio and translation. Tap + on 3 phrases you want to keep.',{tip:'Read the model text aloud once, line by line, with the Listen button.',avoid:'Rewinding the video to catch single words — the model text already gives you the language.'})
+  :st('read',a,'Read and pick out phrases','Read the whole text once. Note 5–7 unknown words together with their neighbours: not “hire” but “hire a new manager”.',{tip:'Underline chunks you could use about your own life.',avoid:'Translating every word — go for the meaning of whole sentences.'}),
+ st('retell',b,'Retell it in Russian','6–8 short sentences in your own words'+(video?' about the three speakers':'')+'. Not a translation — this is the prompt you will speak from.',{tip:video?'One or two sentences per speaker: who they are, how, why, what bothers them.':'Keep it simple: who, what happened, why it matters.',avoid:'Long Russian sentences — you will have to say them in English in a minute.'}),
+ st('say',c,'Say it in English aloud','Close the original. Look only at your Russian retelling and talk without stopping. Don’t know a word? Describe it. Recording is optional.',{core:true,aloud:true,tip:'Use at least 3 phrases from the list — that is the whole point of the exercise.',avoid:'Stopping to fix a mistake. Finish the sentence, fix it next time.'}),
+ st('compare',d,'Compare and steal 3 phrases','Paste one paragraph of the original'+(video?' (or press “Use the model text”)':'')+', press Compare, and write down 3 places where it is said better.',{tip:'Say each stolen phrase aloud 3 times in your own sentence.',avoid:'Counting mistakes. Look for better ways to say it, not for a grade.'})];
+const shadowFlow=(listen,video)=>[
+ st('listen',3,video?'Listen for the gist':'Listen once',listen,{tip:video?'Then play the model text below once and follow it with your eyes.':'Notice where the voice speeds up and where it pauses.',avoid:'Speaking on the first listen — just listen.'}),
+ st('echo',4,'Echo',video?'Model text, line by line: press Listen, then repeat the line straight away, copying the melody. Use the slow button for long lines.':'Pause after every phrase and repeat it, copying the melody — exaggerate if you like.',{aloud:true,tip:'Copy the stress: the loud words matter more than the small ones.',avoid:'Whispering. Full voice, or the muscles don’t learn.'}),
+ st('overlap',4,'Overlap with the text',video?'Press Play all and speak at the same time as the voice, reading the model text.':'Subtitles or transcript on. Speak at the same time as the speaker, at full voice.',{core:true,aloud:true,tip:'If you fall behind, skip a few words and jump back in.',avoid:'Stopping when you lose the thread — rhythm first, words second.'}),
+ st('shadow',4,'Shadow and record',video?'Hide the text (close your eyes or look away), press Play all and speak half a word behind. Record one pass at the end.':'No text, half a word behind the speaker. Record this pass and write where the rhythm broke.',{aloud:true,tip:'Listen to your recording once: where did you swallow a stressed word?',avoid:'Re-recording ten times — one honest pass is enough.'})];
 const FLOWS={
  translate:translateFlow(7,8,10,5),
  translateScript:translateFlow(5,7,8,5,true),
  shadow:shadowFlow('Play a 3–4 minute chunk without speaking. Notice where the speaker speeds up and where they pause.'),
- shadowScript:shadowFlow('Do the test on the video page, then open the transcript and listen to your 3–4 minutes once.'),
+ shadowScript:shadowFlow('Watch the video once for the gist. You don’t need its transcript: the model text below covers the same topic, with audio and translation.',true),
  shadowRepeat:shadowFlow('Open the dialogue and listen to both roles once without speaking.'),
- watch:[st('watch',6,'Watch','English subtitles on. Don’t stop for single words — follow the meaning.'),
-  st('catch',4,'Catch 2 phrases','Two whole phrases you could say tomorrow. Say each one 3 times aloud and save it to the bank.',{core:true,aloud:true})],
- murphy:[st('unit',30,'Book, exercises and exam','The unit in Murphy, then its exercises and exam in Grammar in Use. This step ticks itself when the unit closes.',{core:true,timer:false}),
-  st('own',10,'Your own sentences','3–4 sentences about your life with the unit’s grammar. Say them aloud first, then type them.',{aloud:true})],
- prep:[st('memory',4,'Text of the week from memory','Retell it aloud without opening anything. Stuck — peek at your Russian retelling.',{core:true,aloud:true}),
-  st('story',5,'A 2-minute story','Fill the five parts with a few words each, then run the 2-minute rehearsal aloud.',{aloud:true}),
-  st('questions',3,'Questions for your partner','Tick 5–7 questions you really want to ask.'),
-  st('phrases',3,'Phrases into the bank','Add phrases of the week from the text, the videos and the last review.')],
- talk:[st('before',5,'Get ready','Recording on, cheat sheet open, water nearby.'),
-  st('call',50,'The conversation','Talk. Don’t stop at mistakes. Glance at the cheat sheet when you get stuck.',{core:true,aloud:true}),
-  st('after',5,'Right after','Tick the bank phrases you actually used.')],
- debrief:[st('transcript',7,'Paste the transcript','Your own lines only. Press Check locally and look at fillers and typical mistakes.',{core:true}),
-  st('stumbles',3,'Where you stumbled','Three phrases where you got stuck.'),
-  st('list',5,'Mistakes into the deck','3–5 recurring mistakes with the correct version and the Russian meaning.')],
- errors:[st('deck',10,'Translate your mistakes aloud','Say each card in English aloud first, then type it.',{core:true,aloud:true}),
-  st('bank',5,'Read unused phrases aloud','Say each one in a sentence about your life.',{aloud:true})],
- monologue:[st('topic',1,'Pick the topic','Read the questions and think for 20 seconds. Three key words at most — no text.'),
-  st('rounds',9,'Three rounds: 4 → 3 → 2','The same story three times, shorter each round. Press Start on each round; it ticks itself after the third.',{core:true,aloud:true,timer:false})],
- midTalk:[st('setup',2,'Partner and topic','Check the time is agreed and glance at the topic.'),
-  st('call',25,'The conversation','5 minutes small talk, 20 on one topic, the last minutes — ask for corrections.',{core:true,aloud:true}),
-  st('after',3,'Right after','Write what your partner corrected or what you couldn’t say.')],
- repeatWeek:[st('memory',6,'From memory','Say last week’s text in English without opening anything. Record it if you like.',{core:true,aloud:true}),
-  st('check',4,'Check what slipped','Open your Russian retelling, then the original. Write the weak spots.'),
-  st('video',5,'Speak along with the video','Last week’s video or any engVid video — speak along with it.',{aloud:true})],
- repeatAll:[st('texts',15,'Every text from memory','For each text: say it from memory, check the original, say the forgotten parts again.',{core:true,aloud:true})],
- final:[st('record',10,'Final recording','2–3 minutes about yourself or the month, no preparation.',{core:true,aloud:true}),
-  st('compare',10,'Compare with 29 November','Tick what got better and write where you still stumble.')],
- january:[st('pick',10,'Choose January materials','Tick the texts and videos you’re taking into January.',{core:true})]
+ watch:[st('watch',6,'Watch','English subtitles on. Don’t stop for single words — follow the meaning.',{tip:'Have the phrase box open — write a phrase the moment you hear it.',avoid:'Rare idioms. Take what you could say tomorrow.'}),
+  st('catch',4,'Catch 2 phrases','Two whole phrases you could say tomorrow. Say each one 3 times aloud and save it to the bank.',{core:true,aloud:true,tip:'Say each phrase in a sentence about your own day.',avoid:'Single words without context.'})],
+ murphy:[st('unit',30,'Book, exercises and exam','The unit in Murphy, then its exercises and exam in Grammar in Use. This step ticks itself when the unit closes.',{core:true,timer:false,tip:'Say every exercise answer aloud as a full sentence.',avoid:'Doing the exercises silently.'}),
+  st('own',10,'Your own sentences','3–4 sentences about your life with the unit’s grammar. Say them aloud first, then type them.',{aloud:true,tip:'Real facts about you: work, yesterday, plans.',avoid:'Sentences about “Tom and Mary”.'})],
+ prep:[st('memory',4,'Text of the week from memory','Retell it aloud without opening anything. Stuck — peek at your Russian retelling.',{core:true,aloud:true,tip:'Aim for the main line, not every detail.',avoid:'Opening the original before you have tried.'}),
+  st('story',5,'A 2-minute story','Fill the five parts with a few words each, then run the 2-minute rehearsal aloud.',{aloud:true,tip:'Use the frame buttons — they give you ready openings.',avoid:'Writing a full text. Key words only.'}),
+  st('questions',3,'Questions for your partner','Tick 5–7 questions you really want to ask.',{tip:'Pick questions you would also enjoy answering.',avoid:'Yes/no questions — they kill the conversation.'}),
+  st('phrases',3,'Phrases into the bank','Add phrases of the week — tap + on the suggested ones below or add your own.',{tip:'Choose phrases you will actually say on Sunday.',avoid:'Adding more than 10 — you won’t use them.'})],
+ talk:[st('before',5,'Get ready','Recording on, cheat sheet open, water nearby.',{tip:'Say your first two sentences aloud before the call.',avoid:'Starting the call cold.'}),
+  st('call',50,'The conversation','Talk. Don’t stop at mistakes. Glance at the cheat sheet when you get stuck.',{core:true,aloud:true,tip:'Ask follow-up questions: How come? What was that like?',avoid:'Silence while you search for a word — use a time-buying phrase.'}),
+  st('after',5,'Right after','Tick the bank phrases you actually used.',{tip:'Write one thing you couldn’t say — it goes to Monday’s deck.',avoid:'Leaving it for later — in an hour you won’t remember.'})],
+ debrief:[st('transcript',7,'Paste the transcript','Your own lines only. Press Check locally and look at fillers and typical mistakes.',{core:true,tip:'Look for patterns, not single slips.',avoid:'Fixing every word — pick the repeated mistakes.'}),
+  st('stumbles',3,'Where you stumbled','Three phrases where you got stuck.',{tip:'Write how you would say them now.',avoid:'Vague notes like “grammar”.'}),
+  st('list',5,'Mistakes into the deck','3–5 recurring mistakes with the correct version and the Russian meaning.',{tip:'The Russian meaning is what Monday’s drill will show you.',avoid:'More than 5 — focus beats volume.'})],
+ errors:[st('deck',10,'Translate your mistakes aloud','Say each card in English aloud first, then type it.',{core:true,aloud:true,tip:'If you got it wrong, say the right version 3 times.',avoid:'Typing before saying it.'}),
+  st('bank',5,'Read unused phrases aloud','Say each one in a sentence about your life.',{aloud:true,tip:'Pick 2 to use in this week’s conversation.',avoid:'Just reading them — make a sentence.'})],
+ monologue:[st('topic',1,'Pick the topic','Read the questions and think for 20 seconds. Three key words at most — no text.',{tip:'Pick a story with a concrete moment in it.',avoid:'Writing sentences down.'}),
+  st('rounds',9,'Three rounds: 4 → 3 → 2','The same story three times, shorter each round. Press Start on each round; it ticks itself after the third.',{core:true,aloud:true,timer:false,tip:'Round 3 should sound faster and smoother than round 1.',avoid:'Changing the story between rounds.'})],
+ midTalk:[st('setup',2,'Partner and topic','Check the time is agreed and glance at the topic.',{tip:'Have two phrases from the bank ready.',avoid:'Choosing a new topic — use one you already practised.'}),
+  st('call',25,'The conversation','5 minutes small talk, 20 on one topic, the last minutes — ask for corrections.',{core:true,aloud:true,tip:'Ask your partner to correct 2–3 mistakes at the end.',avoid:'Apologising for your English — just talk.'}),
+  st('after',3,'Right after','Write what your partner corrected or what you couldn’t say.',{tip:'Each line becomes a card for Monday.',avoid:'Leaving it for later.'})],
+ repeatWeek:[st('memory',6,'From memory','Say last week’s text in English without opening anything. Record it if you like.',{core:true,aloud:true,tip:'Start with the main line, then add details.',avoid:'Peeking in the first minute.'}),
+  st('check',4,'Check what slipped','Open your Russian retelling, then the original. Write the weak spots.',{tip:'Weak spots are phrases you lost, not facts.',avoid:'Rereading everything — scan for what you forgot.'}),
+  st('video',5,'Speak along','Last week’s model text: press Play all and speak along with it.',{aloud:true,tip:'Second time: try it without looking.',avoid:'Silent listening.'})],
+ repeatAll:[st('texts',15,'Every text from memory','For each text: say it from memory, check the original, say the forgotten parts again.',{core:true,aloud:true,tip:'Two minutes per text is enough.',avoid:'Reading the texts — speaking is the point.'})],
+ final:[st('record',10,'Final recording','2–3 minutes about yourself or the month, no preparation.',{core:true,aloud:true,tip:'Use the five story parts as a map.',avoid:'Preparing a script.'}),
+  st('compare',10,'Compare with 29 November','Tick what got better and write where you still stumble.',{tip:'Listen to both recordings back to back.',avoid:'Judging only by mistakes — notice pace and pauses too.'})],
+ january:[st('pick',10,'Choose January materials','Tick the texts and videos you’re taking into January.',{core:true,tip:'One text a week is enough.',avoid:'Ticking everything.'})]
 };
 const PARTNERS=[['Tandem','https://www.tandem.net/'],['HelloTalk','https://www.hellotalk.com/'],['italki','https://www.italki.com/']];
 const api={FLOWS,START,END,KINDS,SHORT,TYPES,MONO_TOPICS,MID_PHASES,DAYS,WEEKS,TALKS,PHRASES,METHODS,SHADOW_LINES,STRESS_WORDS,STRESS_PAIRS,TRANSLATE,COMMON_ERRORS,ERROR_CATS,FILLERS,STORY,QUESTIONS,SURVIVAL,TALK_PHASES,WATCH_TIPS,RESULTS,JANUARY,PARTNERS};
