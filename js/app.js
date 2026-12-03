@@ -420,10 +420,10 @@
   }
 
   let recog = null;
-  function listen(onAlts, onState) {
+  function listen(onAlts, onState, lang) {
     if (recog) { recog.abort(); recog = null; }
     const r = new SR();
-    r.lang = settings.accent;
+    r.lang = lang || settings.accent;
     r.interimResults = false;
     r.maxAlternatives = 5;
     r.onresult = (e) => onAlts(Array.from(e.results[0]).map((a) => a.transcript));
@@ -1587,6 +1587,7 @@
       <div class="card form">
         <h2>Progress</h2>
         <p class="muted small">Progress is stored only in this browser. To move it to another device, save a file and load it there.</p>
+        <p class="small"><b>Last saved:</b> ${Store.get('lastBackup', '') ? dateLabel(Store.get('lastBackup', ''), { day: 'numeric', month: 'long', year: 'numeric' }) : 'never'}. The Today page reminds you once a week.</p>
         <div class="actions">
           <button class="btn export" type="button">${icon('save')} Save to file</button>
           <button class="btn import-trigger" type="button">${icon('upload')} Load from file</button>
@@ -1608,17 +1609,7 @@
     $('.rate').oninput = (e) => { settings.rate = +e.target.value; $('.ratev').textContent = settings.rate; saveSettings(); };
     $('.autoplay').onchange = (e) => { settings.autoplay = e.target.checked; saveSettings(); };
     $('.test').onclick = () => speak('I have been learning English for two years, and I am getting better every day.');
-    $('.export').onclick = () => {
-      const data = {};
-      for (let i = 0; i < localStorage.length; i++) {
-        const k = localStorage.key(i);
-        if (k.startsWith('egiu:')) data[k] = localStorage.getItem(k);
-      }
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }));
-      a.download = 'grammar-in-use-progress.json';
-      a.click();
-    };
+    $('.export').onclick = () => { exportProgress(); settingsPage(); };
     $('.import').onchange = (e) => {
       const f = e.target.files[0];
       if (!f) return;
@@ -1635,6 +1626,27 @@
       location.reload();
     };
   }
+
+  // Progress file: everything under the egiu: prefix (the API key lives elsewhere and never goes in).
+  function exportProgress() {
+    Store.set('lastBackup', todayKey());
+    const data = {};
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k.startsWith('egiu:')) data[k] = localStorage.getItem(k);
+    }
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }));
+    a.download = 'grammar-in-use-progress-' + todayKey() + '.json';
+    a.click();
+  }
+  const backup = {
+    last: () => Store.get('lastBackup', ''),
+    // Due when never saved or saved 7+ days ago, unless snoozed for today.
+    due: () => { const t = todayKey(), last = Store.get('lastBackup', ''); if (Store.get('backupSnooze', '') === t) return false; return !last || Study.shift(last, 7) <= t; },
+    save: exportProgress,
+    snooze: () => Store.set('backupSnooze', todayKey())
+  };
 
   // ---------- routing ----------
   function updateAIMeter() {
@@ -1751,7 +1763,7 @@
   const speakUI = window.EGIUSpeakUI({app,$,$$,esc,icon,plural,S:window.EGIUSpeak,P:window.EGIUSpeakData,Study,today:todayKey,dateLabel,toast,go,
     load:()=>Store.get('speak',{}),save:s=>Store.set('speak',s),
     rerender:()=>{const y=window.scrollY;route();window.scrollTo(0,y);},
-    speak,listen:(a,b)=>listen(a,b),SR:!!SR,lang:()=>settings.accent,wordDiff,same,wireRecorder,
+    speak,listen:(a,b,c)=>listen(a,b,c),SR:!!SR,lang:()=>settings.accent,wordDiff,same,wireRecorder,
     grammar:{closed:d=>course.closed[d]||null,postponed:d=>Course.isPostponed(course,d),canPostpone:d=>Course.canPostpone(course,d,todayKey()),
       movedTo:d=>Course.nextLessonDay(course,Study.shift(d,1)),postponeButton,title:n=>D.units[n]?D.units[n].title:'',planned:plannedSpeakUnit,
       status:n=>{if(!bookReady(n))return 'book first';const c=unitCompletion(D.units[n]);return Exam.status(exams,n).passed?'exam passed':c.complete?'exam pending':`${c.done} / ${c.total} exercises`;},
@@ -1764,7 +1776,7 @@
     phrases:{list:()=>Object.values(learning.phrases),
       add:({en,ru,src,used,created})=>{learning=Learning.addPhrase(learning,{id:'bank-'+Date.now()+'-'+Math.random().toString(36).slice(2,7),phrase:String(en).slice(0,300),meaning:String(ru||'').trim().slice(0,500)||'—',example:'',src:String(src||'').slice(0,40),...(used?{used:true}:{}),created:Number(created)||Date.now()},todayKey());saveLearning();},
       setUsed:(id,v)=>{const ph=learning.phrases[id];if(!ph)return;const next={...ph};if(v)next.used=true;else delete next.used;learning={...learning,phrases:{...learning.phrases,[id]:next}};saveLearning();}},
-    aiAsk:(o)=>aiTalk.attachAsk(o),
+    aiAsk:(o)=>aiTalk.attachAsk(o),backup,aiAsks:()=>{const v=Store.get('aiAsk',[]);return Array.isArray(v)?v:[];},
     aiAttach:(container,day,readText,onCorrections,task,onBusy)=>{aiTalkWaiter=onCorrections;aiTalk.attach({container,n:0,kind:day,readText,onBusy,task:task||'Transcript of my own turns in a one-hour spoken conversation (automatic speech-to-text, so ignore punctuation and filler words). Find the 3-5 most repeated or important grammar and word-choice mistakes, typical for a Russian speaker at B1. Quote the original fragment and give a natural correction.',rule:''});}});
   window.addEventListener('hashchange', route);
   route();

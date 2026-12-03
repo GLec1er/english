@@ -61,7 +61,7 @@
       const r = 52, c = 2 * Math.PI * r;
       return `<div class="sp-ring" style="--size:${size}px" role="img" aria-label="${esc(label + ' ' + sub)}"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="${r}"/><circle class="fg" cx="60" cy="60" r="${r}" stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${(c * (1 - pct / 100)).toFixed(1)}"/></svg><div><b>${esc(label)}</b><span>${esc(sub)}</span></div></div>`;
     }
-    function weekLabelOf(d) { const w = S.weekOf(d); return w ? (w.n === 6 ? 'final days' : `week ${w.n} of 6`) : ''; }
+    function weekLabelOf(d) { const w = S.weekOf(d); return w ? (!w.url ? 'results week' : `week ${w.n} of ${P.WEEKS.length}`) : ''; }
 
     // Delegated controls that work on every speaking page.
     app.addEventListener('click', (e) => {
@@ -126,6 +126,20 @@
       };
       return ctl;
     }
+    // One rule for AI corrections everywhere: a mistake becomes a card in Monday’s deck,
+    // a better or more natural wording becomes a phrase in the bank for spaced recall.
+    function aiImport(host, corrections, addErr, src) {
+      if (!host) return;
+      const old = $('.sp-ai-import', host); if (old) old.remove();
+      const errs = corrections.filter((c) => c.kind === 'error' && c.suggestion).slice(0, 6);
+      const better = corrections.filter((c) => (c.kind === 'style' || c.kind === 'alternative') && c.suggestion).slice(0, 6);
+      if (!errs.length && !better.length) return;
+      const box = document.createElement('div'); box.className = 'sp-ai-import';
+      box.innerHTML = `${errs.length ? `<h4>Mistakes → Monday’s deck</h4><div class="actions">${errs.map((c, i) => `<button class="btn small" type="button" data-ai-err="${i}" lang="en">+ ${esc(c.suggestion)}</button>`).join('')}</div>` : ''}${better.length ? `<h4>Better wording → phrase bank</h4><div class="actions">${better.map((c, i) => `<button class="btn small ghost" type="button" data-ai-ph="${i}" lang="en">+ ${esc(c.suggestion)}</button>`).join('')}</div>` : ''}<p class="muted small">Mistakes come back as cards on Monday; better wordings come back in spaced recall.</p>`;
+      host.appendChild(box);
+      $$('[data-ai-err]', box).forEach((b) => { b.onclick = () => { const c = errs[+b.dataset.aiErr]; b.disabled = true; addErr({ said: c.original, fix: c.suggestion, note: c.reason, cat: 'other' }); }; });
+      $$('[data-ai-ph]', box).forEach((b) => { b.onclick = () => { const c = better[+b.dataset.aiPh]; h.phrases.add({ en: c.suggestion, ru: c.reason.slice(0, 160), src }); b.disabled = true; toast('Added to the phrase bank'); }; });
+    }
     // The step timer of the open task page; AI requests pause it.
     let curHold = () => {};
     const aiAttachHeld = (c, k, r, o, task) => h.aiAttach(c, k, r, o, task, (on) => curHold(on));
@@ -181,7 +195,7 @@
     // ---------- visuals ----------
     function tube(todayKey) {
       const pd = S.planDay(todayKey), f = Math.min(1, Math.max(0, (pd.n - 1) / (pd.total - 1)));
-      const st = P.WEEKS.map((w) => ({ d: w.from < P.START ? P.START : w.from, t: w.n === 6 ? 'Results' : 'Week ' + w.n })).concat([{ d: P.END, t: 'Finish' }]);
+      const st = P.WEEKS.map((w) => ({ d: w.from < P.START ? P.START : w.from, t: !w.url ? 'Results' : w.n === 1 || w.from === (P.PHASES[1] || {}).from ? (w.from === P.START || w.n === 1 ? 'Start · B1' : 'Phase 2 · B1+') : 'W' + w.n })).concat([{ d: P.END, t: 'Finish' }]);
       const pos = (d) => (Study.date(d) - Study.date(P.START)) / ((Study.date(P.END) - Study.date(P.START)) || 1);
       return `<div class="sp-tube" role="img" aria-label="${pd.before ? 'The plan hasn’t started yet' : pd.after ? 'The plan is complete' : `Day ${pd.n} of ${pd.total}`}"><div class="sp-tube-line"><i style="width:${f * 100}%"></i></div>${st.map((x) => `<span class="sp-station${x.d <= todayKey ? ' is-past' : ''}" style="left:${pos(x.d) * 100}%"><b>${esc(x.t)}</b><small>${short(x.d)}</small></span>`).join('')}${!pd.before && !pd.after ? `<span class="sp-you" style="left:${f * 100}%"><b>you’re here</b><small>day ${pd.n} of ${pd.total}</small></span>` : ''}</div>`;
     }
@@ -353,6 +367,14 @@
       });
     }
     // Panel injected at the top of Phrases.
+    function aiFeed(slot) {
+      const asks = (h.aiAsks ? h.aiAsks() : []).slice().reverse().slice(0, 40);
+      if (!asks.length || !slot) return;
+      const days = [...new Set(asks.map((a) => a.day))];
+      slot.insertAdjacentHTML('beforeend', `<section class="sp-card sp-ai-feed"><span class="eyebrow">Asked the AI coach</span><h2>AI answers · last ${asks.length}</h2><p class="muted small">Everything you asked during tasks, newest first. Tap a phrase to hear it, + bank to keep it for spaced recall.</p>
+        ${days.map((d) => `<h3>${esc(long(d))}</h3>${asks.filter((a) => a.day === d).map((a) => { const tk = S.task(a.key); return `<article class="ai-answer"><p class="ai-q">${tk ? `<a href="#/do/${tk.id}">${esc(P.SHORT[tk.type] || tk.name)}</a> · ` : ''}${esc(a.q)}</p><p>${esc(a.answer)}</p>${a.phrases.length ? `<ul class="ai-phrases">${a.phrases.map((x) => `<li><button type="button" class="sp-line" data-say="${esc(x.en)}" lang="en">${esc(x.en)}</button><small>${esc(x.ru)}</small>${inBank(x.en) ? '<span class="muted small">in the bank</span>' : `<button class="btn small ghost" type="button" data-feed-keep="${esc(x.en)}" data-ru="${esc(x.ru)}">+ bank</button>`}</li>`).join('')}</ul>` : ''}</article>`; }).join('')}`).join('')}</section>`);
+      $$('[data-feed-keep]', slot).forEach((b) => { b.onclick = () => { h.phrases.add({ en: b.dataset.feedKeep, ru: b.dataset.ru, src: 'AI coach' }); b.outerHTML = '<span class="muted small">in the bank</span>'; toast('Added to the phrase bank'); }; });
+    }
     function bankPanel() {
       const all = phrases(), used = all.filter((p) => p.used).length, wk = weekPhrases();
       const pod = phraseOfDay();
@@ -364,6 +386,7 @@
         <section class="sp-card"><h2>Quick add</h2>${bankForm()}</section>
         <section class="sp-card"><div class="sp-bank-head"><h2>All phrases</h2><div class="sp-seg" role="group" aria-label="Filter"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="new" aria-pressed="false">Not used yet</button><button type="button" data-f="used" aria-pressed="false">Already used</button></div></div><ul class="sp-bank-list"></ul></section></div>`);
       pod.wire($('.sp-pod', host));
+      aiFeed($('.ph-side', host));
       wireBankForms(() => h.rerender());
       let filter = 'all';
       const list = $('.sp-bank-list', host);
@@ -418,10 +441,10 @@
       app.innerHTML = `<div class="sp-page sp-today">
         <header class="sp-hero"><div class="sp-hero-text"><span class="eyebrow">${esc(long(day))}${w ? ' · ' + weekLabelOf(day) : ''}</span>
           <h1>${dp.total ? (dp.complete ? 'All <em>done today.</em>' : dp.kept ? 'Minimum done — <em>habit kept.</em>' : dp.started ? `Good start — <em>${dp.minutes - dp.doneMin} minutes</em> to go` : `Today — <em>${dp.minutes} minutes</em> of English`) : pd.after ? 'The speaking plan <em>is complete.</em>' : 'Today — <em>grammar</em>'}</h1>
-          <p class="sp-lead">${dp.total ? `${dp.total} ${plural(dp.total, 'task', 'tasks', 'tasks')}: ${dp.tasks.map((t) => P.SHORT[t.type]).join(' · ')}.` : pd.after ? 'Five weeks behind you. Choose your January materials and keep going with Murphy.' : 'No speaking plan tasks today.'} ${Study.isLessonDay(day) ? 'Murphy on schedule: Mon, Wed, Fri.' : Study.isSpeakingDay(day) ? 'No Murphy today — it’s a speaking day.' : ''}</p>
+          <p class="sp-lead">${dp.total ? `${dp.total} ${plural(dp.total, 'task', 'tasks', 'tasks')}: ${dp.tasks.map((t) => P.SHORT[t.type]).join(' · ')}.` : pd.after ? 'Fourteen weeks behind you. Keep the rhythm going with Murphy and a text a week.' : 'No speaking plan tasks today.'} ${Study.isLessonDay(day) ? 'Murphy on schedule: Mon, Wed, Fri.' : Study.isSpeakingDay(day) ? 'No Murphy today — it’s a speaking day.' : ''}</p>
           ${tx ? `<p class="sp-text-of-week">${icon('book')} <b>Text of the week:</b> ${ext(tx.week.url, tx.week.title)} <span class="muted">· ${esc(tx.label)}</span></p>` : ''}</div>
           ${dp.total ? ring(pct, `${dp.doneMin}′`, dp.complete ? 'day closed' : `of ${dp.minutes} min`) : ''}</header>
-        <section class="sp-card sp-plancard"><span class="eyebrow">The plan · 24 Nov – 31 Dec</span>${tube(day)}</section>
+        <section class="sp-card sp-plancard"><span class="eyebrow">The plan · 24 Nov – 28 Feb · ${esc(phaseOf(day))}</span>${tube(day)}</section>
         <div class="sp-dash">${coach ? coach.next : ''}${coach ? coach.bars : ''}
           <section class="sp-card sp-weekcard"><span class="eyebrow">This week</span><div class="sp-stats sp-growth"><div><b>${streakN}</b><span>${plural(streakN, 'day', 'days', 'days')} in a row · ${S.fullDays(state, day, ctx)} full</span></div>
           <div><b>${aloudSum}<small> min</small></b><span>spoken aloud this week</span><span class="sp-spark" aria-hidden="true">${aloudWeek.map((x) => `<i class="${x.day === day ? 'is-today' : ''}" style="height:${Math.max(2, Math.round(x.min / maxA * 26))}px" title="${esc(short(x.day))}: ${x.min} min"></i>`).join('')}</span></div>
@@ -429,15 +452,19 @@
           <div><b>${lastW || '—'}${lastW ? '<small> wpm</small>' : ''}</b><span>${lastW ? (firstW ? `monologue pace · ${lastW - firstW >= 0 ? '+' : ''}${lastW - firstW} since the start` : 'monologue pace, last round') : 'monologue pace appears after a 4-3-2'}</span></div></div></section></div>
         <div class="sp-today-grid"><section class="sp-tasks" aria-label="Today’s tasks">
           ${dp.complete ? `<div class="sp-done-banner">${icon('check')}<div><b>Today’s speaking plan is closed</b><p>${nextDay ? `Next — ${long(nextDay)}: ${S.tasksFor(nextDay).map((t) => P.SHORT[t.type]).join(', ')}.` : 'That was the last day of the plan.'}</p></div></div>` : ''}
-          ${dp.tasks.map((t) => taskCard(t)).join('') || (pd.after ? `<div class="sp-card"><h2>Next</h2><p>Mark what you’re taking into January and keep the rhythm: Murphy Mon/Wed/Fri, a video every day, a conversation on Sundays.</p><a class="btn primary" href="#/plan/january">January materials ${icon('arrow')}</a></div>` : '')}
+          ${dp.tasks.map((t) => taskCard(t)).join('') || (pd.after ? `<div class="sp-card"><h2>The plan is complete</h2><p>Keep the rhythm: Murphy Mon/Wed/Fri, a text a week, a conversation on Sundays. Compare your recordings on the Outcome tab.</p><a class="btn primary" href="#/plan/results">Outcome ${icon('arrow')}</a></div>` : '')}
           <p class="sp-more"><a href="#/plan/${day}">The whole plan by day →</a> · <a href="#/plan/methods">How to do each block →</a></p></section>
-          <aside class="sp-side">            ${grammarCard}
+          <aside class="sp-side">            ${h.backup && h.backup.due() ? `<section class="sp-card sp-backup"><span class="eyebrow">Your progress lives only in this browser</span><h2>Save a copy</h2><p class="small">${h.backup.last() ? 'Last saved ' + esc(long(h.backup.last())) + '.' : 'Never saved yet.'} Clearing browser data would wipe every tick, mistake and phrase. One click, once a week.</p><div class="actions"><button class="btn primary small sp-backup-go" type="button">${icon('save')} Save progress to a file</button><button class="btn ghost small sp-backup-later" type="button">Remind me tomorrow</button></div></section>` : ''}
+            ${grammarCard}
             ${ex.length ? `<section class="sp-card sp-extras"><span class="eyebrow">Grammar · reinforce</span>${ex.map((x) => `<a href="${x.href}"><b>${x.n}</b><span>${esc(x.label)}</span>${icon('arrow')}</a>`).join('')}</section>` : ''}
             ${dp.total && (dp.started || dp.complete) ? topupCard(day) : ''}
             ${pod.html}
           </aside></div>
         <section class="sp-card sp-quick sp-quick-strip"><span class="eyebrow">Trainers</span><a href="#/drill/shadow">${icon('speak')}<span>Phrase shadowing</span></a><a href="#/drill/stress">${icon('volume')}<span>Word stress</span></a><a href="#/drill/translate">${icon('tr')}<span>Translation from Russian</span></a><a href="#/drill/errors">${icon('err')}<span>My mistakes from conversations</span></a><a href="#/phrases">${icon('book')}<span>Phrase bank · ${phrases().length}</span></a></section></div>`;
       pod.wire($('.sp-pod', app));
+      const bg = $('.sp-backup-go', app), bl = $('.sp-backup-later', app);
+      if (bg) bg.onclick = () => { h.backup.save(); $('.sp-backup', app).remove(); toast('Progress saved to a file'); };
+      if (bl) bl.onclick = () => { h.backup.snooze(); $('.sp-backup', app).remove(); };
       wireAll();
       const tu = $('.sp-topup-done', app);
       if (tu) tu.onclick = () => { const on = !(state.topup || {})[day]; set((s) => S.setTopup(s, day, on)); if (on) toast('Top-up done. See you tomorrow.'); h.rerender(); };
@@ -462,13 +489,14 @@
     }
 
     // ---------- plan with tabs ----------
-    const TABS = [['', 'Calendar'], ['methods', 'Methods'], ['texts', 'Texts'], ['talks', 'Reviews'], ['results', 'Outcome'], ['january', 'For January']];
+    const TABS = [['', 'Calendar'], ['methods', 'Methods'], ['texts', 'Texts'], ['talks', 'Reviews'], ['results', 'Outcome'], ['january', 'Jan–Feb']];
+    const phaseOf = (d) => ((P.PHASES || []).find((x) => d >= x.from && d <= x.to) || { title: '' }).title;
     function planPage(tab, selected) {
       cleanup();
       const day = today(), pr = S.progress(state, ctx), talkNext = S.nextTalk(day), pd = S.planDay(day);
       const active = Study.date(tab) ? '' : tab || '';
-      app.innerHTML = `<div class="sp-page sp-plan"><header class="sp-hero"><div class="sp-hero-text"><span class="eyebrow">Speak English · B1 · 24 November — 31 December</span><h1>Speaking <em>plan</em></h1><p class="sp-lead">Every day you say something aloud; on Sundays, an hour of real conversation with a recording and a mistake review. ~7 hours a week: Murphy 3 × 40 min, shadowing, a simple video every day, a conversation on Sundays.</p></div>${ring(pr.pct, pr.pct + '%', `${pr.done} of ${pr.total} tasks`)}</header>
-        <div class="sp-stats"><div><b>${S.streak(state, day, ctx)}</b><span>days in a row (minimum kept)</span></div><div><b>${S.weekMinutes(state, day, ctx)}</b><span>minutes this week</span></div><div><b>${talkNext ? (talkNext.days === 0 ? 'today' : talkNext.days) : '—'}</b><span>${talkNext ? 'until the conversation' : 'no more conversations'}</span></div><div><b>${pd.left}</b><span>${plural(pd.left, 'day', 'days', 'days')} until 31 December</span></div></div>
+      app.innerHTML = `<div class="sp-page sp-plan"><header class="sp-hero"><div class="sp-hero-text"><span class="eyebrow">Speak English · B1 → B1+ · 24 November — 28 February · ${esc(phaseOf(day))}</span><h1>Speaking <em>plan</em></h1><p class="sp-lead">Every day you say something aloud; on Sundays, an hour of real conversation with a recording and a mistake review. ~7 hours a week: Murphy 3 × 40 min, shadowing, a simple video every day, a conversation on Sundays.</p></div>${ring(pr.pct, pr.pct + '%', `${pr.done} of ${pr.total} tasks`)}</header>
+        <div class="sp-stats"><div><b>${S.streak(state, day, ctx)}</b><span>days in a row (minimum kept)</span></div><div><b>${S.weekMinutes(state, day, ctx)}</b><span>minutes this week</span></div><div><b>${talkNext ? (talkNext.days === 0 ? 'today' : talkNext.days) : '—'}</b><span>${talkNext ? 'until the conversation' : 'no more conversations'}</span></div><div><b>${pd.left}</b><span>${plural(pd.left, 'day', 'days', 'days')} until 28 February</span></div></div>
         <section class="sp-card sp-plancard">${tube(day)}</section>
         <nav class="sp-tabs" aria-label="Plan sections">${TABS.map(([id, l]) => `<a href="#/plan${id ? '/' + id : ''}"${id === active ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
         <div class="sp-tab"></div></div>`;
@@ -490,7 +518,7 @@
       const legend = Object.entries(P.KINDS).map(([kk, v]) => `<span class="k-${kk}"><i></i>${v.label}</span>`).join('');
       const rows = P.WEEKS.map((w) => {
         const days = Study.weekDays(w.from), tasks = days.flatMap(S.tasksFor), done = tasks.filter((t) => S.isDone(state, t, ctx)).length;
-        return `<div class="sp-wlabel"><b>${w.n === 6 ? 'Results' : 'Week ' + w.n}</b><small>${short(days[0])}–${short(days[6])}</small>${w.url ? `<span lang="en">${esc(w.title)}</span>` : '<span>review and final recording</span>'}<em>${done} of ${tasks.length}</em></div>` + days.map((d) => {
+        return `<div class="sp-wlabel"><b>${!w.url ? 'Results' : 'Week ' + w.n}</b><small>${short(days[0])}–${short(days[6])}</small>${w.url ? `<span lang="en">${esc(w.title)}</span>` : '<span>review and final recording</span>'}<em>${done} of ${tasks.length}</em></div>` + days.map((d) => {
           const ts = S.tasksFor(d), dp = S.dayProgress(state, d, ctx);
           if (!ts.length) return `<span class="sp-cell is-empty" aria-hidden="true"><b>${Study.date(d).getDate()}</b></span>`;
           return `<a class="sp-cell${dp.complete ? ' is-complete' : ''}${d === day ? ' is-today' : ''}${d < day && !dp.complete ? ' is-missed' : ''}" href="#/plan/${d}" data-date="${d}" aria-pressed="${d === sel}" aria-label="${esc(long(d))}: ${dp.done} of ${dp.total}"><span class="sp-cell-top"><b>${Study.date(d).getDate()}</b><small>${dp.minutes}′</small></span>${ts.map((t) => `<span class="sp-chip ${k(t)}${S.isDone(state, t, ctx) ? ' is-done' : ''}${S.isMoved(state, t, ctx) ? ' is-moved' : ''}"><span>${esc(P.SHORT[t.type])}</span><i>${t.min}</i></span>`).join('')}</a>`;
@@ -546,7 +574,7 @@
     const methodsTab = () => `<div class="sp-methods">${['monologue', 'translate', 'shadow', 'grammar', 'repeat', 'talk', 'watch'].map(methodCard).join('')}</div>`;
     function textsTab() {
       const typeFor = { first: 'translate', video: 'translateScript', memory: 'prep', repeat: 'repeatWeek', final: 'repeatAll' };
-      return `<p class="sp-lead">The text of the week goes through four loops: a first pass on Tuesday, a retelling from memory on Saturday, a repeat on the following Friday and a final one at the end of December. On Thursday — the same week’s video: real spoken English instead of bookish.</p>${DIAGRAMS.curve()}
+      return `<p class="sp-lead">The text of the week goes through four loops: a first pass on Tuesday, a retelling from memory on Saturday, a repeat on the following Friday and a final one in the results week (end of December, end of February). On Thursday — the same week’s video: real spoken English instead of bookish.</p>${DIAGRAMS.curve()}
         <div class="sp-texts">${P.WEEKS.filter((w) => w.url).map((w) => `<article class="sp-card sp-text"><header><span class="sp-wnum">${w.n}</span><div><h3>${ext(w.url, w.title)} <small>${esc(w.lvl)}</small></h3><p class="small">Video of the week: ${ext(w.video.url, w.video.title)}</p></div></header>
           <ol class="sp-passes">${S.textPasses(w).map(([pass, d, label]) => { const t = S.tasksFor(d).find((x) => x.type === typeFor[pass]); const done = t && S.isDone(state, t, ctx); return `<li class="${done ? 'is-done' : ''}${d === today() ? ' is-today' : ''}"><a href="${t ? '#/do/' + t.id : '#/plan/' + d}"><i></i><b>${esc(label)}</b><small>${short(d)}</small></a></li>`; }).join('')}</ol>
           ${note('retell:w' + w.n) ? `<details><summary>My Russian retelling</summary><p class="sp-retell">${esc(note('retell:w' + w.n))}</p></details>` : '<p class="muted small">Your Russian retelling will appear here after Tuesday.</p>'}
@@ -573,8 +601,14 @@
       const day = today();
       return `<p class="sp-lead">These are targets, not guarantees. They assume 6 busy days out of 7. Tick what’s already true for you.</p><div class="sp-results">${P.RESULTS.map((r) => `<article class="sp-card sp-result${r.date && r.date <= day ? ' is-reached' : ''}"><header><b>${esc(r.when)}</b>${r.date ? `<small>${r.date <= day ? 'checkpoint passed' : 'by ' + short(r.date)}</small>` : ''}</header>${checklist('result:' + r.id, r.items, 'is-simple')}</article>`).join('')}</div>`;
     }
-    const januaryTab = () => `<p class="sp-lead">Mark what you’re taking into January. Texts — one a week with the same scheme; videos — for shadowing.</p><div class="sp-results">${P.JANUARY.map((g, gi) => `<article class="sp-card"><h3>${esc(g.g)}</h3><ul class="sp-jan">${g.items.map(([n, u], i) => `<li><label><input type="checkbox" data-jan="${gi * 10 + i}"${checked('jan', gi * 10 + i) ? ' checked' : ''}></label>${ext(u, n)}</li>`).join('')}</ul></article>`).join('')}</div><p class="muted small">Texts and videos: test-english.com; videos: engVid. Grammar: Murphy, English Grammar in Use.</p>`;
-    app.addEventListener('change', (e) => { const i = e.target.dataset && e.target.dataset.jan; if (i != null) set((s) => S.toggleCheck(s, 'jan', +i)); });
+    // Phase 2 at a glance: same week shape, new texts; February moves to B1+.
+    const januaryTab = () => {
+      const ws = P.WEEKS.filter((w) => w.n >= 7);
+      return `<p class="sp-lead">January and February keep the same week shape you already know — Murphy Mon/Wed/Fri, a text on Tuesday, its video on Thursday, a 30-minute talk on Wednesday and an hour on Sunday. What changes: new texts every week, and from February the texts and videos are B1+.</p>
+        <div class="sp-results">${[['January · B1, consolidate', 'Weeks 7–10: four weekly loops at B1. Goal: retell any B1 text from a Russian outline at a steady pace and use 3–5 new phrases in every conversation.'], ['February · B1+, step up', 'Weeks 11–13: longer, faster texts and videos. Retell only the first 3–4 paragraphs; the rest is for the gist. In conversations, practise giving an opinion with two reasons and an example.'], ['Results week · 22–28 February', 'Every text of the two months once more, then a final recording on 28 February to compare with 31 December.']].map(([h2, p2]) => `<article class="sp-card"><h3>${esc(h2)}</h3><p class="small">${esc(p2)}</p></article>`).join('')}</div>
+        <div class="sp-texts">${ws.map((w) => `<article class="sp-card sp-text"><header><span class="sp-wnum">${w.n}</span><div><h3>${w.url ? ext(w.url, w.title) + ` <small>${esc(w.lvl)}</small>` : 'Results week'}</h3><p class="small">${short(w.from)}–${short(w.to)}${w.video ? ' · video: ' + ext(w.video.url, w.video.title) : ' · review of all texts, final recording'}</p></div></header></article>`).join('')}</div>
+        <p class="muted small">Texts and videos: test-english.com (do the test first; the transcript opens after your answers). Grammar: Murphy, English Grammar in Use.</p>`;
+    };
 
     // ---------- workout page for one task ----------
     // One task = a short walk through its steps: only the current step is on screen, each with its own clock.
@@ -642,7 +676,7 @@
           ${h.aiAsk ? '<div class="sp-ask-host"></div>' : ''}`;
         const overtime = () => { now.classList.add('is-over'); const n2 = $('.sp-over-note', now); if (n2) n2.hidden = false; };
         if (!auto) stopTimer = timer($('.sp-step-timer', now), x.min, x.id === 'call' ? (t.type === 'talk' ? P.TALK_PHASES : P.MID_PHASES) : null, 'Time’s up — tap Done when you’re ready', overtime);
-        if (h.aiAsk) h.aiAsk({ container: $('.sp-ask-host', now), key: t.id, context: () => askCtx(x, i), presets: askPresets(x), onBusy: (on) => curHold(on), onKeep: (en, ru) => { h.phrases.add({ en, ru, src: 'AI coach' }); toast('Added to the phrase bank'); } });
+        if (h.aiAsk) h.aiAsk({ listen: h.SR ? h.listen : null, container: $('.sp-ask-host', now), key: t.id, context: () => askCtx(x, i), presets: askPresets(x), onBusy: (on) => curHold(on), onKeep: (en, ru) => { h.phrases.add({ en, ru, src: 'AI coach' }); toast('Added to the phrase bank'); } });
         const ok = $('.sp-step-ok', now);
         if (ok) ok.onclick = () => {
           const before = S.dayProgress(state, day, ctx);
@@ -697,15 +731,8 @@
         if (um) um.onclick = () => { const ta = $('[data-note="orig:' + t.id + '"]', body); ta.value = pk.speakers.map((sp) => sp.lines.map((l) => l[0]).join(' ')).join('\n'); ta.dispatchEvent(new Event('input')); };
         const ah = $('.sp-ai-host', body);
         const refText = () => $('[data-note="orig:' + t.id + '"]', body).value.trim() || (pk ? pk.speakers.map((sp) => sp.lines.map((l) => l[0]).join(' ')).join('\n') : '');
-        if (ah && h.aiAttach) aiAttachHeld(ah, 'retell:' + t.id, () => $('[data-note="attempt:' + t.id + '"]', body).value.slice(0, 4000), (corrections) => {
-          const old = $('.sp-ai-import', ah); if (old) old.remove();
-          const good = corrections.filter((c) => c.suggestion && c.kind !== 'uncertain').slice(0, 6);
-          if (!good.length) return;
-          const box = document.createElement('div'); box.className = 'sp-ai-import';
-          box.innerHTML = `<h4>Keep the better versions in the phrase bank</h4>${good.map((c, i) => `<button class="btn small" type="button" data-ai="${i}" lang="en">+ ${esc(c.suggestion)}</button>`).join(' ')}`;
-          ah.appendChild(box);
-          $$('[data-ai]', box).forEach((b) => { b.onclick = () => { const c = good[+b.dataset.ai]; h.phrases.add({ en: c.suggestion, ru: c.reason.slice(0, 160), src: 'retelling' }); b.disabled = true; toast('Added to the phrase bank'); }; });
-        }, () => 'My spoken English retelling, from memory, of a text (speech-to-text or typed; ignore punctuation and fillers). ' + (refText() ? 'Reference text: «' + refText().slice(0, 2200) + '».' : 'No reference text was pasted, so judge my English on its own.') + ' Find the 3-5 places where my English is wrong or clearly less natural than the reference; quote my fragment and give the better version, preferably the wording from the reference. Do not punish me for skipping content. In "revised", give my retelling improved with phrases from the reference, still B1. In "followUp", list 3 phrases from the reference worth borrowing, each with a Russian translation.');
+        if (ah && h.aiAttach) aiAttachHeld(ah, 'retell:' + t.id, () => $('[data-note="attempt:' + t.id + '"]', body).value.slice(0, 4000), (corrections) => aiImport(ah, corrections, (e) => { set((st0) => S.addMonoError(st0, t.date, e)); toast('Mistake added to Monday’s deck'); }, 'retelling'),
+        () => 'My spoken English retelling, from memory, of a text (speech-to-text or typed; ignore punctuation and fillers). ' + (refText() ? 'Reference text: «' + refText().slice(0, 2200) + '».' : 'No reference text was pasted, so judge my English on its own.') + ' Find the 3-5 places where my English is wrong or clearly less natural than the reference; quote my fragment and give the better version, preferably the wording from the reference. Mark real mistakes as error and better wordings from the reference as style. Do not punish me for skipping content. In "revised", give my retelling improved with phrases from the reference, still B1. In "followUp", list 3 phrases from the reference worth borrowing, each with a Russian translation.');
         $('.sp-compare', body).onclick = () => {
           const o = $('[data-note="orig:' + t.id + '"]', body).value, a = $('[data-note="attempt:' + t.id + '"]', body).value;
           if (!o.trim() || !a.trim()) { toast('Both texts are needed: the original and your version'); return; }
@@ -839,13 +866,7 @@
           };
           $('.sp-analyze', body).onclick = () => { set((s) => S.setTalk(s, t.date, { transcript: ta.value })); analyze(); };
           if (ta.value.trim()) analyze();
-          if (h.aiAttach) aiAttachHeld($('.sp-ai-host', body), t.date, () => ta.value.slice(0, 4000), (corrections) => {
-            const host = $('.sp-ai-host', body);
-            const box = document.createElement('div'); box.className = 'sp-ai-import';
-            box.innerHTML = `<h4>Move the AI corrections to the list</h4>${corrections.filter((c) => c.kind === 'error').map((c, i) => `<button class="btn small" type="button" data-ai="${i}" lang="en">+ ${esc(c.suggestion)}</button>`).join(' ') || '<p class="muted small">No mistakes to move.</p>'}`;
-            host.appendChild(box);
-            $$('[data-ai]', box).forEach((b) => { b.onclick = () => { const c = corrections.filter((x) => x.kind === 'error')[+b.dataset.ai]; addErr({ said: c.original, fix: c.suggestion, note: c.reason, cat: 'other' }); }; });
-          });
+          if (h.aiAttach) aiAttachHeld($('.sp-ai-host', body), t.date, () => ta.value.slice(0, 4000), (corrections) => aiImport($('.sp-ai-host', body), corrections, addErr, 'conversation review'));
           $$('.sp-stumble', body).forEach((inp) => { inp.onchange = () => { const st = S.talk(state, t.date).stumbles.slice(); st[+inp.dataset.i] = inp.value; set((s) => S.setTalk(s, t.date, { stumbles: [0, 1, 2].map((i) => st[i] || '') })); }; });
           const f = $('.sp-err-form', body);
           f.onsubmit = (e) => { e.preventDefault(); addErr({ said: f.elements.said.value, fix: f.elements.fix.value, ru: f.elements.ru.value, cat: f.elements.cat.value }); };
@@ -917,16 +938,7 @@
           };
           showAnalysis();
           const lastText = () => ((mo().rounds.filter((r) => r.text).pop() || {}).text || '').slice(0, 4000);
-          if (h.aiAttach) aiAttachHeld($('.sp-ai-host', body), 'mono:' + t.date, lastText, (corrections) => {
-            const host = $('.sp-ai-host', body); if (!host) return;
-            const errs = corrections.filter((c) => c.kind === 'error');
-            const old = $('.sp-ai-import', host); if (old) old.hidden = true;
-            if (!errs.length) return;
-            const box = document.createElement('div'); box.className = 'sp-ai-import';
-            box.innerHTML = `<h4>Move the AI corrections to Monday’s deck</h4>${errs.map((c, i) => `<button class="btn small" type="button" data-ai="${i}" lang="en">+ ${esc(c.suggestion)}</button>`).join(' ')}`;
-            host.appendChild(box);
-            $$('[data-ai]', box).forEach((b) => { b.onclick = () => { const c = errs[+b.dataset.ai]; addErr({ said: c.original, fix: c.suggestion, note: c.reason, cat: 'other' }); }; });
-          }, 'Speech-to-text of my own 2-4 minute monologue on the topic "' + P.MONO_TOPICS[S.monoTopic(state, t.date)].en + '" (no punctuation, ignore fillers and recognition glitches). Find the 3-5 most important grammar and word-choice mistakes typical for a Russian speaker at B1, quote the original fragment and give a natural spoken correction. In "revised", give my monologue rewritten as natural B1 spoken English, keeping my content.');
+          if (h.aiAttach) aiAttachHeld($('.sp-ai-host', body), 'mono:' + t.date, lastText, (corrections) => aiImport($('.sp-ai-host', body), corrections, addErr, 'monologue'), 'Speech-to-text of my own 2-4 minute monologue on the topic "' + P.MONO_TOPICS[S.monoTopic(state, t.date)].en + '" (no punctuation, ignore fillers and recognition glitches). Find the 3-5 most important grammar and word-choice mistakes typical for a Russian speaker at B1, quote the original fragment and give a natural spoken correction. In "revised", give my monologue rewritten as natural B1 spoken English, keeping my content.');
           const f = $('.sp-mono-err', body);
           f.onsubmit = (e) => { e.preventDefault(); addErr({ said: f.elements.said.value, fix: f.elements.fix.value, ru: f.elements.ru.value, cat: f.elements.cat.value }); };
           // One active round at a time: countdown + continuous recognition, restarted if the browser ends it on a pause.

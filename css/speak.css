@@ -682,3 +682,10 @@ details > summary { cursor: pointer; }
 .sp-timer.is-held, .is-held .sp-timer { opacity: .6; }
 
 .ai-phrases .sp-line { flex: 0 1 auto; }
+
+.sp-backup { border-left: 4px solid var(--accent); }
+.sp-backup h2 { margin: 4px 0 6px; }
+.sp-ai-feed h3 { margin: 16px 0 4px; font-size: 14px; color: var(--muted); }
+.sp-ai-feed .ai-answer { padding: 10px 0; }
+.sp-ai-import h4 { margin: 12px 0 6px; }
+.ai-ask-mic.on { border-color: var(--accent); color: var(--accent); }

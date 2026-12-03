@@ -56,8 +56,8 @@
    };
   }
   // A free question about the current step. Answers are short and saved per task, so they can be re-read later.
-  function attachAsk({container,key,context,presets=[],onBusy,onKeep}){
-   container.insertAdjacentHTML('beforeend',`<div class="ai-ask"><div class="ai-ask-head"><b>Ask the AI coach</b><span class="muted small">Short answers about this step · counted in the daily limit</span></div>${presets.length?`<div class="ai-ask-presets">${presets.map((p,i)=>`<button class="btn small ghost" type="button" data-preset="${i}">${esc(p[0])}</button>`).join('')}</div>`:''}<form class="ai-ask-form"><input name="q" maxlength="1000" autocomplete="off" placeholder="Как сказать по-английски «мне надоело»? · Why “have been” here?"><button class="btn small primary" type="submit">Ask</button></form><div class="ai-ask-out" aria-live="polite"></div><details class="ai-ask-old" hidden><summary></summary><div></div></details></div>`);
+  function attachAsk({container,key,context,presets=[],onBusy,onKeep,listen}){
+   container.insertAdjacentHTML('beforeend',`<div class="ai-ask"><div class="ai-ask-head"><b>Ask the AI coach</b><span class="muted small">Short answers about this step · counted in the daily limit</span></div>${presets.length?`<div class="ai-ask-presets">${presets.map((p,i)=>`<button class="btn small ghost" type="button" data-preset="${i}">${esc(p[0])}</button>`).join('')}</div>`:''}<form class="ai-ask-form"><input name="q" maxlength="1000" autocomplete="off" placeholder="Как сказать по-английски «мне надоело»? · Why “have been” here?">${listen?'<button class="btn small ghost ai-ask-mic" type="button" aria-label="Dictate the question">🎤 Say it</button>':''}<button class="btn small primary" type="submit">Ask</button></form><div class="ai-ask-out" aria-live="polite"></div><details class="ai-ask-old" hidden><summary></summary><div></div></details></div>`);
    const box=$('.ai-ask',container),form=$('.ai-ask-form',box),out=$('.ai-ask-out',box),btn=$('button[type=submit]',form);
    const one=a=>`<article class="ai-answer"><p class="ai-q">${esc(a.q)}</p><p>${esc(a.answer)}</p>${a.phrases.length?`<ul class="ai-phrases">${a.phrases.map(x=>`<li><button type="button" class="sp-line" data-say="${esc(x.en)}" lang="en">${esc(x.en)}</button><small>${esc(x.ru)}</small>${onKeep?`<button class="btn small ghost" type="button" data-keep="${esc(x.en)}" data-ru="${esc(x.ru)}" aria-label="Keep in the phrase bank">+ bank</button>`:''}</li>`).join('')}</ul>`:''}</article>`;
    const wireKeep=el=>{if(onKeep)el.querySelectorAll('[data-keep]').forEach(b=>{b.onclick=()=>{onKeep(b.dataset.keep,b.dataset.ru);b.disabled=true;b.textContent='✓ kept';};});};
@@ -74,6 +74,9 @@
     finally{btn.disabled=false;if(onBusy)onBusy(false);}
    };
    form.onsubmit=e=>{e.preventDefault();send(form.elements.q.value);};
+   const mic=$('.ai-ask-mic',box);
+   // Dictation in Russian or English: the recognised text lands in the field, you check it and press Ask.
+   if(mic)mic.onclick=()=>listen(alts=>{const q=form.elements.q;q.value=(q.value.trim()?q.value.trim()+' ':'')+alts[0];q.focus();},on=>{mic.classList.toggle('on',on);mic.textContent=on?'Listening…':'🎤 Say it';},'ru-RU');
    box.querySelectorAll('[data-preset]').forEach(b=>{b.onclick=()=>{const p=presets[+b.dataset.preset];if(p[2])send(p[1]);else{form.elements.q.value=p[1];form.elements.q.focus();}};});
   }
   function attachDispute({container,exercise,text,onAccept}){
