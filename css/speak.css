@@ -622,3 +622,21 @@ details > summary { cursor: pointer; }
 .sp-sample { margin-top: 10px; }
 .sp-sample p { color: var(--muted); }
 @media (max-width: 760px) { .sp-pack-list li { flex-direction: column; align-items: flex-start; } }
+
+/* Wide layout: every block on Today is its own card. */
+.sp-today-grid { grid-template-columns: minmax(0, 1fr) 380px; gap: 28px; }
+.sp-hero-text { max-width: 980px; }
+.sp-today .sp-next-up { box-shadow: 0 1px 0 var(--line); }
+.sp-today .sp-next-up b { font-size: 28px; }
+.sp-daycard .sp-bars2 { gap: 18px; }
+.sp-daycard > p { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
+.sp-weekcard .sp-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); border: 0; }
+.sp-weekcard .sp-stats > div { padding: 12px 0; border: 0; }
+.sp-weekcard .sp-stats > div:nth-child(even) { padding-left: 16px; border-left: 1px solid var(--line); }
+.sp-weekcard .sp-stats > div:nth-child(n+3) { border-top: 1px solid var(--line); }
+.sp-weekcard .sp-stats b { font-size: 28px; }
+.sp-plancard { padding: 22px 32px 14px; }
+.sp-plancard .sp-tube { margin-top: 22px; }
+.sp-stats:not(.sp-growth) { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 0 20px; }
+@media (max-width: 1000px) { .sp-today-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 760px) { .sp-plancard { padding: 18px 16px 10px; } .sp-today .sp-next-up b { font-size: 23px; } }

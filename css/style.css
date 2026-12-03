@@ -295,7 +295,7 @@ p {
   justify-content: space-between;
   gap: 24px;
   min-height: 80px;
-  padding: 0 max(24px,calc((100vw - 1160px)/2));
+  padding: 0 max(24px,calc((100vw - 1520px)/2));
   background: var(--bg);
   border-top: 3px solid var(--accent);
   border-bottom: 1px solid var(--line);
@@ -369,7 +369,7 @@ p {
 }
 
 main {
-  max-width: 1208px;
+  max-width: 1568px;
   margin: 0 auto;
   padding: 44px 24px 28px;
   min-height: 70vh;
@@ -380,7 +380,7 @@ main:focus {
 }
 
 .foot {
-  max-width: 1160px;
+  max-width: 1520px;
   margin: 40px auto 0;
   padding: 22px 0 30px;
   border-top: 1px solid var(--line);
@@ -2319,3 +2319,16 @@ audio {
 .weekly-error .revision-topic-meta {margin-top:8px}
 
 .exam-manual-note {padding:14px 16px;margin:18px 0;border-left:3px solid var(--brass);background:var(--bg);color:var(--muted);font-size:13px;line-height:1.7}
+
+/* Exercise tiles are separate cards, not rows of one sheet. */
+.grid { gap: 14px; }
+.excard { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius, 4px); padding: 18px 20px 16px 16px; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.excard:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); box-shadow: 0 6px 18px -12px rgba(0,0,0,.35); transform: translateY(-1px); }
+@media(max-width:740px) { .excard { padding: 14px 14px 12px 12px; } }
+
+/* Contents: each section is its own card. */
+.sections { display: flex; flex-direction: column; gap: 10px; }
+.sec, .sec:last-child { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius, 4px); }
+.sec summary { padding-left: 16px; padding-right: 16px; }
+.sec[open] { border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); }
+.sec > :not(summary) { margin-left: 16px; margin-right: 16px; }

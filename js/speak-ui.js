@@ -390,6 +390,7 @@
       const hist = S.monoHistory(state), lastW = hist.length ? hist[hist.length - 1].wpm : null, firstW = hist.length > 1 ? hist[0].wpm : null;
       const ex = h.grammar.extras(), pod = phraseOfDay();
       const grammarCard = Study.isLessonDay(day) || Study.isWeekend(day) ? h.grammar.todayPlan() : '';
+      const coach = dp.total ? dayCoach(dp, day) : null;
       const nextDay = pd.after ? null : [1, 2, 3, 4, 5, 6, 7].map((n) => Study.shift(day, n)).find((d) => S.tasksFor(d).length);
       app.innerHTML = `<div class="sp-page sp-today">
         <header class="sp-hero"><div class="sp-hero-text"><span class="eyebrow">${esc(long(day))}${w ? ' · ' + weekLabelOf(day) : ''}</span>
@@ -397,22 +398,23 @@
           <p class="sp-lead">${dp.total ? `${dp.total} ${plural(dp.total, 'task', 'tasks', 'tasks')}: ${dp.tasks.map((t) => P.SHORT[t.type]).join(' · ')}.` : pd.after ? 'Five weeks behind you. Choose your January materials and keep going with Murphy.' : 'No speaking plan tasks today.'} ${Study.isLessonDay(day) ? 'Murphy on schedule: Mon, Wed, Fri.' : Study.isSpeakingDay(day) ? 'No Murphy today — it’s a speaking day.' : ''}</p>
           ${tx ? `<p class="sp-text-of-week">${icon('book')} Text of the week · <b>${esc(tx.label)}</b>: ${ext(tx.week.url, tx.week.title)}</p>` : ''}</div>
           ${dp.total ? ring(pct, `${dp.doneMin}′`, dp.complete ? 'day closed' : `of ${dp.minutes} min`) : ''}</header>
-        ${dp.total ? dayCoach(dp, day) : ''}
-        <div class="sp-stats sp-growth"><div><b>${streakN}</b><span>${plural(streakN, 'day', 'days', 'days')} in a row · ${S.fullDays(state, day, ctx)} full</span></div>
-          <div><b>${aloudSum}<small> min</small></b><span>spoken aloud this week</span><span class="sp-spark" aria-hidden="true">${aloudWeek.map((x) => `<i class="${x.day === day ? 'is-today' : ''}" style="height:${Math.max(2, Math.round(x.min / maxA * 26))}px" title="${esc(short(x.day))}: ${x.min} min"></i>`).join('')}</span></div>
-          <div><b>${weekPhrases()}<small> / 10</small></b><span>new phrases this week</span></div>
-          <div><b>${lastW || '—'}${lastW ? '<small> wpm</small>' : ''}</b><span>${lastW ? (firstW ? `monologue pace · ${lastW - firstW >= 0 ? '+' : ''}${lastW - firstW} since the start` : 'monologue pace, last round') : 'monologue pace appears after a 4-3-2'}</span></div></div>
-        ${tube(day)}
         <div class="sp-today-grid"><section class="sp-tasks" aria-label="Today’s tasks">
+          ${coach ? coach.next : ''}
           ${dp.complete ? `<div class="sp-done-banner">${icon('check')}<div><b>Today’s speaking plan is closed</b><p>${nextDay ? `Next — ${long(nextDay)}: ${S.tasksFor(nextDay).map((t) => P.SHORT[t.type]).join(', ')}.` : 'That was the last day of the plan.'}</p></div></div>` : ''}
           ${dp.tasks.map((t) => taskCard(t)).join('') || (pd.after ? `<div class="sp-card"><h2>Next</h2><p>Mark what you’re taking into January and keep the rhythm: Murphy Mon/Wed/Fri, a video every day, a conversation on Sundays.</p><a class="btn primary" href="#/plan/january">January materials ${icon('arrow')}</a></div>` : '')}
           <p class="sp-more"><a href="#/plan/${day}">The whole plan by day →</a> · <a href="#/plan/methods">How to do each block →</a></p></section>
-          <aside class="sp-side">${grammarCard}
+          <aside class="sp-side">${coach ? coach.bars : ''}
+            <section class="sp-card sp-weekcard"><span class="eyebrow">This week</span><div class="sp-stats sp-growth"><div><b>${streakN}</b><span>${plural(streakN, 'day', 'days', 'days')} in a row · ${S.fullDays(state, day, ctx)} full</span></div>
+          <div><b>${aloudSum}<small> min</small></b><span>spoken aloud this week</span><span class="sp-spark" aria-hidden="true">${aloudWeek.map((x) => `<i class="${x.day === day ? 'is-today' : ''}" style="height:${Math.max(2, Math.round(x.min / maxA * 26))}px" title="${esc(short(x.day))}: ${x.min} min"></i>`).join('')}</span></div>
+          <div><b>${weekPhrases()}<small> / 10</small></b><span>new phrases this week</span></div>
+          <div><b>${lastW || '—'}${lastW ? '<small> wpm</small>' : ''}</b><span>${lastW ? (firstW ? `monologue pace · ${lastW - firstW >= 0 ? '+' : ''}${lastW - firstW} since the start` : 'monologue pace, last round') : 'monologue pace appears after a 4-3-2'}</span></div></div></section>
+            ${grammarCard}
             ${ex.length ? `<section class="sp-card sp-extras"><span class="eyebrow">Grammar · reinforce</span>${ex.map((x) => `<a href="${x.href}"><b>${x.n}</b><span>${esc(x.label)}</span>${icon('arrow')}</a>`).join('')}</section>` : ''}
             ${dp.total && (dp.started || dp.complete) ? topupCard(day) : ''}
             ${pod.html}
             <section class="sp-card sp-quick"><span class="eyebrow">Trainers</span><a href="#/drill/shadow">${icon('speak')}<span>Phrase shadowing</span></a><a href="#/drill/stress">${icon('volume')}<span>Word stress</span></a><a href="#/drill/translate">${icon('tr')}<span>Translation from Russian</span></a><a href="#/drill/errors">${icon('err')}<span>My mistakes from conversations</span></a><a href="#/phrases">${icon('book')}<span>Phrase bank · ${phrases().length}</span></a></section>
-          </aside></div></div>`;
+          </aside></div>
+        <section class="sp-card sp-plancard"><span class="eyebrow">The plan · 24 Nov – 31 Dec</span>${tube(day)}</section></div>`;
       pod.wire($('.sp-pod', app));
       wireAll();
       const tu = $('.sp-topup-done', app);
@@ -423,11 +425,10 @@
       const nx = dp.next, talkNext = S.nextTalk(day);
       const talkLine = talkNext && talkNext.days > 0 && talkNext.days <= 3 ? `<p class="small muted">${talkNext.days} ${plural(talkNext.days, 'day', 'days', 'days')} until the conversation — every step you say aloud now is rehearsal for it.</p>` : '';
       const coreTitle = dp.kept ? `${icon('check')} Minimum done — the streak is safe` : `Minimum: ${dp.coreLeft} min left`;
-      return `<section class="sp-coach">
-        ${nx ? `<a class="sp-next-up ${k(nx.task)}" href="#/do/${nx.task.id}"><span class="eyebrow">${nx.state.started ? 'Pick up where you stopped' : dp.started ? 'Up next' : 'Start with'} · ${esc(P.SHORT[nx.task.type] || nx.task.name)}</span><b>${esc(nx.step.title)}</b><small>Step ${nx.state.next + 1} of ${nx.state.steps.length} · ${nx.step.min} min${nx.step.core ? ' · key step' : ''}</small><span class="btn primary">${nx.state.started ? 'Continue' : 'Start'} · ${nx.step.min} min ${icon('arrow')}</span></a>` : `<div class="sp-next-up is-done"><span class="eyebrow">${icon('check')} Day closed</span><b>Everything for today is done.</b><small>Come back tonight for the 5-minute top-up.</small></div>`}
-        <div class="sp-bars2"><div class="${dp.kept ? 'is-ok' : ''}"><span>${coreTitle}</span><i class="sp-meter"><i style="width:${dp.coreMin ? Math.round((dp.coreMin - dp.coreLeft) / dp.coreMin * 100) : 100}%"></i></i><small>${dp.kept ? 'Anything more is a bonus.' : `The key step of each task (${dp.coreMin} min) keeps your streak on a heavy day.`}</small></div>
+      const next = nx ? `<a class="sp-next-up ${k(nx.task)}" href="#/do/${nx.task.id}"><span class="eyebrow">${nx.state.started ? 'Pick up where you stopped' : dp.started ? 'Up next' : 'Start with'} · ${esc(P.SHORT[nx.task.type] || nx.task.name)}</span><b>${esc(nx.step.title)}</b><small>Step ${nx.state.next + 1} of ${nx.state.steps.length} · ${nx.step.min} min${nx.step.core ? ' · key step' : ''}</small><span class="btn primary">${nx.state.started ? 'Continue' : 'Start'} · ${nx.step.min} min ${icon('arrow')}</span></a>` : `<div class="sp-next-up is-done"><span class="eyebrow">${icon('check')} Day closed</span><b>Everything for today is done.</b><small>Come back tonight for the 5-minute top-up.</small></div>`;
+      return { next, bars: `<section class="sp-card sp-daycard"><span class="eyebrow">Today’s progress</span><div class="sp-bars2"><div class="${dp.kept ? 'is-ok' : ''}"><span>${coreTitle}</span><i class="sp-meter"><i style="width:${dp.coreMin ? Math.round((dp.coreMin - dp.coreLeft) / dp.coreMin * 100) : 100}%"></i></i><small>${dp.kept ? 'Anything more is a bonus.' : `The key step of each task (${dp.coreMin} min) keeps your streak on a heavy day.`}</small></div>
           <div class="${dp.complete ? 'is-ok' : ''}"><span>${dp.complete ? icon('check') + ' Full day' : `Full day: ${dp.doneMin} of ${dp.minutes} min`}</span><i class="sp-meter"><i style="width:${dp.minutes ? Math.round(dp.doneMin / dp.minutes * 100) : 0}%"></i></i><small>${dp.complete ? 'Every step done.' : `${dp.minutes - dp.doneMin} min left · steps are 1–10 min, any of them is worth doing.`}</small></div></div>
-        ${talkLine}</section>`;
+        ${talkLine}</section>` };
     }
     // A short second visit in the evening: say the newest phrases aloud once more.
     function topupCard(day) {
@@ -446,7 +447,7 @@
       const active = Study.date(tab) ? '' : tab || '';
       app.innerHTML = `<div class="sp-page sp-plan"><header class="sp-hero"><div class="sp-hero-text"><span class="eyebrow">Speak English · B1 · 24 November — 31 December</span><h1>Speaking <em>plan</em></h1><p class="sp-lead">Every day you say something aloud; on Sundays, an hour of real conversation with a recording and a mistake review. ~7 hours a week: Murphy 3 × 40 min, shadowing, a simple video every day, a conversation on Sundays.</p></div>${ring(pr.pct, pr.pct + '%', `${pr.done} of ${pr.total} tasks`)}</header>
         <div class="sp-stats"><div><b>${S.streak(state, day, ctx)}</b><span>days in a row (minimum kept)</span></div><div><b>${S.weekMinutes(state, day, ctx)}</b><span>minutes this week</span></div><div><b>${talkNext ? (talkNext.days === 0 ? 'today' : talkNext.days) : '—'}</b><span>${talkNext ? 'until the conversation' : 'no more conversations'}</span></div><div><b>${pd.left}</b><span>${plural(pd.left, 'day', 'days', 'days')} until 31 December</span></div></div>
-        ${tube(day)}
+        <section class="sp-card sp-plancard">${tube(day)}</section>
         <nav class="sp-tabs" aria-label="Plan sections">${TABS.map(([id, l]) => `<a href="#/plan${id ? '/' + id : ''}"${id === active ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
         <div class="sp-tab"></div></div>`;
       const box = $('.sp-tab', app);

@@ -158,7 +158,7 @@
     for (const w of P.WEEKS) {
       if (!w.url) continue;
       if (w.tue === day) return { week: w, pass: 'first', label: 'First pass' };
-      if (w.thu === day) return { week: w, pass: 'video', label: 'Video of the week' };
+      if (w.thu === day) return { week: w, pass: 'video', label: 'resting today — video day' };
       if (w.sat === day) return { week: w, pass: 'memory', label: 'From memory' };
       if (w.fri === day) return { week: w, pass: 'repeat', label: 'Repeat a week later' };
     }
