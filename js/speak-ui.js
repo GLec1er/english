@@ -516,15 +516,34 @@
     function calendarTab(sel) {
       const day = today(), names = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
       const legend = Object.entries(P.KINDS).map(([kk, v]) => `<span class="k-${kk}"><i></i>${v.label}</span>`).join('');
-      const rows = P.WEEKS.map((w) => {
+      const row = (w) => {
         const days = Study.weekDays(w.from), tasks = days.flatMap(S.tasksFor), done = tasks.filter((t) => S.isDone(state, t, ctx)).length;
         return `<div class="sp-wlabel"><b>${!w.url ? 'Results' : 'Week ' + w.n}</b><small>${short(days[0])}–${short(days[6])}</small>${w.url ? `<span lang="en">${esc(w.title)}</span>` : '<span>review and final recording</span>'}<em>${done} of ${tasks.length}</em></div>` + days.map((d) => {
           const ts = S.tasksFor(d), dp = S.dayProgress(state, d, ctx);
           if (!ts.length) return `<span class="sp-cell is-empty" aria-hidden="true"><b>${Study.date(d).getDate()}</b></span>`;
           return `<a class="sp-cell${dp.complete ? ' is-complete' : ''}${d === day ? ' is-today' : ''}${d < day && !dp.complete ? ' is-missed' : ''}" href="#/plan/${d}" data-date="${d}" aria-pressed="${d === sel}" aria-label="${esc(long(d))}: ${dp.done} of ${dp.total}"><span class="sp-cell-top"><b>${Study.date(d).getDate()}</b><small>${dp.minutes}′</small></span>${ts.map((t) => `<span class="sp-chip ${k(t)}${S.isDone(state, t, ctx) ? ' is-done' : ''}${S.isMoved(state, t, ctx) ? ' is-moved' : ''}"><span>${esc(P.SHORT[t.type])}</span><i>${t.min}</i></span>`).join('')}</a>`;
         }).join('');
-      }).join('');
-      return `<div class="sp-legend">${legend}</div><div class="sp-cal-layout"><div class="sp-cal"><span></span>${names.map((n) => `<span class="sp-dname">${n}</span>`).join('')}${rows}</div>${dayDetail(sel)}</div>
+      };
+      // One block per month: a week belongs to the month of its Thursday; the lone November week joins December.
+      const MONTH_NOTE = { '2026-12': 'Phase 1 · build the habit · B1', '2027-01': 'Phase 2 · consolidate · B1', '2027-02': 'Phase 2 · step up · B1+' };
+      const months = [];
+      P.WEEKS.forEach((w) => {
+        let key = Study.weekDays(w.from)[3].slice(0, 7);
+        if (key === '2026-11') key = '2026-12';
+        let m = months.find((x) => x.key === key);
+        if (!m) months.push(m = { key, weeks: [] });
+        m.weeks.push(w);
+      });
+      const monthBlock = (m) => {
+        const days = m.weeks.flatMap((w) => Study.weekDays(w.from)).filter((d) => S.tasksFor(d).length), tasks = days.flatMap(S.tasksFor);
+        const done = tasks.filter((t) => S.isDone(state, t, ctx)).length, mins = tasks.reduce((n, t) => n + t.min, 0);
+        const first = days[0], last = days[days.length - 1], now = day >= first && day <= last, past = day > last;
+        const title = m.key === '2026-12' ? 'November – December' : dateLabel(m.key + '-01', { month: 'long' });
+        const open = !past || (sel >= first && sel <= last);
+        return `<details class="sp-card sp-month${now ? ' is-now' : ''}${past ? ' is-past' : ''}"${open ? ' open' : ''}><summary class="sp-month-head"><div><span class="eyebrow">${esc(MONTH_NOTE[m.key] || '')}${now ? ' · you’re here' : ''}</span><h2>${esc(title)}</h2><small>${short(first)} – ${short(last)} · ${m.weeks.length} ${plural(m.weeks.length, 'week', 'weeks', 'weeks')} · ${Math.round(mins / 60)} h planned</small></div><div class="sp-month-stat"><b>${done}<small> / ${tasks.length}</small></b><i class="sp-meter"><i style="width:${tasks.length ? done / tasks.length * 100 : 0}%"></i></i></div></summary>
+          <div class="sp-cal"><span></span>${names.map((n) => `<span class="sp-dname">${n}</span>`).join('')}${m.weeks.map(row).join('')}</div></details>`;
+      };
+      return `<div class="sp-legend">${legend}</div><div class="sp-cal-layout"><div class="sp-months">${months.map(monthBlock).join('')}</div>${dayDetail(sel)}</div>
         <section class="sp-card sp-import"><h2>Import progress from the old tracker</h2><p>Download a CSV from the old plan file (Save progress → Download CSV) and load it here: ticks land on their days and phrases go into the bank. Existing ticks aren’t removed.</p><div class="actions"><label class="btn">${icon('upload')} Load CSV<input type="file" accept=".csv,text/csv" class="sp-csv" hidden></label><button class="btn ghost sp-csv-out" type="button">${icon('save')} Download CSV</button><button class="btn ghost sp-week1" type="button">Mark all of week 1</button></div><p class="sp-csv-msg muted small" role="status"></p></section>`;
     }
     function dayDetail(d) {

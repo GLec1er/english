@@ -689,3 +689,26 @@ details > summary { cursor: pointer; }
 .sp-ai-feed .ai-answer { padding: 10px 0; }
 .sp-ai-import h4 { margin: 12px 0 6px; }
 .ai-ask-mic.on { border-color: var(--accent); color: var(--accent); }
+
+/* Calendar split into month blocks. */
+.sp-months { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.sp-month { padding: 0; overflow: hidden; }
+.sp-month > .sp-cal { padding: 14px 18px 18px; }
+.sp-month-head { display: flex; align-items: center; gap: 16px; padding: 16px 18px; cursor: pointer; list-style: none; border-bottom: 1px solid transparent; }
+.sp-month[open] > .sp-month-head { border-bottom-color: var(--line); }
+.sp-month-head::-webkit-details-marker { display: none; }
+.sp-month-head h2 { margin: 2px 0; font: 400 26px/1.15 var(--serif); }
+.sp-month-head small { color: var(--muted); font-size: 12px; }
+.sp-month-stat { min-width: 120px; text-align: right; margin-left: auto; }
+.sp-month-stat b { font: 400 24px/1 var(--serif); font-variant-numeric: tabular-nums; }
+.sp-month-stat b small { font-size: 14px; color: var(--muted); }
+.sp-month-stat .sp-meter { display: block; margin-top: 6px; }
+.sp-month.is-now { border-left: 4px solid var(--accent); }
+.sp-month.is-past:not([open]) .sp-month-head { opacity: .75; }
+.sp-month-head::after { content: '▾'; color: var(--muted); margin-left: 4px; transition: transform .2s; }
+.sp-month:not([open]) .sp-month-head::after { transform: rotate(-90deg); }
+@media (max-width: 700px) {
+  .sp-month > .sp-cal { padding: 10px 8px 12px; }
+  .sp-month-head { padding: 12px; }
+  .sp-month-stat { min-width: 80px; }
+}
