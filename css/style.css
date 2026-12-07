@@ -2364,3 +2364,6 @@ audio {
 .ai-days th { font-size: 11px; color: var(--muted); font-weight: 600; }
 nav a.ai-meter { align-self: center; height: auto !important; min-height: 0 !important; line-height: 1.3; padding: 4px 10px !important; margin: 0 4px; }
 nav a.ai-meter::after { display: none !important; }
+
+/* Word order: the Russian sentence to build, so long sentences don't have to be guessed. */
+.order-ru { margin: 4px 0 14px; padding: 10px 14px; border-left: 3px solid var(--accent); background: var(--accent-soft); font-size: 17px; line-height: 1.45; border-radius: 0 6px 6px 0; }

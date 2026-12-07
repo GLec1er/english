@@ -48,8 +48,8 @@
     const phase=W.phases.find(p=>!row.answers[p]?.ok),index=W.phases.indexOf(phase),it=index===0?original:drills[index-1];
     app.innerHTML=`<div class="page-narrow weekly-run">${heading()}<p class="page-intro">${index===0?'Recall and correct the original task without a hint.':`Extra example on the topic · ${index} of 2.`}</p><div class="card ex"><div class="area"></div><div class="fb" role="status" aria-live="polite"></div><div class="actions"><button class="btn primary weekly-check" type="button">Check</button><a class="btn ghost" href="${path(week)}">Continue later</a></div></div></div>`;
     const area=$('.area'),fb=$('.fb'),button=$('.weekly-check');let checked=false,result=null,event=null;
-    const ctl=R[it.t](area,{...it.data,review:true},finish)||{};button.hidden=!ctl.check;button.textContent=ctl.label||'Check';button.onclick=()=>ctl.check&&ctl.check();
-    if(index>0&&!['dict','lgap'].includes(it.t))area.insertAdjacentHTML('afterbegin',`<p class="muted small">Keep the meaning: ${esc(it.note.translation)}</p>`);
+    const ctl=R[it.t](area,{...it.data,review:true,...(it.t==='order'?{ru:it.data.meaning||(answerNote(it,{})||it.note||{}).translation||''}:{})},finish)||{};button.hidden=!ctl.check;button.textContent=ctl.label||'Check';button.onclick=()=>ctl.check&&ctl.check();
+    if(index>0&&!['dict','lgap','order'].includes(it.t))area.insertAdjacentHTML('afterbegin',`<p class="muted small">Keep the meaning: ${esc(it.note.translation)}</p>`);
     setKeys(e=>{const tag=e.target.tagName;if(e.key==='Enter'&&!e.shiftKey){if(tag==='BUTTON'||tag==='A')return;if(!button.hidden){e.preventDefault();button.click();}}else if(!checked&&ctl.keys&&/^[1-9]$/.test(e.key)&&tag!=='INPUT'&&tag!=='TEXTAREA')ctl.keys(+e.key);});
     function finish(r){
      if(checked)return;checked=true;result=r;event=Date.now()+'-weekly-'+Math.random().toString(36).slice(2);

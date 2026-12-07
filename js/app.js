@@ -515,7 +515,8 @@
       let bank = shuffle(toks);
       for (let k = 0; k < 5 && bank.map((x) => x.t).join(' ') === body; k++) bank = shuffle(toks);
       let ans = [];
-      area.innerHTML = `<div class="task">Build the sentence from the words</div>
+      area.innerHTML = `<div class="task">${g.ru ? 'Say it in English — build the sentence from the words' : 'Build the sentence from the words'}</div>
+        ${g.ru ? `<p class="order-ru" lang="ru">${esc(g.ru)}</p>` : ''}
         <div class="ans-line"></div><div class="bank"></div>
         <button class="btn link small reset" type="button">↺ Reset</button>`;
       const draw = () => {
@@ -752,8 +753,8 @@
       answered = false;
       fb.className = 'fb'; fb.innerHTML = '';
       drawProgress(); area.innerHTML = '';
-      ctl = R[items[pos].t](area, items[pos].data, finish) || {};
-      if(items[pos].ref && items[pos].ref.b && ['mc','fill','order','err'].includes(items[pos].t))area.insertAdjacentHTML('afterbegin',`<p class="muted small">Keep the meaning and the given words: ${esc(items[pos].data.meaning)}</p>`);
+      ctl = R[items[pos].t](area, items[pos].t === 'order' ? { ...items[pos].data, ru: ruOf(items[pos]) } : items[pos].data, finish) || {};
+      if(items[pos].ref && items[pos].ref.b && ['mc','fill','err'].includes(items[pos].t))area.insertAdjacentHTML('afterbegin',`<p class="muted small">Keep the meaning and the given words: ${esc(items[pos].data.meaning)}</p>`);
       btn.style.display = ctl.check ? '' : 'none';
       btn.textContent = ctl.label || 'Check';
       btn.onclick = () => ctl.check && ctl.check();
@@ -1226,6 +1227,8 @@
       learning=Learning.finishSession(learning,'topics');saveLearning();
     }});
   }
+  // Russian meaning of an item, known before answering: word order needs it to know what to build.
+  function ruOf(it) { const n=answerNote(it,{})||{};return it.data.meaning||n.translation||''; }
   function answerNote(it,r) {
     if(!r)return null;
     if(it.ref && it.ref.b) { const q=Learning.question(it.ref);return q?{translation:q.note.translation,explanation:q.note.why}:null; }
@@ -1331,8 +1334,8 @@
     function show(){
       if(!pending[pos])return examPage(u);
       answered=false;fb.innerHTML='';fb.className='fb';draw(initial+pos);
-      const item=restoreExamItem(pending[pos]);ctl=R[item.t](area,{...item.data,exam:true},finish)||{};
-      if(item.ref.b&&['mc','fill','order','err'].includes(item.t))area.insertAdjacentHTML('afterbegin',`<p class="muted small">Keep the meaning and the given words: ${esc(item.data.meaning)}</p>`);
+      const item=restoreExamItem(pending[pos]);ctl=R[item.t](area,{...item.data,exam:true,...(item.t==='order'?{ru:ruOf(item)}:{})},finish)||{};
+      if(item.ref.b&&['mc','fill','err'].includes(item.t))area.insertAdjacentHTML('afterbegin',`<p class="muted small">Keep the meaning and the given words: ${esc(item.data.meaning)}</p>`);
       btn.style.display=ctl.check?'':'none';btn.textContent='Save answer';btn.onclick=()=>ctl.check&&ctl.check();
       const input=$('input,textarea',area);if(input&&!matchMedia('(pointer: coarse)').matches)input.focus();
     }
