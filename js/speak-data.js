@@ -386,6 +386,54 @@ const FLOWS={
   st('compare',10,'Compare with 29 November','Tick what got better and write where you still stumble.',{tip:'Listen to both recordings back to back.',avoid:'Judging only by mistakes — notice pace and pauses too.'})],
  january:[st('pick',10,'Look at the next 8 weeks','Read the plan for January and February. Open the first text (4 January) so it’s ready.',{core:true,tip:'Put the 10 January conversation in your calendar now.',avoid:'Changing the rhythm — it’s the same week shape, just new texts.'})]
 };
+// The exact order of actions inside each step: what to press first, second, third.
+// Key: "flow.step", or just "step" for steps shared by several flows.
+const SEQ={
+ 'translate.read':['Open the text of the week (the link in the Material card).','Read it once to the end without stopping.','Write 5–7 unknown words into the box — together with the words around them.'],
+ 'translateScript.read':['Open the video (the link at the top) and watch it once for the gist.','Scroll to the model text and press Listen on each line, reading along.','Tap + on 3 phrases you want to keep.'],
+ retell:['Close the original.','Write 6–8 short Russian sentences in “My retelling”.','Check: who, what happened, why it matters — that’s enough.'],
+ 'translate.say':['Keep only your Russian retelling on screen.','Press Record the retelling.','Say it all in English without stopping — don’t know a word? Describe it.','Stop, then press Dictate as text or type what you said.'],
+ 'translateScript.say':['Keep only your Russian retelling on screen.','Press Record the retelling.','Say it all in English without stopping — use 3 phrases from the list.','Stop, then press Dictate as text or type what you said.'],
+ compare:['Paste one paragraph of the original (or press Use the model text).','Press Compare and look at the highlighted words.','Optional: press the AI check.','Write 3 better phrases in the last box and say each one aloud 3 times.'],
+ 'shadow.listen':['Open the video of the week.','Play a 3–4 minute chunk.','Just listen — notice where the speaker speeds up and pauses.'],
+ 'shadowScript.listen':['Open the video and watch it once for the gist.','Press Play all on the model text below and follow with your eyes.'],
+ 'shadowRepeat.listen':['Open last week’s model dialogue.','Press Play all and listen to both roles once, silently.'],
+ 'shadow.echo':['Play one phrase, pause.','Repeat it straight away at full voice, copying the melody.','Next phrase — to the end of the chunk.'],
+ echo:['Press Listen on the first line of the model text.','Repeat the line straight away, copying the melody.','Long line? Use the slow button. Go to the end.'],
+ 'shadow.overlap':['Turn on subtitles or the transcript.','Play the chunk again from the start.','Speak at the same time as the speaker, full voice.'],
+ overlap:['Press Play all on the model text.','Read along and speak at the same time as the voice.','Lost? Skip a few words and jump back in.'],
+ 'shadow.shadow':['Hide the text.','Press Record in the Check card, then play the chunk.','Speak half a word behind the speaker.','Stop and write where the rhythm broke.'],
+ shadow:['Hide the text or look away.','Press Record in the Check card, then Play all.','Speak half a word behind the voice.','Stop and write where the rhythm broke.'],
+ watch:['Open the video with English subtitles.','Keep the phrase box below open.','Watch without stopping for single words.'],
+ catch:['Write phrase 1 in the first box.','Say it 3 times aloud — tap 1, 2, 3.','Save it to the bank.','Same for phrase 2.'],
+ 'murphy.unit':['Press “First — mark the book” and do the unit in Murphy’s book.','Back here: do the exercises from the top of the list, answering aloud.','Take the Final exam (80% to pass).'],
+ 'murphy.own':['Think of 3–4 real facts about you: work, yesterday, plans.','Say each sentence aloud with the unit’s grammar.','Type them into “My sentences”.','Optional: record yourself once.'],
+ 'prep.memory':['Don’t open anything.','Retell the text of the week aloud.','Stuck? Peek at your Russian retelling, then go on.'],
+ 'prep.story':['Write a few key words in each of the five parts.','Press the rehearsal and tell the story aloud for 2 minutes.'],
+ 'prep.questions':['Read the list of questions.','Tick 5–7 you really want to ask.'],
+ 'prep.phrases':['Look at the suggested phrases of the week.','Tap + on the ones you’ll say on Sunday (up to 10).'],
+ 'talk.before':['Turn the recording on.','Open the cheat sheet.','Say the Start and React phrases aloud.'],
+ 'talk.call':['Start the call.','Talk — glance at the cheat sheet when stuck.','Ask follow-ups: How come? What was that like?'],
+ 'talk.after':['Tick the bank phrases you actually used.','Write one thing you couldn’t say.'],
+ 'debrief.transcript':['Paste only your own lines.','Press Check locally.','Look at fillers and repeated mistakes.'],
+ 'debrief.stumbles':['Write 3 phrases where you got stuck.','Next to each — how you’d say it now.'],
+ 'debrief.list':['Add 3–5 repeated mistakes: correct version + Russian meaning.','They go into Monday’s deck automatically.'],
+ 'errors.deck':['Read the Russian on the card.','Say it in English aloud.','Type it and check.','Wrong? Say the right version 3 times. Next card.'],
+ 'errors.bank':['Read each unused phrase.','Say it in a sentence about your life.','Pick 2 for this week’s conversation.'],
+ 'monologue.topic':['Read the questions of the topic.','Play the model answer once and read along.'],
+ 'monologue.rounds':['Round 1 · 4 min: tell it, glancing at the model, with your details.','Round 2 · 3 min: the same story, without the model.','Round 3 · 2 min: the same, faster.','Ticks itself after round 3.'],
+ 'midTalk.setup':['Check the time with your partner.','Glance at the topic.','Say the Start phrases aloud.'],
+ 'midTalk.call':['5 min small talk.','20 min on the topic.','Last minutes: ask for 2–3 corrections.'],
+ 'midTalk.after':['Write what your partner corrected.','Write what you couldn’t say.'],
+ 'repeatWeek.memory':['Don’t open anything.','Say last week’s text in English.','Optional: record it.'],
+ 'repeatWeek.check':['Open your Russian retelling, then the original.','Write the phrases you lost.'],
+ 'repeatWeek.video':['Press Play all on last week’s model text.','Speak along.','Second pass: try without looking.'],
+ 'repeatAll.texts':['Take the first text: say it from memory (2 min).','Check the original.','Say the forgotten parts again.','Next text.'],
+ 'final.record':['Press Record.','Speak 2–3 minutes about yourself or the month, no script.','Stop and save.'],
+ 'final.compare':['Play the 29 November recording, then today’s.','Tick what got better.','Write where you still stumble.'],
+ 'january.pick':['Read the plan for January and February.','Open the first text (4 January).','Put the 10 January conversation in your calendar.']
+};
+for(const [name,steps] of Object.entries(FLOWS))steps.forEach(s=>{const q=SEQ[name+'.'+s.id]||SEQ[s.id];if(q)s.seq=q;});
 const PARTNERS=[['Tandem','https://www.tandem.net/'],['HelloTalk','https://www.hellotalk.com/'],['italki','https://www.italki.com/']];
 const api={FLOWS,START,END,KINDS,SHORT,TYPES,MONO_TOPICS,MID_PHASES,DAYS,WEEKS,TALKS,PHRASES,METHODS,SHADOW_LINES,STRESS_WORDS,STRESS_PAIRS,TRANSLATE,COMMON_ERRORS,ERROR_CATS,FILLERS,STORY,QUESTIONS,SURVIVAL,TALK_PHASES,WATCH_TIPS,RESULTS,PHASES,PARTNERS};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.EGIUSpeakData=api;

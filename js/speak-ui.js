@@ -671,6 +671,7 @@
         ['Check my sentence', 'Is this correct and natural spoken English: ', false],
         ['5 phrases for this step', 'Give me 5 short natural spoken phrases I can use right now in this step.', true]
       ].concat(W && W.askPresets ? W.askPresets(t, x) : []);
+      const seqKey = (x) => 'seq:' + t.id + ':' + x.id;
       const firstOpenAfter = (i) => f.findIndex((y, j) => j > i && !S.stepDone(state, t, y.id, ctx));
       function show(view) {
         stopTimer(); stopTimer = () => {};
@@ -687,12 +688,13 @@
         const x = f[i], done = ts.done[i], auto = x.timer === false, left = f.reduce((n, y, j) => n + (ts.done[j] ? 0 : y.min), 0);
         now.className = 'sp-step-now' + (done ? ' is-done' : '');
         const okLabel = done ? `${icon('check')} Done — ${i + 1 < f.length ? 'next step' : 'finish'}` : i + 1 < f.length ? `Done → next step (${f[i + 1].min} min)` : 'Done → finish the task';
-        now.innerHTML = `<div class="sp-step-text"><span class="eyebrow">Step ${i + 1} of ${f.length} · ${x.min} min${x.aloud ? ' · aloud' : ''}${x.core ? ' · key step: keeps your streak' : ''}</span><h2>${esc(x.title)}</h2><p>${esc(x.do)}</p>${x.tip || x.avoid ? `<ul class="sp-coach-tips">${x.tip ? `<li class="is-do"><b>Do</b>${esc(x.tip)}</li>` : ''}${x.avoid ? `<li class="is-avoid"><b>Avoid</b>${esc(x.avoid)}</li>` : ''}</ul>` : ''}
+        now.innerHTML = `<div class="sp-step-text"><span class="eyebrow">Step ${i + 1} of ${f.length} · ${x.min} min${x.aloud ? ' · aloud' : ''}${x.core ? ' · key step: keeps your streak' : ''}</span><h2>${esc(x.title)}</h2>${x.seq ? `<p class="sp-seq-lead">In this order</p><ol class="sp-seq">${x.seq.map((q, j) => `<li><button type="button" data-seq="${j}" aria-pressed="${checked(seqKey(x), j)}"><i>${j + 1}</i><span>${esc(q)}</span></button></li>`).join('')}</ol>` : `<p>${esc(x.do)}</p>`}${x.tip || x.avoid ? `<ul class="sp-coach-tips">${x.tip ? `<li class="is-do"><b>Do</b>${esc(x.tip)}</li>` : ''}${x.avoid ? `<li class="is-avoid"><b>Avoid</b>${esc(x.avoid)}</li>` : ''}</ul>` : ''}
           <div class="actions">${auto ? `<span class="sp-auto${done ? '' : ' muted'}">${done ? icon('check') + ' Done' : 'Ticks itself ' + (x.id === 'unit' ? 'when the unit closes' : 'after round 3')}</span>${done && i + 1 < f.length ? `<button class="btn primary sp-step-ok" type="button">Next step (${f[i + 1].min} min)</button>` : ''}` : `<button class="btn primary sp-step-ok" type="button">${okLabel}</button>`}
           ${done && !auto ? '<button class="btn ghost small sp-step-undo" type="button">Not done yet</button>' : ''}${left ? `<button class="btn ghost sp-step-later" type="button">Stop here · ${left} min left for later</button>` : ''}</div>
           <p class="sp-over-note" hidden>${icon('check')} The step’s ${x.min} min are up. Tap Done and move on — AI answers stay saved on this page, read them tonight.</p></div>
           ${auto ? '' : '<div class="sp-step-timer"></div>'}
-          ${h.aiAsk ? '<div class="sp-ask-host"></div>' : ''}`;
+          ${h.aiAsk ? `<details class="sp-ask-wrap"><summary>Stuck? Ask the AI coach</summary><div class="sp-ask-host"></div></details>` : ''}`;
+        $$('[data-seq]', now).forEach((b) => { b.onclick = () => { set((s) => S.toggleCheck(s, seqKey(x), +b.dataset.seq)); b.setAttribute('aria-pressed', String(checked(seqKey(x), +b.dataset.seq))); }; });
         const overtime = () => { now.classList.add('is-over'); const n2 = $('.sp-over-note', now); if (n2) n2.hidden = false; };
         if (!auto) stopTimer = timer($('.sp-step-timer', now), x.min, x.id === 'call' ? (t.type === 'talk' ? P.TALK_PHASES : P.MID_PHASES) : null, 'Time’s up — tap Done when you’re ready', overtime);
         if (h.aiAsk) h.aiAsk({ listen: h.SR ? h.listen : null, container: $('.sp-ask-host', now), key: t.id, context: () => askCtx(x, i), presets: askPresets(x), onBusy: (on) => curHold(on), onKeep: (en, ru) => { h.phrases.add({ en, ru, src: 'AI coach' }); toast('Added to the phrase bank'); } });
@@ -791,8 +793,8 @@
       murphy: {
         html: (t, w, m) => {
           const fri = Study.date(t.date).getDay() === 5, units = h.grammar.weekUnits(t.date), closed = h.grammar.closed(t.date), n = closed || h.grammar.planned(t.date);
-          return `<div class="sp-work"><div class="sp-two" data-step="unit">${t.date === today() && !closed ? h.grammar.todayPlan() : `<section class="sp-card">${murphyLine(t)}${closed ? '<p class="small">Unit closed in Grammar in Use — the plan task is counted automatically.</p>' : '<p class="small muted">The unit is chosen in Grammar in Use on the day itself.</p>'}</section>`}
-            <section class="sp-card"><span class="eyebrow">How it connects</span>${DIAGRAMS.murphy()}<p class="small">The plan task ticks itself when that day’s unit is closed in Grammar in Use (exercises + exam).</p></section></div>
+          return `<div class="sp-work"><div class="sp-murphy-unit" data-step="unit">${t.date === today() && !closed ? h.grammar.todayPlan() : `<section class="sp-card">${murphyLine(t)}${closed ? '<p class="small">Unit closed in Grammar in Use — the plan task is counted automatically.</p>' : '<p class="small muted">The unit is chosen in Grammar in Use on the day itself.</p>'}</section>`}</div>
+            <section class="sp-card"><span class="eyebrow">How it connects</span>${DIAGRAMS.murphy()}<p class="small">The plan task ticks itself when that day’s unit is closed in Grammar in Use (exercises + exam).</p></section>
             <section class="sp-card" data-step="own"><span class="eyebrow">Your own words${n ? ' · Unit ' + n : ''}</span><h2>3–4 sentences about yourself</h2><p class="muted small">Using the unit’s grammar${n ? ` «<span lang="en">${esc(h.grammar.title(n))}</span>»` : ''}: about yourself, work, yesterday, plans. Aloud first, then type it.</p>${noteBox('own:' + t.date, 'My sentences', { rows: 5, lang: 'en', placeholder: 'I have been working on… / Yesterday I…' })}${recorderBlock()}${n ? `<p><a href="#/u/${n}/context">Practice in context, Unit ${n} →</a></p>` : ''}</section>
             ${fri ? `<section class="sp-card" data-step="own"><span class="eyebrow">Friday</span><h2>Retell aloud what you covered this week</h2>${units.length ? `<ul class="sp-units">${units.map((u) => `<li><a href="#/u/${u}">Unit ${u}</a> <span lang="en">${esc(h.grammar.title(u))}</span></li>`).join('')}</ul>` : '<p class="muted small">The week’s units will appear after practice.</p>'}<p class="muted small">One example sentence per unit: “This week I learned … For example, …”</p>${noteBox('recap:' + t.date, 'My week retelling', { rows: 4, lang: 'en' })}</section>` : ''}
             ${methodAside(m)}</div>`;

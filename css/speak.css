@@ -712,3 +712,18 @@ details > summary { cursor: pointer; }
   .sp-month-head { padding: 12px; }
   .sp-month-stat { min-width: 80px; }
 }
+
+/* "In this order": the step as numbered actions you tick one by one. */
+.sp-seq-lead { margin: 6px 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.sp-seq { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 6px; max-width: 70ch; }
+.sp-seq button { all: unset; box-sizing: border-box; display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 8px 10px; border-radius: var(--radius); cursor: pointer; font-size: 15px; line-height: 1.4; }
+.sp-seq button:hover { background: color-mix(in srgb, var(--card) 70%, transparent); }
+.sp-seq button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.sp-seq i { flex: none; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid currentColor; display: grid; place-items: center; font-style: normal; font-size: 12px; font-weight: 600; }
+.sp-seq button[aria-pressed="true"] { color: var(--muted); }
+.sp-seq button[aria-pressed="true"] span { text-decoration: line-through; }
+.sp-seq button[aria-pressed="true"] i { background: var(--good); border-color: var(--good); color: var(--card); }
+.sp-ask-wrap { margin-top: 14px; }
+.sp-ask-wrap > summary { cursor: pointer; font-size: 14px; color: var(--muted); padding: 6px 0; }
+.sp-ask-wrap[open] > summary { margin-bottom: 8px; }
+.sp-murphy-unit { max-width: 760px; }
