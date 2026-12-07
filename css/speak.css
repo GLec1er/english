@@ -727,3 +727,9 @@ details > summary { cursor: pointer; }
 .sp-ask-wrap > summary { cursor: pointer; font-size: 14px; color: var(--muted); padding: 6px 0; }
 .sp-ask-wrap[open] > summary { margin-bottom: 8px; }
 .sp-murphy-unit { max-width: 760px; }
+.sp-seq button small { margin-left: auto; flex: none; align-self: center; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 1px 7px; }
+.sp-seq button.is-auto { cursor: default; }
+.sp-seq button.is-auto:hover { background: transparent; }
+.sp-seq button.is-auto[aria-pressed="true"] small { color: var(--good); border-color: var(--good); }
+.sp-seq-auto { margin: -6px 0 14px; font-size: 13px; color: var(--muted); max-width: 64ch; }
+.sp-step-now.is-ready .sp-seq-auto::after { content: ' All set — the next step opens when you leave the text box.'; color: var(--good); }

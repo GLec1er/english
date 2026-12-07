@@ -97,10 +97,10 @@
     }
 
     // Timer for a task: counts down its planned minutes; one per page.
-    function timer(el, minutes, phases, doneHint, onEnd) {
+    function timer(el, minutes, phases, doneHint, onEnd, { from = 0, autoStart = false, onMinute = null } = {}) {
       if (!el) return () => {};
       const total = minutes * 60;
-      let left = total, run = null;
+      let left = Math.max(0, total - from), run = null;
       el.innerHTML = `<div class="sp-timer"><div class="sp-timer-face"><b class="sp-time">${fmt(left)}</b><span>${minutes} min planned</span></div><div class="sp-timer-bar"><i></i></div>${phases ? `<ol class="sp-phases">${phases.map((p) => `<li style="flex:${p.min}"><b>${esc(p.title)}</b><span>${esc(p.t)} min</span></li>`).join('')}</ol>` : ''}<div class="sp-timer-ctrl"><button class="btn small primary sp-go" type="button">${icon('play')} Start</button><button class="btn small ghost sp-reset" type="button">Reset</button></div></div>`;
       const time = $('.sp-time', el), bar = $('.sp-timer-bar i', el), btn = $('.sp-go', el);
       function fmt(s) { return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
@@ -111,7 +111,7 @@
       function stop() { clearInterval(run); run = null; btn.innerHTML = `${icon('play')} ${left < total ? 'Next' : 'Start'}`; draw(); }
       btn.onclick = () => {
         if (run) return stop();
-        run = setInterval(() => { left = Math.max(0, left - 1); draw(); if (!left) { stop(); toast(doneHint || 'Time’s up — tap Done when you’re ready'); if (onEnd) onEnd(); } }, 1000);
+        run = setInterval(() => { left = Math.max(0, left - 1); draw(); if (onMinute && (total - left) % 60 === 0) onMinute((total - left) / 60); if (!left) { stop(); toast(doneHint || 'Time’s up — tap Done when you’re ready'); if (onEnd) onEnd(); } }, 1000);
         btn.innerHTML = 'Pause'; draw();
       };
       $('.sp-reset', el).onclick = () => { clearInterval(run); run = null; left = total; stop(); };
@@ -120,6 +120,7 @@
       // Paused while an AI request runs, so waiting for the answer doesn't eat the step's minutes.
       let held = false;
       const ctl = () => clearInterval(run);
+      if (autoStart && left) btn.onclick();
       ctl.hold = (on) => {
         if (on && run) { held = true; stop(); el.classList.add('is-held'); }
         else if (!on && held) { held = false; el.classList.remove('is-held'); if (!run && left && el.isConnected) btn.onclick(); }
@@ -629,6 +630,60 @@
         <p class="muted small">Texts and videos: test-english.com (do the test first; the transcript opens after your answers). Grammar: Murphy, English Grammar in Use.</p>`;
     };
 
+    // ---------- automatic checks ----------
+    // Each entry lines up with the step's "In this order" list: a test ticks its item from what you actually did
+    // (text written, recording made, audio played, minutes on the step clock). Items with null stay manual.
+    // A step closes itself when every test that isn't {soft} passes. Soft tests tick the item but don't block.
+    const soft = (f) => ({ f, soft: true });
+    function autoTable(t, w, c) {
+      const wk = w ? w.n : 0, video = t.type === 'translateScript', pw = weekOfFri(t.date), unit = h.grammar.closed(t.date) || h.grammar.planned(t.date);
+      const st = () => (unit ? h.grammar.status(unit) : 'book first'), prep = Study.shift(t.date, -1);
+      const retellKey = (video ? 'retellv:w' : 'retell:w') + wk, attempt = 'attempt:' + t.id;
+      const tk = () => S.talk(state, t.date), drilled = () => Object.values(state.drill).filter((v) => v.last === today()).length;
+      const said = (f) => (c) => c.has('rec') || c.words(attempt) >= 30;
+      return {
+        'translate.read': [soft((c) => c.has('opened')), (c) => c.enough(0.5), (c) => c.lines('words:w' + wk) >= 5],
+        'translateScript.read': [soft((c) => c.has('opened')), (c) => c.cnt('play') >= 5, (c) => c.cnt('kept') >= 3],
+        retell: [null, (c) => c.sentences(retellKey) >= 6, null],
+        say: [null, soft((c) => c.has('rec')), said(), (c) => c.words(attempt) >= 30],
+        compare: [(c) => c.words('orig:' + t.id) >= 20, (c) => c.has('compare'), soft((c) => c.has('ai')), (c) => c.lines('diff:' + t.id) >= 3],
+        'shadow.listen': [soft((c) => c.has('opened')), (c) => c.enough(0.7), null],
+        'shadowScript.listen': [soft((c) => c.has('opened')), (c) => c.has('playall') && c.enough(0.6)],
+        'shadowRepeat.listen': [null, (c) => c.has('playall') && c.enough(0.6)],
+        'shadow.echo': [null, (c) => c.enough(0.7), null],
+        echo: [(c) => c.cnt('play') >= 1, (c) => c.cnt('play') >= 6, null],
+        'shadow.overlap': [null, null, (c) => c.enough(0.7)],
+        overlap: [(c) => c.has('playall'), (c) => c.enough(0.7), null],
+        shadow: [null, (c) => c.has('rec'), null, (c) => c.lines('shadow:' + t.id) >= 1],
+        watch: [soft((c) => c.has('opened')), null, (c) => c.enough(0.7)],
+        catch: [(c) => c.cnt('reps') >= 1 || c.bank(/video/) >= 1, (c) => c.cnt('reps') >= 3, (c) => c.bank(/video/) >= 1, (c) => c.bank(/video/) >= 2],
+        'murphy.unit': [soft(() => st() !== 'book first'), soft(() => /exam/.test(st()) || !!h.grammar.closed(t.date)), soft(() => !!h.grammar.closed(t.date))],
+        'murphy.own': [null, null, (c) => c.sentences('own:' + t.date) >= 3, soft((c) => c.has('rec'))],
+        'prep.memory': [null, (c) => c.has('rec') || c.enough(0.7), null],
+        'prep.story': [(c) => P.STORY.parts.every((p) => c.words('story:' + t.date + ':' + p.id) >= 2), (c) => c.has('rehearse')],
+        'prep.questions': [null, (c) => c.checks('q:' + t.date) >= 5],
+        'prep.phrases': [null, (c) => c.cnt('kept') + c.bank(/./) >= 3],
+        'talk.before': [(c) => c.checks('before:' + t.date) >= 1, soft((c) => c.checks('before:' + t.date) >= 2), (c) => c.cnt('play') >= 2],
+        'talk.call': [null, (c) => c.enough(0.8), null],
+        'talk.after': [() => $$('[data-used]:checked', app).length >= 1, soft(() => tk().errors.length >= 1)],
+        'debrief.transcript': [() => (tk().transcript || '').trim().split(/\s+/).length >= 30, (c) => c.has('analyzed'), null],
+        'debrief.stumbles': [() => tk().stumbles.filter((x) => x && x.trim()).length >= 3, null],
+        'debrief.list': [() => tk().errors.length >= 3, null],
+        'errors.deck': [null, null, () => drilled() >= 5 || !$('.sp-drill-host [data-say], .sp-drill-host input, .sp-drill-host textarea', app), null],
+        'errors.bank': [(c) => c.cnt('play') >= 3, null, null],
+        'monologue.topic': [null, (c) => c.has('playall') || c.cnt('play') >= 3],
+        'midTalk.setup': [null, null, (c) => c.cnt('play') >= 2],
+        'midTalk.call': [null, (c) => c.enough(0.8), null],
+        'midTalk.after': [() => tk().errors.length >= 1, null],
+        'repeatWeek.memory': [null, (c) => c.has('rec') || c.enough(0.7), soft((c) => c.has('rec'))],
+        'repeatWeek.check': [null, (c) => pw ? c.lines('weak:w' + pw.n) >= 1 : c.enough(0.7)],
+        'repeatWeek.video': [(c) => c.has('playall') || c.has('opened'), soft((c) => c.enough(0.7)), null],
+        'repeatAll.texts': [0, 1, 2].map((i) => (c) => P.WEEKS.filter((x) => x.final === t.date).every((x) => checked('final:' + t.date + ':' + x.n, i))).concat([null]),
+        'final.record': [null, (c) => c.has('rec'), null],
+        'final.compare': [null, (c) => c.checks('compare') >= 1, (c) => c.lines('final:reflection') >= 1]
+      };
+    }
+
     // ---------- workout page for one task ----------
     // One task = a short walk through its steps: only the current step is on screen, each with its own clock.
     const stepView = {};
@@ -672,6 +727,63 @@
         ['5 phrases for this step', 'Give me 5 short natural spoken phrases I can use right now in this step.', true]
       ].concat(W && W.askPresets ? W.askPresets(t, x) : []);
       const seqKey = (x) => 'seq:' + t.id + ':' + x.id;
+      // What you did on this page, remembered per task: recordings, audio played, phrases kept, minutes per step.
+      const SIGS = ['rec', 'playall', 'compare', 'analyzed', 'rehearse', 'opened', 'ai'], sigKey = 'sig:' + t.id;
+      const has = (n) => checked(sigKey, SIGS.indexOf(n));
+      const mark = (n) => { if (!has(n)) set((s) => S.toggleCheck(s, sigKey, SIGS.indexOf(n))); };
+      const cnt = (n) => (state.checks['cnt:' + t.id + ':' + n] || []).length;
+      const bump = (n) => { const c0 = cnt(n); if (c0 < 49) set((s) => S.toggleCheck(s, 'cnt:' + t.id + ':' + n, c0)); };
+      const mins = (id) => (state.checks['time:' + t.id + ':' + id] || []).length;
+      const text = (key) => { const ta = $$('[data-note]', app).find((el) => el.dataset.note === key); return ta ? ta.value : note(key); };
+      const wordsOf = (v) => v.trim().split(/\s+/).filter(Boolean).length;
+      const dayStart = Study.date(today()).getTime();
+      let curStep = null;
+      const c = {
+        has, cnt, words: (k) => wordsOf(text(k)), lines: (k) => text(k).split('\n').filter((l) => l.trim()).length,
+        sentences: (k) => text(k).split(/[.!?\n]+/).filter((x) => wordsOf(x) >= 2).length,
+        checks: (k) => (state.checks[k] || []).length,
+        bank: (re) => phrases().filter((p) => (p.created || 0) >= dayStart && re.test(p.src || '')).length,
+        enough: (share) => curStep ? mins(curStep.id) >= Math.max(1, Math.ceil(curStep.min * share)) : false
+      };
+      const table = autoTable(t, w, c);
+      const testsOf = (x) => (x.seq && (table[t.type + '.' + x.id] || table[x.id])) || null;
+      const blocking = (x) => (testsOf(x) || []).some((q) => typeof q === 'function');
+      const onClick = (e) => {
+        const b = e.target.closest('button, a'); if (!b) return;
+        if (b.matches('[data-say], [data-say-slow]')) { bump('play'); if (/Play all/.test(b.textContent)) mark('playall'); }
+        if (b.matches('.sp-link')) mark('opened');
+        if (b.matches('.sp-analyze')) mark('analyzed');
+        if (b.matches('.sp-rehearse-go')) mark('rehearse');
+        if (b.matches('[data-pack-add]')) bump('kept');
+        if (b.matches('.sp-rep')) bump('reps');
+        kick();
+      };
+      let kickT = null;
+      const kick = () => { clearTimeout(kickT); kickT = setTimeout(evaluate, 80); };
+      app.addEventListener('click', onClick, true); app.addEventListener('input', kick, true); app.addEventListener('change', kick, true);
+      const poll = setInterval(evaluate, 1000);
+      cleanups.push(() => { app.removeEventListener('click', onClick, true); app.removeEventListener('input', kick, true); app.removeEventListener('change', kick, true); clearInterval(poll); clearTimeout(kickT); });
+      let closeCur = null;
+      // Tick every item whose test passes; when the blocking ones all pass, the step closes itself.
+      function evaluate() {
+        if ($('.sp-rec-out audio', app)) mark('rec');
+        if ($('.sp-compare-out .sp-diff', app)) mark('compare');
+        if ($('.sp-ai-host .ai-result, .sp-ai-host .ai-review, .sp-ai-host article', app)) mark('ai');
+        const x = curStep; if (!x || !x.seq) return;
+        const tests = testsOf(x); if (!tests) return;
+        const now = $('.sp-step-now', app); if (!now) return;
+        let all = true;
+        tests.forEach((q, j) => {
+          if (!q) return;
+          const fn = typeof q === 'function' ? q : q.f;
+          let pass = false; try { pass = !!fn(c); } catch (e) { pass = false; }
+          if (pass && !checked(seqKey(x), j)) set((s) => S.toggleCheck(s, seqKey(x), j));
+          const on = checked(seqKey(x), j);
+          const b = $(`[data-seq="${j}"]`, now); if (b) b.setAttribute('aria-pressed', String(on));
+          if (typeof q === 'function' && !on) all = false;
+        });
+        if (all && blocking(x) && closeCur) { const fnc = closeCur; closeCur = null; fnc(); }
+      }
       const firstOpenAfter = (i) => f.findIndex((y, j) => j > i && !S.stepDone(state, t, y.id, ctx));
       function show(view) {
         stopTimer(); stopTimer = () => {};
@@ -684,31 +796,45 @@
         const ex = $('.sp-step-extra', app);
         if (!ex.hidden) { ex.open = i < 0; $('summary', ex).textContent = i < 0 ? 'Got 5 more minutes? Optional extras' : 'Optional extras · not part of the plan’s time'; }
         const now = $('.sp-step-now', app);
-        if (i < 0) { now.className = 'sp-step-now is-finished'; now.innerHTML = finishedHtml(ts); wireFinished(now); return; }
+        if (i < 0) { curStep = null; closeCur = null; now.className = 'sp-step-now is-finished'; now.innerHTML = finishedHtml(ts); wireFinished(now); return; }
         const x = f[i], done = ts.done[i], auto = x.timer === false, left = f.reduce((n, y, j) => n + (ts.done[j] ? 0 : y.min), 0);
         now.className = 'sp-step-now' + (done ? ' is-done' : '');
         const okLabel = done ? `${icon('check')} Done — ${i + 1 < f.length ? 'next step' : 'finish'}` : i + 1 < f.length ? `Done → next step (${f[i + 1].min} min)` : 'Done → finish the task';
-        now.innerHTML = `<div class="sp-step-text"><span class="eyebrow">Step ${i + 1} of ${f.length} · ${x.min} min${x.aloud ? ' · aloud' : ''}${x.core ? ' · key step: keeps your streak' : ''}</span><h2>${esc(x.title)}</h2>${x.seq ? `<p class="sp-seq-lead">In this order</p><ol class="sp-seq">${x.seq.map((q, j) => `<li><button type="button" data-seq="${j}" aria-pressed="${checked(seqKey(x), j)}"><i>${j + 1}</i><span>${esc(q)}</span></button></li>`).join('')}</ol>` : `<p>${esc(x.do)}</p>`}${x.tip || x.avoid ? `<ul class="sp-coach-tips">${x.tip ? `<li class="is-do"><b>Do</b>${esc(x.tip)}</li>` : ''}${x.avoid ? `<li class="is-avoid"><b>Avoid</b>${esc(x.avoid)}</li>` : ''}</ul>` : ''}
-          <div class="actions">${auto ? `<span class="sp-auto${done ? '' : ' muted'}">${done ? icon('check') + ' Done' : 'Ticks itself ' + (x.id === 'unit' ? 'when the unit closes' : 'after round 3')}</span>${done && i + 1 < f.length ? `<button class="btn primary sp-step-ok" type="button">Next step (${f[i + 1].min} min)</button>` : ''}` : `<button class="btn primary sp-step-ok" type="button">${okLabel}</button>`}
+        now.innerHTML = `<div class="sp-step-text"><span class="eyebrow">Step ${i + 1} of ${f.length} · ${x.min} min${x.aloud ? ' · aloud' : ''}${x.core ? ' · key step: keeps your streak' : ''}</span><h2>${esc(x.title)}</h2>${x.seq ? `<p class="sp-seq-lead">In this order</p><ol class="sp-seq">${x.seq.map((q, j) => `<li><button type="button" data-seq="${j}" aria-pressed="${checked(seqKey(x), j)}"${(testsOf(x) || [])[j] ? ' class="is-auto"' : ''}><i>${j + 1}</i><span>${esc(q)}</span>${(testsOf(x) || [])[j] ? '<small>auto</small>' : ''}</button></li>`).join('')}</ol>${blocking(x) && !done ? '<p class="sp-seq-auto">The items marked auto tick themselves from what you do here. When they’re all ticked, the step closes and the next one opens.</p>' : ''}` : `<p>${esc(x.do)}</p>`}${x.tip || x.avoid ? `<ul class="sp-coach-tips">${x.tip ? `<li class="is-do"><b>Do</b>${esc(x.tip)}</li>` : ''}${x.avoid ? `<li class="is-avoid"><b>Avoid</b>${esc(x.avoid)}</li>` : ''}</ul>` : ''}
+          <div class="actions">${auto ? `<span class="sp-auto${done ? '' : ' muted'}">${done ? icon('check') + ' Done' : 'Ticks itself ' + (x.id === 'unit' ? 'when the unit closes' : 'after round 3')}</span>${done && i + 1 < f.length ? `<button class="btn primary sp-step-ok" type="button">Next step (${f[i + 1].min} min)</button>` : ''}` : blocking(x) && !done ? `<span class="sp-auto muted">Closes itself when the auto items are ticked</span><button class="btn ghost small sp-step-ok" type="button">Mark done anyway</button>` : `<button class="btn primary sp-step-ok" type="button">${okLabel}</button>`}
           ${done && !auto ? '<button class="btn ghost small sp-step-undo" type="button">Not done yet</button>' : ''}${left ? `<button class="btn ghost sp-step-later" type="button">Stop here · ${left} min left for later</button>` : ''}</div>
-          <p class="sp-over-note" hidden>${icon('check')} The step’s ${x.min} min are up. Tap Done and move on — AI answers stay saved on this page, read them tonight.</p></div>
+          <p class="sp-over-note" hidden>${icon('check')} The step’s ${x.min} min are up. Finish the open items and move on — AI answers stay saved on this page, read them tonight.</p></div>
           ${auto ? '' : '<div class="sp-step-timer"></div>'}
           ${h.aiAsk ? `<details class="sp-ask-wrap"><summary>Stuck? Ask the AI coach</summary><div class="sp-ask-host"></div></details>` : ''}`;
-        $$('[data-seq]', now).forEach((b) => { b.onclick = () => { set((s) => S.toggleCheck(s, seqKey(x), +b.dataset.seq)); b.setAttribute('aria-pressed', String(checked(seqKey(x), +b.dataset.seq))); }; });
+        curStep = x;
+        $$('[data-seq]', now).forEach((b) => { if (b.classList.contains('is-auto')) { b.onclick = null; b.tabIndex = -1; return; } b.onclick = () => { set((s) => S.toggleCheck(s, seqKey(x), +b.dataset.seq)); b.setAttribute('aria-pressed', String(checked(seqKey(x), +b.dataset.seq))); }; });
         const overtime = () => { now.classList.add('is-over'); const n2 = $('.sp-over-note', now); if (n2) n2.hidden = false; };
-        if (!auto) stopTimer = timer($('.sp-step-timer', now), x.min, x.id === 'call' ? (t.type === 'talk' ? P.TALK_PHASES : P.MID_PHASES) : null, 'Time’s up — tap Done when you’re ready', overtime);
+        if (!auto) stopTimer = timer($('.sp-step-timer', now), x.min, x.id === 'call' ? (t.type === 'talk' ? P.TALK_PHASES : P.MID_PHASES) : null, 'Time’s up — tap Done when you’re ready', overtime,
+          { from: mins(x.id) * 60, autoStart: !done, onMinute: (m) => { const k0 = 'time:' + t.id + ':' + x.id; if (m > mins(x.id) && m < 50) set((s) => S.toggleCheck(s, k0, m - 1)); kick(); } });
         if (h.aiAsk) h.aiAsk({ listen: h.SR ? h.listen : null, container: $('.sp-ask-host', now), key: t.id, context: () => askCtx(x, i), presets: askPresets(x), onBusy: (on) => curHold(on), onKeep: (en, ru) => { h.phrases.add({ en, ru, src: 'AI coach' }); toast('Added to the phrase bank'); } });
         const ok = $('.sp-step-ok', now);
-        if (ok) ok.onclick = () => {
+        const close = (byItself) => {
           const before = S.dayProgress(state, day, ctx);
           if (!done && !auto) set((s) => S.setStep(s, t.id, x.id, true));
           const after = S.dayProgress(state, day, ctx), n = S.taskState(state, t, ctx).next, later = firstOpenAfter(i);
           if (!before.complete && after.complete) { confetti(); toast('Whole day done. That’s the habit growing.'); }
           else if (!before.kept && after.kept) toast('Minimum done — today counts for your streak ✓');
-          else if (!done && n >= 0) toast(`Step ${i + 1} done · the next one is ${f[later >= 0 ? later : n].min} min`);
+          else if (!done && n >= 0) toast(`${byItself ? '✓ Step closed by itself' : `Step ${i + 1} done`} · the next one is ${f[later >= 0 ? later : n].min} min`);
+          else if (byItself) toast('✓ Step closed by itself');
           show(n < 0 ? 'done' : later >= 0 ? later : n);
           window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
         };
+        if (ok) ok.onclick = () => close(false);
+        // Close by itself — but not while you're typing: wait until you leave the field.
+        closeCur = done || auto || !blocking(x) ? null : () => {
+          const typing = () => document.activeElement && /^(TEXTAREA|INPUT)$/.test(document.activeElement.tagName) && document.activeElement.type !== 'checkbox';
+          if (!typing()) return setTimeout(() => { if (curStep === x) close(true); }, 900);
+          now.classList.add('is-ready');
+          const go2 = () => { document.removeEventListener('focusout', go2, true); setTimeout(() => { if (curStep === x && !typing()) close(true); else if (curStep === x) document.addEventListener('focusout', go2, true); }, 300); };
+          document.addEventListener('focusout', go2, true);
+          cleanups.push(() => document.removeEventListener('focusout', go2, true));
+        };
+        evaluate();
         const undo = $('.sp-step-undo', now);
         if (undo) undo.onclick = () => { if (state.done[t.id]) set((s) => S.reopen(s, t.id)); set((s) => S.setStep(s, t.id, x.id, false)); show(i); };
         const later = $('.sp-step-later', now);
