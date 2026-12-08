@@ -32,6 +32,42 @@ const TYPES={
   "how": "A short real conversation mid-week: 5 minutes of small talk, 20 minutes on one topic, 5 minutes asking your partner to correct 2–3 of your mistakes. The topic is one you’ve already covered in your 4-3-2 monologues.",
   "gain": "spontaneous speech twice a week, not once"
  },
+ "sGrammar": {
+  "kind": "grammar",
+  "name": "Murphy session",
+  "how": "Warm-up: say last days’ phrases in English. Then today’s Murphy unit. Then 4–5 sentences with the unit’s grammar about the week’s topic — checked automatically.",
+  "gain": "grammar you can actually say, on the week’s topic"
+ },
+ "sLearn": {
+  "kind": "shadow",
+  "name": "Learn the week’s phrases",
+  "how": "Warm-up, then the week’s model dialogue: listen, repeat line by line, learn the 10–12 phrases of the week. Ends with a check: Russian → English, aloud.",
+  "gain": "ready phrases for the week’s topic"
+ },
+ "sRetell": {
+  "kind": "translate",
+  "name": "Retell the week’s topic",
+  "how": "Warm-up, listen to the model once more, then retell it in English from a Russian plan. The app counts which of the week’s phrases you used; the missed ones are drilled at the end.",
+  "gain": "putting the week’s phrases into your own speech"
+ },
+ "sRehearse": {
+  "kind": "talk",
+  "name": "Speak for 3 minutes",
+  "how": "Warm-up, then answer the week’s questions aloud for about 3 minutes, no preparation — a rehearsal for Sunday. Checked: words, pace, phrases of the week, typical mistakes.",
+  "gain": "talking freely on the topic before the real conversation"
+ },
+ "sTalk": {
+  "kind": "talk",
+  "name": "Conversation and review",
+  "how": "An hour with a real person on the week’s topic, then 10 minutes: paste your lines, the check finds your mistakes, and they become next week’s warm-up.",
+  "gain": "real conversation, and mistakes that turn into practice"
+ },
+ "sReview": {
+  "kind": "repeat",
+  "name": "Review: phrases and a past topic",
+  "how": "A longer warm-up over all the phrases you haven’t nailed yet, then retell one past topic and drill what you missed.",
+  "gain": "keeping what you learned"
+ },
  "murphy": {
   "kind": "grammar",
   "name": "Murphy",
@@ -117,7 +153,7 @@ const KINDS={
  talk:{label:'Conversation and recording',short:'Conversation'},
  watch:{label:'Simple video',short:'Watch'}
 };
-const SHORT={translate:'Translation',translateScript:'Video translation',shadow:'Shadowing',shadowScript:'Shadowing',shadowRepeat:'Shadowing',watch:'Watch',monologue:'Monologue 4-3-2',midTalk:'Conversation 30′',murphy:'Murphy',prep:'Text ×3',talk:'Conversation',debrief:'Review',errors:'Mistakes',repeatWeek:'Review',repeatAll:'Review',final:'Final rec.',january:'Next 8 weeks'};
+const SHORT={translate:'Translation',translateScript:'Video translation',shadow:'Shadowing',shadowScript:'Shadowing',shadowRepeat:'Shadowing',watch:'Watch',monologue:'Monologue 4-3-2',midTalk:'Conversation 30′',murphy:'Murphy',prep:'Text ×3',talk:'Conversation',debrief:'Review',errors:'Mistakes',repeatWeek:'Review',repeatAll:'Review',final:'Final rec.',january:'Next 8 weeks',sGrammar:'Murphy',sLearn:'Learn',sRetell:'Retell',sRehearse:'Speak 3′',sTalk:'Conversation',sReview:'Review'};
 const WEEKS=[
  {n:1,from:'2026-11-23',to:'2026-11-29',title:'Learning English Forum. Your answer!',url:'https://test-english.com/reading/b1/learning-english-forum-your-answer-reading-test/',lvl:'B1',tue:'2026-11-24',thu:'2026-11-26',video:{title:'Stories of school and education',url:'https://test-english.com/listening/b1/stories-of-school-and-education-b1-english-listening-test/'},sat:'2026-11-28',fri:'2026-12-04',final:'2026-12-28'},
  {n:2,from:'2026-11-30',to:'2026-12-06',title:'A town that lives in one building',url:'https://test-english.com/reading/b1/a-town-that-lives-in-one-building-b1-english-reading/',lvl:'B1',tue:'2026-12-01',thu:'2026-12-03',video:{title:'How do you travel to work?',url:'https://test-english.com/listening/b1/how-do-you-travel-to-work-b1-english-listening-test/'},sat:'2026-12-05',fri:'2026-12-11',final:'2026-12-28'},
@@ -351,7 +387,31 @@ const shadowFlow=(listen,video)=>[
  st('echo',4,'Echo',video?'Model text, line by line: press Listen, then repeat the line straight away, copying the melody. Use the slow button for long lines.':'Pause after every phrase and repeat it, copying the melody — exaggerate if you like.',{aloud:true,tip:'Copy the stress: the loud words matter more than the small ones.',avoid:'Whispering. Full voice, or the muscles don’t learn.'}),
  st('overlap',4,'Overlap with the text',video?'Press Play all and speak at the same time as the voice, reading the model text.':'Subtitles or transcript on. Speak at the same time as the speaker, at full voice.',{core:true,aloud:true,tip:'If you fall behind, skip a few words and jump back in.',avoid:'Stopping when you lose the thread — rhythm first, words second.'}),
  st('shadow',4,'Shadow and record',video?'Hide the text (close your eyes or look away), press Play all and speak half a word behind. Record one pass at the end.':'No text, half a word behind the speaker. Record this pass and write where the rhythm broke.',{aloud:true,tip:'Listen to your recording once: where did you swallow a stressed word?',avoid:'Re-recording ten times — one honest pass is enough.'})];
+const warm=(m)=>st('warm',m,'Warm-up: say it in English','Russian on the screen — you say the English aloud. Phrases from the last days and your own mistakes. Each one is checked.',{aloud:true,tip:'Say the whole phrase, not one word.',avoid:'Typing before trying to say it.'});
 const FLOWS={
+ sGrammar:[warm(5),
+  st('unit',30,'Murphy unit','The unit in Murphy, then its exercises and exam in Grammar in Use. This step ticks itself when the unit closes.',{core:true,timer:false,tip:'Say every exercise answer aloud as a full sentence.',avoid:'Doing the exercises silently.'}),
+  st('own',5,'Use it on the week’s topic','Say 4–5 sentences with the unit’s grammar about the week’s topic. Press Start speaking — the text writes itself — then Check.',{aloud:true,tip:'Throw in one or two phrases of the week.',avoid:'Sentences about “Tom and Mary”. About you.'})],
+ sLearn:[warm(5),
+  st('listen',5,'Listen to the model dialogue','Press Play all and read along once. Don’t repeat yet.',{tip:'Notice where the phrases of the week appear.',avoid:'Stopping on single words.'}),
+  st('echo',10,'Repeat line by line','Tap each line, repeat it straight away at full voice. Slow button for long lines.',{aloud:true,tip:'Copy the melody, not just the words.',avoid:'Whispering.'}),
+  st('learn',10,'Learn and check the week’s phrases','Read the phrases, listen to each, keep the ones you like. Then the check: Russian → English aloud. Missed ones come back tomorrow.',{core:true,aloud:true,tip:'Say each phrase in a sentence about yourself before the check.',avoid:'Peeking at the list during the check.'})],
+ sRetell:[warm(5),
+  st('listen',5,'Listen to the model once more','Play all, read along. Then hide it.',{tip:'Pay attention to the phrases you missed in the warm-up.',avoid:'Reading it again and again — once is enough.'}),
+  st('retell',15,'Retell it in English','Look only at the Russian plan. Press Start speaking and retell the topic. Then Check: goal — 5 phrases of the week.',{core:true,aloud:true,tip:'Didn’t reach 5? Look at the missed phrases and do a second take.',avoid:'Reading the model text while you speak.'}),
+  st('fix',5,'Drill what you missed','The phrases you didn’t use: Russian → English aloud.',{aloud:true,tip:'Say each one in a sentence about yourself.',avoid:'Skipping — this is exactly what you lacked.'})],
+ sRehearse:[warm(5),
+  st('speak',12,'Speak for 3 minutes','Answer the week’s questions aloud, no preparation. Press Start speaking, talk for about 3 minutes, then Check. Goal: 150+ words and 5 phrases of the week.',{core:true,aloud:true,tip:'Second take: aim for more phrases and fewer pauses.',avoid:'Writing a script first.'}),
+  st('fix',5,'Drill what you missed','Phrases of the week you didn’t use: Russian → English aloud.',{aloud:true,tip:'Use them tomorrow in the conversation.',avoid:'Skipping it.'})],
+ sTalk:[
+  st('before',5,'Get ready','Recording on, cheat sheet open. Say the Start and React phrases aloud.',{tip:'Say your first two sentences aloud before the call.',avoid:'Starting the call cold.'}),
+  st('call',50,'The conversation','Talk on the week’s topic. Don’t stop at mistakes. Glance at the cheat sheet when stuck.',{core:true,aloud:true,tip:'Ask follow-up questions: How come? What was that like?',avoid:'Silence while you search for a word — use a time-buying phrase.'}),
+  st('after',5,'Right after','Tick the bank phrases you actually used.',{tip:'Write one thing you couldn’t say.',avoid:'Leaving it for later.'}),
+  st('transcript',7,'Paste your lines and check','Your own lines from the transcript. Press Check locally.',{tip:'Look for repeated mistakes.',avoid:'Fixing every word.'}),
+  st('list',5,'Mistakes into next week’s warm-up','3–5 repeated mistakes with the correct version and the Russian meaning.',{tip:'The Russian meaning is what the warm-up will show you.',avoid:'More than 5.'})],
+ sReview:[warm(10),
+  st('speak',10,'Retell a past topic','Answer the questions of a past week aloud. Start speaking, then Check: which of its phrases you still use.',{core:true,aloud:true,tip:'Second take if you used fewer than 5.',avoid:'Reading the old model text first.'}),
+  st('fix',5,'Drill what you missed','The phrases you didn’t use: Russian → English aloud.',{aloud:true,tip:'Say each one in a sentence about yourself.',avoid:'Skipping it.'})],
  translate:translateFlow(7,8,10,5),
  translateScript:translateFlow(5,7,8,5,true),
  shadow:shadowFlow('Play a 3–4 minute chunk without speaking. Notice where the speaker speeds up and where they pause.'),
@@ -389,6 +449,19 @@ const FLOWS={
 // The exact order of actions inside each step: what to press first, second, third.
 // Key: "flow.step", or just "step" for steps shared by several flows.
 const SEQ={
+ warm:['Read the Russian.','Press 🎤 and say it in English (or type it).','Press Check — ✓ or the right version with audio.','Go through every card.'],
+ 'sGrammar.unit':['Press “First — mark the book” and do the unit in Murphy’s book.','Back here: do the exercises from the top of the list, answering aloud.','Take the Final exam (80% to pass).'],
+ 'sGrammar.own':['Press Start speaking.','Say 4–5 sentences with the unit’s grammar about the week’s topic.','Press Check my speech.'],
+ 'sLearn.listen':['Press Play all.','Read along once without speaking.'],
+ 'sLearn.echo':['Tap the first line and repeat it straight away.','Go line by line to the end.','Long line? Use the slow button.'],
+ 'sLearn.learn':['Read the phrases and listen to each.','Say each one in a sentence about yourself.','Do the check below: Russian → English, every card.'],
+ 'sRetell.listen':['Press Play all and read along once.','Hide the model text.'],
+ 'sRetell.retell':['Look only at the Russian plan.','Press Start speaking and retell it.','Press Check my speech.','Fewer than 5 phrases? Do a second take.'],
+ fix:['Read the Russian of each missed phrase.','Say it in English and press Check.','Go through every card.'],
+ 'sRehearse.speak':['Read the questions.','Press Start speaking and talk for about 3 minutes.','Press Check my speech.','Fewer than 5 phrases? Do a second take.'],
+ 'sReview.speak':['Read the questions of the past topic.','Press Start speaking and answer them.','Press Check my speech.'],
+ 'sTalk.transcript':['Paste only your own lines.','Press Check locally.'],
+ 'sTalk.list':['Add 3–5 repeated mistakes: correct version + Russian meaning.','They show up in next week’s warm-up.'],
  'translate.read':['Open the text of the week (the link in the Material card).','Read it once to the end without stopping.','Write 5–7 unknown words into the box — together with the words around them.'],
  'translateScript.read':['Open the video (the link at the top) and watch it once for the gist.','Scroll to the model text and press Listen on each line, reading along.','Tap + on 3 phrases you want to keep.'],
  retell:['Close the original.','Write 6–8 short Russian sentences in “My retelling”.','Check: who, what happened, why it matters — that’s enough.'],
@@ -433,8 +506,22 @@ const SEQ={
  'final.compare':['Play the 29 November recording, then today’s.','Tick what got better.','Write where you still stumble.'],
  'january.pick':['Read the plan for January and February.','Open the first text (4 January).','Put the 10 January conversation in your calendar.']
 };
+['before','call','after'].forEach((k)=>{SEQ['sTalk.'+k]=SEQ['talk.'+k];});
 for(const [name,steps] of Object.entries(FLOWS))steps.forEach(s=>{const q=SEQ[name+'.'+s.id]||SEQ[s.id];if(q)s.seq=q;});
+// From 8 December: one session a day, every part built around the week's topic pack.
+const NEW_FROM='2026-12-08',FINALS=['2026-12-31','2027-02-28'];
+const SESSION=['sTalk','sGrammar','sLearn','sGrammar','sRetell','sGrammar','sRehearse'],RESULTS_SESSION=['sRehearse','sGrammar','sReview','sGrammar','sReview','sGrammar','sRehearse'];
+const SESSION_MIN={sGrammar:40,sLearn:30,sRetell:30,sRehearse:22,sTalk:72,sReview:25,final:20};
+DAYS.forEach((d)=>{
+ if(d.date<NEW_FROM)return;
+ const wd=new Date(d.date+'T12:00:00').getDay(),w=WEEKS.find((x)=>d.date>=x.from&&d.date<=x.to),res=!w||!w.url;
+ const type=FINALS.includes(d.date)?'final':(res?RESULTS_SESSION:SESSION)[wd];
+ const task={id:'w'+(w?w.n:0)+'-'+d.date.slice(5).replace('-','')+'-s',type,min:SESSION_MIN[type]};
+ if(type==='sLearn'&&w&&w.video)task.links=[[w.video.url,w.video.title,'optional: the original video']];
+ if(type==='sRetell'&&w&&w.url)task.links=[[w.url,w.title,'optional: the week’s reading text']];
+ d.tasks=[task];
+});
 const PARTNERS=[['Tandem','https://www.tandem.net/'],['HelloTalk','https://www.hellotalk.com/'],['italki','https://www.italki.com/']];
-const api={FLOWS,START,END,KINDS,SHORT,TYPES,MONO_TOPICS,MID_PHASES,DAYS,WEEKS,TALKS,PHRASES,METHODS,SHADOW_LINES,STRESS_WORDS,STRESS_PAIRS,TRANSLATE,COMMON_ERRORS,ERROR_CATS,FILLERS,STORY,QUESTIONS,SURVIVAL,TALK_PHASES,WATCH_TIPS,RESULTS,PHASES,PARTNERS};
+const api={FLOWS,START,END,KINDS,SHORT,TYPES,MONO_TOPICS,MID_PHASES,DAYS,WEEKS,TALKS,PHRASES,METHODS,SHADOW_LINES,STRESS_WORDS,STRESS_PAIRS,TRANSLATE,COMMON_ERRORS,ERROR_CATS,FILLERS,STORY,QUESTIONS,SURVIVAL,TALK_PHASES,WATCH_TIPS,RESULTS,PHASES,PARTNERS,NEW_FROM};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.EGIUSpeakData=api;
 })(typeof window==='undefined'?globalThis:window);

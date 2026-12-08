@@ -87,7 +87,7 @@
   // ---------- steps inside a task ----------
   // A step is done when ticked, or automatically: Murphy's unit step when the grammar course closed it, the monologue rounds after round three.
   function autoStep(s, t, id, ctx) {
-    if (id === 'unit' && t.type === 'murphy') return !!(ctx.grammarClosed && ctx.grammarClosed(t.date));
+    if (id === 'unit' && (t.type === 'murphy' || t.type === 'sGrammar')) return !!(ctx.grammarClosed && ctx.grammarClosed(t.date));
     if (id === 'rounds' && t.type === 'monologue') return mono(s, t.date).rounds.filter((r) => r && r.sec).length === S_ROUNDS;
     return false;
   }
@@ -111,7 +111,7 @@
   }
 
   // ctx.grammarPostponed(day): a Murphy lesson moved to the next lesson day leaves this day's tally.
-  const isMoved = (s, t, ctx = {}) => !!(t && t.type === 'murphy' && !isDone(s, t, ctx) && ctx.grammarPostponed && ctx.grammarPostponed(t.date));
+  const isMoved = (s, t, ctx = {}) => !!(t && (t.type === 'murphy' || t.type === 'sGrammar') && !isDone(s, t, ctx) && ctx.grammarPostponed && ctx.grammarPostponed(t.date));
   const counted = (s, tasks, ctx) => tasks.filter((t) => !isMoved(s, t, ctx));
   const setDone = (s, id, value) => {
     if (!TASKS.has(id)) return s;

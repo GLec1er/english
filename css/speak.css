@@ -733,3 +733,36 @@ details > summary { cursor: pointer; }
 .sp-seq button.is-auto[aria-pressed="true"] small { color: var(--good); border-color: var(--good); }
 .sp-seq-auto { margin: -6px 0 14px; font-size: 13px; color: var(--muted); max-width: 64ch; }
 .sp-step-now.is-ready .sp-seq-auto::after { content: ' All set — the next step opens when you leave the text box.'; color: var(--good); }
+
+/* The week loop: recall cards, speak-and-check, the topic. */
+.sp-recall-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; counter-reset: rc; }
+.sp-rc { border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; background: var(--paper, #fff); counter-increment: rc; }
+.sp-rc-ru { margin: 0 0 8px; font-size: 17px; }
+.sp-rc-ru::before { content: counter(rc) '. '; color: var(--muted); font-size: 13px; }
+.sp-rc-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.sp-rc-row input { flex: 1 1 220px; min-width: 0; font: inherit; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: inherit; }
+.sp-rc-mic.on { background: var(--accent); color: var(--card); }
+.sp-rc-out { margin-top: 8px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+.sp-rc-out:empty { display: none; }
+.sp-rc-out small { flex-basis: 100%; color: var(--muted); }
+.sp-rc.is-ok { border-color: var(--good); background: var(--good-soft); }
+.sp-rc.is-no { border-color: var(--accent); background: var(--accent-soft); }
+.sp-rc-score { margin: 4px 0 0; font-size: 14px; }
+.sp-rc-score:empty { display: none; }
+.sp-speak textarea { font-size: 16px; }
+.sp-sc-go.on { background: var(--bad, #a33); border-color: var(--bad, #a33); }
+.sp-sc-out:empty { display: none; }
+.sp-sc-out { margin-top: 12px; }
+.sp-goal { padding: 8px 12px; border-radius: 6px; font-size: 14px; margin: 10px 0; }
+.sp-goal.is-ok { background: var(--good-soft); color: var(--good); }
+.sp-goal.is-no { background: var(--accent-soft); }
+.sp-sc-phr { list-style: none; padding: 0; margin: 8px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 4px 14px; font-size: 14px; }
+.sp-sc-phr li { display: grid; grid-template-columns: 18px 1fr; column-gap: 6px; color: var(--muted); }
+.sp-sc-phr li.is-used { color: inherit; }
+.sp-sc-phr li i { font-style: normal; grid-row: span 2; }
+.sp-sc-phr li.is-used i { color: var(--good); }
+.sp-sc-phr small { grid-column: 2; font-size: 12px; color: var(--muted); }
+.sp-topic { margin: 0 0 8px; display: grid; gap: 2px; }
+.sp-topic b { font-size: 20px; }
+.sp-ru-plan { margin: 8px 0 12px; padding-left: 20px; display: grid; gap: 4px; font-size: 16px; }
+.sp-pack-list li.is-mastered b { color: var(--good); }

@@ -72,7 +72,7 @@
         const id = tg.dataset.taskToggle, t = S.task(id);
         const wasComplete = S.dayProgress(state, t.date, ctx).complete;
         const on = !S.isDone(state, t, ctx);
-        if (!on && t.type === 'murphy' && ctx.grammarClosed(t.date)) { toast('Murphy is counted from the closed unit in Grammar in Use'); return; }
+        if (!on && (t.type === 'murphy' || t.type === 'sGrammar') && ctx.grammarClosed(t.date)) { toast('Murphy is counted from the closed unit in Grammar in Use'); return; }
         set((s) => S.setDone(s, id, on));
         if (!wasComplete && S.dayProgress(state, t.date, ctx).complete) { confetti(); toast('Plan day closed. Great work!'); }
         else if (on) toast('«' + t.name + '» — done');
@@ -443,14 +443,14 @@
         <header class="sp-hero"><div class="sp-hero-text"><span class="eyebrow">${esc(long(day))}${w ? ' · ' + weekLabelOf(day) : ''}</span>
           <h1>${dp.total ? (dp.complete ? 'All <em>done today.</em>' : dp.kept ? 'Minimum done — <em>habit kept.</em>' : dp.started ? `Good start — <em>${dp.minutes - dp.doneMin} minutes</em> to go` : `Today — <em>${dp.minutes} minutes</em> of English`) : pd.after ? 'The speaking plan <em>is complete.</em>' : 'Today — <em>grammar</em>'}</h1>
           <p class="sp-lead">${dp.total ? `${dp.total} ${plural(dp.total, 'task', 'tasks', 'tasks')}: ${dp.tasks.map((t) => P.SHORT[t.type]).join(' · ')}.` : pd.after ? 'Fourteen weeks behind you. Keep the rhythm going with Murphy and a text a week.' : 'No speaking plan tasks today.'} ${Study.isLessonDay(day) ? 'Murphy on schedule: Mon, Wed, Fri.' : Study.isSpeakingDay(day) ? 'No Murphy today — it’s a speaking day.' : ''}</p>
-          ${tx ? `<p class="sp-text-of-week">${icon('book')} <b>Text of the week:</b> ${ext(tx.week.url, tx.week.title)} <span class="muted">· ${esc(tx.label)}</span></p>` : ''}</div>
+          ${day >= P.NEW_FROM && packWeek(day) ? `<p class="sp-text-of-week">${icon('book')} <b>Topic of the week:</b> <span lang="en">${esc(PACKS[packWeek(day).n].topic)}</span> <span class="muted">· every session works on it</span></p>` : tx ? `<p class="sp-text-of-week">${icon('book')} <b>Text of the week:</b> ${ext(tx.week.url, tx.week.title)} <span class="muted">· ${esc(tx.label)}</span></p>` : ''}</div>
           ${dp.total ? ring(pct, `${dp.doneMin}′`, dp.complete ? 'day closed' : `of ${dp.minutes} min`) : ''}</header>
         <section class="sp-card sp-plancard"><span class="eyebrow">The plan · 24 Nov – 28 Feb · ${esc(phaseOf(day))}</span>${tube(day)}</section>
         <div class="sp-dash">${coach ? coach.next : ''}${coach ? coach.bars : ''}
-          <section class="sp-card sp-weekcard"><span class="eyebrow">This week</span><div class="sp-stats sp-growth"><div><b>${streakN}</b><span>${plural(streakN, 'day', 'days', 'days')} in a row · ${S.fullDays(state, day, ctx)} full</span></div>
+          ${day >= P.NEW_FROM && packWeek(day) ? weekScoreCard(day, streakN) : `<section class="sp-card sp-weekcard"><span class="eyebrow">This week</span><div class="sp-stats sp-growth"><div><b>${streakN}</b><span>${plural(streakN, 'day', 'days', 'days')} in a row · ${S.fullDays(state, day, ctx)} full</span></div>
           <div><b>${aloudSum}<small> min</small></b><span>spoken aloud this week</span><span class="sp-spark" aria-hidden="true">${aloudWeek.map((x) => `<i class="${x.day === day ? 'is-today' : ''}" style="height:${Math.max(2, Math.round(x.min / maxA * 26))}px" title="${esc(short(x.day))}: ${x.min} min"></i>`).join('')}</span></div>
           <div><b>${weekPhrases()}<small> / 10</small></b><span>new phrases this week</span></div>
-          <div><b>${lastW || '—'}${lastW ? '<small> wpm</small>' : ''}</b><span>${lastW ? (firstW ? `monologue pace · ${lastW - firstW >= 0 ? '+' : ''}${lastW - firstW} since the start` : 'monologue pace, last round') : 'monologue pace appears after a 4-3-2'}</span></div></div></section></div>
+          <div><b>${lastW || '—'}${lastW ? '<small> wpm</small>' : ''}</b><span>${lastW ? (firstW ? `monologue pace · ${lastW - firstW >= 0 ? '+' : ''}${lastW - firstW} since the start` : 'monologue pace, last round') : 'monologue pace appears after a 4-3-2'}</span></div></div></section>`}</div>
         <div class="sp-today-grid"><section class="sp-tasks" aria-label="Today’s tasks">
           ${dp.complete ? `<div class="sp-done-banner">${icon('check')}<div><b>Today’s speaking plan is closed</b><p>${nextDay ? `Next — ${long(nextDay)}: ${S.tasksFor(nextDay).map((t) => P.SHORT[t.type]).join(', ')}.` : 'That was the last day of the plan.'}</p></div></div>` : ''}
           ${dp.tasks.map((t) => taskCard(t)).join('') || (pd.after ? `<div class="sp-card"><h2>The plan is complete</h2><p>Keep the rhythm: Murphy Mon/Wed/Fri, a text a week, a conversation on Sundays. Compare your recordings on the Outcome tab.</p><a class="btn primary" href="#/plan/results">Outcome ${icon('arrow')}</a></div>` : '')}
@@ -608,7 +608,7 @@
       return `<p class="sp-lead">Every Sunday — an hour of conversation with a recording. The recording becomes a personal mistake list, and the list becomes Monday’s exercises. You fix your own habitual slips, not general rules.</p>
         ${DIAGRAMS.talk()}
         <div class="sp-talks">${P.TALKS.map((d) => {
-          const t = S.talk(state, d), talkTask = S.tasksFor(d).find((x) => x.type === 'talk'), deb = S.tasksFor(d).find((x) => x.type === 'debrief');
+          const t = S.talk(state, d), talkTask = S.tasksFor(d).find((x) => x.type === 'talk' || x.type === 'sTalk'), deb = S.tasksFor(d).find((x) => x.type === 'debrief' || x.type === 'sTalk');
           const byCat = {}; t.errors.forEach((e) => { byCat[e.cat] = (byCat[e.cat] || 0) + 1; });
           return `<article class="sp-card sp-talk-card${d === today() ? ' is-today' : ''}"><header><b>${esc(dateLabel(d, { weekday: 'short', day: 'numeric', month: 'short' }))}</b><span>${talkTask && S.isDone(state, talkTask, ctx) ? 'conversation held' : d < today() ? 'not marked' : 'ahead'}</span></header>
             ${t.errors.length ? `<div class="sp-stack" role="img" aria-label="Mistakes by category">${cats.filter((c) => byCat[c]).map((c) => `<i class="c-${c}" style="flex:${byCat[c]}" title="${esc(P.ERROR_CATS[c])}: ${byCat[c]}"></i>`).join('')}</div><p class="small">${t.errors.length} ${plural(t.errors.length, 'mistake', 'mistakes', 'mistakes')} · ${cats.filter((c) => byCat[c]).map((c) => `${esc(P.ERROR_CATS[c])} ${byCat[c]}`).join(', ')}</p>` : `<p class="muted small">${d <= today() ? 'No review entered yet.' : 'Waiting for the recording.'}</p>`}
@@ -680,7 +680,18 @@
         'repeatWeek.video': [(c) => c.has('playall') || c.has('opened'), soft((c) => c.enough(0.7)), null],
         'repeatAll.texts': [0, 1, 2].map((i) => (c) => P.WEEKS.filter((x) => x.final === t.date).every((x) => checked('final:' + t.date + ':' + x.n, i))).concat([null]),
         'final.record': [null, (c) => c.has('rec'), null],
-        'final.compare': [null, (c) => c.checks('compare') >= 1, (c) => c.lines('final:reflection') >= 1]
+        'final.compare': [null, (c) => c.checks('compare') >= 1, (c) => c.lines('final:reflection') >= 1],
+        // sessions: the warm-up and drills close when every card is answered; speaking closes on the goal or after a second take
+        warm: [null, null, soft(() => recallOf('rc:' + t.id + ':warm').tried.length >= 1), () => recallOf('rc:' + t.id + ':warm').done],
+        fix: [null, soft(() => recallOf('rc:' + t.id + ':fix').tried.length >= 1), () => recallOf('rc:' + t.id + ':fix').done],
+        'sGrammar.own': [null, (c) => { const r = resOf('sp:' + t.id + ':own'); return !!r && (r.ok || takesOf('sp:' + t.id + ':own') >= 2); }, () => !!resOf('sp:' + t.id + ':own')],
+        'sLearn.listen': [(c) => c.has('playall'), (c) => c.enough(0.6)],
+        'sLearn.echo': [(c) => c.cnt('play') >= 3, (c) => c.cnt('play') >= 10, null],
+        'sLearn.learn': [soft((c) => c.cnt('play') >= 12), null, () => recallOf('rc:' + t.id + ':learn').done],
+        'sRetell.listen': [(c) => c.has('playall'), null],
+        'sRetell.retell': [null, soft((c) => c.words('say:sp:' + t.id + ':retell') >= 20), () => !!resOf('sp:' + t.id + ':retell'), () => { const r = resOf('sp:' + t.id + ':retell'); return !!r && (r.ok || takesOf('sp:' + t.id + ':retell') >= 2); }],
+        'sRehearse.speak': [null, soft((c) => c.words('say:sp:' + t.id + ':speak') >= 50), () => !!resOf('sp:' + t.id + ':speak'), () => { const r = resOf('sp:' + t.id + ':speak'); return !!r && (r.ok || takesOf('sp:' + t.id + ':speak') >= 2); }],
+        'sReview.speak': [null, soft((c) => c.words('say:sp:' + t.id + ':speak') >= 30), () => { const r = resOf('sp:' + t.id + ':speak'); return !!r && (r.ok || takesOf('sp:' + t.id + ':speak') >= 2); }]
       };
     }
 
@@ -746,6 +757,8 @@
         enough: (share) => curStep ? mins(curStep.id) >= Math.max(1, Math.ceil(curStep.min * share)) : false
       };
       const table = autoTable(t, w, c);
+      ['before', 'call', 'after'].forEach((k) => { table['sTalk.' + k] = table['talk.' + k]; }); ['transcript', 'list'].forEach((k) => { table['sTalk.' + k] = table['debrief.' + k]; });
+      table['sGrammar.unit'] = table['murphy.unit'];
       const testsOf = (x) => (x.seq && (table[t.type + '.' + x.id] || table[x.id])) || null;
       const blocking = (x) => (testsOf(x) || []).some((q) => typeof q === 'function');
       const onClick = (e) => {
@@ -906,6 +919,171 @@
       },
       wire: (t, w, body) => { drillShadow($('.sp-shadow-host', body)); drillStress($('.sp-stress-host', body)); if (t.type === 'shadowScript') wirePack(packOf(w), body); }
     };
+    // ---------- the week loop: one topic pack a week, recall by voice, speak-and-check ----------
+    // The pack of a day: the current week's, or the latest earlier one (results weeks have none of their own).
+    const packWeek = (d) => { const ws = P.WEEKS.filter((x) => PACKS[x.n] && x.from <= d); return ws.length ? ws[ws.length - 1] : null; };
+    const EXPAND = { "i'm": 'i am', "you're": 'you are', "it's": 'it is', "don't": 'do not', "doesn't": 'does not', "didn't": 'did not', "can't": 'cannot', "won't": 'will not', "i'd": 'i would', "i've": 'i have', "i'll": 'i will', "that's": 'that is', "there's": 'there is', "isn't": 'is not', "aren't": 'are not', "wasn't": 'was not', "haven't": 'have not', "we're": 'we are', "they're": 'they are', "let's": 'let us', "what's": 'what is', "he's": 'he is', "she's": 'she is', "couldn't": 'could not', "wouldn't": 'would not', "shouldn't": 'should not' };
+    const wordsN = (s) => String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/…|\.\.\./g, ' ').replace(/\bcan not\b/g, 'cannot').replace(/[^a-z0-9' ]+/g, ' ').split(/\s+/).filter(Boolean).flatMap((x) => (EXPAND[x] || x).split(' ')).map(stem);
+    // Rough stem, so “keeps / kept track” and “spends” still match the phrase.
+    const stem = (x) => x.length > 4 ? x.replace(/(ing|ed|es|s)$/, '') : x.length > 3 ? x.replace(/s$/, '') : x;
+    const VAGUE = new Set(['someone', 'something', 'sb', 'sth', 'smb', 'smth']);
+    const PRON = new Set(['i', 'me', 'my', 'you', 'your', 'he', 'his', 'him', 'she', 'her', 'we', 'our', 'us', 'they', 'their', 'them']);
+    const overlap = (have, need) => { const pool = have.slice(); let hit = 0; need.forEach((x) => { const k = pool.indexOf(x); if (k >= 0) { hit++; pool.splice(k, 1); } }); return need.length ? hit / need.length : 0; };
+    // Said the same thing: 80% of the target's words, not padded with a lot of extra.
+    const sameSay = (said, target) => { const a = wordsN(said), b = wordsN(target).filter((x) => !VAGUE.has(x)); return !!b.length && overlap(a, b) >= 0.8 && a.length <= b.length * 1.7 + 2; };
+    // The phrase appears in a longer speech: 75% of its words close together.
+    function usesPhrase(text, phrase) {
+      const tw = wordsN(text), p = wordsN(String(phrase).replace(/\(.*?\)/g, '')).filter((x) => !VAGUE.has(x) && !PRON.has(x));
+      if (!p.length) return false;
+      const win = Math.ceil(p.length * 1.6) + 1;
+      for (let i = 0; i < tw.length; i++) if (p.includes(tw[i]) && overlap(tw.slice(i, i + win), p) >= 0.75) return true;
+      return false;
+    }
+    const jsonNote = (k, fb) => { try { return JSON.parse(note(k)) || fb; } catch (e) { return fb; } };
+    const resOf = (sk) => jsonNote('res:' + sk, null);
+    const takesOf = (sk) => (state.checks['tk:' + sk] || []).length;
+    const recallOf = (rk) => { const pool = jsonNote('pool:' + rk, null); return { pool, tried: state.checks['rt:' + rk] || [], ok: state.checks['ro:' + rk] || [], done: !!pool && (state.checks['rt:' + rk] || []).length >= pool.length }; };
+    const mastered = (n) => state.checks['pm:w' + n] || [];
+    const phraseItem = (n) => (ph, i) => ({ en: ph[0].replace(/\s*…\s*$/, ''), ru: ph[1], ex: ph[2] || '', k: 'p', n, i });
+    // Warm-up: your own mistakes that are due, this week's phrases once learned, then older phrases you haven't nailed.
+    function warmPool(d, size = 8, all = false) {
+      const cw = packWeek(d), out = [];
+      S.deck(state, d, { limit: 3 }).filter((r) => r.right).forEach((r) => out.push({ en: r.right, ru: r.ru || 'Correct it: ' + r.wrong, k: 'e', key: r.key }));
+      const weeks = P.WEEKS.filter((x) => PACKS[x.n] && x.from <= d && (x !== cw || (cw.tue && cw.tue < d))).reverse();
+      weeks.forEach((x) => PACKS[x.n].phrases.map(phraseItem(x.n)).filter((it) => !mastered(x.n).includes(it.i)).forEach((it) => out.push(it)));
+      if (out.length < 4 && cw) PACKS[cw.n].phrases.map(phraseItem(cw.n)).slice(0, 4 - out.length).forEach((it) => out.push(it));
+      return out.slice(0, all ? 12 : size);
+    }
+    // One recall card: Russian on screen, you say or type the English, each answer is checked and remembered.
+    function recallCard(rk, steps, title, lead, makePool) {
+      let r = recallOf(rk);
+      if (!r.pool && makePool) { const pool = makePool(); if (pool) { set((s) => S.setNote(s, 'pool:' + rk, JSON.stringify(pool))); r = recallOf(rk); } }
+      const pool = r.pool;
+      const body = !pool ? '<p class="muted small">Appears after the step before it.</p>' : !pool.length ? `<p class="sp-goal is-ok">${icon('check')} Nothing to drill — you used them all.</p>` : `<ol class="sp-recall-list">${pool.map((it, i) => `<li class="sp-rc" data-rc="${i}"><p class="sp-rc-ru">${esc(it.ru)}</p><form class="sp-rc-row"><input lang="en" autocomplete="off" spellcheck="false" placeholder="In English…" aria-label="In English">${h.SR ? `<button class="btn small ghost sp-rc-mic" type="button" aria-label="Say it">🎤</button>` : ''}<button class="btn small" type="submit">Check</button><button class="btn small ghost sp-rc-skip" type="button">Don’t know</button></form><div class="sp-rc-out" aria-live="polite"></div></li>`).join('')}</ol>`;
+      return `<section class="sp-card sp-recall" data-step="${steps}" data-rk="${esc(rk)}"><span class="eyebrow">${esc(title)}</span><h2>Say it in English</h2><p class="muted small">${esc(lead)}</p><p class="sp-rc-score"></p>${body}</section>`;
+    }
+    function wireRecall(root2, day) {
+      $$('.sp-recall', root2).forEach((card) => {
+        const rk = card.dataset.rk, pool = recallOf(rk).pool || [];
+        const score = () => { const r = recallOf(rk); $('.sp-rc-score', card).innerHTML = pool.length ? `<b>${r.ok.length} / ${pool.length}</b> right · ${r.tried.length} of ${pool.length} done` : ''; };
+        const showOut = (li, it, ok, said) => {
+          li.classList.add(ok ? 'is-ok' : 'is-no'); $$('input, button', li).forEach((x) => { if (!x.closest('.sp-rc-out')) x.disabled = true; });
+          if (said != null) $('input', li).value = said;
+          $('.sp-rc-out', li).innerHTML = `${ok ? icon('check') + ' Right' : 'Say it like this'}: <b lang="en">${esc(it.en)}</b> ${sayBtns(it.en, '')}${!ok && it.ex ? `<small lang="en">${esc(it.ex)}</small>` : ''}${!ok ? '<small>It comes back in the next warm-up.</small>' : ''}`;
+        };
+        $$('.sp-rc', card).forEach((li) => {
+          const i = +li.dataset.rc, it = pool[i], r = recallOf(rk);
+          if (r.tried.includes(i)) showOut(li, it, r.ok.includes(i), null);
+          const judge = (said, skip) => {
+            if (recallOf(rk).tried.includes(i)) return;
+            const ok = !skip && sameSay(said, it.en);
+            set((s) => { let n = S.toggleCheck(s, 'rt:' + rk, i); if (ok) n = S.toggleCheck(n, 'ro:' + rk, i);
+              if (it.k === 'p' && ok && !(n.checks['pm:w' + it.n] || []).includes(it.i)) n = S.toggleCheck(n, 'pm:w' + it.n, it.i);
+              if (it.k === 'e') n = S.drill(n, it.key, ok, day);
+              return n; });
+            showOut(li, it, ok, skip ? null : said); score();
+            const next = $$('.sp-rc:not(.is-ok):not(.is-no) input', card)[0]; if (next && !skip) next.focus();
+          };
+          const f = $('form', li); f.onsubmit = (e) => { e.preventDefault(); const v = $('input', li).value.trim(); if (!v) { $('input', li).focus(); return; } judge(v); };
+          $('.sp-rc-skip', li).onclick = () => judge('', true);
+          const mic = $('.sp-rc-mic', li);
+          if (mic) mic.onclick = () => h.listen((alts) => { const best = alts.find((a) => sameSay(a, it.en)) || alts[0]; $('input', li).value = best; judge(best); }, (on) => { mic.classList.toggle('on', on); mic.textContent = on ? '…' : '🎤'; });
+        });
+        score();
+      });
+    }
+    // Speak and check: live speech-to-text into a box, then a check against the goals and the week's phrases.
+    function speakCard(sk, steps, { title, lead, prompt = '', targets = [], goals = {} }) {
+      const r = resOf(sk);
+      return `<section class="sp-card sp-speak" data-step="${steps}" data-sk="${esc(sk)}"><span class="eyebrow">${esc(title)}</span>${prompt}<p class="muted small">${esc(lead)}</p>
+        <div class="actions">${h.SR ? `<button class="btn primary sp-sc-go" type="button">${icon('speak')} Start speaking</button>` : '<span class="muted small">This browser can’t turn speech into text — type what you said.</span>'}<span class="sp-sc-clock muted small"></span></div>
+        ${noteBox('say:' + sk, 'What you said — fills itself as you speak; you can fix or type', { rows: 6, lang: 'en' })}
+        <div class="actions"><button class="btn sp-sc-check" type="button">Check my speech</button><span class="muted small">${esc(goalText(goals))}</span></div>
+        <div class="sp-sc-out" aria-live="polite">${r ? '' : ''}</div><div class="sp-sc-ai"></div></section>`;
+    }
+    const goalText = (g) => 'Goal: ' + [g.words ? g.words + '+ words' : '', g.sentences ? g.sentences + '+ sentences' : '', g.phrases ? g.phrases + ' phrases of the week' : ''].filter(Boolean).join(' · ');
+    function wireSpeak(root2, { sk, targets, goals, addErr, onResult, aiTask }) {
+      const card = $$('.sp-speak', root2).find((x) => x.dataset.sk === sk); if (!card) return;
+      const ta = $('[data-note="say:' + sk + '"]', card), out = $('.sp-sc-out', card), go2 = $('.sp-sc-go', card), clock = $('.sp-sc-clock', card);
+      let secs = 0, live = null;
+      const Rec = root.SpeechRecognition || root.webkitSpeechRecognition;
+      const stop = () => { if (!live) return; live.on = false; clearInterval(live.tick); secs += Math.round((Date.now() - live.start) / 1000); try { live.rec && live.rec.stop(); } catch (e) { /* ignore */ } live = null; if (go2) { go2.innerHTML = `${icon('speak')} Speak more`; go2.classList.remove('on'); } };
+      cleanups.push(stop);
+      if (go2) go2.onclick = () => {
+        if (live) { stop(); check(); return; }
+        const base = ta.value.trim(); let finals = '';
+        live = { on: true, start: Date.now(), rec: null };
+        const startRec = () => {
+          if (!live || !live.on) return;
+          const rec = new Rec(); live.rec = rec; rec.lang = h.lang ? h.lang() : 'en-US'; rec.continuous = true; rec.interimResults = true;
+          rec.onresult = (e) => { let interim = ''; for (let j = e.resultIndex; j < e.results.length; j++) { if (e.results[j].isFinal) finals += ' ' + e.results[j][0].transcript.trim(); else interim += ' ' + e.results[j][0].transcript; } ta.value = (base + ' ' + finals + interim).trim(); ta.dispatchEvent(new Event('input')); };
+          rec.onerror = (e) => { if (e.error === 'not-allowed') { toast('No microphone access — type what you said'); stop(); } };
+          rec.onend = () => { if (live && live.on && live.rec === rec) { try { startRec(); } catch (err) { /* ignore */ } } };
+          try { rec.start(); } catch (err) { /* ignore */ }
+        };
+        startRec();
+        go2.innerHTML = 'Stop and check'; go2.classList.add('on');
+        live.tick = setInterval(() => { const s = secs + Math.round((Date.now() - live.start) / 1000); clock.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')} · listening`; }, 500);
+      };
+      function draw(r) {
+        if (!r) { out.innerHTML = ''; return; }
+        out.innerHTML = `<div class="sp-stats sp-mini"><div><b>${r.w}</b><span>words</span></div><div><b>${r.s}</b><span>sentences</span></div><div><b>${r.wpm || '—'}</b><span>words / min</span></div>${targets.length ? `<div><b>${r.used.length} / ${targets.length}</b><span>phrases of the week</span></div>` : ''}</div>
+          <p class="sp-goal ${r.ok ? 'is-ok' : 'is-no'}">${r.ok ? icon('check') + ' Goal reached.' : `Not yet: ${esc(r.miss.join(' · '))}. ${takesOf(sk) >= 2 ? 'Fine — the missed phrases go to the drill below.' : 'Look at the ✗ phrases and do a second take.'}`}</p>
+          ${targets.length ? `<ul class="sp-sc-phr">${targets.map((p, i) => `<li class="${r.used.includes(i) ? 'is-used' : ''}"><i>${r.used.includes(i) ? '✓' : '✗'}</i><b lang="en">${esc(p[0])}</b><small>${esc(p[1])}</small></li>`).join('')}</ul>` : ''}
+          ${r.flags && r.flags.length ? `<h4>Typical mistakes found</h4><ul class="sp-flags">${r.flags.map((f, i) => `<li><p><s lang="en">${esc(f.wrong)}</s> → <b lang="en">${esc(f.right)}</b> <small>${esc(f.why)}</small></p><button class="btn small" type="button" data-sc-flag="${i}">To the warm-up deck</button></li>`).join('')}</ul>` : ''}`;
+        $$('[data-sc-flag]', out).forEach((b) => { b.onclick = () => { const f = r.flags[+b.dataset.scFlag]; addErr({ said: f.sentence, fix: f.right, ru: P.COMMON_ERRORS[f.i].ru, cat: f.cat, note: f.why }); b.disabled = true; b.textContent = '✓ in the deck'; }; });
+      }
+      function check() {
+        const text = ta.value.trim();
+        if (!text) { toast('Say something first — or type it'); return; }
+        set((s) => S.setNote(s, 'say:' + sk, text));
+        const a = S.analyze(text), used = targets.map((p, i) => (usesPhrase(text, p[0]) ? i : -1)).filter((i) => i >= 0);
+        const miss = [];
+        if (goals.words && a.words < goals.words) miss.push(`${a.words} of ${goals.words} words`);
+        if (goals.sentences && a.sentences < goals.sentences) miss.push(`${a.sentences} of ${goals.sentences} sentences`);
+        if (goals.phrases && used.length < Math.min(goals.phrases, targets.length)) miss.push(`${used.length} of ${goals.phrases} phrases`);
+        const r = { w: a.words, s: a.sentences, wpm: secs >= 20 ? Math.round(a.words / (secs / 60)) : null, used, ok: !miss.length, miss, flags: a.flags.slice(0, 6), day: today() };
+        set((s) => S.toggleCheck(S.setNote(s, 'res:' + sk, JSON.stringify(r)), 'tk:' + sk, takesOf(sk)));
+        draw(r); if (onResult) onResult(r);
+        toast(r.ok ? 'Goal reached ✓' : 'Checked — see what’s missing');
+      }
+      $('.sp-sc-check', card).onclick = () => { stop(); check(); };
+      draw(resOf(sk));
+      if (aiTask && h.aiAttach) aiAttachHeld($('.sp-sc-ai', card), 'speak:' + sk, () => ta.value.slice(0, 4000), (corrections) => aiImport($('.sp-sc-ai', card), corrections, addErr, 'speech'), aiTask);
+    }
+    // The pieces each session is made of.
+    const topicHead = (pk, w) => `<p class="sp-topic"><span class="eyebrow">Week ${w.n} · topic</span><b lang="en">${esc(pk.topic)}</b></p>`;
+    const questionsBlock = (pk) => pk.you ? `<ul class="sp-you-q" lang="en">${pk.you.map((q) => `<li>${esc(q)}</li>`).join('')}</ul>` : '';
+    const planBlock = (pk) => `<ol class="sp-ru-plan">${pk.retell.split(/(?<=[.!?])\s+/).filter(Boolean).map((x) => `<li>${esc(x)}</li>`).join('')}</ol>`;
+    const warmCard = (t, size, all) => recallCard('rc:' + t.id + ':warm', 'warm', 'Warm-up · 5 minutes', 'Phrases from the last days and your own mistakes. Say each one aloud (🎤) or type it, then Check.', () => warmPool(t.date, size, all));
+    const fixCard = (t, sk, targets) => {
+      const r = resOf(sk);
+      return recallCard('rc:' + t.id + ':fix', 'fix', 'The phrases you missed', 'Russian → English, aloud. These come back in tomorrow’s warm-up until you get them.', r ? () => targets.map((p, i) => ({ ...p, i })).filter((p) => !r.used.includes(p.i)).map((p) => ({ en: p[0].replace(/\s*…\s*$/, ''), ru: p[1], ex: p[2] || '', k: 'p', n: p.n, i: p.i })) : null);
+    };
+    const addErrOn = (day) => (e) => { set((s) => S.addMonoError(s, day, e)); toast('Added to the warm-up deck'); };
+    // A session = warm-up + the main part + speaking that is checked. Rebuilt on result so the drill of missed phrases appears.
+    const session = (build) => ({
+      html: (t, w, m) => build(t, w, m).html,
+      wire: (t, w, body) => {
+        const b = build(t, w);
+        wireRecall(body, t.date);
+        if (b.speak) wireSpeak(body, { ...b.speak, addErr: addErrOn(t.date), onResult: () => { const fx = $('[data-rk="rc:' + t.id + ':fix"]', body); if (fx && !recallOf('rc:' + t.id + ':fix').tried.length) { set((s) => S.setNote(s, 'pool:rc:' + t.id + ':fix', '')); const tmp = document.createElement('div'); tmp.innerHTML = fixCard(t, b.speak.sk, b.speak.targets); const nc = tmp.firstElementChild; nc.hidden = fx.hidden; fx.replaceWith(nc); wireRecall(nc.parentElement, t.date); } } });
+        if (b.wire) b.wire(body);
+      }
+    });
+    const weekTargets = (pw) => PACKS[pw.n].phrases.map((p) => Object.assign(p.slice(), { n: pw.n }));
+    // The week in numbers: what you can say now, how much and how fast you speak, how many mistakes in conversation.
+    function weekScoreCard(day, streak = 0) {
+      const pw = packWeek(day); if (!pw || day < P.NEW_FROM) return '';
+      const pk = PACKS[pw.n], m = mastered(pw.n).length, all = pk.phrases.length;
+      const res = S.allTasks().filter((x) => x.date >= P.NEW_FROM && x.date <= day).flatMap((x) => ['own', 'retell', 'speak'].map((k) => resOf('sp:' + x.id + ':' + k))).filter(Boolean);
+      const wk = res.filter((r) => r.day >= pw.from), last = wk[wk.length - 1], wpms = res.map((r) => r.wpm).filter(Boolean);
+      const talks = P.TALKS.filter((d) => d <= day).map((d) => S.talk(state, d)).filter((x) => (x.transcript || '').trim()).slice(-2).map((x) => x.errors.length);
+      const row = (b, l, sub) => `<div><b>${b}</b><span>${esc(l)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</div>`;
+      return `<section class="sp-card sp-week-score"><span class="eyebrow">Week ${pw.n} · ${esc(pk.topic)}</span><h2>Where you are</h2><p class="small muted">${streak} ${plural(streak, 'day', 'days', 'days')} in a row</p>
+        <div class="sp-stats sp-mini">${row(m + ' / ' + all, 'phrases you can say', m >= all * 0.8 ? 'goal reached' : 'goal: ' + Math.ceil(all * 0.8))}${row(last && last.used ? last.used.length : '—', 'phrases in your last speech', last ? last.w + ' words' : 'speak in a session')}${row(wpms.length ? wpms[wpms.length - 1] : '—', 'words / min', wpms.length > 1 ? 'first ' + wpms[0] : '')}${row(talks.length ? talks[talks.length - 1] : '—', 'mistakes, last conversation', talks.length > 1 ? 'before: ' + talks[0] : '')}</div>
+        <i class="sp-meter"><i style="width:${Math.round(m / all * 100)}%"></i></i></section>`;
+    }
     const WORKOUTS = {
       translate: translateWork(false), translateScript: translateWork(true),
       shadow: shadowWork, shadowScript: shadowWork, shadowRepeat: shadowWork,
@@ -1155,6 +1333,73 @@
           return `<div class="sp-work"><section class="sp-card" data-step="record"><span class="eyebrow">Final recording</span><h2>2–3 minutes about yourself or the month</h2><p class="muted small">No preparation. Lean on the five story parts: opening, main point, opinion, plans, question.</p><div class="sp-storybar">${P.STORY.parts.map((p) => `<span style="flex:${p.sec}"><b>${esc(p.title)}</b></span>`).join('')}</div>${recorderBlock('Record the final')}</section>
             <section class="sp-card" data-step="compare"><span class="eyebrow">Compare with 29 November</span>${first.stumbles.filter(Boolean).length ? `<p><b>Back then you stumbled on:</b> ${first.stumbles.filter(Boolean).map((s) => `<span lang="en">${esc(s)}</span>`).join(' · ')}</p>` : '<p class="muted small">The first recording wasn’t entered — compare from memory.</p>'}${stats.length > 1 ? `<p class="small">Mistakes in reviews: ${stats.map((r) => r.errors).join(' → ')}</p>` : ''}${checklist('compare', ['Pauses got shorter', 'I use linkers instead of “um”', 'I build questions correctly first time', 'Stress in long words is right', 'I talk longer without stopping'], 'is-simple')}${noteBox('final:reflection', 'What got better, where I still stumble', { rows: 4 })}</section></div>`;
         }
+      },
+      // ---------- one session a day (from 8 December) ----------
+      sGrammar: session((t) => {
+        const pw = packWeek(t.date), pk = pw && PACKS[pw.n], closed = h.grammar.closed(t.date), n = closed || h.grammar.planned(t.date), sk = 'sp:' + t.id + ':own';
+        const targets = pw ? weekTargets(pw) : [];
+        return {
+          html: `<div class="sp-work">${warmCard(t)}
+            <div class="sp-murphy-unit" data-step="unit">${t.date === today() && !closed ? h.grammar.todayPlan() : `<section class="sp-card">${murphyLine(t)}${closed ? '<p class="small">Unit closed in Grammar in Use — this step is counted automatically.</p>' : '<p class="small muted">The unit is chosen in Grammar in Use on the day itself.</p>'}</section>`}</div>
+            ${speakCard(sk, 'own', { title: `Use it${n ? ' · Unit ' + n : ''}${pk ? ' · ' + pk.topic : ''}`, prompt: `<h2>4–5 sentences with ${n ? `«<span lang="en">${esc(h.grammar.title(n))}</span>»` : 'today’s grammar'}</h2>${pk ? `<p class="small">About the week’s topic: <b lang="en">${esc(pk.topic)}</b>. Ideas:</p>${questionsBlock(pk)}` : ''}`, lead: 'Press Start speaking and talk; the text writes itself. A phrase of the week or two is a bonus.', targets, goals: { sentences: 4 } })}
+            ${P.METHODS.grammar ? methodAside(P.METHODS.grammar) : ''}</div>`,
+          speak: { sk, targets, goals: { sentences: 4 }, aiTask: `My spoken sentences practising the grammar of Murphy unit${n ? ' ' + n + ' "' + h.grammar.title(n) + '"' : ''}. Say whether each sentence uses that grammar correctly; fix the mistakes (kind error), suggest more natural wording (kind style). In "followUp", give 3 more example sentences with this grammar about ${pk ? pk.topic : 'everyday life'}, each with a Russian translation.` }
+        };
+      }),
+      sLearn: session((t, w) => {
+        const pw = packWeek(t.date), pk = PACKS[pw.n];
+        return {
+          html: `<div class="sp-work">${warmCard(t)}
+            ${modelCard(pk, 'listen echo', 'Model dialogue · ' + pk.topic)}
+            ${phraseCard(pk, 'learn', 'The phrases of the week · listen, say, keep')}
+            ${recallCard('rc:' + t.id + ':learn', 'learn', 'Check · the phrases of the week', 'Every phrase of the week, Russian → English. What you get right counts as learned; the rest returns in the warm-ups.', () => pk.phrases.map(phraseItem(pw.n)))}
+            ${methodAside(P.METHODS.shadow)}</div>`,
+          wire: (body) => wirePack(pk, body)
+        };
+      }),
+      sRetell: session((t) => {
+        const pw = packWeek(t.date), pk = PACKS[pw.n], sk = 'sp:' + t.id + ':retell', targets = weekTargets(pw);
+        return {
+          html: `<div class="sp-work">${warmCard(t)}
+            ${modelCard(pk, 'listen', 'Model dialogue · listen once more')}
+            <section class="sp-card" data-step="retell"><span class="eyebrow">Russian plan</span><h2>Retell this in English</h2>${planBlock(pk)}<details><summary>Peek at the phrases of the week</summary><ul class="sp-pack-list">${pk.phrases.map(([en, ru]) => `<li><div><b lang="en">${esc(en)}</b><span>${esc(ru)}</span></div></li>`).join('')}</ul></details></section>
+            ${speakCard(sk, 'retell', { title: 'Your retelling', lead: 'Start speaking and retell it from the plan above. Then Check: it counts the phrases of the week you used.', targets, goals: { phrases: 5, words: 80 } })}
+            ${fixCard(t, sk, targets)}
+            ${methodAside(P.METHODS.translate)}</div>`,
+          speak: { sk, targets, goals: { phrases: 5, words: 80 }, aiTask: 'My spoken English retelling (speech-to-text, ignore punctuation) of this Russian plan: «' + pk.retell.slice(0, 1200) + '». Find 3-5 places where my English is wrong (kind error) or clearly less natural (kind style); quote my fragment and give a better B1 version. In "revised", my retelling improved. In "followUp", 3 phrases worth adding, each with a Russian translation.' },
+          wire: (body) => wirePack(pk, body)
+        };
+      }),
+      sRehearse: session((t) => {
+        const pw = packWeek(t.date), pk = PACKS[pw.n], sk = 'sp:' + t.id + ':speak', targets = weekTargets(pw);
+        return {
+          html: `<div class="sp-work">${warmCard(t)}
+            ${speakCard(sk, 'speak', { title: 'Rehearsal for the conversation · about 3 minutes', prompt: `${topicHead(pk, pw)}${questionsBlock(pk)}`, lead: 'No preparation. Start speaking and answer the questions one after another, like in a conversation. Then Check.', targets, goals: { words: 150, phrases: 5 } })}
+            ${fixCard(t, sk, targets)}
+            ${methodAside(P.METHODS.monologue)}</div>`,
+          speak: { sk, targets, goals: { words: 150, phrases: 5 }, aiTask: 'Speech-to-text of my own 3-minute spoken answer to questions about "' + pk.topic + '". Find the 3-5 most important mistakes (kind error) and less natural wordings (kind style). In "revised", a better version of my answer, still B1. In "followUp", 3 follow-up questions a partner might ask me, each with a Russian translation.' }
+        };
+      }),
+      sReview: session((t) => {
+        const past = P.WEEKS.filter((x) => PACKS[x.n] && x.to < t.date), pw = past.length ? past[(Study.date(t.date).getDate()) % past.length] : packWeek(t.date), pk = PACKS[pw.n];
+        const sk = 'sp:' + t.id + ':speak', targets = weekTargets(pw);
+        return {
+          html: `<div class="sp-work">${recallCard('rc:' + t.id + ':warm', 'warm', 'Warm-up · everything not nailed yet', 'All the phrases you haven’t got right yet, plus your mistakes. Say each one, then Check.', () => warmPool(t.date, 12, true))}
+            ${speakCard(sk, 'speak', { title: 'A past topic', prompt: `${topicHead(pk, pw)}${questionsBlock(pk)}`, lead: 'Answer the questions aloud. Then Check — which of that week’s phrases are still yours.', targets, goals: { words: 100, phrases: 4 } })}
+            ${fixCard(t, sk, targets)}
+            ${DIAGRAMS.curve()}</div>`,
+          speak: { sk, targets, goals: { words: 100, phrases: 4 } }
+        };
+      }),
+      sTalk: {
+        html: (t, w, m) => {
+          const pw = packWeek(t.date), pk = pw && PACKS[pw.n];
+          const weekCard = pk ? `<section class="sp-card" data-step="before call"><span class="eyebrow">Today’s topic · week ${pw.n}</span><h2 lang="en">${esc(pk.topic)}</h2>${questionsBlock(pk)}<h3>Your phrases of the week</h3><ul class="sp-pack-list">${pk.phrases.map(([en, ru], i) => `<li class="${mastered(pw.n).includes(i) ? 'is-mastered' : ''}"><div><b lang="en">${esc(en)}</b><span>${esc(ru)}</span></div>${mastered(pw.n).includes(i) ? `<small>${icon('check')} learned</small>` : ''}</li>`).join('')}</ul></section>` : '';
+          const inner = (x) => x.trim().replace(/^<div class="sp-work">/, '').replace(/<\/div>$/, '');
+          return '<div class="sp-work">' + weekCard + inner(WORKOUTS.talk.html(t, w, m)) + inner(WORKOUTS.debrief.html(t, w, m)) + '</div>';
+        },
+        wire: (t, w, body) => { WORKOUTS.talk.wire(t, w, body); WORKOUTS.debrief.wire(t, w, body); },
+        askCtx: (t) => WORKOUTS.talk.askCtx(t)
       },
       january: { html: () => `<div class="sp-work"><div data-step="pick">${januaryTab()}</div></div>` }
     };
